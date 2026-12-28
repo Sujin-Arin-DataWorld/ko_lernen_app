@@ -5,6 +5,7 @@ import 'dart:async';
 import '../data/sori_activity_catalog.dart';
 import '../models/hanok_competence.dart';
 import '../models/pack_progress.dart';
+import '../models/silben_puzzle.dart';
 import '../models/sori_stage_progression.dart';
 import 'decoration_reward_service.dart';
 import 'course_progress_service.dart';
@@ -80,7 +81,7 @@ abstract final class SoriStageProgressionService {
       stampIds: Storage.earnedStamps.toSet(),
       xp: Storage.xp,
       streakDays: Storage.streakDays,
-      todayReward: activity?.reward,
+      todayReward: today.destination?.route == '/course/study' ? null : activity?.reward,
       activityProgress: activityProgress,
       gameBests: _loadGameBests(),
       gyeLanternCount: gyeLanternCount,
@@ -194,6 +195,7 @@ abstract final class SoriStageProgressionService {
       'skz_a2',
       'skz_b1',
       'skz_b2',
+      ...SilbenPuzzle.courseBestIds,
       'cloze',
       'speed_match',
       'satz_arcade',

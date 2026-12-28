@@ -585,7 +585,8 @@ class FirstRunCoordinator {
   }
 
   /// The final companion CTA owns the same verified commit journal in both
-  /// rollouts. Full journeys retain the original one-time gate after commit.
+  /// rollouts. Full journeys use the existing gate checkpoint for the handoff
+  /// to Spielprofil, including a restart between the two durable writes.
   Future<OnboardingJourneyState> commitFromCompanion() {
     return _serialized(() => _commit(allowCompanion: true));
   }

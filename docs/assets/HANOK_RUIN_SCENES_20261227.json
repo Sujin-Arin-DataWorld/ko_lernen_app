@@ -1,0 +1,533 @@
+{
+  "purpose": "Hanok tab scenes: ruin, 16 Sarangchae stages, wall, 8 Changgo stages, 12 Jungmunganchae stages, gate, plot map",
+  "canon": "docs/hanok_canon/ruin/README.md",
+  "release": "Excluded from the public bundle by tool/prepare_public_hanok_bundle.py",
+  "assets": [
+    {
+      "asset": "assets/illustrations/hanok_ruin/book.webp",
+      "sha256": "d7aaa69d89f29855f943e37ee53ca37f68cba5c3c73a5d248d27e84e458c9ba7",
+      "bytes": 236400
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_c01.webp",
+      "sha256": "62b6efa91bf2990ad5d83958374aa3c9fc6b23b7070cf4cbdb991dd0bf9c1fcc",
+      "bytes": 270026
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_c02.webp",
+      "sha256": "ca94dd5e33d5d0e8ef96c2a69e7219b73a37bfe4e23ab2711af136b4891132a4",
+      "bytes": 267318
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_c03.webp",
+      "sha256": "b46df847b290fcb587697730b6d0c13187043ae11f33cb638a6f2f6d3f5fddac",
+      "bytes": 266538
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_c04.webp",
+      "sha256": "15ce52f91123ec20a075a4e600674f5eadad0f612ef63d2b83853803d630b3ae",
+      "bytes": 279166
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_c05.webp",
+      "sha256": "7e898ac842ccb35062294894555012100516f9eb321965428f8f4d71f609cefe",
+      "bytes": 264026
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_c06.webp",
+      "sha256": "80734268a3812a26fe19cb076964d63c432937032c6aa43cc8f922d2e39c98b5",
+      "bytes": 268242
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_c07.webp",
+      "sha256": "81f65db2700c5ccc5093d16c55133e0ff4f25af657f26207225411674e7d16bf",
+      "bytes": 236304
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_c08.webp",
+      "sha256": "60ea4bbba91ce31ecfa2639f48af42ba8c2cbcb32178d10d2bd9b743b4238b31",
+      "bytes": 231584
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_e1.webp",
+      "sha256": "7980bb6302829bd34e8164cd23ec9f308f9c2b6fadf8c5e528a5cf2bcec8df57",
+      "bytes": 311338
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_e2.webp",
+      "sha256": "4ba018062926c8a2134ae107c9925ca1f954ff6cd8ddcf69fe27454bf5c3a632",
+      "bytes": 303984
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_e4.webp",
+      "sha256": "b628be0e4fcafc01f2c986c498feedf637791bb85d5b232a98664a08edd87346",
+      "bytes": 348576
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_k01.webp",
+      "sha256": "8118bb019f670eaf61abd930821dcf615139c1d79f2f66a9c23f7dc97bd8e43d",
+      "bytes": 269926
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_k02.webp",
+      "sha256": "743fa8c0ce99901858855e9ae1b592ad9ed15a18fb6da9aec386376ac563507d",
+      "bytes": 270320
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_k03.webp",
+      "sha256": "91c923e1096e9a80ed18b54f86522d17cc4d9123dfb69dc418c7ac3ea4fc5a61",
+      "bytes": 271340
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_k04.webp",
+      "sha256": "ddd2fb7d3a06fef2a6bc7a15234ba6a5aec3a1e47917a27ba2271c0f87995a50",
+      "bytes": 268530
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_k05.webp",
+      "sha256": "db0fd9ac96a1c9d97c13c3713a6120505ba8626bb1ddc530c5e7acbc8b225832",
+      "bytes": 281616
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_k06.webp",
+      "sha256": "3c366304a97c6b8e33317b79c39412e295ad2f8b8dd96f312bd5005233a17490",
+      "bytes": 264854
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_k07.webp",
+      "sha256": "d7c3a00f74081d7cabf97478a3819f4c575478a53c4ad474ff7b95778da6363a",
+      "bytes": 275434
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_k08.webp",
+      "sha256": "9c81c22f7aaeb1a6047c2e0bccc493f8989a8a0ec496e8a842cecc7c5845fa3b",
+      "bytes": 239392
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_n0.webp",
+      "sha256": "9f4b5c5accdc58d3a6df980a560d2ea54a0b11f9327f742460611794ff8474b4",
+      "bytes": 265478
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_n1.webp",
+      "sha256": "023788560deea199d9fba23748c55180208756448e9c96aa9328d57fe8c17b04",
+      "bytes": 249428
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_n2.webp",
+      "sha256": "2750dd5adb1bb2f31942fea4b6c3d71814b9e3d0f3a8f3d3d215691c5193a45e",
+      "bytes": 296516
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/changgo_n3.webp",
+      "sha256": "27d3d4462415874a3550130fbded933ac84e701a5e72e2c13a2bb291da2fe739",
+      "bytes": 266894
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/g0.webp",
+      "sha256": "a9182453da44736a4a80dfc38518ca53cbf269a5fdb354c4984597b045834fcf",
+      "bytes": 344914
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/g1.webp",
+      "sha256": "5efd88a3beb4d1b041a0805490b10e0a5227616ed0b200d718a3759dc6476a5f",
+      "bytes": 32426
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/g2.webp",
+      "sha256": "59dda9e54c5826f50acec96dd92f7c211e213d4a70dab5a9598e1f3c3d41a19f",
+      "bytes": 32518
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/g3.webp",
+      "sha256": "46ec11cf0b8cc7694db5f047aee674038ce348224d28d0d88529df97a2cae3a1",
+      "bytes": 33314
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/g4.webp",
+      "sha256": "da973ded3a3ef55c877e8fab7b30b5b9e65e5a2793166cde39ab810691467c45",
+      "bytes": 35856
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/g5.webp",
+      "sha256": "7c22f761491c3d71d1d8e947a9f383ceee2bdaa86c7add54b305b778ba9aa467",
+      "bytes": 40604
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/gold.webp",
+      "sha256": "5bf59418f78ca3023a7238cd9834063dd2c250f89e6d888b59358b4ce81e7462",
+      "bytes": 26736
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_c01.webp",
+      "sha256": "9d9c18622ddeaa739002f422bf3bd21a3a43b668196b9491a68c5ec8157c0a69",
+      "bytes": 246618
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_c02.webp",
+      "sha256": "cf00026c1f7134cb2f668f055c66a28f4d5d4916a6bd81debbfd360e6d6b5e58",
+      "bytes": 252960
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_c03.webp",
+      "sha256": "897cc9ff91c787fb9ecd3b56dde712014b4c47dff59ecd3cad599689d046d160",
+      "bytes": 243920
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_c04.webp",
+      "sha256": "16065e4f7b9296fc412b0d681bde0926dce89e6419b097f2ad9d0b0df5df7ebf",
+      "bytes": 239334
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_c05.webp",
+      "sha256": "a4787afbd6b6cbfb81617f8e78e019facd6a8192af02e0fb280cdc45679c83ca",
+      "bytes": 239656
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_c06.webp",
+      "sha256": "93ac761ab724d55bcdac6752624fef60ced7f79f464c0c8f86c5e756a8684791",
+      "bytes": 224680
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_c07.webp",
+      "sha256": "5005323a4603ea4ffbeb000a84398095de4b6361741d43ebbc92b2d56cb73460",
+      "bytes": 217778
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_c08.webp",
+      "sha256": "fb755c6449a0a94981b99a3d8dede678d8e98c8f22fdb989ff533537dff072a0",
+      "bytes": 203852
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_c09.webp",
+      "sha256": "0eef54d2fe44d44ecaedcb885c4440b7997c8571a93c74810c297514a7e8616c",
+      "bytes": 201552
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_c10.webp",
+      "sha256": "1074898a26e09ed89c4d97196bb38bfe12da2926571d1b3e9c2948ea6160e761",
+      "bytes": 199774
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_c11.webp",
+      "sha256": "270c7fdf063f38a36ffee5d739c50826a3b4fa21d31407e153cf708ddaa7d77c",
+      "bytes": 202722
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_c12.webp",
+      "sha256": "18154c25ba65cbfc0c7ace3b79bc3b28ff7f8e1fa29756badbf934ef755aadf9",
+      "bytes": 204058
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_g1.webp",
+      "sha256": "f68d092ab7cae7188649891ce27b13fa62e7e1bc6776bb6a16ac4ab9414b4999",
+      "bytes": 168150
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_g2.webp",
+      "sha256": "7f5dba09220c71f326940676684aad22e7b913777cf1532ca810e013b7ad5893",
+      "bytes": 141768
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_k01.webp",
+      "sha256": "f325de39b0fc2739b0520524f6ddd135856ad3122905d9af2f2631d4cadf59f4",
+      "bytes": 246488
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_k02.webp",
+      "sha256": "0ca1ab5db1ce7aed260eaf9c90a42962530aa79ab7981a7735722bde6f1a5220",
+      "bytes": 248186
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_k03.webp",
+      "sha256": "3032ae1ca7b49ec2f871d63f9fc375ef91a67517a9d1cdbe9a4a7badc9e2315c",
+      "bytes": 253268
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_k04.webp",
+      "sha256": "06d35301b5962ba6aa9953c1fe80abfb930813bdae9ce5e5ba05154c524bec4c",
+      "bytes": 243614
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_k05.webp",
+      "sha256": "991b4dfce87e27649ec3172dd40ea28d7450952fba040e9317a835cb00855d3c",
+      "bytes": 240140
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_k06.webp",
+      "sha256": "ada1b18b0a5dffb5f207443d8f4e489c2d6fdb29c81979d75c36b48372fb026b",
+      "bytes": 240876
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_k07.webp",
+      "sha256": "b8d9a64cc8217715d7647addcf0065fae2d4e7effa4adbb9425624a35c2ac90c",
+      "bytes": 225182
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_k08.webp",
+      "sha256": "aea00910586cf3ab28127d889e9fef9e0255774999671f2c5de60385366c3338",
+      "bytes": 218560
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_k09.webp",
+      "sha256": "f6a2bebc7aa4da5bbddfccf0037e96709d70f7a31e79c6ea03aaa21f1bdf9d99",
+      "bytes": 204532
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_k10.webp",
+      "sha256": "85cab46c64b168a90d3da9b8ef00d83edd256404832442371fe2f10429bfde0d",
+      "bytes": 204540
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_k11.webp",
+      "sha256": "3f64a599989e242b2ed96f3c9be87d39f6ad18a67f66f17a6264a24bfc0e7a61",
+      "bytes": 209326
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_k12.webp",
+      "sha256": "f3918a41a1c988319d05c9ec313ba445b6d4d8bda64de24b848bc0b8e3a9c16e",
+      "bytes": 202622
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_n0.webp",
+      "sha256": "563897582992e00b17840dba8e7cf84ef4d66a68a0126ad880f2113de247f797",
+      "bytes": 287914
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_n1.webp",
+      "sha256": "e49f8b110e511e8289f816d5014c07d27e700f790b66402f7ff5f1402ff64d08",
+      "bytes": 278290
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_n2.webp",
+      "sha256": "d2aab766ef3869fad0c764a48aacb631fa827bc2a92f5360dababc66106b3d78",
+      "bytes": 250580
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/jungmun_n3.webp",
+      "sha256": "4a4897c5c740da5069232993b552a79e91452fa9271823859d748f7158090cc3",
+      "bytes": 244600
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/lip.webp",
+      "sha256": "3f41ef453d396b829b083fc1e81c62be43ea51ebed3f8415f57f062ee2b93b70",
+      "bytes": 13318
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/m0.webp",
+      "sha256": "c7b6ff50ac083814b631f5c7e192b36bf9c017aa19df870f6a3f1e92e8fe20d0",
+      "bytes": 343008
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/m1.webp",
+      "sha256": "632565e8e6c564a4ecf72f7436a1d0d9038398f209a2d71776b9ce79779a453f",
+      "bytes": 374452
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/m2.webp",
+      "sha256": "19935aaa390957f2cd1e0a5db6e38a33272c4f75d2c0a23d52c38fffba9d71fa",
+      "bytes": 353112
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/m3.webp",
+      "sha256": "29f03309a2d12f25ed1c6cc38b9ea60738fbd10fde5c8c1eb036adc164576870",
+      "bytes": 358186
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/map.webp",
+      "sha256": "f9be15d2f1a98b057dc4a0c0e8236a28cfa9e12bfa4861960f2727337a2044d8",
+      "bytes": 293000
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/map2.webp",
+      "sha256": "f497dbbe9a745643f465a41d527f1fa11f9d29747451e576d229bd47865be5c5",
+      "bytes": 351186
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p01.webp",
+      "sha256": "6b175218d574d90c03828c78b1501015fa152fa57376aa78c393e9c204151555",
+      "bytes": 354288
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p02.webp",
+      "sha256": "8615fb51d5c3c5e8d509032df0f114c936645b700e6e92769c2c56424469e2c9",
+      "bytes": 373774
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p03.webp",
+      "sha256": "36009ec018b78e9ff7cf39d90d3b10365837ffe7aa6ca2a1393068da987edc36",
+      "bytes": 376154
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p04.webp",
+      "sha256": "95c0a0bc93fb83258f563153592b0905c08cc59cb99039ee11d8b663038a679f",
+      "bytes": 348548
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p05.webp",
+      "sha256": "e33f73554aee3a0aaa75ddfd1a8db8a12dfc1def5140e2ca32e1bf4651cf26c9",
+      "bytes": 332670
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p06.webp",
+      "sha256": "73eefe08432c63849b2672af7e464fa7db22f415dd519b85729e44a64fb1f514",
+      "bytes": 326298
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p07.webp",
+      "sha256": "308ea29a17f076dd9a31304ea48a3d7ebcff4f744be223ba66e3e3410a690d00",
+      "bytes": 319212
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p08.webp",
+      "sha256": "0fe8d9ecae4a7f77bfe1ba08bee49ef4d34f04a2f06ea208f8746dad8daa3634",
+      "bytes": 317570
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p09.webp",
+      "sha256": "d6aff8d9a52149815e6c7010532e6336b9377386ac267725fb79308b4a4a391a",
+      "bytes": 339668
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p10.webp",
+      "sha256": "7a9524d26a85e0ada3ee7f3fa78429b371c6c007b0f50b39f2ee11d8e6630ddc",
+      "bytes": 312148
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p11.webp",
+      "sha256": "c13cd9aba7403e8c43e73f0be042eb7de2fe2b7e94bf8babacd6ad068429f040",
+      "bytes": 298174
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p12.webp",
+      "sha256": "e53c5daa1eae96144e71740273370dd4e3e5cafde2c0f73128daaf880430456e",
+      "bytes": 308926
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p13.webp",
+      "sha256": "c131efcc8768fcf3d350b8e17c85d306029ea0c2f87d53f2f8d393ed341e5145",
+      "bytes": 294902
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p14.webp",
+      "sha256": "cee2caeb57464e1ed21e1b55aea745f3335e450c47dc04e6f27e7de57c8574c0",
+      "bytes": 296734
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p15.webp",
+      "sha256": "0f664dee2bba46ec6a3610ed72efeead286c4a14b325386f6ce4fac9e3704459",
+      "bytes": 303222
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/p16.webp",
+      "sha256": "900168b66054b2cb651f483d15e5c2d61501f773128fc5a13917f2efc874c574",
+      "bytes": 314932
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/panel.webp",
+      "sha256": "62c3d6811dc0a1329fbb13b1e19d47dd078e52ff42cebbd0a9075a7fe85b0285",
+      "bytes": 45558
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s00.webp",
+      "sha256": "4d333409414190651a51af3a118a8538ae1ddf0f52034458f6382f51a149e766",
+      "bytes": 352156
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s01.webp",
+      "sha256": "32937ee756a0edbbf11be5f685ecb6d821595a2f92c72dc2a7e6f5176930c3e9",
+      "bytes": 373674
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s02.webp",
+      "sha256": "3d1748f6b25ab0583ac76ac9288a7f4186a00b2795e82603f3249a2c43cd4c42",
+      "bytes": 377826
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s03.webp",
+      "sha256": "204a140c8e15d2ca046e0a78c64a4c934ef640ee78ca7cd0a8882a8e58b0c1d2",
+      "bytes": 342022
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s04.webp",
+      "sha256": "ff3ab6bdcca785ac3067a4b609430f790cd318218343f39250054861c8e24ea3",
+      "bytes": 330986
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s05.webp",
+      "sha256": "0f27c9dd6cb8853c2a40a12c76d009c4ca24f5c3e08832b0d22b48e63e6a3101",
+      "bytes": 322870
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s06.webp",
+      "sha256": "b9806e2af1890c593664074500837c6ead6c9a72b68d77b896dbc7d6b5955708",
+      "bytes": 318022
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s07.webp",
+      "sha256": "ee2a6c905d86bf4bc5229c35cd53eeb440a51b3bd984f0094df7a228d1e9beeb",
+      "bytes": 320722
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s08.webp",
+      "sha256": "6d0b9409686d0c4fdb13c407be4e91a9205b1d86aaf214310f2a8f8cb45a6866",
+      "bytes": 340180
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s09.webp",
+      "sha256": "9c7771ff60fb0aa9f84eca14c39817c4b1f095a53a3da2da875a44b6e394d041",
+      "bytes": 309568
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s10.webp",
+      "sha256": "b13eaec23ee4307d3dd4e561c9473983bf0c9b9bf16af7bb97cfd36e453fcc16",
+      "bytes": 295618
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s11.webp",
+      "sha256": "a77399a6cd2382f93ef54a6cc92b9249ab24cded2811af1f6e2ec1b191632576",
+      "bytes": 305486
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s12.webp",
+      "sha256": "259815d495f2a185a822a30a5269ceef0ec7faf87a2ef09dc5cd12c403117ff5",
+      "bytes": 294382
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s13.webp",
+      "sha256": "1c0aa0b85a2ec89e6b91f0a800272eadacf7b4e5b1e404c94c992fb1b97dbabb",
+      "bytes": 294054
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s14.webp",
+      "sha256": "9bfac9cfdcca48aafd7e3d264f0400cb0df91baff1254b8a2f91ece332c12548",
+      "bytes": 298594
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s15.webp",
+      "sha256": "9622c7bafc52e26594f54187df610ee7a4f4373a5170ffa1b8421bdd94cb7a1e",
+      "bytes": 312914
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/s16.webp",
+      "sha256": "74215e35287a78ea522fd0d6fa4a00f6e91d2a3750f51870c57f4c8632cb778a",
+      "bytes": 309868
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/w1.webp",
+      "sha256": "ef4a645cb2fa10d02c1bcfe4da731f71a6646580c5d4df1551d983589381a7e5",
+      "bytes": 339100
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/w2.webp",
+      "sha256": "324c2d3c39f1245e7e43bcfcedbae6ed5beef0f15da4d4b65d141f92c8169b26",
+      "bytes": 339006
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/w3.webp",
+      "sha256": "d3b12ac54f72f97b09074f1210620c766b5cb4f4ac53c78a58de51557d528ff6",
+      "bytes": 339562
+    }
+  ],
+  "pending": []
+}

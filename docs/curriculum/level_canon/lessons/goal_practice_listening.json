@@ -1,0 +1,40 @@
+{
+  "L01.U06": [
+    {
+      "id": "L01.U06.listening.book_price",
+      "role": "objective",
+      "kind": "dictation",
+      "skill": "listening",
+      "sourceKo": "",
+      "modelKo": "5,000원",
+      "prompt": {
+        "ko": "서점 직원이 한국어 책 가격을 말해요. 숫자와 ‘원’으로 적으세요.",
+        "de": "Hör dir den Preis des Koreanischbuchs an. Schreib den Betrag in Ziffern mit 원.",
+        "en": "Listen as the bookstore clerk tells you how much the Korean-language book costs. Write the amount in digits followed by 원."
+      },
+      "feedback": {
+        "ko": "‘오천’은 숫자로 5,000이에요. 가격이니까 뒤에 ‘원’을 써요.",
+        "de": "오천 heißt fünftausend. Schreib 5000원. Im Koreanischen kann ein Komma die Tausenderstelle abtrennen, wie in 5,000원.",
+        "en": "오천 means five thousand. Add 원 for the currency and write 5,000원."
+      },
+      "audio": [
+        {
+          "textKo": "오천 원이에요.",
+          "speaker": "서점 직원",
+          "voice": "female",
+          "pauseMs": 500
+        }
+      ],
+      "accepted": [
+        "5000원",
+        "5000 원",
+        "5,000원",
+        "5,000 원",
+        "5.000원",
+        "5.000 원",
+        "5 000원",
+        "5 000 원"
+      ]
+    }
+  ]
+}

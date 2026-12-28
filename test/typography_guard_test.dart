@@ -207,7 +207,10 @@ void main() {
     // 기존 녹음 버튼 1개도 정확한 파일별 계약으로 옮기므로 일반 상한은 71→70.
     const explicitExceptions = <String, int>{
       'lib/features/guide/guide_runtime.dart': 1,
+      // 공정 단어 다시 듣기 버튼은 미디어 컨트롤이다.
+      'lib/features/hanok_building/hanok_part_voice_step.dart': 1,
       'lib/screens/pronunciation_studio_screen.dart': 2,
+      'lib/widgets/course_visual_motion.dart': 2, // 영상 열기와 재생/정지.
     };
     for (final entry in explicitExceptions.entries) {
       expect(

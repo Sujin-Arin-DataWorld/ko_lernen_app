@@ -1,5 +1,7 @@
 # 일두고택 R16 제작 정본
 
+> 2026-12-25부터 외형·재질의 디자인 기준은 [일두고택 Blender 디자인 정본](../hanok_canon/README.md)이다. 앱 실행 이미지와 128공정 계약은 계속 R16을 쓴다.
+
 2026-10-29 사용자의 명시적 요청으로 R16의 11개 건물 완성본·128개 공정 렌더·Blender 원본 22개를 제작 정본으로 승격한다. 정확한 파일 해시와 범위는 [정본 등록](CANONICAL_PROMOTION_R16.json)에 있다. 이전 감사 기록의 userApproved=false는 당시 기록으로 보존하며 이 등록이 제작 정본 상태를 갱신한다.
 
 [전체 고택 화면](estate/index.html) · [원래 연결용 갤러리](review/index.html) · [전체 고택 화면 설계](ESTATE_SCREEN_DESIGN.md) · [앱 에셋 계약](APP_ASSET_CONTRACT.json) · [복원](RESTORE.md) · [앱 적용 순서](APP_INTEGRATION.md)

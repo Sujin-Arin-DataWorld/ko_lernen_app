@@ -212,22 +212,20 @@ void main() {
     );
 
     test('an attached object particle keeps the noun reading', () async {
-      final document = buildF4HomographDocument();
+      // The bundled noun 가요 became 케이팝 in the 2026-12 naturalness review,
+      // so the guard is checked from the other side: "저는 가요를 좋아해요."
+      // keeps 를 attached and must never collapse into the verb 가다.
+      final document = buildF4NounOnlyDocument();
       final resolver = BookWordGlossResolver();
 
       final words = await resolver.resolve(document, targetLang: 'de');
       final byKorean = {for (final w in words) w.korean: w};
 
-      // "저는 가요를 좋아해요." -> 를 is already stripped off the token
-      // before this ever reaches the homograph guard, so 가요 stays the
-      // noun ("(koreanischer) Popsong"), matching the Jin-approved A1 gap.
       expect(
-        byKorean.containsKey('가요'),
-        isTrue,
-        reason: '가요를 좋아해요 should keep 가요 as the noun',
+        byKorean.containsKey('가다'),
+        isFalse,
+        reason: '가요를 좋아해요 must not be read as the verb 가다',
       );
-      expect(byKorean['가요']!.source, 'bundled');
-      expect(byKorean['가요']!.translationDe, '(koreanischer) Popsong');
     });
   });
 

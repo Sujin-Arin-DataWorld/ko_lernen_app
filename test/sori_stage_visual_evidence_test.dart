@@ -1,6 +1,8 @@
 import 'package:ko_lernen_app/models/yeopjeon_wallet.dart';
+import 'package:ko_lernen_app/widgets/five_tab_artwork.dart';
 import 'package:ko_lernen_app/widgets/sori/yeopjeon_wallet_card.dart';
 import 'package:ko_lernen_app/services/yeopjeon_service.dart';
+
 import 'dart:convert';
 import 'dart:io';
 
@@ -40,7 +42,6 @@ import 'package:ko_lernen_app/widgets/sori/learning_focus.dart';
 import 'package:ko_lernen_app/widgets/sori/approved_chrome_assets.dart';
 import 'package:ko_lernen_app/widgets/sori/ildu_r16_layer_artwork.dart';
 import 'package:ko_lernen_app/widgets/sori/button.dart';
-import 'package:ko_lernen_app/widgets/sori/settings_button.dart';
 import 'package:ko_lernen_app/widgets/sori/today_subject_art.dart';
 import 'package:ko_lernen_app/widgets/sori/c_gallery/c_materials.dart';
 
@@ -211,6 +212,7 @@ void main() {
     Storage.resetForTesting();
     SharedPreferences.setMockInitialValues(<String, Object>{
       'kl_user_level': 'a1',
+      'kl_traveler_v1': 'willow',
       'kl_tut_home_tour': true,
       'kl_tut_gye_tab': true,
       // §W-J2(b): Today's post-onboarding guide card otherwise covers the
@@ -277,6 +279,83 @@ void main() {
         fixture: 'due-review-12',
       ),
     );
+    for (final entry in <String, List<String>?>{
+      'visit-0-traveler': null,
+      'visit-1-gate': const <String>[],
+      'visit-2-site': const ['gate'],
+      'visit-3-yard': const ['gate', 'book'],
+      'visit-4-lesson': const ['gate', 'book', 'stones', 'weeds', 'yard'],
+    }.entries) {
+      testWidgets('capture ${entry.key} $language', skip: !_captureEvidence, (
+        tester,
+      ) async {
+        final prefs = await SharedPreferences.getInstance();
+        if (entry.value == null) {
+          await prefs.remove('kl_traveler_v1');
+        } else {
+          await prefs.setStringList('kl_hanok_ruin_steps_v1', entry.value!);
+        }
+        await _captureWholeShell(
+          tester,
+          language: language,
+          tab: SoriStageTab.hanok,
+          focus: _bookCardFocus,
+          fixture: entry.key,
+        );
+      });
+    }
+    const site = [
+      'wall_1',
+      'wall_2',
+      'wall_3',
+      'changgo_vines',
+      'changgo_stones',
+      'changgo_ground',
+      'changgo_signs',
+    ];
+    const moments = ['changgo_box_memory', 'changgo_pouch'];
+    const gate = ['changgo_pouch', 'changgo_wall_1', 'changgo_wall_2'];
+    const gateSite = ['jungmun_tiles', 'jungmun_branches', 'jungmun_path'];
+    const gateMoments = ['jungmun_name_tags', 'jungmun_gatekeeper'];
+    for (final (fixture, steps, owned, eligible) in [
+      ('changgo-0-vines', site.sublist(0, 3), 0, 0),
+      ('changgo-1-material', site, 0, 1),
+      ('changgo-2-stage-4', [...site, moments.first], 4, 4),
+      ('changgo-3-complete', [...site, moments.first], 8, 8),
+      ('changgo-4-wall', [...site, ...moments, 'changgo_wall_1'], 8, 8),
+      ('changgo-5-map', [...site, moments.first], 4, 4),
+      ('jungmun-0-clearing', gate, 8, 8),
+      ('jungmun-1-material', [...gate, ...gateSite], 8, 9),
+      ('jungmun-2-stage-6', [...gate, ...gateSite, ...gateMoments], 14, 14),
+      (
+        'jungmun-3-complete',
+        [...gate, 'jungmun_ask', 'jungmun_memory', 'jungmun_rest'],
+        20,
+        20,
+      ),
+      ('jungmun-4-ask', gate, 20, 20),
+    ]) {
+      testWidgets('capture $fixture $language', skip: !_captureEvidence, (
+        tester,
+      ) async {
+        final prefs = await SharedPreferences.getInstance();
+        await prefs.setString('kl_traveler_v1', 'willow');
+        await prefs.setStringList('kl_hanok_ruin_steps_v1', steps);
+        await _captureWholeShell(
+          tester,
+          language: language,
+          tab: SoriStageTab.hanok,
+          focus: _bookCardFocus,
+          fixture: fixture,
+          ownedStages: 16,
+          ownedEstateStages: owned,
+          eligibleEstateStages: eligible,
+          openMap: fixture == 'changgo-5-map',
+          // The finished wall is only on screen right after its last step.
+          tapPrimary: fixture == 'changgo-4-wall',
+        );
+      });
+    }
     for (final owned in [1, 8, 16]) {
       testWidgets(
         'capture whole shell hanok owned$owned $language',
@@ -587,14 +666,29 @@ Future<void> _captureWholeShell(
   required LearningFocus focus,
   required String fixture,
   int ownedStages = 0,
+  int ownedEstateStages = 0,
+  int eligibleEstateStages = 0,
   bool focusHanokSummary = false,
+  bool openMap = false,
+  bool tapPrimary = false,
 }) async {
   _setViewport(tester, const Size(390, 844));
   // Isolated saved-ledger fixture, never a live-account ownership claim.
-  final savedWallet = YeopjeonWallet.grandfather(
-    sarangchaeStage: ownedStages,
-    b2Stage: 0,
-  );
+  final savedWallet =
+      YeopjeonWallet.grandfather(
+        sarangchaeStage: ownedStages,
+        b2Stage: 0,
+      ).copyWith(
+        balance:
+            YeopjeonWallet.nextConstructionCost *
+            (eligibleEstateStages - ownedEstateStages),
+        estateOwnedStage: ownedEstateStages,
+        estateEligibleStage: eligibleEstateStages,
+        claims: {
+          for (var stage = 1; stage <= eligibleEstateStages; stage++)
+            'milestone:e:$stage': YeopjeonWallet.nextConstructionCost,
+        },
+      );
   await Storage.writeYeopjeonRawJsonStrict(savedWallet.encode());
   final replay = ValueNotifier(0);
   addTearDown(replay.dispose);
@@ -641,32 +735,53 @@ Future<void> _captureWholeShell(
   );
   await pumpSoriStage(tester);
   await settleSoriStageCaptureAssets(tester);
+  final navigation = find.byKey(ValueKey('five-tab-nav-${tab.index}'));
+  await pumpUntilFound(tester, navigation);
+  // The first shell can finish its scene JSON after the first asset pass.
+  // Resolve its newly inserted original images before recording the frame.
+  await settleSoriStageCaptureAssets(tester);
   if (tab.index != 0) {
-    await tester.tap(find.byType(NavigationDestination).at(tab.index));
+    await tester.tap(navigation);
     await pumpSoriStage(tester);
     await settleSoriStageCaptureAssets(tester);
   }
-  if (tab == SoriStageTab.hanok) {
-    // The real shell intentionally does not inject the Hanok aggregate. Let
-    // its isolated-storage readers finish before calling this ready evidence.
-    final ownedStages = find.byKey(const ValueKey('hanok-owned-stages'));
-    await pumpUntilFound(tester, ownedStages);
-    expect(ownedStages, findsOneWidget);
+  expect(
+    tester.widget<FiveTabArtwork>(find.byType(FiveTabArtwork)).tabIndex,
+    tab.index,
+  );
+  if (openMap || tapPrimary) {
+    await tester.tap(
+      find.byKey(
+        ValueKey(openMap ? 'hanok-ruin-estate-toggle' : 'hanok-ruin-primary'),
+      ),
+    );
+    await pumpSoriStage(tester);
+    // The scene keeps the old picture until the next one is decoded, and
+    // loading takes turns between the real and the test clock.
+    for (var turn = 0; turn < 10; turn++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 200)),
+      );
+      await tester.pump();
+    }
+    if (tapPrimary) {
+      expect(
+        find.byKey(const ValueKey('hanok-ruin-art-changgo_e4')),
+        findsOneWidget,
+      );
+    }
     await settleSoriStageCaptureAssets(tester);
   }
-  final navigation = find.byKey(const ValueKey('sori-image-navigation-bar'));
-  expect(navigation, findsOneWidget);
-  expect(tester.widget<NavigationBar>(navigation).selectedIndex, tab.index);
-  expect(find.byType(NavigationDestination), findsNWidgets(5));
-  for (final destination in find.byType(NavigationDestination).evaluate()) {
-    final size = tester.getSize(find.byWidget(destination.widget));
-    expect(size.width, greaterThanOrEqualTo(48));
-    expect(size.height, greaterThanOrEqualTo(48));
+  for (var index = 0; index < 5; index++) {
+    final destination = find.byKey(ValueKey('five-tab-nav-$index'));
+    final size = tester.getSize(destination);
+    expect(size.shortestSide, greaterThanOrEqualTo(48 - 1e-8));
   }
   final ownedWallet = tester
       .widget<SoriWalletScope>(find.byType(SoriWalletScope))
       .notifier!;
-  expect(ownedWallet.value.wallet?.balance, 0);
+  expect(ownedWallet.value.wallet?.balance, savedWallet.balance);
+  expect(ownedWallet.value.wallet?.estateOwnedStage, ownedEstateStages);
   expect(ownedWallet.value.wallet?.sarangchaeOwnedStage, ownedStages);
   expect(ownedWallet.value.failed, isFalse);
   final ownedFocus = tester
@@ -674,11 +789,14 @@ Future<void> _captureWholeShell(
       .notifier!;
   expect(ownedFocus.value?.destination?.route, focus.destination?.route);
   final primaryKey = switch (tab) {
-    SoriStageTab.today => 'learning-focus-start',
-    SoriStageTab.learn => 'c5-course-start',
-    SoriStageTab.games => 'c5-game-start',
-    SoriStageTab.hanok => 'hanok-construction-entry',
-    SoriStageTab.gye => 'gye-empty-start',
+    SoriStageTab.today => 'five-tab-action-continue',
+    SoriStageTab.learn => 'five-tab-action-continue',
+    SoriStageTab.games => 'five-tab-action-dailyChallenge',
+    SoriStageTab.hanok when fixture == 'visit-0-traveler' => 'traveler-confirm',
+    // The plot being built has no button of its own; the way back is there.
+    SoriStageTab.hanok when openMap => 'hanok-ruin-estate-toggle',
+    SoriStageTab.hanok => 'hanok-ruin-primary',
+    SoriStageTab.rewards => 'five-tab-action-rewards',
   };
   final primary = find.byKey(ValueKey(primaryKey));
   expect(primary, findsOneWidget);
@@ -696,13 +814,11 @@ Future<void> _captureWholeShell(
   final headerActions = <String, Map<String, double>>{};
   final detailActions = <String, Map<String, double>>{};
   if (tab == SoriStageTab.today) {
-    final t = AppL10n.of(tester.element(find.byType(SoriStageTodayScreen)));
-    expect(find.text('HANGUL SORI'), findsOneWidget);
     final actions = {
-      'profile': find.byTooltip(t.soriStageProfileTooltip),
-      'wallet': find.byKey(const ValueKey('yeopjeon-header-balance')),
-      'settings': find.byType(SoriSettingsButton),
-      'details': find.byKey(const ValueKey('today-details')),
+      'profile': find.byKey(const ValueKey('five-tab-action-profile')),
+      'wallet': find.byKey(const ValueKey('five-tab-action-coins')),
+      'settings': find.byKey(const ValueKey('five-tab-action-settings')),
+      'details': find.byKey(const ValueKey('five-tab-action-todayDetails')),
     };
     for (final entry in actions.entries) {
       final id = entry.key;
@@ -729,7 +845,9 @@ Future<void> _captureWholeShell(
     // Detailed ownership/evidence moved behind the visible dashboard action.
     // The captured surface is the real details modal, never a staged summary.
     final t = AppL10n.of(tester.element(find.byType(SoriStageTodayScreen)));
-    await tester.tap(find.byKey(const ValueKey('today-details')));
+    await tester.tap(
+      find.byKey(const ValueKey('five-tab-action-todayDetails')),
+    );
     await pumpSoriStage(tester);
     await settleSoriStageCaptureAssets(tester);
     expect(find.text(t.todayDetails), findsOneWidget);
@@ -771,10 +889,8 @@ Future<void> _captureWholeShell(
     );
   }
   final layerEvidence = <Map<String, Object?>>[];
-  if (tab == SoriStageTab.hanok || focusHanokSummary) {
-    final evidenceSurface = focusHanokSummary
-        ? find.byKey(const ValueKey('c-today-board'))
-        : find.byType(SoriStageHanokScreen);
+  if (focusHanokSummary) {
+    final evidenceSurface = find.byKey(const ValueKey('c-today-board'));
     Finder inEvidence(Finder target) =>
         find.descendant(of: evidenceSurface, matching: target);
     if (ownedStages <= 1) {
@@ -884,13 +1000,7 @@ Future<void> _captureWholeShell(
             'hit_testable': true,
           },
           'gye': 'unauthenticated empty memberships; no Firebase account',
-          'nav_assets': [
-            ApprovedChromeAssets.today,
-            ApprovedChromeAssets.learn,
-            ApprovedChromeAssets.games,
-            ApprovedChromeAssets.hanok,
-            ApprovedChromeAssets.gye,
-          ],
+          'nav_assets': ApprovedChromeAssets.fiveTabNavigation,
           'limitations': [
             'Widget evidence, not physical-device or release-account QA.',
             'The shell has no fixed greeting-time seam; wall-clock phase remains real.',

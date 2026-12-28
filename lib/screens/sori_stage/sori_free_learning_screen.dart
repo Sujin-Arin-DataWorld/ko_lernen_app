@@ -29,10 +29,12 @@ class SoriFreeLearningScreen extends StatefulWidget {
     super.key,
     required this.loadSnapshot,
     required this.onOpen,
+    this.onOpenFree,
   });
 
   final Future<SoriStageProgressionSnapshot> Function() loadSnapshot;
   final Future<void> Function(BuildContext, ActivityCatalogEntry) onOpen;
+  final Future<void> Function(BuildContext, ActivityCatalogEntry)? onOpenFree;
 
   @override
   State<SoriFreeLearningScreen> createState() => _SoriFreeLearningScreenState();
@@ -60,6 +62,7 @@ class _SoriFreeLearningScreenState extends State<SoriFreeLearningScreen> {
   late var _progress = widget.loadSnapshot();
   late final _packs = VocabPackService.loadForDisplay();
   bool _opening = false;
+  bool _free = false;
 
   @override
   void initState() {
@@ -84,7 +87,8 @@ class _SoriFreeLearningScreenState extends State<SoriFreeLearningScreen> {
     if (_opening) return;
     setState(() => _opening = true);
     try {
-      await widget.onOpen(context, entry);
+      final open = _free ? widget.onOpenFree ?? widget.onOpen : widget.onOpen;
+      await open(context, entry);
     } finally {
       if (mounted) {
         _opening = false;
@@ -119,7 +123,7 @@ class _SoriFreeLearningScreenState extends State<SoriFreeLearningScreen> {
     if (!mounted || picked == null || !lifetime.isCurrent) return;
     try {
       await Storage.setBrowseLevelCodeStrict(picked);
-      if (mounted && lifetime.isCurrent) setState(() {});
+      if (mounted && lifetime.isCurrent) setState(() => _free = true);
     } catch (_) {
       if (mounted && lifetime.isCurrent) {
         soriToast(context, AppL10n.of(context).loadErrorTryAgain);
@@ -166,7 +170,13 @@ class _SoriFreeLearningScreenState extends State<SoriFreeLearningScreen> {
                     child: SoriStudyLibraryButton(),
                   ),
                 ),
-                Align(
+                SwitchListTile.adaptive(
+                  key: const ValueKey('course-shelf-free-mode'),
+                  title: Text(t.courseActivityFree),
+                  value: _free,
+                  onChanged: _opening ? null : (value) => setState(() => _free = value),
+                ),
+                if (_free) Align(
                   alignment: Alignment.centerRight,
                   child: CMaterialAction(
                     key: const ValueKey('c-learn-level-filter'),
@@ -178,7 +188,7 @@ class _SoriFreeLearningScreenState extends State<SoriFreeLearningScreen> {
                   ),
                 ),
                 const SizedBox(height: Spacing.sm),
-                _featured(context, level),
+                if (_free) _featured(context, level),
                 const SizedBox(height: Spacing.md),
                 LayoutBuilder(
                   builder: (context, bounds) {
@@ -230,7 +240,7 @@ class _SoriFreeLearningScreenState extends State<SoriFreeLearningScreen> {
                   },
                 ),
                 const SizedBox(height: Spacing.md),
-                const SoriMediaPhraseLink(),
+                if (_free) const SoriMediaPhraseLink(),
                 if (snapshot.hasError) ...[
                   const SizedBox(height: Spacing.md),
                   CPaperPanel(

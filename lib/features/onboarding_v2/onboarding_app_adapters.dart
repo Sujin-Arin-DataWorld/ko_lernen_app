@@ -1,4 +1,6 @@
 import '../../models/learner_level.dart';
+import '../../services/auth_service.dart';
+import '../spielprofil/spielprofil_draft.dart';
 import '../../services/course_progress_service.dart';
 import '../../services/storage_service.dart';
 import 'first_run_coordinator.dart';
@@ -171,6 +173,11 @@ class StorageOnboardingCommitGateway
 
   @override
   Future<void> markLegacyOnboardingComplete() async {
+    // Only a new completion acquires a profile draft. Older, completed
+    // installations keep their learning route, even without a profile record.
+    if (AuthService.current?.isAnonymous != false) {
+      await SpielprofilDraft.beginIfAbsent();
+    }
     // Completion is the final commit marker. If the process dies between the
     // two writes, the coordinator observes `false` and safely retries both.
     await Storage.setLastActivityTimeStrict(_clock().toUtc().toIso8601String());

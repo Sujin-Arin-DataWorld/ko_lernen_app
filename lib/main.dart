@@ -1,3 +1,5 @@
+import 'config/hanok_release.dart';
+import 'screens/sori_stage/hanok_teaser_screen.dart';
 import 'models/smalltalk_context_case.dart';
 import 'models/silben_practice.dart';
 import 'screens/smalltalk_context_screen.dart';
@@ -12,6 +14,12 @@ import 'services/pack_completion_owner.dart';
 import 'services/vocab_pack_finish_coordinator.dart';
 import 'services/learning_journey.dart';
 import 'screens/phase_task_screen.dart';
+import 'screens/course_scenario_screen.dart';
+import 'services/course_activity_scope.dart';
+import 'services/course_study_progress.dart';
+import 'models/personal_room.dart';
+import 'services/review_deck_service.dart';
+import 'widgets/course_activity_entry.dart';
 
 import 'dart:async';
 
@@ -100,6 +108,8 @@ import 'screens/gye_join_screen.dart';
 import 'screens/gye_members_screen.dart';
 import 'screens/gye_screen.dart';
 import 'screens/gye_tab_screen.dart';
+import 'screens/course_study_screen.dart';
+import 'screens/course_globe_screen.dart';
 import 'screens/learning_path_screen.dart';
 import 'screens/learning_phases_screen.dart';
 import 'services/learning_phase_catalog.dart';
@@ -186,6 +196,15 @@ Future<void> _startProductionApplication(
   // the splash screen's adaptive wait: min 600ms, cap 1500ms — and
   // MascotPreference.load() below) need this done first.
   await Storage.init();
+  try {
+    await CourseStudyProgressStore().recoverCheckpointRewards();
+  } catch (error, stack) {
+    unawaited(DiagnosticsService.reportSwallowed(
+      'course_study.bootstrap_reward',
+      StateError(error.runtimeType.toString()),
+      stack,
+    ));
+  }
   // Preserve existing construction ownership before the learner starts.
   try {
     await YeopjeonService.loadCurrent();
@@ -838,6 +857,20 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
               settings: settings,
             );
           }
+          if (!showUnfinishedHanok && isUnfinishedHanokRoute(name)) {
+            return SoriTransitions.page(
+              (context) => HanokTeaserScreen(
+                onLearn: () =>
+                    Navigator.of(context).pushReplacementNamed('/path'),
+                showBack: true,
+              ),
+              settings: settings,
+            );
+          }
+          if (courseActivityRoutes.contains(name) &&
+              (settings.arguments == null || settings.arguments == CourseActivityMode.guided)) {
+            return SoriTransitions.page((_) => CourseActivityEntry(route: name), settings: settings);
+          }
           switch (name.startsWith('/dancheong-entry?')
               ? '/dancheong-entry'
               : settings.name) {
@@ -1107,8 +1140,9 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
                 settings: settings,
               );
             case '/calligraphy':
+              final letter = settings.arguments;
               return SoriTransitions.page(
-                (_) => const DailyCalligraphyRouteScreen(),
+                (_) => DailyCalligraphyRouteScreen(character: letter is String ? letter : null),
                 settings: settings,
               );
             case '/practice':
@@ -1169,13 +1203,19 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
               );
             case '/profile':
               return SoriTransitions.page(
-                (_) => const ProfileScreen(),
+                (_) => const ProfileScreen(view: ProfileView.overview),
+                settings: settings,
+              );
+            case '/profile/account':
+              return SoriTransitions.page(
+                (_) => const ProfileScreen(view: ProfileView.account),
                 settings: settings,
               );
             case '/review':
               return SoriTransitions.page(
                 (_) => const ReviewSessionScreen(
                   feedbackContentId: 'today_review',
+                  reviewableLoader: ReviewDeckService.workbookTodayWords,
                 ),
                 settings: settings,
               );
@@ -1426,7 +1466,11 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
               );
             case '/sarangbang/furnish':
               return SoriTransitions.page(
-                (_) => const SarangbangFurnishScreen(),
+                (_) => SarangbangFurnishScreen(
+                  rewardFocus: settings.arguments is RoomRewardFocus
+                      ? settings.arguments as RoomRewardFocus
+                      : null,
+                ),
                 settings: settings,
               );
             case '/bojagi':
@@ -1461,9 +1505,36 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
                 (_) => GyeMembersScreen(gyeId: gyeId),
                 settings: settings,
               );
+            case '/course/scenario':
+              final unitId = settings.arguments;
+              return SoriTransitions.page(
+                (_) => CourseScenarioScreen(unitId: unitId is String ? unitId : null),
+                settings: settings,
+              );
+            case '/course/study':
+            case '/course/practice':
+            case '/course/free-practice':
+              return SoriTransitions.page(
+                (_) => CourseStudyScreen(
+                  practice: settings.name == '/course/practice',
+                  freePractice: settings.name == '/course/free-practice',
+                  unitId: settings.arguments is String
+                      ? settings.arguments as String
+                      : null,
+                ),
+                settings: settings,
+              );
             case '/path':
+            case '/course/legacy-path':
               return SoriTransitions.page(
                 (_) => const LearningPathScreen(),
+                settings: settings,
+              );
+            case '/course/globe':
+              return SoriTransitions.page<int>(
+                (_) => CourseGlobeScreen(
+                  initialLevel: settings.arguments as String?,
+                ),
                 settings: settings,
               );
             case '/course/phases':

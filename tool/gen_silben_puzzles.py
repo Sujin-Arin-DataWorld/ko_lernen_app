@@ -40,6 +40,29 @@ MAX_WORD_USES = 3  # 레벨 내 단어 재사용 상한
 DISTRACTORS = 3
 SEED = 20260811
 
+# A spare syllable must not complete an equally plausible translation when all
+# crossings are fixed (색조, 보고문, 유형). This only affects distractor tiles.
+AMBIGUOUS_SPARES = {"색깔": "조", "보고서": "문", "전형": "유"}
+
+# Course headwords have since expanded to phrases. Keep these noun clues for
+# their existing crossword placements.
+RETAINED_NOUN_CLUES = {
+    "신고": {
+        "german": "Meldung",
+        "english": "report",
+        "exampleKo": "신고 처리 기한을 화면에 적어 두면 신뢰가 생깁니다.",
+        "exampleDe": "Steht die Bearbeitungsfrist für Meldungen auf dem Bildschirm, entsteht Vertrauen.",
+        "exampleEn": "Putting the handling deadline for reports on screen builds trust."
+    },
+    "제재": {
+        "german": "Sanktion",
+        "english": "sanction",
+        "exampleKo": "제재 근거를 사후에 붙이는 관행이 문제입니다.",
+        "exampleDe": "Problematisch ist die Praxis, die Grundlage der Sanktion nachträglich zu ergänzen.",
+        "exampleEn": "The practice of attaching the basis for a sanction after the fact is the problem."
+    }
+}
+
 
 def is_pure_hangul(w):
     return 2 <= len(w) <= 3 and all("가" <= c <= "힣" for c in w)
@@ -102,6 +125,8 @@ def refresh_existing_copy(existing_levels, by_level):
                     word["answer"]
                 )
                 if source is None:
+                    source = RETAINED_NOUN_CLUES.get(word["answer"])
+                if source is None:
                     raise ValueError(
                         f"{level}:{puzzle.get('id')}: missing source {word['answer']!r}"
                     )
@@ -109,7 +134,7 @@ def refresh_existing_copy(existing_levels, by_level):
                 refreshed_word.update(
                     german=source["german"],
                     english=source["english"],
-                    exampleKo=mask_example(source["exampleKo"], source["answer"]),
+                    exampleKo=mask_example(source["exampleKo"], word["answer"]),
                     exampleDe=source["exampleDe"],
                     exampleEn=source["exampleEn"],
                 )
@@ -302,6 +327,17 @@ def main():
         out["levels"][level] = puzzles
         print(f"{level}: {len(puzzles)} Rätsel "
               f"(단어 재사용 max {max(usage.values()) if usage else 0})")
+
+    for puzzles in out["levels"].values():
+        for puzzle in puzzles:
+            answers = [word["answer"] for word in puzzle["words"]]
+            forbidden = {AMBIGUOUS_SPARES[a] for a in answers if a in AMBIGUOUS_SPARES}
+            needed = set("".join(answers))
+            for i, tile in enumerate(puzzle["pool"]):
+                if tile in forbidden and tile not in needed:
+                    puzzle["pool"][i] = next(
+                        c for c in "집빛숲길꽃봄꿈별" if c not in puzzle["pool"] and c not in forbidden
+                    )
 
     if "--write" in sys.argv:
         with open(OUT, "w", encoding="utf-8", newline="") as f:

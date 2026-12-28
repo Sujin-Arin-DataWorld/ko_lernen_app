@@ -1,0 +1,131 @@
+id,verdict,codes,example_korean_new,example_german_new,example_english_new,note
+vocab_b1_0139,REWRITE_TO_LEVEL,L4,지금 현금이 없어서 신용카드로 계산할게요.,"Ich habe kein Bargeld, also zahle ich mit Kreditkarte.","I have no cash, so I'll pay by credit card.",2어절 단문을 -아서 복문으로
+vocab_a1_0344,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_a1_0345,REWRITE_TO_LEVEL,L4,복도에 신발을 두면 다른 사람이 지나가기 불편해요.,"Wenn Schuhe im Flur stehen, können andere schlecht vorbei.","If shoes are left in the hallway, it's hard for others to get by.",3어절 금지문을 -(으)면 조건문으로
+vocab_a1_0346,KEEP,,,,,
+vocab_a1_0347,RELEVEL,L1,,,,NIKL 5급: B2 이동 권장. 예문 '층수는 다섯 층'도 어색하니 이동 시 재작성
+vocab_a1_0348,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_a1_0349,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_a1_0350,REWRITE_TO_LEVEL,L4,공동현관 비밀번호가 바뀌어서 이웃에게 물어봤어요.,"Das Passwort am Hauseingang hat sich geändert, also fragte ich die Nachbarn.","The entrance password changed, so I asked a neighbor.",3어절 단문을 -아서 복문으로
+vocab_a1_0351,RELEVEL,L1,,,,NIKL 6급: B2~C1 이동 권장
+vocab_a1_0352,REWRITE_TO_LEVEL,L4,택배함에 비밀번호를 넣으면 문이 열려요.,"Wenn man das Passwort in den Paketkasten eingibt, geht die Tür auf.","When you enter the password in the parcel locker, the door opens.",3어절 단문을 -(으)면 복문으로. EN 전치사 on 오류도 해소
+vocab_a1_0353,REWRITE_TO_LEVEL,L4,공지문을 읽어 보니 내일 엘리베이터를 고친대요.,"Ich habe den Aushang gelesen, morgen wird der Aufzug repariert.","I read the notice, and apparently the elevator is getting fixed tomorrow.",3어절 존재문을 -아 보니·-ㄴ대요(간접화법) 복문으로
+vocab_a1_0354,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_a1_0355,REWRITE_TO_LEVEL,L4,엘리베이터에서 이웃 인사를 나누면 기분이 좋아져요.,Ein Gruß an die Nachbarn im Aufzug macht gute Laune.,Exchanging greetings with neighbors in the elevator puts me in a good mood.,'이웃 인사를 했어요' 어색 + 단문; 연어 '인사를 나누다'와 -(으)면으로
+vocab_b1_0428,KEEP,,,,,
+vocab_b1_0429,FIX_EN,T1;T6,,,I list what to bring in the home note.,EN이 KO 4어절 대비 15단어로 R4 초과; 간결화
+vocab_b1_0430,KEEP,,,,,
+vocab_b1_0431,RELEVEL,L1,,,,NIKL 6급: B2~C1 이동 권장
+vocab_b1_0432,KEEP,,,,,
+vocab_b1_0433,KEEP,,,,,
+vocab_b1_0434,RELEVEL,L1,,,,NIKL 6급: B2~C1 이동 권장
+vocab_b1_0435,KEEP,,,,,
+vocab_b1_0436,RELEVEL,L1,,,,NIKL 6급: B2~C1 이동 권장
+vocab_b1_0437,KEEP,,,,,
+vocab_b1_0438,FIX_KO+FIX_DE+FIX_EN,L2;T6,담임 선생님께 상담 연기를 부탁드렸어요.,Ich habe die Klassenleitung um Verschiebung des Gesprächs gebeten.,I asked the homeroom teacher to postpone the meeting.,정중히(NIKL 5급) 제거; 연기 대상(상담) 누락 보완
+vocab_b1_0439,KEEP,,,,,
+vocab_a2_0425,KEEP,,,,,
+vocab_a2_0426,KEEP,,,,,
+vocab_a2_0427,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_a2_0428,KEEP,,,,,
+vocab_a2_0429,RELEVEL,L1,,,,NIKL 6급: B2~C1 이동 권장
+vocab_a2_0430,KEEP,,,,,
+vocab_a2_0431,KEEP,,,,,
+vocab_a2_0432,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_a2_0433,KEEP,,,,,
+vocab_a2_0434,FIX_KO+FIX_DE+FIX_EN,N3;N1,점장님께 휴가를 미리 말씀드렸어요.,Ich habe der Filialleitung vorab wegen meines Urlaubs Bescheid gesagt.,I told the store manager about my leave beforehand.,윗사람에게는 '말씀드리다'
+vocab_a2_0435,KEEP,,,,,
+vocab_a2_0436,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_b1_0332,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_b1_0333,FIX_KO+FIX_EN,L2;T1,실수 목록을 적어 보니 생각보다 짧아서 마음이 놓였어요.,"Die Fehlerliste war kürzer als gedacht, da atmete ich auf.","My list of slips was shorter than I thought, which was a relief.",안도(NIKL 5급) 제거; EN 'so I exhaled' 부자연
+vocab_b1_0334,FIX_KO+FIX_EN,N3;N7,감사 메시지는 현우 어머님께 먼저 보냈어요.,Die Dankesnachricht ging zuerst an Hyunwoos Mutter.,I sent the thank-you message to Hyunwoo's mother first.,상대 부모님께는 '어머님'
+vocab_b1_0335,RELEVEL,L1,,,,NIKL 6급: B2~C1 이동 권장
+vocab_b1_0336,FIX_DE+FIX_EN,T1,,"Hyunwoo hat als Erster vorgeschlagen, den nächsten Besuch kürzer zu halten.",Hyunwoo was the first to suggest keeping the next visit shorter.,"DE 어순 부자연, EN 가정법 어색"
+vocab_b1_0337,KEEP,,,,,
+vocab_b1_0338,KEEP,,,,,
+vocab_b1_0339,KEEP,,,,,
+vocab_b1_0340,KEEP,,,,,
+vocab_b1_0341,KEEP,,,,,
+vocab_b1_0342,KEEP,,,,,
+vocab_b1_0343,KEEP,,,,,
+vocab_a1_0216,FIX_KO+FIX_DE+FIX_EN,N1;N7,시댁에 가니까 시아버지께서 환하게 반겨 주셨어요.,"Als wir bei meinen Schwiegereltern ankamen, hat mein Schwiegervater uns herzlich begrüßt.","When we got to my in-laws' place, my father-in-law welcomed us warmly.",'남편 집'은 비관습; 시댁. 반겨 주다 띄어쓰기
+vocab_b1_0272,FIX_DE,T1,,"Als man mich nach unseren Heiratsplänen fragte, sagte ich, wir lernen uns noch in Ruhe kennen.",,DE 분사구문 쉼표 누락·어색
+vocab_b1_0273,FIX_KO,L3,아이를 가질 계획을 묻길래 아직 정하지 않았다고 했어요.,"Auf die Frage, ob wir Kinder haben möchten, sagte ich, dass wir das noch nicht entschieden haben.","When asked whether we planned to have children, I said we hadn't decided yet.",9어절→8어절
+vocab_b1_0274,FIX_KO,L3,월급 이야기가 나오자 정확한 금액은 말하기 어렵다고 했어요.,"Als das Thema Gehalt aufkam, sagte ich, dass ich keine genaue Summe nennen möchte.","When the conversation turned to salary, I said I didn't want to give a specific figure.",9어절→8어절; '말하기 어렵다'가 완곡
+vocab_b1_0275,KEEP,,,,,
+vocab_b1_0276,FIX_KO+FIX_DE+FIX_EN,N5;N2,“언제 결혼해요?”라는 질문은 농담처럼 들려도 답이 필요했어요.,"„Wann heiratet ihr?“ klang wie ein Scherz, brauchte aber eine Antwort.",“When are you getting married?” sounded like a joke but still needed an answer.,인용 표시 없이 문장에 박힘; EN 'When will you marry' 부자연
+vocab_b1_0277,FIX_DE+FIX_EN,T6,,"Wir beschlossen, uns erst die Entscheidungen des anderen anzuhören und dann über die Staatsangehörigkeit zu sprechen.",We agreed to hear each other's choices first and then talk about the citizenship issue.,서로의 '선택'; 'Wünsche aller Beteiligten'은 의미 추가
+vocab_b1_0278,FIX_KO,L3,결혼에 부모 허락이 필요한지는 사람마다 생각이 달라요.,"Ob man für eine Heirat die Zustimmung der Eltern braucht, sehen Menschen unterschiedlich.",People differ on whether parents' approval matters when deciding to marry.,9어절→7어절
+vocab_b1_0279,FIX_DE,T1,,"Statt direkt abzulehnen, hat Hyunwoo es zuerst durch die Blume gesagt.",,'umschrieb'는 부자연; 관용구 durch die Blume
+vocab_b1_0280,KEEP,,,,,
+vocab_b1_0281,FIX_EN,T1,,,Laughing off the age joke went over well with Grandma.,관사 없는 'grandmother'
+vocab_b1_0282,KEEP,,,,,
+vocab_b1_0283,KEEP,,,,,
+vocab_a2_0280,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_a2_0353,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_a2_0354,KEEP,,,,,
+vocab_a2_0355,RELEVEL,L1,,,,NIKL 6급: B2~C1 이동 권장
+vocab_a2_0356,KEEP,,,,,
+vocab_a2_0357,FIX_KO,N2;N5,“편하게 말해요”라고 하셔도 처음엔 존댓말이 나왔어요.,"Auch als sie sagten, ich solle locker sprechen, kam zuerst die Höflichkeitsform.","Even after they told me to speak comfortably, honorifics came out first.",인용 표지 누락
+vocab_a2_0358,FIX_KO,N2;N5,“아직 어색해요”라고 하니 동생이 천천히 해 줬어요.,"Als ich sagte, es sei noch ungewohnt, wurde das Tempo langsamer.","When I said it still feels awkward, the younger sibling slowed down.",'해요라고' 비문. DE는 동생 주어 누락(성별 불명이라 둠)
+vocab_a2_0359,KEEP,,,,,
+vocab_a2_0360,FIX_DE,T1,,"Bevor geklärt war, wer älter ist, habe ich niemanden beim Vornamen genannt.",,'Altersabgleich' 부자연
+vocab_a2_0361,FIX_DE,T1,,"Dass wir am Anfang beide höflich miteinander sprachen, beruhigte mich.",,DE 추상어 직역
+vocab_a2_0362,KEEP,,,,,
+vocab_a2_0363,FIX_EN,T1,,,"When I apologized for the honorific mistake, the father said it was fine.",관사 없는 'father'
+vocab_a2_0364,KEEP,,,,,
+vocab_b1_0308,FIX_EN,T1,,,"I took the glass with both hands, and the uncle nodded.",관사 없는 'uncle'
+vocab_b1_0309,FIX_KO+FIX_DE+FIX_EN,N7;N2,잔을 따르니 현우가 두 손으로 하라고 알려 줬어요.,"Beim Einschenken sagte mir Hyunwoo, ich solle es mit beiden Händen machen.","When I poured the drink, Hyunwoo told me to use both hands.",병목 가리기는 관습 불확실; 두 손 예절로 교체. 따르- 어간 유지(R3)
+vocab_b1_0310,RELEVEL,L1,,,,NIKL 6급: B2~C1 이동 권장
+vocab_b1_0311,RELEVEL,L1,,,,NIKL 6급: B2~C1 이동 권장
+vocab_b1_0312,FIX_DE,T1,,"Als ich einen Fahrdienst bestellte, hieß es, wir sollten uns keine Sorgen machen.",,'Ersatzfahrer' 부자연; 글로스는 Fahrdienst
+vocab_b1_0313,FIX_KO+FIX_DE+FIX_EN,L2,술잔 돌리기는 깨끗하지 않은 것 같아서 웃으며 거절했어요.,"Das Weiterreichen der Gläser lehnte ich lächelnd ab, weil es mir nicht sauber vorkam.",I smiled and declined passing glasses around because it didn't seem clean.,위생(NIKL 5급) 제거
+vocab_b1_0314,KEEP,,,,,
+vocab_b1_0315,FIX_DE+FIX_EN,T1,,Der Stimmung zuliebe nahm ich nur noch einen Schluck.,"To go along with the mood, I had just one more sip.",'die Stimmung mitgehen' 비문
+vocab_b1_0316,KEEP,,,,,
+vocab_b1_0317,RELEVEL,L1,,,,NIKL 6급: B2~C1 이동 권장
+vocab_b1_0318,KEEP,,,,,
+vocab_b1_0319,KEEP,,,,,
+vocab_a1_0224,FIX_KO+FIX_DE+FIX_EN,L2,과일 바구니를 들고 현우 부모님께 인사하러 갔어요.,"Mit einem Obstkorb in der Hand ging ich, um Hyunwoos Eltern zu begrüßen.",I went to greet Hyunwoo's parents with a fruit basket in my hands.,초인종(NIKL 5급) 제거
+vocab_a1_0225,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_a1_0226,KEEP,,,,,
+vocab_a1_0227,RELEVEL,L1,,,,NIKL 6급: B2~C1 이동 권장
+vocab_a1_0228,KEEP,,,,,
+vocab_a1_0229,KEEP,,,,,
+vocab_a1_0230,FIX_DE,T1,,"Erst lehnten sie höflich ab, nahmen es aber an.",,R4: DE가 KO 4어절 대비 길어 간결화
+vocab_a1_0231,KEEP,,,,,
+vocab_a1_0232,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_a1_0233,KEEP,,,,,
+vocab_a1_0234,RELEVEL,L1,,,,NIKL 6급: B2~C1 이동 권장
+vocab_a1_0235,KEEP,,,,,
+vocab_b1_0344,FIX_DE,T1,,Bei meiner Begrüßung im neuen Gruppenchat habe ich zu viele Sticker geschickt.,,DE 어순 꼬임
+vocab_b1_0345,FIX_DE+FIX_EN,T1,,"Ich antwortete wenigstens kurz, damit es nicht ewig bei „gelesen“ blieb.",I replied briefly so it wouldn't sit on read too long.,R4: DE·EN이 KO 5어절 대비 과장
+vocab_b1_0346,FIX_KO,L2,공지 확인을 안 해서 모임 시간을 잘못 알았어요.,"Weil ich die Ankündigung nicht gelesen hatte, verwechselte ich die Uhrzeit.","Because I did not check the notice, I got the meeting time wrong.",헷갈리다(NIKL 5급) 제거
+vocab_b1_0347,KEEP,,,,,
+vocab_b1_0348,FIX_KO+FIX_DE+FIX_EN,L3,읽음 표시가 있어도 바로 답하기 어려울 때가 있어요.,"Auch wenn der Gelesen-Haken da ist, kann ich nicht immer sofort antworten.","Even with a read receipt, sometimes I can't reply right away.",10어절→8어절. 글로스 Gelesen-Haken 반영
+vocab_b1_0349,KEEP,,,,,
+vocab_b1_0350,KEEP,,,,,
+vocab_b1_0351,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_b1_0352,KEEP,,,,,
+vocab_b1_0353,KEEP,,,,,
+vocab_b1_0354,FIX_KO+FIX_DE+FIX_EN,L3;N1,단톡에서 나가기 금지라는 농담이 나왔지만 알림은 꺼 뒀어요.,"Im Chat scherzte jemand, man dürfe nicht austreten, aber ich schaltete die Benachrichtigungen stumm.","Someone joked that leaving the chat was forbidden, but I muted it.","10어절→8어절, 불필요한 '저는' 제거"
+vocab_b1_0355,KEEP,,,,,
+vocab_b1_0356,FIX_EN,T1,,,We needed a chart dividing the days between both families' homes.,EN 어색
+vocab_b1_0357,FIX_DE,T1,,"Beim Feiertagsdienst haben wir diesmal zuerst gemeinsam festgelegt, wer einkaufen geht.",,'Feiertagsfest' 부자연
+vocab_b1_0358,FIX_DE+FIX_EN,T1,,"Arbeit an den Feiertagen kam dazwischen, deshalb haben wir die Zugtickets neu gekauft.","Work over the holiday came up, so we bought new train tickets.",'끼어서'를 반영; 'Feiertagsarbeit zwang uns'는 의미 추가
+vocab_b1_0359,KEEP,,,,,
+vocab_b1_0360,FIX_KO+FIX_DE+FIX_EN,L3,명절 계획으로 의견 충돌이 생겨 현우가 어머니께 전화드렸어요.,"Beim Feiertagsplan gab es eine Meinungsverschiedenheit, deshalb rief Hyunwoo seine Mutter an.","We had a disagreement over the holiday plans, so Hyunwoo called his mother.",10어절→8어절
+vocab_b1_0361,KEEP,,,,,
+vocab_b1_0362,FIX_DE+FIX_EN,T1,,"Bei der Familie, die wir nicht besuchen konnten, ersetzte ein Videogruß die Verbeugung.","For the family we couldn't visit, a video greeting replaced the New Year bow.",DE 'Beim Haus' 직역
+vocab_b1_0363,RELEVEL,L1,,,,NIKL 6급: B2~C1 이동 권장
+vocab_b1_0364,KEEP,,,,,
+vocab_b1_0365,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_b1_0366,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_b1_0367,FIX_KO,N2;N5,“올해는 못 가요”라고 미리 말하니 실망이 덜했어요.,"Früh zu sagen, dass wir es dieses Jahr nicht schaffen, milderte die Enttäuschung.",Saying early that we could not make it this year softened the disappointment.,인용 표지 누락
+vocab_a2_0284,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_b1_0284,FIX_KO,L2,취업 비자가 끝나는 날을 먼저 말해 오해가 줄었어요.,Das Ablaufdatum des Arbeitsvisums zuerst zu nennen verringerte Missverständnisse.,Bringing up the work-visa expiry date first cleared up a lot.,만료(고급어) 제거
+vocab_b1_0285,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_b1_0286,RELEVEL,L1,,,,NIKL 6급: B2~C1 이동 권장
+vocab_b1_0287,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_b1_0288,RELEVEL,L1,,,,NIKL 5급 이상: B2 이동 권장
+vocab_b1_0289,FIX_KO,L3,한국어 능력을 시험받는 기분은 회사보다 가족 식탁에서 컸어요.,"Das Gefühl, mein Koreanisch werde geprüft, war am Familientisch stärker als im Büro.",The feeling that my Korean was being tested was stronger at the family table than at work.,9어절→8어절

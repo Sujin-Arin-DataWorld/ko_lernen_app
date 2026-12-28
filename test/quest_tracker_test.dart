@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:ko_lernen_app/services/data_loader.dart';
+import 'package:ko_lernen_app/services/quest_action_resolver.dart';
 import 'package:ko_lernen_app/services/quest_tracker.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:ko_lernen_app/services/vocab_pack_service.dart';
@@ -50,6 +51,16 @@ void main() {
       final q = list.firstWhere((p) => p.questId == 'q_kkachi_nest');
       expect(q.current, 12);
       expect(q.completed, isFalse);
+    });
+
+    test('streak quest opens the current workbook', () {
+      final action = QuestActionResolver.resolve(
+        'q_kkachi_nest',
+        now: DateTime(2026, 12, 3),
+      );
+
+      expect(action.route, '/course/study');
+      expect(action.arguments, isNull);
     });
 
     test('kkeunmari wins counter feeds q_punggyeong', () async {

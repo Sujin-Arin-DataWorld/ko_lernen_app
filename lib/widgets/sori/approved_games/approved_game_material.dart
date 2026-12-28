@@ -9,6 +9,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import '../../../l10n/generated/app_localizations.dart';
 import '../../../screens/sori_stage/sori_stage_shell.dart';
 import '../../../motion/transitions.dart';
+import '../approved_chrome_assets.dart';
 import '../speakable.dart';
 import '../intro_tokens.dart';
 import '../sheet.dart';
@@ -963,17 +964,15 @@ class ApprovedGameNavigation extends StatelessWidget {
       t.soriStageNavLearn,
       t.soriStageNavGames,
       t.soriStageNavHanok,
-      t.soriStageNavGye,
+      t.soriStageNavRewards,
     ];
-    const arts = [
-      'nav_heute',
-      'nav_open_book',
-      'nav_spiele',
-      'nav_hanok',
-      'nav_gye',
+    const sizes = [
+      Size(48, 56),
+      Size(66, 48),
+      Size(64, 61),
+      Size(66, 56),
+      Size(59, 52),
     ];
-    const widths = [56.0, 58.0, 52.0, 56.0, 56.0],
-        heights = [54.0, 44.0, 31.169811, 42.795589, 48.526779];
     return SizedBox(
       height: 82,
       child: Stack(
@@ -1026,10 +1025,13 @@ class ApprovedGameNavigation extends StatelessWidget {
                                     child: ApprovedMaterial('jadeControl'),
                                   ),
                                 Center(
-                                  child: SizedBox(
-                                    width: widths[i],
-                                    height: heights[i],
-                                    child: GameArtwork(arts[i]),
+                                  child: SizedBox.fromSize(
+                                    size: sizes[i],
+                                    child: Image.asset(
+                                      ApprovedChromeAssets.fiveTabNavigation[i],
+                                      fit: BoxFit.contain,
+                                      excludeFromSemantics: true,
+                                    ),
                                   ),
                                 ),
                               ],

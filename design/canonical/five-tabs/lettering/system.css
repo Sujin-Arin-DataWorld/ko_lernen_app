@@ -1,0 +1,23 @@
+@font-face{font-family:SoriHanji;src:url('fonts/HangulSori-Hanji.ttf') format('truetype');font-display:swap}
+@font-face{font-family:SoriJade;src:url('fonts/HangulSori-Jade.ttf') format('truetype');font-display:swap}
+@font-face{font-family:SoriInk;src:url('fonts/HangulSori-Ink.ttf') format('truetype');font-display:swap}
+@font-face{font-family:SoriGold;src:url('fonts/HangulSori-Gold.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-HeuteTitel";src:url('reference-fonts/HeuteTitel.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-HeuteLektion";src:url('reference-fonts/HeuteLektion.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-LernenTitel";src:url('reference-fonts/LernenTitel.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-LernenInhalt";src:url('reference-fonts/LernenInhalt.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-SpieleInhalt";src:url('reference-fonts/SpieleInhalt.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-HanokRegister";src:url('reference-fonts/HanokRegister.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-HanokAktion";src:url('reference-fonts/HanokAktion.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-BelohnungenTitel";src:url('reference-fonts/BelohnungenTitel.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-BelohnungenAufgabe";src:url('reference-fonts/BelohnungenAufgabe.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-Stufe";src:url('reference-fonts/Stufe.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-Gold";src:url('reference-fonts/Gold.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-Lernpfad";src:url('reference-fonts/Lernpfad.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-AufgabenKopf";src:url('reference-fonts/AufgabenKopf.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-Tageschallenge";src:url('reference-fonts/Tageschallenge.ttf') format('truetype');font-display:swap}
+@font-face{font-family:"HS-Lektionszahl";src:url('reference-fonts/Lektionszahl.ttf') format('truetype');font-display:swap}
+sori-lettering{display:block;min-width:0;font-weight:400;font-style:normal;font-synthesis:none;font-kerning:normal;text-rendering:optimizeLegibility;overflow-wrap:anywhere;white-space:normal;line-height:1.32}
+sori-lettering .sori-master{display:block;max-width:100%;max-height:2em;width:auto;height:auto;object-fit:contain;object-position:left center}
+@media(forced-colors:active){sori-lettering{font-family:system-ui!important} sori-lettering[data-source=master]::after{content:attr(label)} sori-lettering .sori-master{display:none}}
+.sori-composed{display:flex;align-items:baseline;gap:.22em;flex-wrap:wrap}.sori-composed img{height:1em;max-width:100%;object-fit:contain}

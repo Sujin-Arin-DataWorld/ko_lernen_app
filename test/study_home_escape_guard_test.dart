@@ -16,6 +16,10 @@ void main() {
   };
   final frameNames = ['SoriStudyFrame', ...scopedFrameWrappers.keys];
   const expectedStudyFrameScreens = <String>{
+    'lib/screens/course_activity_unit_shelf.dart',
+    'lib/screens/course_listening_screen.dart',
+    'lib/screens/course_scenario_screen.dart',
+    'lib/screens/course_smalltalk_screen.dart',
     'lib/features/content_learning/content_learning_hub.dart',
     'lib/features/content_learning/content_lesson_screen.dart',
     'lib/features/content_learning/content_learning_widgets.dart',
@@ -60,6 +64,8 @@ void main() {
   };
   const duplicateAllowlist = <String>{};
   const activeConfirmContracts = <String, String>{
+    'lib/screens/course_scenario_screen.dart': '_index > 0 && !_finished',
+    'lib/screens/course_listening_screen.dart': 'index != null && index < _count',
     'lib/features/content_learning/content_lesson_screen.dart':
         '_hasUnsubmittedAnswer',
     'lib/screens/chosung_quiz_screen.dart':
@@ -81,7 +87,7 @@ void main() {
     'lib/screens/phase_task_screen.dart':
         '_captureBusy || _recording || (_recorded != null && _result == null) || _hasUnsavedAnswers',
     'lib/screens/pronunciation_studio_screen.dart':
-        '_captureBusy || _assessing',
+        '_confirmExit',
     'lib/screens/review_session_screen.dart':
         '!_done && (_reviewed > 0 || _pendingJudgment != null)',
     'lib/screens/satz_arcade_screen.dart': '_hasSubmittedAnswer',
@@ -98,6 +104,8 @@ void main() {
     'lib/screens/word_web_quiz_screen.dart': '!_done && (_idx > 0 || _locked)',
   };
   const staticImmediateEscapeScreens = <String>{
+    'lib/screens/course_activity_unit_shelf.dart',
+    'lib/screens/course_smalltalk_screen.dart',
     'lib/screens/hanok_practice_screen.dart',
     'lib/features/content_learning/content_learning_hub.dart',
     'lib/features/content_learning/content_learning_widgets.dart',
@@ -136,7 +144,7 @@ void main() {
 
     expect(actual.intersection(bespokeStudyScreens), isEmpty);
     expect({...actual, ...bespokeStudyScreens}, expectedStudyFrameScreens);
-    expect(expectedStudyFrameScreens, hasLength(36));
+    expect(expectedStudyFrameScreens, hasLength(40));
   });
 
   test('embedded scenario keeps one header-owned home with cleanup', () {
@@ -369,10 +377,10 @@ void main() {
       escapes.any(
         (escape) =>
             escape.contains(
-              _normalizeWhitespace('confirmWhen: _captureBusy || _assessing,'),
+              _normalizeWhitespace('confirmWhen: _confirmExit,'),
             ) ||
             escape.contains(
-              _normalizeWhitespace('confirmWhen: _captureBusy || _assessing)'),
+              _normalizeWhitespace('confirmWhen: _confirmExit)'),
             ),
       ),
       isTrue,

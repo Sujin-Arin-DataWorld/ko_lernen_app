@@ -740,7 +740,7 @@ class _Front extends StatelessWidget {
         Positioned(
           top: Spacing.sm,
           left: Spacing.sm,
-          child: SoriSpeechIndicator(text: word.korean),
+          child: SoriSpeechIndicator(text: word.korean, voice: word.audioVoice),
         ),
       ],
     );

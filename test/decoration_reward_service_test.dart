@@ -2,9 +2,29 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:shared_preferences_platform_interface/shared_preferences_platform_interface.dart';
 
 import 'package:ko_lernen_app/services/decoration_reward_service.dart';
+import 'package:ko_lernen_app/services/local_data_lifetime.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
+
+class _RejectOneGiftWrite extends InMemorySharedPreferencesStore {
+  _RejectOneGiftWrite(this.rejectedKey)
+    : super.withData({
+        'flutter.kl_reward_boxes': <String>['workbook:L03'],
+      });
+
+  String? rejectedKey;
+
+  @override
+  Future<bool> setValue(String valueType, String key, Object value) {
+    if (key == rejectedKey) {
+      rejectedKey = null;
+      return Future.value(false);
+    }
+    return super.setValue(valueType, key, value);
+  }
+}
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -14,6 +34,55 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await Storage.init();
   });
+
+  test(
+    'a queued gift from the previous data lifetime is never issued',
+    () async {
+      final queued = DecorationRewardService.ensurePendingBox('q_punggyeong');
+      LocalDataLifetime.invalidate();
+      await expectLater(
+        queued,
+        throwsA(isA<StaleLocalDataLifetimeException>()),
+      );
+      expect(Storage.pendingBoxes, isEmpty);
+    },
+  );
+
+  test(
+    'an interrupted workbook gift keeps the box until ownership is durable',
+    () async {
+      final previous = SharedPreferencesStorePlatform.instance;
+      addTearDown(() => SharedPreferencesStorePlatform.instance = previous);
+      Storage.resetForTesting();
+      SharedPreferences.setMockInitialValues({});
+      SharedPreferencesStorePlatform.instance = _RejectOneGiftWrite(
+        'flutter.kl_owned_decor',
+      );
+      await Storage.init();
+      final offer = await DecorationRewardService.loadNextOffer();
+      final slug = offer.candidates.first;
+      await expectLater(
+        DecorationRewardService.claimNextBox(
+          slug,
+          expectedSourceQuestId: offer.sourceQuestId,
+        ),
+        throwsA(isA<PreferenceWriteException>()),
+      );
+      expect(Storage.pendingBoxes, ['workbook:L03']);
+      expect(Storage.ownedDecor, isEmpty);
+      expect(Storage.decorationRewardClaimJournalRawJson, isNotEmpty);
+      expect(
+        await DecorationRewardService.resumePendingClaim(),
+        DecorationRewardRecoveryResult.resumed,
+      );
+      expect(Storage.ownedDecor, [slug]);
+      expect(Storage.pendingBoxes, isEmpty);
+      expect(
+        await DecorationRewardService.resumePendingClaim(),
+        DecorationRewardRecoveryResult.none,
+      );
+    },
+  );
 
   group('DecorationRewardService offers', () {
     test('uses a stable three-item offer for a known quest', () {
@@ -158,43 +227,37 @@ void main() {
       },
     );
 
-    test(
-      'rotates to the next deterministic unowned trio after the original offer is exhausted',
-      () async {
-        await Storage.addPendingBox('q_punggyeong');
-        await Storage.addOwnedDecor('decoration_sagunja_guk');
-        await Storage.addOwnedDecor('decoration_sagunja_juk');
-        await Storage.addOwnedDecor('decoration_chaekgado');
+    test('rotates to the next deterministic unowned trio after the original offer is exhausted', () async {
+      await Storage.addPendingBox('q_punggyeong');
+      await Storage.addOwnedDecor('decoration_sagunja_guk');
+      await Storage.addOwnedDecor('decoration_sagunja_juk');
+      await Storage.addOwnedDecor('decoration_chaekgado');
 
-        final offer = await DecorationRewardService.loadNextOffer();
+      final offer = await DecorationRewardService.loadNextOffer();
 
-        expect(offer.state, DecorationRewardOfferState.ready);
-        expect(offer.sourceQuestId, 'q_punggyeong');
-        expect(offer.candidates, const [
-          'decoration_seoan',
-          'decoration_munbangsau',
-          'decoration_sagunja_maehwa',
-        ]);
-        expect(Storage.pendingBoxes, ['q_punggyeong']);
-      },
-    );
+      expect(offer.state, DecorationRewardOfferState.ready);
+      expect(offer.sourceQuestId, 'q_punggyeong');
+      expect(offer.candidates, const [
+        'decoration_seoan',
+        'decoration_munbangsau',
+        'decoration_sagunja_maehwa',
+      ]);
+      expect(Storage.pendingBoxes, ['q_punggyeong']);
+    });
 
-    test(
-      'reports a complete collection only after every reward-pool decor is owned',
-      () async {
-        await Storage.addPendingBox('q_punggyeong');
-        for (final slug in kDecorationRewardPool) {
-          await Storage.addOwnedDecor(slug);
-        }
+    test('reports a complete collection only after every reward-pool decor is owned', () async {
+      await Storage.addPendingBox('q_punggyeong');
+      for (final slug in kDecorationRewardPool) {
+        await Storage.addOwnedDecor(slug);
+      }
 
-        final offer = await DecorationRewardService.loadNextOffer();
+      final offer = await DecorationRewardService.loadNextOffer();
 
-        expect(offer.state, DecorationRewardOfferState.collectionComplete);
-        expect(offer.sourceQuestId, 'q_punggyeong');
-        expect(offer.candidates, isEmpty);
-        expect(Storage.pendingBoxes, ['q_punggyeong']);
-      },
-    );
+      expect(offer.state, DecorationRewardOfferState.collectionComplete);
+      expect(offer.sourceQuestId, 'q_punggyeong');
+      expect(offer.candidates, isEmpty);
+      expect(Storage.pendingBoxes, ['q_punggyeong']);
+    });
   });
 
   group('DecorationRewardService claims', () {
@@ -227,23 +290,20 @@ void main() {
       expect(Storage.decorationRewardClaimJournalRawJson, isEmpty);
     });
 
-    test(
-      'archives exactly the first box after the full reward collection is complete',
-      () async {
-        await Storage.setPendingBoxes(['q_punggyeong', 'q_kite']);
-        for (final slug in kDecorationRewardPool) {
-          await Storage.addOwnedDecor(slug);
-        }
+    test('archives exactly the first box after the full reward collection is complete', () async {
+      await Storage.setPendingBoxes(['q_punggyeong', 'q_kite']);
+      for (final slug in kDecorationRewardPool) {
+        await Storage.addOwnedDecor(slug);
+      }
 
-        final result =
-            await DecorationRewardService.archiveCompleteCollectionBox();
+      final result =
+          await DecorationRewardService.archiveCompleteCollectionBox();
 
-        expect(result, DecorationRewardClaimResult.collectionArchived);
-        expect(Storage.ownedDecor, containsAll(kDecorationRewardPool));
-        expect(Storage.pendingBoxes, ['q_kite']);
-        expect(Storage.decorationRewardClaimJournalRawJson, isEmpty);
-      },
-    );
+      expect(result, DecorationRewardClaimResult.collectionArchived);
+      expect(Storage.ownedDecor, containsAll(kDecorationRewardPool));
+      expect(Storage.pendingBoxes, ['q_kite']);
+      expect(Storage.decorationRewardClaimJournalRawJson, isEmpty);
+    });
 
     test(
       'does not archive a box while an unowned reward decor remains',

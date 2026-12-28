@@ -1,0 +1,131 @@
+id,verdict,codes,example_korean_new,example_german_new,example_english_new,note
+vocab_a2_0413,KEEP,,,,,자연·레벨 적합
+vocab_a2_0414,KEEP,,,,,자연·레벨 적합
+vocab_a2_0415,REWRITE_TO_LEVEL,L4,주차스티커를 안 붙이면 지하 주차장에 들어갈 수 없어요.,"Wenn man den Parkaufkleber nicht anklebt, kommt man nicht in die Tiefgarage.","If you don't put on the parking sticker, you can't get into the underground garage.",4어절 단순문을 조건절로 재작성
+vocab_a2_0416,KEEP,,,,,자연·레벨 적합
+vocab_a2_0417,FIX_KO+FIX_DE+FIX_EN,N4,열 시 이후에는 야간소음이 나지 않게 조심해요.,"Nach zehn Uhr passe ich auf, dass kein Nachtlärm entsteht.",After ten I make sure not to make any late-night noise.,'소음을 피하다'는 피해자 시점 연어; 내지 않게 조심으로 교정
+vocab_a2_0418,KEEP,,,,,자연·레벨 적합
+vocab_a2_0419,FIX_KO+FIX_DE+FIX_EN,L2,손님은 방문증을 받아야 들어갈 수 있어요.,Gäste kommen nur mit einem Besucherausweis hinein.,Guests can only go in after getting a visitor pass.,"입장(등급 불확실) 제거, -아야 -(으)ㄹ 수 있다로 정리"
+vocab_a2_0420,FIX_DE+FIX_EN,T6,,Kartons falte ich im Wertstoffraum zusammen und werfe sie dann ein.,In the recycling room I fold boxes and put them in.,넣어요 누락 보완
+vocab_a2_0421,RELEVEL,L1,,,,nikl 5급: B2 권장. 예문 자체는 자연스러움
+vocab_a2_0422,RELEVEL,L1;N4,,,,nikl 5급: B2 권장. 예문 '순찰이 돌아요'는 '순찰을 돌아요'가 자연스러우니 이동 시 교정
+vocab_a2_0423,FIX_KO+FIX_DE+FIX_EN,N1,금연 규칙 위반이 반복되면 경고를 받아요.,Bei wiederholtem Verstoß gegen das Rauchverbot bekommt man eine Verwarnung.,Repeated violations of the no-smoking rule get you a warning.,"'흡연 위반' 어색, '경고가 오다'를 '경고를 받다'로"
+vocab_a2_0424,RELEVEL,L1,,,,nikl 6급: B2 이상 권장
+vocab_a2_0377,KEEP,,,,,자연스러움
+vocab_a2_0378,FIX_KO+FIX_DE+FIX_EN,L2,인증서를 새로 받아야 인터넷 뱅킹을 쓸 수 있어요.,"Ich muss ein neues Zertifikat holen, um Onlinebanking nutzen zu können.",I need to get a new certificate to use online banking.,"만료(상위등급) 회피, 4어절 문장을 B1 문형으로"
+vocab_a2_0379,REWRITE_TO_LEVEL,L4,이체할 때 보안카드 번호를 두 개 입력해야 해요.,Bei der Überweisung muss ich zwei Nummern der Sicherheitskarte eingeben.,"When transferring money, I have to enter two numbers from the security card.","-(으)ㄹ 때, -아야 하다로 재작성"
+vocab_a2_0380,FIX_DE+FIX_EN,T1,,"Ich ziehe eine Wartenummer, setze mich und warte.","I take a number, sit down, and wait.",'im Sitzen' 직역투
+vocab_a2_0381,RELEVEL,L1,,,,nikl 6급: B2 권장
+vocab_a2_0382,FIX_DE+FIX_EN,T1;T4,,Am Schalter erklärt man die Unterlagen langsam.,The teller explains the documents slowly.,"'Schalterkraft' 비자연, 성별 우회 없이 비인칭; 표제어 gloss 'Schalterkraft'는 부자연(참고), nikl 1급 표기는 합성어 오류 의심"
+vocab_a2_0383,KEEP,,,,,"예문 자연. gloss 'Kontoauszug'는 오역(통장정리=Sparbuch aktualisieren), 예문 DE는 정확"
+vocab_a2_0384,KEEP,,,,,자연·레벨 적합
+vocab_a2_0385,FIX_DE,T1,,"Um das Passwort zurückzusetzen, habe ich meinen Ausweis gezeigt.",,명사화 부정사 어색
+vocab_a2_0386,FIX_EN,T1,,,"The counter closes at four, so I hurried.",EN 직역 'Counter closing is'
+vocab_a2_0387,FIX_DE,T6,,Die SMS mit der Eingangsbestätigung ist noch nicht gekommen.,,문자 누락
+vocab_a2_0388,KEEP,,,,,자연. 한도는 6급이나 행 등급 2로 표기됨: 등급 데이터 확인 필요
+vocab_b1_0200,REWRITE_TO_LEVEL,L4,제 여동생은 성격이 밝아서 친구가 많아요.,"Meine kleine Schwester hat einen fröhlichen Charakter, deshalb hat sie viele Freunde.","My younger sister has a cheerful personality, so she has lots of friends.",-아서 인과로 재작성
+vocab_b1_0201,REWRITE_TO_LEVEL,L4,역사에 관심이 생겨서 책을 읽기 시작했어요.,"Ich habe Interesse an Geschichte bekommen und angefangen, Bücher zu lesen.","I developed an interest in history, so I started reading books.",3어절 → 관심이 생기다 + -기 시작하다
+vocab_b1_0202,KEEP,,,,,자연·레벨 적합
+vocab_b1_0203,KEEP,,,,,자연·레벨 적합
+vocab_b1_0204,KEEP,,,,,자연·레벨 적합
+vocab_b1_0205,REWRITE_TO_LEVEL,L4,요즘 일 때문에 고민이 많아서 잠을 못 자요.,"Zurzeit mache ich mir wegen der Arbeit so viele Sorgen, dass ich nicht schlafen kann.",I've been so worried about work lately that I can't sleep.,"-때문에, -아서로 재작성"
+vocab_b1_0206,FIX_DE+FIX_EN,T6,,"Wenn ich die Reisefotos sehe, bin ich wirklich neidisch.",Looking at the travel photos makes me really envious.,KO에 없는 deine/Your 삭제. gloss 'beneiden'은 형용사 부럽다에 부정확(참고)
+vocab_b1_0207,REWRITE_TO_LEVEL,L4,시험 결과가 어떻게 나올지 정말 궁금해요.,"Ich bin wirklich gespannt, wie das Prüfungsergebnis ausfällt.",I'm really curious how the exam results will turn out.,3어절 → -(으)ㄹ지 의문절
+vocab_b1_0208,FIX_DE+FIX_EN,T6,,"Weil sich niemand gemeldet hat, war ich ein bisschen enttäuscht.",I felt a little hurt that no one got in touch.,KO에 없는 '너' 삭제 (deine Nachricht/you)
+vocab_b1_0209,KEEP,,,,,자연·레벨 적합
+vocab_b1_0210,REWRITE_TO_LEVEL,L4,차에서 이상한 소리가 나는데 한번 봐 주세요.,"Das Auto macht ein komisches Geräusch, schauen Sie bitte mal nach.",The car is making a weird noise. Could you take a look?,4어절 단문 → 정비 상황 문장
+vocab_b1_0211,REWRITE_TO_LEVEL,L4,발표가 훌륭해서 모두 박수를 쳤어요.,"Die Präsentation war ausgezeichnet, alle haben applaudiert.",The presentation was so excellent that everyone applauded.,-아서 결과절 추가
+vocab_b1_0116,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0117,REWRITE_TO_LEVEL,L4,시청에서 서류를 받은 후에 은행에 갈 거예요.,"Nachdem ich im Rathaus die Unterlagen bekommen habe, gehe ich zur Bank.","After I get the documents at city hall, I'm going to the bank.",3어절 → -(으)ㄴ 후에
+vocab_b1_0118,REWRITE_TO_LEVEL,L4,시설이 좋은 호텔을 찾고 있어요.,Ich suche ein Hotel mit guter Ausstattung.,I'm looking for a hotel with good facilities.,관형절 + -고 있다
+vocab_b1_0119,FIX_KO+FIX_DE+FIX_EN,L4,상가에서 필요한 물건을 대부분 살 수 있어요.,"In der Einkaufszeile bekommt man das meiste, was man braucht.",You can buy most of what you need on the shopping street.,"gloss 'Einkaufszeile'는 독일어에서 드묾(상가=단지 내 상가건물, Ladenzeile/Geschäftshaus 권장)"
+vocab_b1_0120,REWRITE_TO_LEVEL,L4,주말에 아이들과 동물원에 가려고 표를 예약했어요.,"Ich habe Tickets reserviert, um am Wochenende mit den Kindern in den Zoo zu gehen.",I booked tickets to go to the zoo with the kids this weekend.,3어절 → -(으)려고
+vocab_b1_0121,REWRITE_TO_LEVEL,L4,놀이공원에 사람이 너무 많아서 줄을 오래 섰어요.,"Im Freizeitpark waren so viele Leute, dass ich lange angestanden habe.",There were so many people at the amusement park that I stood in line for a long time.,3어절 + DE의 임의 wir 삭제
+vocab_b1_0122,REWRITE_TO_LEVEL,L4,공연장 입구에 사람이 많아서 들어가기 힘들었어요.,"Am Eingang der Konzerthalle waren so viele Leute, dass es schwer war hineinzukommen.",There were so many people at the concert hall entrance that it was hard to get in.,'입구가 복잡하다'보다 자연스러운 서술로
+vocab_b1_0123,REWRITE_TO_LEVEL,L4,하숙집에서 지내면 식사 걱정을 안 해도 돼요.,"Wenn man in einer Studentenpension wohnt, muss man sich keine Gedanken ums Essen machen.","If you stay in a boarding house, you don't have to worry about meals.",하숙은 식사 포함이라는 문화 맥락을 살림
+vocab_b1_0124,RELEVEL,L1,,,,nikl 5급: B2 권장
+vocab_b1_0125,REWRITE_TO_LEVEL,L4,동네 책방에서 산 책을 아직 다 못 읽었어요.,Das Buch aus dem Buchladen im Viertel habe ich noch nicht ganz gelesen.,I haven't finished the book I bought at the local bookstore yet.,관형절 -(으)ㄴ + 못
+vocab_b1_0126,REWRITE_TO_LEVEL,L4,우체국에 가서 소포를 보내야 하는데 시간이 없어요.,"Ich muss bei der Post ein Paket aufgeben, habe aber keine Zeit.","I have to go to the post office and send a package, but I don't have time.",3어절 → -아야 하는데
+vocab_b1_0127,KEEP,,,,,자연·레벨 적합
+vocab_b1_0189,REWRITE_TO_LEVEL,L4,어휘를 늘리려면 매일 조금씩 공부하는 게 좋아요.,"Um den Wortschatz zu erweitern, ist es gut, jeden Tag ein bisschen zu lernen.","To expand your vocabulary, it's good to study a little every day.",3어절 → -(으)려면 -는 게 좋다
+vocab_b1_0191,KEEP,,,,,자연·레벨 적합
+vocab_b1_0193,KEEP,,,,,자연·레벨 적합
+vocab_b1_0194,FIX_DE,T4,,Ein Freund hat für mich gedolmetscht.,,'Jemand aus meinem Freundeskreis' 우회 표현 제거
+vocab_b1_0197,REWRITE_TO_LEVEL,L4,친구가 소개해 준 분을 오늘 처음 만났어요.,"Heute habe ich zum ersten Mal jemanden getroffen, den mir ein Freund vorgestellt hat.",Today I met for the first time someone my friend introduced me to.,3어절 → 관형절; DE 우회('aus meinem Freundeskreis') 제거
+vocab_b1_0198,KEEP,,,,,자연·레벨 적합
+vocab_b1_0199,KEEP,,,,,자연·레벨 적합
+vocab_a1_0405,RELEVEL,L1,,,,nikl 5급: B2 권장 (자기소개 팩에서는 A1 서바이벌 예외 검토 가능)
+vocab_b1_0001,KEEP,,,,,자연·레벨 적합
+vocab_b1_0007,KEEP,,,,,자연·레벨 적합
+vocab_b1_0008,KEEP,,,,,자연·레벨 적합
+vocab_b1_0009,KEEP,,,,,자연·레벨 적합
+vocab_b1_0015,KEEP,,,,,자연·레벨 적합
+vocab_b1_0016,KEEP,,,,,자연·레벨 적합
+vocab_b1_0019,KEEP,,,,,자연. 애매하다 등급은 이동 전 확인 권장
+vocab_b1_0020,KEEP,,,,,자연·레벨 적합
+vocab_b1_0021,KEEP,,,,,자연·레벨 적합
+vocab_b2_0109,FIX_DE+FIX_EN,T1,,"Falls es regnet, wird es abgesagt.","If it rains, it gets canceled.",'Im Fall von'/'In case of' 직역
+vocab_b2_0117,REWRITE_TO_LEVEL,L4,책 내용이 어려워서 사전을 찾으면서 읽어요.,"Der Inhalt des Buches ist schwer, deshalb schlage ich beim Lesen im Wörterbuch nach.","The book's content is hard, so I look things up in a dictionary as I read.","3어절 → -아서, -(으)면서"
+vocab_b2_0116,KEEP,,,,,자연·레벨 적합
+vocab_b1_0024,KEEP,,,,,자연·레벨 적합
+vocab_b1_0025,KEEP,,,,,자연·레벨 적합
+vocab_b1_0026,KEEP,,,,,자연·레벨 적합
+vocab_b1_0028,KEEP,,,,,자연·레벨 적합
+vocab_b1_0030,KEEP,,,,,자연·레벨 적합
+vocab_b1_0036,KEEP,,,,,자연·레벨 적합
+vocab_b1_0037,KEEP,,,,,자연·레벨 적합
+vocab_b1_0043,REWRITE_TO_LEVEL,L4,제 실수를 인정하고 다시는 안 그럴게요.,Ich gebe meinen Fehler zu und werde das nicht wieder tun.,I admit my mistake and won't do it again.,3어절 → -고 + 약속
+vocab_b1_0050,REWRITE_TO_LEVEL,L4,일찍 가려고 했는데 결국 오늘도 야근이에요.,"Ich wollte früh gehen, aber am Ende mache ich heute auch wieder Überstunden.","I was trying to leave early, but I'm working overtime again today after all.",3어절 → -(으)려고 했는데
+vocab_b2_0110,REWRITE_TO_LEVEL,L4;T4,우리 반 학생 전체가 소풍에 참여해서 즐거웠어요.,"Alle Schüler unserer Klasse haben am Ausflug teilgenommen, das war schön.","All the students in our class joined the field trip, which was fun.",3어절 + DE 'Lernende' 부자연
+vocab_b2_0111,KEEP,,,,,자연·레벨 적합
+vocab_b2_0112,FIX_KO+FIX_DE+FIX_EN,N5,이 가게에는 커피 종류가 정말 많네요.,In diesem Laden gibt es wirklich viele Kaffeesorten.,This store has so many kinds of coffee.,'차 종류'는 차(茶)/차(車) 모호
+vocab_b1_0051,FIX_DE,T1,,"Es wäre sogar besser gewesen, nichts zu sagen.",,오히려 → sogar가 더 정확
+vocab_b1_0052,KEEP,,,,,자연·레벨 적합
+vocab_b1_0053,KEEP,,,,,문어체 합쇼가 따라서에 적합
+vocab_b1_0054,REWRITE_TO_LEVEL,L4,한국 음식은 다 좋은데 특히 매운 게 좋아요.,"Koreanisches Essen mag ich ganz allgemein, aber besonders das scharfe.","I like all Korean food, but especially the spicy kind.",4어절 단문 → 대비 -는데
+vocab_b1_0055,REWRITE_TO_LEVEL,L4,우산이 없는데 갑자기 비가 쏟아졌어요.,"Ich hatte keinen Schirm, als es plötzlich zu schütten anfing.","I didn't have an umbrella, and suddenly it started pouring.",3어절 → -는데
+vocab_b1_0056,REWRITE_TO_LEVEL,L3;L4,일주일 동안 바빴는데 드디어 주말이네요!,"Eine Woche lang war ich beschäftigt, aber endlich ist Wochenende!","It's been a busy week, but it's finally the weekend!",2어절(3 미만) → 5어절
+vocab_b1_0057,KEEP,,,,,자연·레벨 적합
+vocab_b1_0081,KEEP,,,,,자연·레벨 적합
+vocab_b1_0084,KEEP,,,,,자연·레벨 적합
+vocab_b2_0113,REWRITE_TO_LEVEL,L4,이 노래는 가사는 몰라도 느낌이 좋아요.,"Bei diesem Lied ist die Stimmung gut, auch wenn ich den Text nicht kenne.",This song has a good feel even though I don't know the lyrics.,-아/어도 양보
+vocab_b2_0118,KEEP,,,,,자연·레벨 적합
+vocab_b2_0094,REWRITE_TO_LEVEL,L4,평소에는 일찍 일어나는데 오늘은 늦잠을 잤어요.,"Normalerweise stehe ich früh auf, aber heute habe ich verschlafen.","I usually get up early, but today I overslept.",3어절 → 대비
+vocab_a1_0211,REWRITE_TO_LEVEL,L4,설탕을 덜 넣으면 건강에 더 좋아요.,"Wenn man weniger Zucker hineingibt, ist es gesünder.","If you put in less sugar, it's better for your health.",3어절 → -(으)면
+vocab_b1_0044,FIX_DE,T6,,Die Gesundheit ist wichtiger als alles andere.,,무엇보다 누락 보완
+vocab_b1_0045,FIX_KO,N1,요즘은 방법이 정말 다양해요.,Heutzutage gibt es wirklich viele verschiedene Methoden.,These days there are all kinds of methods.,어순 교정
+vocab_b1_0046,KEEP,,,,,자연·레벨 적합
+vocab_b1_0047,KEEP,,,,,자연·레벨 적합
+vocab_b1_0048,KEEP,,,,,자연·레벨 적합
+vocab_b1_0049,KEEP,,,,,자연·레벨 적합
+vocab_b1_0082,KEEP,,,,,자연·레벨 적합
+vocab_b1_0086,KEEP,,,,,자연·레벨 적합
+vocab_b2_0095,FIX_KO+FIX_DE+FIX_EN,L4;T4,이 가수는 젊은 사람들에게 인기가 많아요.,Dieser Sänger ist bei jungen Leuten sehr beliebt.,This singer is very popular with young people.,DE 'Sängerin oder Sänger' 이중형 제거
+vocab_b2_0089,REWRITE_TO_LEVEL,L4,어렸을 때부터 모든 일을 스스로 결정했어요.,Schon als Kind habe ich alles selbst entschieden.,I've decided everything for myself since I was little.,3어절 → -ㄹ 때부터
+vocab_b1_0091,KEEP,,,,,자연·레벨 적합
+vocab_b1_0092,REWRITE_TO_LEVEL,L4,그분은 유명한데도 진짜 겸손하시더라고요.,"Diese Person ist berühmt, aber ich fand sie wirklich bescheiden.","That person is famous, yet I found them really humble.",3어절 → -ㄴ데도
+vocab_b1_0093,KEEP,,,,,자연·레벨 적합
+vocab_b1_0094,KEEP,,,,,자연·레벨 적합
+vocab_b1_0095,KEEP,,,,,자연·레벨 적합
+vocab_b1_0096,KEEP,,,,,자연·레벨 적합
+vocab_b1_0097,KEEP,,,,,자연·레벨 적합
+vocab_b1_0098,KEEP,,,,,자연
+vocab_b1_0224,REWRITE_TO_LEVEL,L4,우리 고양이가 뚱뚱해서 동물병원에서 살을 빼라고 했어요.,"Unsere Katze ist dick, deshalb hat der Tierarzt gesagt, sie soll abnehmen.","Our cat is fat, so the vet said she needs to lose weight.",간접명령 -(으)라고 하다 (B1 간접화법)
+vocab_b1_0225,REWRITE_TO_LEVEL,L3;L4,매일 운동을 해서 날씬해졌어요.,"Ich bin schlank geworden, weil ich jeden Tag Sport gemacht habe.",I got slimmer because I exercised every day.,2어절(3 미만) → 4어절
+vocab_b1_0226,KEEP,,,,,자연·레벨 적합
+vocab_b1_0227,REWRITE_TO_LEVEL,L4,서울은 지하철이 잘 되어 있어서 정말 편리해요.,"In Seoul ist die U-Bahn so gut ausgebaut, dass es wirklich praktisch ist.",Seoul's subway system is so well developed that it's really convenient.,3어절 → -아/어 있다 + -아서
+vocab_b1_0228,REWRITE_TO_LEVEL,L4,의자가 너무 낮아서 오래 앉으면 불편해요.,"Der Stuhl ist so niedrig, dass es unbequem wird, wenn man lange sitzt.",The chair is so low that it's uncomfortable to sit in for long.,3어절 → 복문
+vocab_b1_0229,REWRITE_TO_LEVEL,L3;L4,감기가 심해서 오늘은 회사에 못 가요.,"Meine Erkältung ist so schlimm, dass ich heute nicht zur Arbeit kann.",My cold is so bad that I can't go to work today.,2어절(3 미만) → 6어절
+vocab_b1_0230,REWRITE_TO_LEVEL,L4,우리는 취미가 똑같아서 이야기가 잘 통해요.,"Wir haben genau dasselbe Hobby, deshalb verstehen wir uns gut.","We have exactly the same hobby, so we get along well.",-아서 인과
+vocab_b1_0231,KEEP,,,,,자연·레벨 적합
+vocab_b1_0232,REWRITE_TO_LEVEL,L4,바람이 너무 세서 우산을 쓸 수 없어요.,"Der Wind ist so stark, dass man keinen Regenschirm benutzen kann.",The wind is so strong that you can't use an umbrella.,3어절 → -아서 + -(으)ㄹ 수 없다
+vocab_b1_0233,KEEP,,,,,자연·레벨 적합
+vocab_b1_0234,REWRITE_TO_LEVEL,L4,이 방은 창문이 커서 낮에 아주 밝아요.,Dieses Zimmer hat große Fenster und ist tagsüber sehr hell.,"This room has big windows, so it's very bright during the day.",4어절 단문 → 인과
+vocab_b1_0235,REWRITE_TO_LEVEL,L4,겨울에는 다섯 시만 돼도 밖이 어두워요.,Im Winter ist es draußen schon um fünf dunkel.,In winter it's already dark outside by five.,3어절 → -아/어도
+vocab_b1_0005,FIX_KO+FIX_DE,N1,사람들과의 관계가 제일 어려운 것 같아요.,Die Beziehungen zu anderen Menschen sind wohl das Schwierigste.,I think relationships with people are the hardest thing.,'사람 관계'는 어색 (인간관계/사람들과의 관계)
+vocab_b1_0006,KEEP,,,,,자연·레벨 적합
+vocab_b1_0017,KEEP,,,,,자연·레벨 적합
+vocab_b1_0022,KEEP,,,,,자연·레벨 적합
+vocab_b1_0023,KEEP,,,,,자연·레벨 적합
+vocab_b1_0027,REWRITE_TO_LEVEL,L4;T1,공항에 도착하면 저한테 꼭 연락 주세요.,"Melden Sie sich bitte bei mir, wenn Sie am Flughafen ankommen.",Please be sure to get in touch with me when you arrive at the airport.,"3어절 → 4 이상, EN 'contact me' 경직"
+vocab_b1_0029,KEEP,,,,,자연·레벨 적합

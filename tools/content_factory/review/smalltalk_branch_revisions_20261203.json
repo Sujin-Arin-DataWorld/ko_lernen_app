@@ -1,0 +1,1298 @@
+{
+  "schemaVersion": 1,
+  "scope": "assets/data/smalltalk.json",
+  "reviewStatus": "MODEL_REVIEW_ONLY",
+  "humanApprovalClaim": false,
+  "humanReviewStatus": "required_before_native-quality-claim",
+  "predecessorLedger": "tools/content_factory/review/smalltalk_editorial_semantic_successors_20261203.json",
+  "predecessorLedgerSha256": "bcd12e728fc5d10e264913148d77da1dcfc4222143d71cc1d1a00ede03587724",
+  "sourceGitCommit": "da2a80354bef4a83c671779e31e6d3d24159f5b2",
+  "sourceGitPath": "assets/data/smalltalk.json",
+  "authoringReceiptSha256": "9239aa07946bb5a20db6216a54294b6bc88ef42dd932f3ffc929c9a342616ca8",
+  "entries": [
+    {
+      "id": "smalltalk_a1_0067",
+      "fields": [
+        "followUp.de",
+        "followUp.en",
+        "followUp.ko"
+      ],
+      "before": {
+        "id": "smalltalk_a1_0067",
+        "category": "partner_family",
+        "level": "a1",
+        "kind": "question",
+        "ko": "과일 바구니 어디에 둘까요?",
+        "de": "Wo soll ich den Obstkorb hinstellen?",
+        "en": "Where should I put the fruit basket?",
+        "reply": {
+          "ko": "거기 식탁에 놓아요.",
+          "de": "Stellen Sie ihn dort auf den Esstisch.",
+          "en": "Put it there on the dining table.",
+          "turnKind": "response"
+        },
+        "relationshipContext": "family",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "이거 여쭤봐도 될까요?",
+            "de": "Darf ich das kurz fragen?",
+            "en": "Can I ask you something?"
+          }
+        ],
+        "followUp": {
+          "ko": "편한 곳을 알려 주시면 거기에 놓을게요.",
+          "de": "Sagen Sie mir einfach, wo er stehen soll, dann stelle ich ihn dort ab.",
+          "en": "Just let me know where you'd like it and I'll put it there.",
+          "turnKind": "reaction"
+        }
+      },
+      "after": {
+        "id": "smalltalk_a1_0067",
+        "category": "partner_family",
+        "level": "a1",
+        "kind": "question",
+        "ko": "과일 바구니 어디에 둘까요?",
+        "de": "Wo soll ich den Obstkorb hinstellen?",
+        "en": "Where should I put the fruit basket?",
+        "reply": {
+          "ko": "거기 식탁에 놓아요.",
+          "de": "Stellen Sie ihn dort auf den Esstisch.",
+          "en": "Put it there on the dining table.",
+          "turnKind": "response"
+        },
+        "relationshipContext": "family",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "이거 여쭤봐도 될까요?",
+            "de": "Darf ich das kurz fragen?",
+            "en": "Can I ask you something?"
+          }
+        ],
+        "followUp": {
+          "ko": "네, 식탁에 놓을게요.",
+          "de": "Gut, ich stelle ihn auf den Esstisch.",
+          "en": "Okay, I'll put it on the dining table.",
+          "turnKind": "reaction"
+        }
+      },
+      "beforeSha256": "7f8c6170196a5f82b942da7084e93ee320d0a2885c2714dadb8c618bd42cd088",
+      "afterSha256": "98f59311f710a160235d75e241aeb3f95bc10d8636f616f46b57c96aa46bdb1f",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "7f8c6170196a5f82b942da7084e93ee320d0a2885c2714dadb8c618bd42cd088",
+      "reason": "놓을 자리를 알려 준 직후 식탁이라는 답을 받아들인다."
+    },
+    {
+      "id": "smalltalk_a2_0067",
+      "fields": [
+        "followUp.de",
+        "followUp.en",
+        "followUp.ko"
+      ],
+      "before": {
+        "id": "smalltalk_a2_0067",
+        "category": "partner_family",
+        "level": "a2",
+        "kind": "opener",
+        "ko": "안녕히 주무셨어요?",
+        "de": "Guten Morgen, haben Sie gut geschlafen?",
+        "en": "Good morning, did you sleep well?",
+        "reply": {
+          "ko": "잘 잤어요. 아침 먹어요.",
+          "de": "Ja, danke. Kommen Sie frühstücken.",
+          "en": "I did. Come have breakfast.",
+          "turnKind": "response"
+        },
+        "relationshipContext": "family",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "제가 뭘 도와드릴까요?",
+            "de": "Wie kann ich helfen?",
+            "en": "What can I help with?"
+          }
+        ],
+        "followUp": {
+          "ko": "오늘 아침은 좀 쌀쌀하네요.",
+          "de": "Heute Morgen ist es etwas kühl.",
+          "en": "It's a little chilly this morning.",
+          "turnKind": "reaction"
+        }
+      },
+      "after": {
+        "id": "smalltalk_a2_0067",
+        "category": "partner_family",
+        "level": "a2",
+        "kind": "opener",
+        "ko": "안녕히 주무셨어요?",
+        "de": "Guten Morgen, haben Sie gut geschlafen?",
+        "en": "Good morning, did you sleep well?",
+        "reply": {
+          "ko": "잘 잤어요. 아침 먹어요.",
+          "de": "Ja, danke. Kommen Sie frühstücken.",
+          "en": "I did. Come have breakfast.",
+          "turnKind": "response"
+        },
+        "relationshipContext": "family",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "제가 뭘 도와드릴까요?",
+            "de": "Wie kann ich helfen?",
+            "en": "What can I help with?"
+          }
+        ],
+        "followUp": {
+          "ko": "네, 감사합니다. 잘 먹겠습니다.",
+          "de": "Sehr gern, danke für das Frühstück.",
+          "en": "I'd love to. Thank you for breakfast.",
+          "turnKind": "reaction"
+        }
+      },
+      "beforeSha256": "42b15e5dcbc8f65ff0b2b43d9bf3302d68d2b1a062b5ddb8f5634699ef9f493e",
+      "afterSha256": "5fff5267799311ee22729440ab1689d1fcfcb4ea2f15f6a89580fad4b1af43b5",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "42b15e5dcbc8f65ff0b2b43d9bf3302d68d2b1a062b5ddb8f5634699ef9f493e",
+      "reason": "아침 식사 초대를 받았으므로 먼저 초대에 답한다."
+    },
+    {
+      "id": "smalltalk_c1_0029",
+      "fields": [
+        "followUp.de",
+        "followUp.en",
+        "followUp.ko"
+      ],
+      "before": {
+        "id": "smalltalk_c1_0029",
+        "category": "kpop",
+        "level": "c1",
+        "kind": "question",
+        "ko": "그 계정 번역은 몇 분이서 돌아가면서 하세요?",
+        "de": "Wie viele Personen wechseln sich bei den Übersetzungen für diesen Account ab?",
+        "en": "How many of you take turns on the translations for that account?",
+        "reply": {
+          "ko": "요즘은 사실상 두 명이 다 하고 있어요.",
+          "de": "Im Moment erledigen praktisch zwei Personen alles.",
+          "en": "Right now two people effectively do all of it."
+        },
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "ko": "컴백 기간에는 인원을 더 늘리세요?",
+            "de": "Kommen während eines Comebacks noch mehr Leute dazu?",
+            "en": "Do you add more people during a comeback?",
+            "turnKind": "question"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "그때가 제일 몰릴 텐데 걱정이네요.",
+          "de": "Gerade dann dürfte am meisten Arbeit anfallen. Das macht mir Sorgen.",
+          "en": "That's probably when the workload is heaviest, so I'm worried."
+        }
+      },
+      "after": {
+        "id": "smalltalk_c1_0029",
+        "category": "kpop",
+        "level": "c1",
+        "kind": "question",
+        "ko": "그 계정 번역은 몇 분이서 돌아가면서 하세요?",
+        "de": "Wie viele Personen wechseln sich bei den Übersetzungen für diesen Account ab?",
+        "en": "How many of you take turns on the translations for that account?",
+        "reply": {
+          "ko": "요즘은 사실상 두 명이 다 하고 있어요.",
+          "de": "Im Moment erledigen praktisch zwei Personen alles.",
+          "en": "Right now two people effectively do all of it."
+        },
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "ko": "컴백 기간에는 인원을 더 늘리세요?",
+            "de": "Kommen während eines Comebacks noch mehr Leute dazu?",
+            "en": "Do you add more people during a comeback?",
+            "turnKind": "question"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "두 분이서 맡으시면 컴백 때 일이 몰려서 힘드시겠어요.",
+          "de": "Wenn ihr nur zu zweit seid, habt ihr bei einem Comeback bestimmt alle Hände voll zu tun.",
+          "en": "With just the two of you, you must have your hands full when the group makes a comeback."
+        }
+      },
+      "beforeSha256": "8a08c3093edd38cbdb5ab0d7a76728910e85c3da31225dd0142dcdf373b5afd9",
+      "afterSha256": "72d8c89965659b0d403d87d4869b887dae74aa5146d54bcc98e0f05760801c1a",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "8a08c3093edd38cbdb5ab0d7a76728910e85c3da31225dd0142dcdf373b5afd9",
+      "reason": "두 사람이 번역을 도맡는다는 답에 이어, 앞서 언급되지 않은 그때가 뜻하는 컴백 시기를 명시한다."
+    },
+    {
+      "id": "smalltalk_c1_0030",
+      "fields": [
+        "followUp.de",
+        "followUp.en",
+        "followUp.ko"
+      ],
+      "before": {
+        "id": "smalltalk_c1_0030",
+        "category": "kpop",
+        "level": "c1",
+        "kind": "reaction",
+        "ko": "좋아서 하는 일이라도 양이 정해져 있어야 오래 가더라고요.",
+        "de": "Ich habe gemerkt, dass auch Arbeit, die man gern macht, auf Dauer nur mit einem begrenzten Pensum machbar ist.",
+        "en": "I've found that even work you enjoy is only sustainable if the workload is capped.",
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "주당 몇 시간으로 정해 두셨어요?",
+            "de": "Wie viele Stunden pro Woche sind dafür fest eingeplant?",
+            "en": "How many hours a week did you settle on?"
+          }
+        ],
+        "followUp": {
+          "ko": "시험 기간에 감당할 수 있는지도 함께 봐야겠네요.",
+          "de": "Dann sollten wir auch prüfen, ob das Pensum während der Prüfungszeit zu schaffen ist.",
+          "en": "Then we should also check whether the workload is manageable during exams.",
+          "turnKind": "reaction"
+        }
+      },
+      "after": {
+        "id": "smalltalk_c1_0030",
+        "category": "kpop",
+        "level": "c1",
+        "kind": "reaction",
+        "ko": "좋아서 하는 일이라도 양이 정해져 있어야 오래 가더라고요.",
+        "de": "Ich habe gemerkt, dass auch Arbeit, die man gern macht, auf Dauer nur mit einem begrenzten Pensum machbar ist.",
+        "en": "I've found that even work you enjoy is only sustainable if the workload is capped.",
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "주당 몇 시간으로 정해 두셨어요?",
+            "de": "Wie viele Stunden pro Woche sind dafür fest eingeplant?",
+            "en": "How many hours a week did you settle on?"
+          }
+        ],
+        "followUp": {
+          "ko": "그럼 한 주에 무리 없이 맡을 수 있는 양부터 정해 봐야겠네요.",
+          "de": "Dann sollten wir zuerst festlegen, wie viel wir pro Woche gut schaffen.",
+          "en": "Then we should first agree on how much work we can comfortably take on each week.",
+          "turnKind": "reaction"
+        }
+      },
+      "beforeSha256": "c7982a6efdfd3847e93ffa3be3518523446493c0d7009ec3e88dd9e2fc895ca8",
+      "afterSha256": "bcfaa81d158fe0b2c3fc6498533253a33fe05d7605dc4c0d0bfc54354f3ddcbc",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "c7982a6efdfd3847e93ffa3be3518523446493c0d7009ec3e88dd9e2fc895ca8",
+      "reason": "지속 가능한 번역량을 논의하는 상황에서 주당 작업량으로 대화를 이어 간다."
+    },
+    {
+      "id": "smalltalk_a1_0095",
+      "fields": [
+        "followUp.de",
+        "followUp.en",
+        "followUp.ko"
+      ],
+      "before": {
+        "id": "smalltalk_a1_0095",
+        "category": "theme_park_date",
+        "level": "a1",
+        "kind": "question",
+        "ko": "아, 저기 자리 있다. 저기 앉을까?",
+        "de": "Ah, da ist ein Platz frei. Wollen wir uns dort hinsetzen?",
+        "en": "Oh, there's a seat over there. Want to sit there?",
+        "relationshipContext": "romantic_partner",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "그늘 쪽에 앉을까?",
+            "de": "Wollen wir uns lieber in den Schatten setzen?",
+            "en": "Should we sit in the shade instead?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "발도 좀 쉬자.",
+          "de": "Dann können sich unsere Füße auch kurz erholen.",
+          "en": "Let's give our feet a rest too."
+        },
+        "reply": {
+          "ko": "응, 잠깐 앉자.",
+          "de": "Ja, setzen wir uns kurz hin.",
+          "en": "Yeah, let's sit down for a bit."
+        }
+      },
+      "after": {
+        "id": "smalltalk_a1_0095",
+        "category": "theme_park_date",
+        "level": "a1",
+        "kind": "question",
+        "ko": "아, 저기 자리 있다. 저기 앉을까?",
+        "de": "Ah, da ist ein Platz frei. Wollen wir uns dort hinsetzen?",
+        "en": "Oh, there's a seat over there. Want to sit there?",
+        "relationshipContext": "romantic_partner",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "그늘 쪽에 앉을까?",
+            "de": "Wollen wir uns lieber in den Schatten setzen?",
+            "en": "Should we sit in the shade instead?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "앉으니까 발이 좀 편하다.",
+          "de": "Im Sitzen geht es meinen Füßen schon besser.",
+          "en": "My feet feel better now that we're sitting."
+        },
+        "reply": {
+          "ko": "응, 잠깐 앉자.",
+          "de": "Ja, setzen wir uns kurz hin.",
+          "en": "Yeah, let's sit down for a bit."
+        }
+      },
+      "beforeSha256": "cc3e7a02ecde78ddc395025cdfb7e35792acced390ec25343d93a5db83eefbdb",
+      "afterSha256": "24ef88c77fa378e052e8ead6f08d4eef22cd4b3b9ea123d2b3a30e780e1410e6",
+      "predecessorKind": "source_git",
+      "predecessorAfterSha256": "cc3e7a02ecde78ddc395025cdfb7e35792acced390ec25343d93a5db83eefbdb",
+      "reason": "잠시 앉자는 제안이 나온 뒤 발이 편해진다는 일상 표현을 쓴다."
+    },
+    {
+      "id": "smalltalk_b2_0002",
+      "fields": [
+        "followUp.de"
+      ],
+      "before": {
+        "id": "smalltalk_b2_0002",
+        "category": "mood",
+        "level": "b2",
+        "kind": "opener",
+        "ko": "요즘 정신없이 바빠서 시간이 어떻게 가는지 모르겠어요.",
+        "de": "Ich bin gerade so im Stress, dass ich gar nicht merke, wie die Zeit vergeht.",
+        "en": "I've been so busy lately that I barely notice time passing.",
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "요즘 어떻게 지내세요?",
+            "de": "Wie läuft's bei dir so?",
+            "en": "How've you been?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "많이 바쁘시군요. 잠깐 쉬었다 하세요.",
+          "de": "Sie haben wirklich viel zu tun. Machen Sie zwischendurch eine kurze Pause.",
+          "en": "You really do have a lot on. Take a short break when you can."
+        }
+      },
+      "after": {
+        "id": "smalltalk_b2_0002",
+        "category": "mood",
+        "level": "b2",
+        "kind": "opener",
+        "ko": "요즘 정신없이 바빠서 시간이 어떻게 가는지 모르겠어요.",
+        "de": "Ich bin gerade so im Stress, dass ich gar nicht merke, wie die Zeit vergeht.",
+        "en": "I've been so busy lately that I barely notice time passing.",
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "요즘 어떻게 지내세요?",
+            "de": "Wie läuft's bei dir so?",
+            "en": "How've you been?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "많이 바쁘시군요. 잠깐 쉬었다 하세요.",
+          "de": "Du hast wirklich viel zu tun. Gönn dir zwischendurch eine kurze Pause.",
+          "en": "You really do have a lot on. Take a short break when you can."
+        }
+      },
+      "beforeSha256": "431f87bd653373ebf4845b45292edee1423eb662ba5153515a7defc813f414d6",
+      "afterSha256": "73d9bbcc0161bbf866ac041914106a6a18a353a7d7120e3032fd2a04d9193272",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "431f87bd653373ebf4845b45292edee1423eb662ba5153515a7defc813f414d6",
+      "reason": "친구에게 주는 조언에서 같은 카드의 dir에 맞게 du를 사용한다."
+    },
+    {
+      "id": "smalltalk_b1_0005",
+      "fields": [
+        "followUp.de"
+      ],
+      "before": {
+        "id": "smalltalk_b1_0005",
+        "category": "daily",
+        "level": "b1",
+        "kind": "opener",
+        "ko": "아침에 마신 커피가 맛있어서 하루 시작이 좋네요.",
+        "de": "Der Kaffee heute Morgen war so gut. Ein schöner Start in den Tag.",
+        "en": "The coffee this morning was great, so it's a nice start to the day.",
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "요즘 어떻게 지내세요?",
+            "de": "Wie läuft's bei dir so?",
+            "en": "How've you been?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "맛있는 커피로 시작하셨네요.",
+          "de": "Sie haben den Tag also mit einem guten Kaffee begonnen.",
+          "en": "So you started the day with a good coffee."
+        }
+      },
+      "after": {
+        "id": "smalltalk_b1_0005",
+        "category": "daily",
+        "level": "b1",
+        "kind": "opener",
+        "ko": "아침에 마신 커피가 맛있어서 하루 시작이 좋네요.",
+        "de": "Der Kaffee heute Morgen war so gut. Ein schöner Start in den Tag.",
+        "en": "The coffee this morning was great, so it's a nice start to the day.",
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "요즘 어떻게 지내세요?",
+            "de": "Wie läuft's bei dir so?",
+            "en": "How've you been?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "맛있는 커피로 시작하셨네요.",
+          "de": "Du hast den Tag also mit einem guten Kaffee begonnen.",
+          "en": "So you started the day with a good coffee."
+        }
+      },
+      "beforeSha256": "de064b55242bcc0bde9ebf9b1117143e87ce7e6c7a79b92283fcbfd0c4902ec1",
+      "afterSha256": "e4dde8b5356501831b8a2343c85cc4f32a81f90e3aa558888eade90f91f8bd44",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "de064b55242bcc0bde9ebf9b1117143e87ce7e6c7a79b92283fcbfd0c4902ec1",
+      "reason": "커피 이야기의 상대를 카드의 dir와 같은 말투로 부른다."
+    },
+    {
+      "id": "smalltalk_b2_0006",
+      "fields": [
+        "reply.de"
+      ],
+      "before": {
+        "id": "smalltalk_b2_0006",
+        "category": "screen",
+        "level": "b2",
+        "kind": "question",
+        "ko": "요즘 통 볼 만한 게 없던데, 혹시 추천해 줄 거 있어요?",
+        "de": "In letzter Zeit gibt's kaum etwas Gutes. Hast du vielleicht eine Empfehlung?",
+        "en": "There's been nothing good to watch lately. Got any recommendations?",
+        "reply": {
+          "ko": "잔잔한 드라마를 좋아하시면 ‘나의 해방일지’는 어때요?",
+          "de": "Wenn Sie ruhige Serien mögen, wie wäre es mit „My Liberation Notes“?",
+          "en": "If you like quiet dramas, how about My Liberation Notes?"
+        },
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "요즘 어떻게 지내세요?",
+            "de": "Wie läuft's bei dir so?",
+            "en": "How've you been?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "그렇군요.",
+          "de": "Ach so.",
+          "en": "I see."
+        }
+      },
+      "after": {
+        "id": "smalltalk_b2_0006",
+        "category": "screen",
+        "level": "b2",
+        "kind": "question",
+        "ko": "요즘 통 볼 만한 게 없던데, 혹시 추천해 줄 거 있어요?",
+        "de": "In letzter Zeit gibt's kaum etwas Gutes. Hast du vielleicht eine Empfehlung?",
+        "en": "There's been nothing good to watch lately. Got any recommendations?",
+        "reply": {
+          "ko": "잔잔한 드라마를 좋아하시면 ‘나의 해방일지’는 어때요?",
+          "de": "Wenn du ruhige Serien magst, wie wäre es mit „My Liberation Notes“?",
+          "en": "If you like quiet dramas, how about My Liberation Notes?"
+        },
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "요즘 어떻게 지내세요?",
+            "de": "Wie läuft's bei dir so?",
+            "en": "How've you been?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "그렇군요.",
+          "de": "Ach so.",
+          "en": "I see."
+        }
+      },
+      "beforeSha256": "bdfdb2a543e06a7aae240e281465e76c46bd68d5ab7bc693ee652302e9bbae9f",
+      "afterSha256": "7ecc96908dd351928c5d6979a3154380ffe48c5b0606ee787c75e0e26692d45c",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "bdfdb2a543e06a7aae240e281465e76c46bd68d5ab7bc693ee652302e9bbae9f",
+      "reason": "드라마를 추천해 달라는 질문에서 쓴 du를 답변에서도 유지한다."
+    },
+    {
+      "id": "smalltalk_b1_0018",
+      "fields": [
+        "followUp.de"
+      ],
+      "before": {
+        "id": "smalltalk_b1_0018",
+        "category": "screen",
+        "level": "b1",
+        "kind": "question",
+        "ko": "최근에 본 것 중에 추천할 만한 거 있어요?",
+        "de": "Kannst du von dem, was du zuletzt gesehen hast, etwas empfehlen?",
+        "en": "Anything worth recommending from what you've seen recently?",
+        "reply": {
+          "ko": "최근에 본 영화 중에는 ‘리틀 포레스트’를 추천해요.",
+          "de": "Von den Filmen, die ich zuletzt gesehen habe, empfehle ich „Little Forest“.",
+          "en": "Of the films I've seen recently, I'd recommend Little Forest."
+        },
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "요즘 어떻게 지내세요?",
+            "de": "Wie läuft's bei dir so?",
+            "en": "How've you been?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "저도 한번 볼게요.",
+          "de": "Ich schaue es mir auch mal an.",
+          "en": "I'll give it a watch, too."
+        }
+      },
+      "after": {
+        "id": "smalltalk_b1_0018",
+        "category": "screen",
+        "level": "b1",
+        "kind": "question",
+        "ko": "최근에 본 것 중에 추천할 만한 거 있어요?",
+        "de": "Kannst du von dem, was du zuletzt gesehen hast, etwas empfehlen?",
+        "en": "Anything worth recommending from what you've seen recently?",
+        "reply": {
+          "ko": "최근에 본 영화 중에는 ‘리틀 포레스트’를 추천해요.",
+          "de": "Von den Filmen, die ich zuletzt gesehen habe, empfehle ich „Little Forest“.",
+          "en": "Of the films I've seen recently, I'd recommend Little Forest."
+        },
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "요즘 어떻게 지내세요?",
+            "de": "Wie läuft's bei dir so?",
+            "en": "How've you been?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "저도 한번 볼게요.",
+          "de": "Den schaue ich mir auch mal an.",
+          "en": "I'll give it a watch, too."
+        }
+      },
+      "beforeSha256": "436fa4d540a3a76fe843e05dad623bb6eacc28115570659292f5f2cf26f679ca",
+      "afterSha256": "55a9bacdb624950ad902e21df88e210272a44b118991cbd33af8b3bac1d2ed12",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "436fa4d540a3a76fe843e05dad623bb6eacc28115570659292f5f2cf26f679ca",
+      "reason": "앞에서 추천한 남성 명사 Film을 대명사로 받는다."
+    },
+    {
+      "id": "smalltalk_b1_0026",
+      "fields": [
+        "reply.de"
+      ],
+      "before": {
+        "id": "smalltalk_b1_0026",
+        "category": "kpop",
+        "level": "b1",
+        "kind": "question",
+        "ko": "최애가 누구예요?",
+        "de": "Wer ist dein Bias (Lieblingsmitglied)?",
+        "en": "Who's your bias (favorite member)?",
+        "reply": {
+          "ko": "저는 메인보컬이 최애예요.",
+          "de": "Mir gefällt die Hauptstimme der Gruppe am besten.",
+          "en": "My bias is the main vocalist."
+        },
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "요즘 어떻게 지내세요?",
+            "de": "Wie läuft's bei dir so?",
+            "en": "How've you been?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "그렇군요.",
+          "de": "Ach so.",
+          "en": "I see."
+        }
+      },
+      "after": {
+        "id": "smalltalk_b1_0026",
+        "category": "kpop",
+        "level": "b1",
+        "kind": "question",
+        "ko": "최애가 누구예요?",
+        "de": "Wer ist dein Bias (Lieblingsmitglied)?",
+        "en": "Who's your bias (favorite member)?",
+        "reply": {
+          "ko": "저는 메인보컬이 최애예요.",
+          "de": "Mein Bias ist die Person, die in der Gruppe den Hauptgesang übernimmt.",
+          "en": "My bias is the main vocalist."
+        },
+        "relationshipContext": "peer",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "요즘 어떻게 지내세요?",
+            "de": "Wie läuft's bei dir so?",
+            "en": "How've you been?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "그렇군요.",
+          "de": "Ach so.",
+          "en": "I see."
+        }
+      },
+      "beforeSha256": "27259ca4605ed298789b9e980e978232b4b05615aed0cd9ba3934de34c69f1dc",
+      "afterSha256": "90940f770ac23cef197ddcabd0a65afa1484af51e558eee215f50f4b82067b43",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "27259ca4605ed298789b9e980e978232b4b05615aed0cd9ba3934de34c69f1dc",
+      "reason": "좋아하는 목소리가 아니라 최애 멤버가 누구인지 대답한다."
+    },
+    {
+      "id": "smalltalk_a1_0042",
+      "fields": [
+        "safeAlternativeQuestions.0.de"
+      ],
+      "before": {
+        "id": "smalltalk_a1_0042",
+        "category": "transport",
+        "level": "a1",
+        "kind": "question",
+        "ko": "교통카드 어디에서 충전해요?",
+        "de": "Wo kann ich die Verkehrskarte aufladen?",
+        "en": "Where can I reload my transit card?",
+        "relationshipContext": "service",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "교통카드를 충전할 수 있는 곳이 어디예요?",
+            "de": "Wo kann ich meine Fahrkarte aufladen?",
+            "en": "Where can I top up my transit card?"
+          }
+        ],
+        "reply": {
+          "ko": "편의점에서 하세요.",
+          "de": "In einem Convenience-Store.",
+          "en": "At the convenience store."
+        },
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "감사합니다.",
+          "de": "Danke schön.",
+          "en": "Thank you."
+        }
+      },
+      "after": {
+        "id": "smalltalk_a1_0042",
+        "category": "transport",
+        "level": "a1",
+        "kind": "question",
+        "ko": "교통카드 어디에서 충전해요?",
+        "de": "Wo kann ich die Verkehrskarte aufladen?",
+        "en": "Where can I reload my transit card?",
+        "relationshipContext": "service",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "교통카드를 충전할 수 있는 곳이 어디예요?",
+            "de": "Wo kann ich Guthaben auf meine Nahverkehrskarte laden?",
+            "en": "Where can I top up my transit card?"
+          }
+        ],
+        "reply": {
+          "ko": "편의점에서 하세요.",
+          "de": "In einem Convenience-Store.",
+          "en": "At the convenience store."
+        },
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "감사합니다.",
+          "de": "Danke schön.",
+          "en": "Thank you."
+        }
+      },
+      "beforeSha256": "5f450f2f27911b028cecf71a4ce54daab44bc8a4cd93af05c690844fb1f58852",
+      "afterSha256": "8bac5a4a95ad08ba8b10ed0cb500699bf97f0258af5bb82487b02b016cb42cb5",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "5f450f2f27911b028cecf71a4ce54daab44bc8a4cd93af05c690844fb1f58852",
+      "reason": "일회권이 아니라 돈을 충전하는 교통카드를 묻는다."
+    },
+    {
+      "id": "smalltalk_a2_0044",
+      "fields": [
+        "safeAlternativeQuestions.0.de"
+      ],
+      "before": {
+        "id": "smalltalk_a2_0044",
+        "category": "shopping",
+        "level": "a2",
+        "kind": "question",
+        "ko": "치수가 안 맞아요. 교환할 수 있어요?",
+        "de": "Die Größe passt nicht. Kann ich es umtauschen?",
+        "en": "This size doesn't fit me. Can I exchange it?",
+        "relationshipContext": "service",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "환불할 수 있어요?",
+            "de": "Kann ich es zurückgeben?",
+            "en": "Can I get a refund?"
+          }
+        ],
+        "reply": {
+          "ko": "영수증 있으세요?",
+          "de": "Haben Sie den Kassenbon?",
+          "en": "Do you have the receipt?"
+        },
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "영수증을 확인해 볼게요.",
+          "de": "Ich schaue nach dem Kassenbon.",
+          "en": "I'll check for the receipt."
+        }
+      },
+      "after": {
+        "id": "smalltalk_a2_0044",
+        "category": "shopping",
+        "level": "a2",
+        "kind": "question",
+        "ko": "치수가 안 맞아요. 교환할 수 있어요?",
+        "de": "Die Größe passt nicht. Kann ich es umtauschen?",
+        "en": "This size doesn't fit me. Can I exchange it?",
+        "relationshipContext": "service",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "환불할 수 있어요?",
+            "de": "Kann ich mein Geld zurückbekommen?",
+            "en": "Can I get a refund?"
+          }
+        ],
+        "reply": {
+          "ko": "영수증 있으세요?",
+          "de": "Haben Sie den Kassenbon?",
+          "en": "Do you have the receipt?"
+        },
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "영수증을 확인해 볼게요.",
+          "de": "Ich schaue nach dem Kassenbon.",
+          "en": "I'll check for the receipt."
+        }
+      },
+      "beforeSha256": "3daee073f0f1683432c88e40d7567de46f0ad81c1d17fd33087270fb9b7bc077",
+      "afterSha256": "7bbae514562863035c5cd8b9903f6c027c209734c20bdcd955929505fa695001",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "3daee073f0f1683432c88e40d7567de46f0ad81c1d17fd33087270fb9b7bc077",
+      "reason": "상품 교환과 구별되는 환불 요청을 명시한다."
+    },
+    {
+      "id": "smalltalk_b2_0075",
+      "fields": [
+        "followUp.en"
+      ],
+      "before": {
+        "id": "smalltalk_b2_0075",
+        "category": "daily",
+        "level": "b2",
+        "kind": "question",
+        "ko": "출입문 변경 안내를 붙였는데 사람들이 계속 지나쳐요. 뭐가 문제일까요?",
+        "de": "Wir haben einen Hinweis zum geänderten Eingang aufgehängt, aber die Leute übersehen ihn immer wieder. Woran könnte es liegen?",
+        "en": "We posted a notice about the entrance change, but people keep missing it. What might be wrong?",
+        "reply": {
+          "ko": "글자가 작고 동선에서 조금 벗어나 있어서 그런 것 같아요.",
+          "de": "Wahrscheinlich ist die Schrift zu klein und der Hinweis liegt etwas abseits des Laufwegs.",
+          "en": "The text may be too small, and the notice is slightly outside people's path."
+        },
+        "relationshipContext": "coworker",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "실제로 걸어가면서 어느 위치가 보이는지 확인해 볼까요?",
+            "de": "Wollen wir beim Vorbeigehen prüfen, welche Stelle wirklich sichtbar ist?",
+            "en": "Shall we walk the route and check which spot is actually visible?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "사용자 눈높이에서 보면 붙일 자리가 달라질 수 있겠어요.",
+          "de": "Aus Sicht der Nutzer könnte sich ein besserer Platz ergeben.",
+          "en": "Looking at it from the user's path may reveal a better location."
+        }
+      },
+      "after": {
+        "id": "smalltalk_b2_0075",
+        "category": "daily",
+        "level": "b2",
+        "kind": "question",
+        "ko": "출입문 변경 안내를 붙였는데 사람들이 계속 지나쳐요. 뭐가 문제일까요?",
+        "de": "Wir haben einen Hinweis zum geänderten Eingang aufgehängt, aber die Leute übersehen ihn immer wieder. Woran könnte es liegen?",
+        "en": "We posted a notice about the entrance change, but people keep missing it. What might be wrong?",
+        "reply": {
+          "ko": "글자가 작고 동선에서 조금 벗어나 있어서 그런 것 같아요.",
+          "de": "Wahrscheinlich ist die Schrift zu klein und der Hinweis liegt etwas abseits des Laufwegs.",
+          "en": "The text may be too small, and the notice is slightly outside people's path."
+        },
+        "relationshipContext": "coworker",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "실제로 걸어가면서 어느 위치가 보이는지 확인해 볼까요?",
+            "de": "Wollen wir beim Vorbeigehen prüfen, welche Stelle wirklich sichtbar ist?",
+            "en": "Shall we walk the route and check which spot is actually visible?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "사용자 눈높이에서 보면 붙일 자리가 달라질 수 있겠어요.",
+          "de": "Aus Sicht der Nutzer könnte sich ein besserer Platz ergeben.",
+          "en": "Seeing it from the perspective of someone walking past might help us find a better spot for the sign."
+        }
+      },
+      "beforeSha256": "36612340438bde5e3c805729a8a40a12b55dcdf3baf5541862f6559dd742c961",
+      "afterSha256": "d611072aa3a1b1c9c8da6edf03d9db007c0e8862beb12b500e56ab0830b1e778",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "36612340438bde5e3c805729a8a40a12b55dcdf3baf5541862f6559dd742c961",
+      "reason": "앞 문장의 보행 경로와 다음 문장의 사용자 관점을 구분한다."
+    },
+    {
+      "id": "smalltalk_b2_0078",
+      "fields": [
+        "safeAlternativeQuestions.0.de",
+        "safeAlternativeQuestions.0.en"
+      ],
+      "before": {
+        "id": "smalltalk_b2_0078",
+        "category": "work_study",
+        "level": "b2",
+        "kind": "question",
+        "ko": "이번 주 부탁은 맡기 어려운데 너무 차갑지 않게 거절하려면 어떻게 말할까요?",
+        "de": "Ich kann die Aufgabe diese Woche nicht übernehmen. Wie lehne ich ab, ohne kalt zu wirken?",
+        "en": "I cannot take on this request this week. How can I decline without sounding cold?",
+        "reply": {
+          "ko": "지금 맡으면 마감을 지키기 어렵다고 솔직히 말하겠어요.",
+          "de": "Ich würde ehrlich sagen, dass ich die Frist nicht halten könnte, wenn ich es jetzt übernehme.",
+          "en": "I would honestly say that taking it on now would make the deadline hard to meet."
+        },
+        "relationshipContext": "coworker",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "대신 다음 주에 검토만 도울 수 있다고 제안할까요?",
+            "de": "Sollen wir anbieten, nächste Woche nur bei der Prüfung zu helfen?",
+            "en": "Could you offer just to help with reviewing it next week instead?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "가능한 범위를 말하면 거절 뒤에도 협력할 길이 남겠네요.",
+          "de": "Wenn Sie den möglichen Rahmen nennen, bleibt trotz der Absage Raum für Zusammenarbeit.",
+          "en": "Naming what you can do leaves room to cooperate even after declining."
+        }
+      },
+      "after": {
+        "id": "smalltalk_b2_0078",
+        "category": "work_study",
+        "level": "b2",
+        "kind": "question",
+        "ko": "이번 주 부탁은 맡기 어려운데 너무 차갑지 않게 거절하려면 어떻게 말할까요?",
+        "de": "Ich kann die Aufgabe diese Woche nicht übernehmen. Wie lehne ich ab, ohne kalt zu wirken?",
+        "en": "I cannot take on this request this week. How can I decline without sounding cold?",
+        "reply": {
+          "ko": "지금 맡으면 마감을 지키기 어렵다고 솔직히 말하겠어요.",
+          "de": "Ich würde ehrlich sagen, dass ich die Frist nicht halten könnte, wenn ich es jetzt übernehme.",
+          "en": "I would honestly say that taking it on now would make the deadline hard to meet."
+        },
+        "relationshipContext": "coworker",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "대신 다음 주에 검토만 도울 수 있다고 제안할까요?",
+            "de": "Soll ich stattdessen anbieten, nächste Woche bei der Durchsicht zu helfen?",
+            "en": "Should I offer to help just with the review next week instead?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "가능한 범위를 말하면 거절 뒤에도 협력할 길이 남겠네요.",
+          "de": "Wenn Sie den möglichen Rahmen nennen, bleibt trotz der Absage Raum für Zusammenarbeit.",
+          "en": "Naming what you can do leaves room to cooperate even after declining."
+        }
+      },
+      "beforeSha256": "954269f6049484cbb2fa1abcdc9389b2bba4aba098361b99e17b17343e5adbd1",
+      "afterSha256": "b0c703d9ba24af6fa67a6f93193c9776a59b2b9799d8d7be537318664ab856db",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "954269f6049484cbb2fa1abcdc9389b2bba4aba098361b99e17b17343e5adbd1",
+      "reason": "이번 주 요청을 거절하려는 당사자가 자신이 제시할 대안을 묻는다."
+    },
+    {
+      "id": "smalltalk_c2_0066",
+      "fields": [
+        "reply.en"
+      ],
+      "before": {
+        "id": "smalltalk_c2_0066",
+        "level": "c2",
+        "category": "transport",
+        "kind": "question",
+        "ko": "자율주행의 ‘안전 개선’은 어떤 비교 기준에서 나온 말인가요?",
+        "de": "Auf welchem Vergleichsmaßstab beruht die Aussage mehr Sicherheit durch autonomes Fahren?",
+        "en": "What comparison standard supports the claim that autonomous driving improves safety?",
+        "reply": {
+          "ko": "여기서는 같은 도로와 시간대에서 사람이 운전할 때의 사고율과 비교했어요.",
+          "de": "Hier wurde mit der Unfallrate menschlicher Fahrer auf denselben Straßen zu denselben Tageszeiten verglichen.",
+          "en": "Here the comparison was with crashes involving human drivers on the same roads at the same times of day."
+        },
+        "relationshipContext": "coworker",
+        "safeAlternativeQuestions": [
+          {
+            "ko": "같은 주행 조건에서 사고율을 비교했나요?",
+            "de": "Wurden die Unfallraten unter denselben Fahrbedingungen verglichen?",
+            "en": "Were the crash rates compared under the same driving conditions?",
+            "turnKind": "question"
+          }
+        ],
+        "followUp": {
+          "ko": "그럼 안전성의 비교 조건과 예외 상황의 책임을 따로 정리해야겠네요.",
+          "de": "Dann sollten wir die Vergleichsbedingungen der Sicherheit und die Verantwortung in Ausnahmefällen getrennt darstellen.",
+          "en": "Then we should set out the conditions for comparing safety separately from accountability in exceptional cases.",
+          "turnKind": "reaction"
+        }
+      },
+      "after": {
+        "id": "smalltalk_c2_0066",
+        "level": "c2",
+        "category": "transport",
+        "kind": "question",
+        "ko": "자율주행의 ‘안전 개선’은 어떤 비교 기준에서 나온 말인가요?",
+        "de": "Auf welchem Vergleichsmaßstab beruht die Aussage mehr Sicherheit durch autonomes Fahren?",
+        "en": "What comparison standard supports the claim that autonomous driving improves safety?",
+        "reply": {
+          "ko": "여기서는 같은 도로와 시간대에서 사람이 운전할 때의 사고율과 비교했어요.",
+          "de": "Hier wurde mit der Unfallrate menschlicher Fahrer auf denselben Straßen zu denselben Tageszeiten verglichen.",
+          "en": "Here we compared the crash rate with the rate for human drivers on the same roads at the same times of day."
+        },
+        "relationshipContext": "coworker",
+        "safeAlternativeQuestions": [
+          {
+            "ko": "같은 주행 조건에서 사고율을 비교했나요?",
+            "de": "Wurden die Unfallraten unter denselben Fahrbedingungen verglichen?",
+            "en": "Were the crash rates compared under the same driving conditions?",
+            "turnKind": "question"
+          }
+        ],
+        "followUp": {
+          "ko": "그럼 안전성의 비교 조건과 예외 상황의 책임을 따로 정리해야겠네요.",
+          "de": "Dann sollten wir die Vergleichsbedingungen der Sicherheit und die Verantwortung in Ausnahmefällen getrennt darstellen.",
+          "en": "Then we should set out the conditions for comparing safety separately from accountability in exceptional cases.",
+          "turnKind": "reaction"
+        }
+      },
+      "beforeSha256": "89a40ffaae7a6115a0a9a3672106dacde45dbebfbcf562de0750aa31c96a26e0",
+      "afterSha256": "917298d0c6916b32e5db3e0de6825da7a794c96cf75deb3f6f5df540c2f4a34d",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "89a40ffaae7a6115a0a9a3672106dacde45dbebfbcf562de0750aa31c96a26e0",
+      "reason": "사고 사례와 사고율은 다른 지표이므로 영어에도 발생률을 명시한다."
+    },
+    {
+      "id": "smalltalk_b2_0117",
+      "fields": [
+        "safeAlternativeQuestions.0.ko"
+      ],
+      "before": {
+        "id": "smalltalk_b2_0117",
+        "level": "b2",
+        "category": "daily",
+        "kind": "question",
+        "ko": "사회 통합을 언어 시험 점수로만 평가할 수 있을까요?",
+        "de": "Lässt sich gesellschaftliche Integration allein über Sprachtestergebnisse bewerten?",
+        "en": "Can social integration be assessed solely by language-test scores?",
+        "reply": {
+          "ko": "주거와 노동, 교육 참여 같은 제도적 조건도 포함해야 합니다.",
+          "de": "Institutionelle Bedingungen wie Wohnen, Arbeit und Bildung müssen einbezogen werden.",
+          "en": "Institutional conditions such as housing, work, and education must be included."
+        },
+        "relationshipContext": "coworker",
+        "safeAlternativeQuestions": [
+          {
+            "ko": "주거와 교육에 참여할 수 있는 조건도 지표에 들어가나요?",
+            "de": "Berücksichtigen die Kennzahlen auch den Zugang zu Wohnen und Bildung?",
+            "en": "Do the measures include access to housing and education too?",
+            "turnKind": "question"
+          }
+        ],
+        "followUp": {
+          "ko": "그럼 언어 점수와 사회 참여의 조건을 따로 확인해 봐야겠네요.",
+          "de": "Dann sollten wir Sprachtestergebnisse und Bedingungen gesellschaftlicher Teilhabe getrennt prüfen.",
+          "en": "Then we should examine language-test scores and the conditions for social participation separately.",
+          "turnKind": "reaction"
+        }
+      },
+      "after": {
+        "id": "smalltalk_b2_0117",
+        "level": "b2",
+        "category": "daily",
+        "kind": "question",
+        "ko": "사회 통합을 언어 시험 점수로만 평가할 수 있을까요?",
+        "de": "Lässt sich gesellschaftliche Integration allein über Sprachtestergebnisse bewerten?",
+        "en": "Can social integration be assessed solely by language-test scores?",
+        "reply": {
+          "ko": "주거와 노동, 교육 참여 같은 제도적 조건도 포함해야 합니다.",
+          "de": "Institutionelle Bedingungen wie Wohnen, Arbeit und Bildung müssen einbezogen werden.",
+          "en": "Institutional conditions such as housing, work, and education must be included."
+        },
+        "relationshipContext": "coworker",
+        "safeAlternativeQuestions": [
+          {
+            "ko": "주거를 확보하고 교육에 참여할 수 있는 조건도 지표에 들어가나요?",
+            "de": "Berücksichtigen die Kennzahlen auch den Zugang zu Wohnen und Bildung?",
+            "en": "Do the measures include access to housing and education too?",
+            "turnKind": "question"
+          }
+        ],
+        "followUp": {
+          "ko": "그럼 언어 점수와 사회 참여의 조건을 따로 확인해 봐야겠네요.",
+          "de": "Dann sollten wir Sprachtestergebnisse und Bedingungen gesellschaftlicher Teilhabe getrennt prüfen.",
+          "en": "Then we should examine language-test scores and the conditions for social participation separately.",
+          "turnKind": "reaction"
+        }
+      },
+      "beforeSha256": "48f4e2168be38b0c788a2f00b1ea6bc8c4d0aa004c6d4395888045a8766f6e0d",
+      "afterSha256": "913c658cdef7f3ae8ebc091461de26e07ae75085415f5dcf3ec8bd644c60cf79",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "48f4e2168be38b0c788a2f00b1ea6bc8c4d0aa004c6d4395888045a8766f6e0d",
+      "reason": "주거를 확보하는 일과 교육에 참여하는 일을 각각 자연스러운 서술어로 연결한다."
+    },
+    {
+      "id": "smalltalk_b2_0127",
+      "fields": [
+        "followUp.de",
+        "followUp.en",
+        "followUp.ko"
+      ],
+      "before": {
+        "id": "smalltalk_b2_0127",
+        "category": "theme_park_date",
+        "level": "b2",
+        "kind": "reaction",
+        "ko": "맞아. 오늘 소리를 마음껏 질렀더니 스트레스가 다 풀린 것 같아. 그런데 목은 아파.",
+        "de": "Stimmt. Heute konnte ich nach Herzenslust schreien, und jetzt fühlt es sich an, als wäre der ganze Stress weg. Aber mein Hals tut weh.",
+        "en": "Exactly. I screamed as much as I wanted today, and it feels like all my stress is gone. But my throat hurts.",
+        "relationshipContext": "romantic_partner",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "따뜻한 음료를 마시면서 쉴까?",
+            "de": "Wollen wir uns bei einem warmen Getränk ausruhen?",
+            "en": "Should we rest with a warm drink?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "오늘은 스트레스와 목소리를 맞바꾼 셈이네.",
+          "de": "Dann hast du heute wohl Stress gegen Stimme eingetauscht.",
+          "en": "I guess you traded your stress for your voice today."
+        }
+      },
+      "after": {
+        "id": "smalltalk_b2_0127",
+        "category": "theme_park_date",
+        "level": "b2",
+        "kind": "reaction",
+        "ko": "맞아. 오늘 소리를 마음껏 질렀더니 스트레스가 다 풀린 것 같아. 그런데 목은 아파.",
+        "de": "Stimmt. Heute konnte ich nach Herzenslust schreien, und jetzt fühlt es sich an, als wäre der ganze Stress weg. Aber mein Hals tut weh.",
+        "en": "Exactly. I screamed as much as I wanted today, and it feels like all my stress is gone. But my throat hurts.",
+        "relationshipContext": "romantic_partner",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "따뜻한 음료를 마시면서 쉴까?",
+            "de": "Wollen wir uns bei einem warmen Getränk ausruhen?",
+            "en": "Should we rest with a warm drink?"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "스트레스는 날렸는데 목소리까지 날아갔네.",
+          "de": "Den Stress bist du los, aber deine Stimme offenbar auch.",
+          "en": "Sounds like you lost the stress and your voice along with it."
+        }
+      },
+      "beforeSha256": "2c54bb563e3a68e498227b27f2896314c003ac25a540615f43a7408e25813cbb",
+      "afterSha256": "f11e18fdd5139ddc4b81e3145a31356f99606ea8a00d9370626cd16a2a555187",
+      "predecessorKind": "source_git",
+      "predecessorAfterSha256": "2c54bb563e3a68e498227b27f2896314c003ac25a540615f43a7408e25813cbb",
+      "reason": "소리를 질러 스트레스가 풀렸지만 목이 아프다는 역설을 세 언어에 보존한다."
+    },
+    {
+      "id": "smalltalk_c1_0085",
+      "fields": [
+        "followUp.de",
+        "followUp.en",
+        "followUp.ko"
+      ],
+      "before": {
+        "id": "smalltalk_c1_0085",
+        "category": "theme_park_date",
+        "level": "c1",
+        "kind": "reaction",
+        "ko": "놀이공원에서는 평소보다 훨씬 큰 소리로 웃고 소리쳐도 자연스럽잖아. 그래서 스트레스가 풀리는 건지도 모르겠어.",
+        "de": "In einem Freizeitpark ist es ganz normal, viel lauter zu lachen und zu schreien als sonst. Vielleicht wird man gerade deshalb seinen Stress los.",
+        "en": "At an amusement park, it feels natural to laugh and scream much louder than usual. Maybe that's why it relieves stress.",
+        "relationshipContext": "romantic_partner",
+        "safeAlternativeQuestions": [
+          {
+            "ko": "오늘 제일 속이 시원했던 순간이 언제였어?",
+            "de": "In welchem Moment hast du dich heute am befreitesten gefühlt?",
+            "en": "When did you feel most relieved today?",
+            "turnKind": "question"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "나는 첫 번째 내리막에서 소리 지를 때였어.",
+          "de": "Bei mir war es der Schrei beim ersten Gefälle.",
+          "en": "For me, it was screaming on the first drop."
+        }
+      },
+      "after": {
+        "id": "smalltalk_c1_0085",
+        "category": "theme_park_date",
+        "level": "c1",
+        "kind": "reaction",
+        "ko": "놀이공원에서는 평소보다 훨씬 큰 소리로 웃고 소리쳐도 자연스럽잖아. 그래서 스트레스가 풀리는 건지도 모르겠어.",
+        "de": "In einem Freizeitpark ist es ganz normal, viel lauter zu lachen und zu schreien als sonst. Vielleicht wird man gerade deshalb seinen Stress los.",
+        "en": "At an amusement park, it feels natural to laugh and scream much louder than usual. Maybe that's why it relieves stress.",
+        "relationshipContext": "romantic_partner",
+        "safeAlternativeQuestions": [
+          {
+            "ko": "오늘 제일 속이 시원했던 순간이 언제였어?",
+            "de": "In welchem Moment hast du dich heute am befreitesten gefühlt?",
+            "en": "When did you feel most relieved today?",
+            "turnKind": "question"
+          }
+        ],
+        "followUp": {
+          "turnKind": "reaction",
+          "ko": "나도 첫 번째 내리막에서 소리 지르고 나니까 속이 시원했어.",
+          "de": "Mir ging es genauso. Nach dem Schrei bei der ersten Abfahrt fühlte ich mich richtig befreit.",
+          "en": "Same here. Screaming on that first drop felt like such a release."
+        }
+      },
+      "beforeSha256": "72b84fd120b86c8744e431c515a922b5e45903f7c5128c39ca233bdd8e647d42",
+      "afterSha256": "aff1e8f02bafb6e0c80bb09d8ea3b672555bfd302b357ac360ea70cd7dccd33d",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "72b84fd120b86c8744e431c515a922b5e45903f7c5128c39ca233bdd8e647d42",
+      "reason": "선택적 질문을 거치지 않고도 앞사람이 말한 해방감에 답하도록 발화를 완성한다."
+    },
+    {
+      "id": "smalltalk_c2_0021",
+      "fields": [
+        "followUp.de",
+        "followUp.en",
+        "followUp.ko"
+      ],
+      "before": {
+        "id": "smalltalk_c2_0021",
+        "category": "partner_family",
+        "level": "c2",
+        "kind": "question",
+        "ko": "제 이름 대신 역할로만 불리면, 몇 년 뒤에 저는 어떻게 기억될까요?",
+        "de": "Wenn man mich nur nach meiner Rolle bezeichnet und nicht beim Namen nennt, wie werde ich dann in ein paar Jahren erinnert?",
+        "en": "If I'm only ever called by my role and not my name, how will I be remembered in a few years?",
+        "reply": {
+          "ko": "역할만 기억하고 이름은 떠올리지 못할 수도 있겠네요. 제가 먼저 이름으로 부를게요.",
+          "de": "Vielleicht erinnert man sich dann an die Rolle, aber nicht an den Namen. Ich werde Sie mit Ihrem Namen ansprechen.",
+          "en": "People might remember the role and forget the name. I'll start by calling you by your name.",
+          "turnKind": "response"
+        },
+        "relationshipContext": "family",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "이 얘기를 계속해도 괜찮을까요?",
+            "de": "Ist es in Ordnung, wenn wir dabeibleiben?",
+            "en": "Is it alright if we stay on this?"
+          }
+        ],
+        "followUp": {
+          "ko": "이름을 불러 달라는 제 뜻부터 이야기해 봐야겠네요.",
+          "de": "Dann sollte ich zuerst sagen, dass ich mit meinem Namen angesprochen werden möchte.",
+          "en": "Then I should start by saying that I would like to be addressed by my name.",
+          "turnKind": "reaction"
+        }
+      },
+      "after": {
+        "id": "smalltalk_c2_0021",
+        "category": "partner_family",
+        "level": "c2",
+        "kind": "question",
+        "ko": "제 이름 대신 역할로만 불리면, 몇 년 뒤에 저는 어떻게 기억될까요?",
+        "de": "Wenn man mich nur nach meiner Rolle bezeichnet und nicht beim Namen nennt, wie werde ich dann in ein paar Jahren erinnert?",
+        "en": "If I'm only ever called by my role and not my name, how will I be remembered in a few years?",
+        "reply": {
+          "ko": "역할만 기억하고 이름은 떠올리지 못할 수도 있겠네요. 제가 먼저 이름으로 부를게요.",
+          "de": "Vielleicht erinnert man sich dann an die Rolle, aber nicht an den Namen. Ich werde Sie mit Ihrem Namen ansprechen.",
+          "en": "People might remember the role and forget the name. I'll start by calling you by your name.",
+          "turnKind": "response"
+        },
+        "relationshipContext": "family",
+        "safeAlternativeQuestions": [
+          {
+            "turnKind": "question",
+            "ko": "이 얘기를 계속해도 괜찮을까요?",
+            "de": "Ist es in Ordnung, wenn wir dabeibleiben?",
+            "en": "Is it alright if we stay on this?"
+          }
+        ],
+        "followUp": {
+          "ko": "그렇게 불러 주시면, 가족 안에서 제 이름도 함께 기억될 것 같아요.",
+          "de": "Wenn Sie mich so ansprechen, bleibt der Familie, glaube ich, auch mein Name im Gedächtnis.",
+          "en": "If you call me by my name, I think that's something the family will remember about me, too.",
+          "turnKind": "reaction"
+        }
+      },
+      "beforeSha256": "5df5b71b817e9c5bb6339073bc0f6231fa3b59f77a740a101c1cf68a4e5eea88",
+      "afterSha256": "856f3001c3ff04b1bdafb2d658d491b3bea0d2e7c3d9402b8b716da726624d98",
+      "predecessorKind": "editorial_chain",
+      "predecessorAfterSha256": "5df5b71b817e9c5bb6339073bc0f6231fa3b59f77a740a101c1cf68a4e5eea88",
+      "reason": "이름으로 부르겠다는 가족 구성원의 응답을 인정하며 자신의 바람을 설명한다."
+    }
+  ]
+}

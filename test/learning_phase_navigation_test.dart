@@ -4,10 +4,13 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:ko_lernen_app/features/onboarding_v2/first_run_runtime.dart';
 import 'package:ko_lernen_app/main.dart';
+import 'package:ko_lernen_app/screens/course_study_screen.dart';
+import 'package:ko_lernen_app/screens/learning_path_screen.dart';
 import 'package:ko_lernen_app/screens/learning_phases_screen.dart';
 import 'package:ko_lernen_app/screens/scenario_player_screen.dart';
 import 'package:ko_lernen_app/screens/splash_screen.dart';
 import 'package:ko_lernen_app/services/course_progress_service.dart';
+import 'package:ko_lernen_app/services/curriculum_catalog.dart';
 import 'package:ko_lernen_app/services/learning_phase_catalog.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:ko_lernen_app/services/vocab_pack_finish_coordinator.dart';
@@ -25,6 +28,68 @@ void main() {
     await Storage.init();
     DefaultVocabPackFinishOperations.initializeRecovery();
   });
+
+  testWidgets(
+    'application routes distinguish the canonical workbook, game modes and both legacy links',
+    (tester) async {
+      stubSoriSpeech();
+      // The preserved path loads the old graph on entry. Finish its compute
+      // isolates outside the fake widget clock before exercising route pops.
+      expect(await tester.runAsync(CurriculumCatalog.load), isNotNull);
+      await tester.pumpWidget(
+        KoLernenApp(
+          splashDisplayDuration: Duration.zero,
+          firstRunCoordinator: FirstRunRuntime.createCoordinator(),
+        ),
+      );
+      for (var frame = 0; frame < 30; frame++) {
+        await tester.pump(const Duration(milliseconds: 100));
+        if (find.byType(SplashScreen).evaluate().isEmpty) {
+          break;
+        }
+      }
+      expect(find.byType(SplashScreen), findsNothing);
+      final navigator = tester.state<NavigatorState>(find.byType(Navigator));
+      for (final (name, practice, free) in [
+        ('/course/study', false, false),
+        ('/course/practice', true, false),
+        ('/course/free-practice', false, true),
+      ]) {
+        navigator.pushNamed(name, arguments: free ? 'L09.U01' : null);
+        final incoming = find.byElementPredicate(
+          (element) =>
+              element.widget is CourseStudyScreen &&
+              ModalRoute.of(element)?.settings.name == name,
+        );
+        await _pumpUntil(tester, incoming);
+        final screen = tester.widget<CourseStudyScreen>(incoming);
+        expect(screen.practice, practice);
+        expect(screen.freePractice, free);
+        expect(screen.unitId, free ? 'L09.U01' : null);
+        navigator.pop();
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 400));
+      }
+      for (final name in ['/path', '/course/legacy-path']) {
+        const pack = 'a1_greetings_1';
+        navigator.pushNamed(name, arguments: pack);
+        await _pumpUntil(tester, find.byType(LearningPathScreen));
+        expect(find.byType(CourseStudyScreen), findsNothing);
+        expect(
+          ModalRoute.of(tester.element(find.byType(LearningPathScreen)))!
+              .settings
+              .arguments,
+          pack,
+        );
+        navigator.pop();
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 400));
+      }
+      expect(tester.takeException(), isNull);
+      await tester.pumpWidget(const SizedBox.shrink());
+      await tester.pump(const Duration(milliseconds: 400));
+    },
+  );
 
   testWidgets(
     'real Phase routes open related practice without mission provenance',

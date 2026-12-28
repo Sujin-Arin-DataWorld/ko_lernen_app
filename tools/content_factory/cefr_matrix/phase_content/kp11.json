@@ -877,7 +877,7 @@
       ],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 반면",
@@ -930,7 +930,7 @@
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "이 영화는 짧은 반면에 설명이 부족해요.",
+        "sourceKo": "이 영화는 짧아서 보기 편한 반면에 설명이 부족해요.",
         "questions": [
           {
             "id": "meaning",
@@ -1165,7 +1165,7 @@
       ],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 2,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-기는",
@@ -1198,7 +1198,7 @@
             "options": [
               {
                 "id": "0",
-                "text": "좋다는 점은 인정하나 가격은 유보함"
+                "text": "좋다는 점은 인정하지만 값이 너무 비싸다고 평가함"
               },
               {
                 "id": "1",
@@ -1357,7 +1357,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "만큼 문장 만들기",
@@ -1395,9 +1395,9 @@
               "저는 친구보다 전혀 연습하지 않았어요."
             ],
             "explanation": {
-              "ko": "예: 저도 친구만큼 연습했어요. 의미가 다른 예: 저는 친구보다 전혀 연습하지 않았어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 저도 친구만큼 연습했어요. Meaning or register error: 저는 친구보다 전혀 연습하지 않았어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 저도 친구만큼 연습했어요. Fehler bei Bedeutung oder Register: 저는 친구보다 전혀 연습하지 않았어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 저도 친구만큼 연습했어요. 뜻이나 말투가 달라진 예: 저는 친구보다 전혀 연습하지 않았어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 저도 친구만큼 연습했어요. Wrong meaning or register: 저는 친구보다 전혀 연습하지 않았어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 저도 친구만큼 연습했어요. Falsch in Bedeutung oder Ton: 저는 친구보다 전혀 연습하지 않았어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1423,9 +1423,9 @@
               "이 방은 저 방보다 좁아요."
             ],
             "explanation": {
-              "ko": "예: 이 방도 저 방만큼 넓어요. 의미가 다른 예: 이 방은 저 방보다 좁아요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 방도 저 방만큼 넓어요. Meaning or register error: 이 방은 저 방보다 좁아요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 방도 저 방만큼 넓어요. Fehler bei Bedeutung oder Register: 이 방은 저 방보다 좁아요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이 방도 저 방만큼 넓어요. 뜻이나 말투가 달라진 예: 이 방은 저 방보다 좁아요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이 방도 저 방만큼 넓어요. Wrong meaning or register: 이 방은 저 방보다 좁아요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이 방도 저 방만큼 넓어요. Falsch in Bedeutung oder Ton: 이 방은 저 방보다 좁아요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1441,7 +1441,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 만큼 문장 만들기",
@@ -1479,9 +1479,9 @@
               "연습한 만큼 자신감이 전혀 생기지 않았어요."
             ],
             "explanation": {
-              "ko": "예: 연습한 만큼 자신감이 생겼어요. 의미가 다른 예: 연습한 만큼 자신감이 전혀 생기지 않았어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 연습한 만큼 자신감이 생겼어요. Meaning or register error: 연습한 만큼 자신감이 전혀 생기지 않았어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 연습한 만큼 자신감이 생겼어요. Fehler bei Bedeutung oder Register: 연습한 만큼 자신감이 전혀 생기지 않았어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 연습한 만큼 자신감이 생겼어요. 뜻이나 말투가 달라진 예: 연습한 만큼 자신감이 전혀 생기지 않았어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 연습한 만큼 자신감이 생겼어요. Wrong meaning or register: 연습한 만큼 자신감이 전혀 생기지 않았어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 연습한 만큼 자신감이 생겼어요. Falsch in Bedeutung oder Ton: 연습한 만큼 자신감이 전혀 생기지 않았어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1507,9 +1507,9 @@
               "준비하지 않아서 발표가 수월했어요."
             ],
             "explanation": {
-              "ko": "예: 준비한 만큼 발표가 수월했어요. 의미가 다른 예: 준비하지 않아서 발표가 수월했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 준비한 만큼 발표가 수월했어요. Meaning or register error: 준비하지 않아서 발표가 수월했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 준비한 만큼 발표가 수월했어요. Fehler bei Bedeutung oder Register: 준비하지 않아서 발표가 수월했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 준비한 만큼 발표가 수월했어요. 뜻이나 말투가 달라진 예: 준비하지 않아서 발표가 수월했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 준비한 만큼 발표가 수월했어요. Wrong meaning or register: 준비하지 않아서 발표가 수월했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 준비한 만큼 발표가 수월했어요. Falsch in Bedeutung oder Ton: 준비하지 않아서 발표가 수월했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1525,7 +1525,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "같이 문장 만들기",
@@ -1563,9 +1563,9 @@
               "동생은 저와 달리 매운 음식을 싫어해요."
             ],
             "explanation": {
-              "ko": "예: 동생도 저같이 매운 음식을 좋아해요. 의미가 다른 예: 동생은 저와 달리 매운 음식을 싫어해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 동생도 저같이 매운 음식을 좋아해요. Meaning or register error: 동생은 저와 달리 매운 음식을 싫어해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 동생도 저같이 매운 음식을 좋아해요. Fehler bei Bedeutung oder Register: 동생은 저와 달리 매운 음식을 싫어해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 동생도 저같이 매운 음식을 좋아해요. 뜻이나 말투가 달라진 예: 동생은 저와 달리 매운 음식을 싫어해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 동생도 저같이 매운 음식을 좋아해요. Wrong meaning or register: 동생은 저와 달리 매운 음식을 싫어해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 동생도 저같이 매운 음식을 좋아해요. Falsch in Bedeutung oder Ton: 동생은 저와 달리 매운 음식을 싫어해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1591,9 +1591,9 @@
               "친구는 저와 달리 조용한 영화를 싫어해요."
             ],
             "explanation": {
-              "ko": "예: 친구도 저같이 조용한 영화를 좋아해요. 의미가 다른 예: 친구는 저와 달리 조용한 영화를 싫어해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 친구도 저같이 조용한 영화를 좋아해요. Meaning or register error: 친구는 저와 달리 조용한 영화를 싫어해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 친구도 저같이 조용한 영화를 좋아해요. Fehler bei Bedeutung oder Register: 친구는 저와 달리 조용한 영화를 싫어해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 친구도 저같이 조용한 영화를 좋아해요. 뜻이나 말투가 달라진 예: 친구는 저와 달리 조용한 영화를 싫어해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 친구도 저같이 조용한 영화를 좋아해요. Wrong meaning or register: 친구는 저와 달리 조용한 영화를 싫어해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 친구도 저같이 조용한 영화를 좋아해요. Falsch in Bedeutung oder Ton: 친구는 저와 달리 조용한 영화를 싫어해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1609,7 +1609,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "대로 문장 만들기",
@@ -1647,9 +1647,9 @@
               "안내문과 반대로 신청서를 썼어요."
             ],
             "explanation": {
-              "ko": "예: 안내문대로 신청서를 썼어요. 의미가 다른 예: 안내문과 반대로 신청서를 썼어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 안내문대로 신청서를 썼어요. Meaning or register error: 안내문과 반대로 신청서를 썼어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 안내문대로 신청서를 썼어요. Fehler bei Bedeutung oder Register: 안내문과 반대로 신청서를 썼어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 안내문대로 신청서를 썼어요. 뜻이나 말투가 달라진 예: 안내문과 반대로 신청서를 썼어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 안내문대로 신청서를 썼어요. Wrong meaning or register: 안내문과 반대로 신청서를 썼어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 안내문대로 신청서를 썼어요. Falsch in Bedeutung oder Ton: 안내문과 반대로 신청서를 썼어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1669,15 +1669,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "계획대로 예산을 나누었어요."
+              "계획대로 예산을 나누었어요.",
+              "계획대로 예산을 나눴어요."
             ],
             "rejectedAnswers": [
               "계획을 무시하고 예산을 나누었어요."
             ],
             "explanation": {
-              "ko": "예: 계획대로 예산을 나누었어요. 의미가 다른 예: 계획을 무시하고 예산을 나누었어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 계획대로 예산을 나누었어요. Meaning or register error: 계획을 무시하고 예산을 나누었어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 계획대로 예산을 나누었어요. Fehler bei Bedeutung oder Register: 계획을 무시하고 예산을 나누었어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 계획대로 예산을 나누었어요. 뜻이나 말투가 달라진 예: 계획을 무시하고 예산을 나누었어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 계획대로 예산을 나누었어요. Wrong meaning or register: 계획을 무시하고 예산을 나누었어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 계획대로 예산을 나누었어요. Falsch in Bedeutung oder Ton: 계획을 무시하고 예산을 나누었어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1693,7 +1694,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "뿐 문장 만들기",
@@ -1731,9 +1732,9 @@
               "남은 표는 두 장이에요."
             ],
             "explanation": {
-              "ko": "예: 남은 표는 한 장뿐이에요. 의미가 다른 예: 남은 표는 두 장이에요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 남은 표는 한 장뿐이에요. Meaning or register error: 남은 표는 두 장이에요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 남은 표는 한 장뿐이에요. Fehler bei Bedeutung oder Register: 남은 표는 두 장이에요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 남은 표는 한 장뿐이에요. 뜻이나 말투가 달라진 예: 남은 표는 두 장이에요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 남은 표는 한 장뿐이에요. Wrong meaning or register: 남은 표는 두 장이에요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 남은 표는 한 장뿐이에요. Falsch in Bedeutung oder Ton: 남은 표는 두 장이에요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1759,9 +1760,9 @@
               "지금 가격과 품질이 모두 확인됐어요."
             ],
             "explanation": {
-              "ko": "예: 지금 확인된 것은 가격뿐이에요. 의미가 다른 예: 지금 가격과 품질이 모두 확인됐어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 지금 확인된 것은 가격뿐이에요. Meaning or register error: 지금 가격과 품질이 모두 확인됐어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 지금 확인된 것은 가격뿐이에요. Fehler bei Bedeutung oder Register: 지금 가격과 품질이 모두 확인됐어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 지금 확인된 것은 가격뿐이에요. 뜻이나 말투가 달라진 예: 지금 가격과 품질이 모두 확인됐어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 지금 확인된 것은 가격뿐이에요. Wrong meaning or register: 지금 가격과 품질이 모두 확인됐어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 지금 확인된 것은 가격뿐이에요. Falsch in Bedeutung oder Ton: 지금 가격과 품질이 모두 확인됐어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1777,7 +1778,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "이고 문장 만들기",
@@ -1815,9 +1816,9 @@
               "아이만 참여했어요."
             ],
             "explanation": {
-              "ko": "예: 아이이고 어른이고 모두 참여했어요. 의미가 다른 예: 아이만 참여했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 아이이고 어른이고 모두 참여했어요. Meaning or register error: 아이만 참여했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 아이이고 어른이고 모두 참여했어요. Fehler bei Bedeutung oder Register: 아이만 참여했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 아이이고 어른이고 모두 참여했어요. 뜻이나 말투가 달라진 예: 아이만 참여했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 아이이고 어른이고 모두 참여했어요. Wrong meaning or register: 아이만 참여했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 아이이고 어른이고 모두 참여했어요. Falsch in Bedeutung oder Ton: 아이만 참여했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1843,9 +1844,9 @@
               "주말에만 문을 열어요."
             ],
             "explanation": {
-              "ko": "예: 평일이고 주말이고 모두 문을 열어요. 의미가 다른 예: 주말에만 문을 열어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 평일이고 주말이고 모두 문을 열어요. Meaning or register error: 주말에만 문을 열어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 평일이고 주말이고 모두 문을 열어요. Fehler bei Bedeutung oder Register: 주말에만 문을 열어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 평일이고 주말이고 모두 문을 열어요. 뜻이나 말투가 달라진 예: 주말에만 문을 열어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 평일이고 주말이고 모두 문을 열어요. Wrong meaning or register: 주말에만 문을 열어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 평일이고 주말이고 모두 문을 열어요. Falsch in Bedeutung oder Ton: 주말에만 문을 열어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1861,7 +1862,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-어도 문장 만들기",
@@ -1899,9 +1900,9 @@
               "비가 오면 행사는 취소돼요."
             ],
             "explanation": {
-              "ko": "예: 비가 와도 행사는 열려요. 의미가 다른 예: 비가 오면 행사는 취소돼요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 비가 와도 행사는 열려요. Meaning or register error: 비가 오면 행사는 취소돼요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 비가 와도 행사는 열려요. Fehler bei Bedeutung oder Register: 비가 오면 행사는 취소돼요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 비가 와도 행사는 열려요. 뜻이나 말투가 달라진 예: 비가 오면 행사는 취소돼요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 비가 와도 행사는 열려요. Wrong meaning or register: 비가 오면 행사는 취소돼요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 비가 와도 행사는 열려요. Falsch in Bedeutung oder Ton: 비가 오면 행사는 취소돼요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1921,15 +1922,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "가격이 싸도 저는 사지 않을 거예요."
+              "가격이 싸도 저는 사지 않을 거예요.",
+              "가격이 싸도 저는 사지는 않을 거예요."
             ],
             "rejectedAnswers": [
               "가격이 싸면 저는 반드시 살 거예요."
             ],
             "explanation": {
-              "ko": "예: 가격이 싸도 저는 사지 않을 거예요. 의미가 다른 예: 가격이 싸면 저는 반드시 살 거예요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 가격이 싸도 저는 사지 않을 거예요. Meaning or register error: 가격이 싸면 저는 반드시 살 거예요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 가격이 싸도 저는 사지 않을 거예요. Fehler bei Bedeutung oder Register: 가격이 싸면 저는 반드시 살 거예요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 가격이 싸도 저는 사지 않을 거예요. 뜻이나 말투가 달라진 예: 가격이 싸면 저는 반드시 살 거예요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 가격이 싸도 저는 사지 않을 거예요. Wrong meaning or register: 가격이 싸면 저는 반드시 살 거예요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 가격이 싸도 저는 사지 않을 거예요. Falsch in Bedeutung oder Ton: 가격이 싸면 저는 반드시 살 거예요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1945,7 +1947,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-으나 문장 만들기",
@@ -1983,9 +1985,9 @@
               "가격은 싸나 품질은 나쁩니다."
             ],
             "explanation": {
-              "ko": "예: 가격은 비싸나 품질은 좋습니다. 의미가 다른 예: 가격은 싸나 품질은 나쁩니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 가격은 비싸나 품질은 좋습니다. Meaning or register error: 가격은 싸나 품질은 나쁩니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 가격은 비싸나 품질은 좋습니다. Fehler bei Bedeutung oder Register: 가격은 싸나 품질은 나쁩니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 가격은 비싸나 품질은 좋습니다. 뜻이나 말투가 달라진 예: 가격은 싸나 품질은 나쁩니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 가격은 비싸나 품질은 좋습니다. Wrong meaning or register: 가격은 싸나 품질은 나쁩니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 가격은 비싸나 품질은 좋습니다. Falsch in Bedeutung oder Ton: 가격은 싸나 품질은 나쁩니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2011,9 +2013,9 @@
               "공간은 크나 교통은 불편합니다."
             ],
             "explanation": {
-              "ko": "예: 공간은 작으나 교통은 편리합니다. 의미가 다른 예: 공간은 크나 교통은 불편합니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 공간은 작으나 교통은 편리합니다. Meaning or register error: 공간은 크나 교통은 불편합니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 공간은 작으나 교통은 편리합니다. Fehler bei Bedeutung oder Register: 공간은 크나 교통은 불편합니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 공간은 작으나 교통은 편리합니다. 뜻이나 말투가 달라진 예: 공간은 크나 교통은 불편합니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 공간은 작으나 교통은 편리합니다. Wrong meaning or register: 공간은 크나 교통은 불편합니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 공간은 작으나 교통은 편리합니다. Falsch in Bedeutung oder Ton: 공간은 크나 교통은 불편합니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2029,7 +2031,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 대신에 문장 만들기",
@@ -2067,9 +2069,9 @@
               "오늘과 내일 모두 동료가 정리해요."
             ],
             "explanation": {
-              "ko": "예: 오늘 제가 정리하는 대신에 내일은 동료가 정리해요. 의미가 다른 예: 오늘과 내일 모두 동료가 정리해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 오늘 제가 정리하는 대신에 내일은 동료가 정리해요. Meaning or register error: 오늘과 내일 모두 동료가 정리해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 오늘 제가 정리하는 대신에 내일은 동료가 정리해요. Fehler bei Bedeutung oder Register: 오늘과 내일 모두 동료가 정리해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 오늘 제가 정리하는 대신에 내일은 동료가 정리해요. 뜻이나 말투가 달라진 예: 오늘과 내일 모두 동료가 정리해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 오늘 제가 정리하는 대신에 내일은 동료가 정리해요. Wrong meaning or register: 오늘과 내일 모두 동료가 정리해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 오늘 제가 정리하는 대신에 내일은 동료가 정리해요. Falsch in Bedeutung oder Ton: 오늘과 내일 모두 동료가 정리해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2095,9 +2097,9 @@
               "택시와 버스를 모두 탔어요."
             ],
             "explanation": {
-              "ko": "예: 택시를 타는 대신에 버스를 탔어요. 의미가 다른 예: 택시와 버스를 모두 탔어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 택시를 타는 대신에 버스를 탔어요. Meaning or register error: 택시와 버스를 모두 탔어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 택시를 타는 대신에 버스를 탔어요. Fehler bei Bedeutung oder Register: 택시와 버스를 모두 탔어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 택시를 타는 대신에 버스를 탔어요. 뜻이나 말투가 달라진 예: 택시와 버스를 모두 탔어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 택시를 타는 대신에 버스를 탔어요. Wrong meaning or register: 택시와 버스를 모두 탔어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 택시를 타는 대신에 버스를 탔어요. Falsch in Bedeutung oder Ton: 택시와 버스를 모두 탔어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2113,7 +2115,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 반면 문장 만들기",
@@ -2151,9 +2153,9 @@
               "이 집은 좁고 교통도 불편해요."
             ],
             "explanation": {
-              "ko": "예: 이 집은 넓은 반면에 교통이 불편해요. 의미가 다른 예: 이 집은 좁고 교통도 불편해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 집은 넓은 반면에 교통이 불편해요. Meaning or register error: 이 집은 좁고 교통도 불편해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 집은 넓은 반면에 교통이 불편해요. Fehler bei Bedeutung oder Register: 이 집은 좁고 교통도 불편해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이 집은 넓은 반면에 교통이 불편해요. 뜻이나 말투가 달라진 예: 이 집은 좁고 교통도 불편해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이 집은 넓은 반면에 교통이 불편해요. Wrong meaning or register: 이 집은 좁고 교통도 불편해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이 집은 넓은 반면에 교통이 불편해요. Falsch in Bedeutung oder Ton: 이 집은 좁고 교통도 불편해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2179,9 +2181,9 @@
               "이 영화는 길고 설명이 충분해요."
             ],
             "explanation": {
-              "ko": "예: 이 영화는 짧은 반면에 설명이 부족해요. 의미가 다른 예: 이 영화는 길고 설명이 충분해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 영화는 짧은 반면에 설명이 부족해요. Meaning or register error: 이 영화는 길고 설명이 충분해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 영화는 짧은 반면에 설명이 부족해요. Fehler bei Bedeutung oder Register: 이 영화는 길고 설명이 충분해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이 영화는 짧은 반면에 설명이 부족해요. 뜻이나 말투가 달라진 예: 이 영화는 길고 설명이 충분해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이 영화는 짧은 반면에 설명이 부족해요. Wrong meaning or register: 이 영화는 길고 설명이 충분해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이 영화는 짧은 반면에 설명이 부족해요. Falsch in Bedeutung oder Ton: 이 영화는 길고 설명이 충분해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2197,7 +2199,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 편이다 문장 만들기",
@@ -2235,9 +2237,9 @@
               "저는 예외 없이 매일 같은 시각에 일어나요."
             ],
             "explanation": {
-              "ko": "예: 저는 아침에 일찍 일어나는 편이에요. 의미가 다른 예: 저는 예외 없이 매일 같은 시각에 일어나요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 저는 아침에 일찍 일어나는 편이에요. Meaning or register error: 저는 예외 없이 매일 같은 시각에 일어나요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 저는 아침에 일찍 일어나는 편이에요. Fehler bei Bedeutung oder Register: 저는 예외 없이 매일 같은 시각에 일어나요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 저는 아침에 일찍 일어나는 편이에요. 뜻이나 말투가 달라진 예: 저는 예외 없이 매일 같은 시각에 일어나요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 저는 아침에 일찍 일어나는 편이에요. Wrong meaning or register: 저는 예외 없이 매일 같은 시각에 일어나요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 저는 아침에 일찍 일어나는 편이에요. Falsch in Bedeutung oder Ton: 저는 예외 없이 매일 같은 시각에 일어나요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2263,9 +2265,9 @@
               "이곳에는 소리가 전혀 없어요."
             ],
             "explanation": {
-              "ko": "예: 이곳은 다른 곳보다 조용한 편이에요. 의미가 다른 예: 이곳에는 소리가 전혀 없어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이곳은 다른 곳보다 조용한 편이에요. Meaning or register error: 이곳에는 소리가 전혀 없어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이곳은 다른 곳보다 조용한 편이에요. Fehler bei Bedeutung oder Register: 이곳에는 소리가 전혀 없어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이곳은 다른 곳보다 조용한 편이에요. 뜻이나 말투가 달라진 예: 이곳에는 소리가 전혀 없어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이곳은 다른 곳보다 조용한 편이에요. Wrong meaning or register: 이곳에는 소리가 전혀 없어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이곳은 다른 곳보다 조용한 편이에요. Falsch in Bedeutung oder Ton: 이곳에는 소리가 전혀 없어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2281,7 +2283,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "-어 보이다 문장 만들기",
@@ -2319,9 +2321,9 @@
               "이 의자에 앉아 편안함을 확인했어요."
             ],
             "explanation": {
-              "ko": "예: 이 의자는 편안해 보여요. 의미가 다른 예: 이 의자에 앉아 편안함을 확인했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 의자는 편안해 보여요. Meaning or register error: 이 의자에 앉아 편안함을 확인했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 의자는 편안해 보여요. Fehler bei Bedeutung oder Register: 이 의자에 앉아 편안함을 확인했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이 의자는 편안해 보여요. 뜻이나 말투가 달라진 예: 이 의자에 앉아 편안함을 확인했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이 의자는 편안해 보여요. Wrong meaning or register: 이 의자에 앉아 편안함을 확인했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이 의자는 편안해 보여요. Falsch in Bedeutung oder Ton: 이 의자에 앉아 편안함을 확인했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2347,9 +2349,9 @@
               "이 가방의 무게를 재어 확인했어요."
             ],
             "explanation": {
-              "ko": "예: 이 가방은 가벼워 보여요. 의미가 다른 예: 이 가방의 무게를 재어 확인했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 가방은 가벼워 보여요. Meaning or register error: 이 가방의 무게를 재어 확인했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 가방은 가벼워 보여요. Fehler bei Bedeutung oder Register: 이 가방의 무게를 재어 확인했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 이 가방은 가벼워 보여요. 뜻이나 말투가 달라진 예: 이 가방의 무게를 재어 확인했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 이 가방은 가벼워 보여요. Wrong meaning or register: 이 가방의 무게를 재어 확인했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 이 가방은 가벼워 보여요. Falsch in Bedeutung oder Ton: 이 가방의 무게를 재어 확인했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2365,7 +2367,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-기는 문장 만들기",
@@ -2397,15 +2399,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "좋기는 하지만 너무 비싸요."
+              "좋기는 하지만 너무 비싸요.",
+              "좋긴 하지만 너무 비싸요."
             ],
             "rejectedAnswers": [
               "가격까지 모두 만족해요."
             ],
             "explanation": {
-              "ko": "예: 좋기는 하지만 너무 비싸요. 의미가 다른 예: 가격까지 모두 만족해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 좋기는 하지만 너무 비싸요. Meaning or register error: 가격까지 모두 만족해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 좋기는 하지만 너무 비싸요. Fehler bei Bedeutung oder Register: 가격까지 모두 만족해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 좋기는 하지만 너무 비싸요. 뜻이나 말투가 달라진 예: 가격까지 모두 만족해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 좋기는 하지만 너무 비싸요. Wrong meaning or register: 가격까지 모두 만족해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 좋기는 하지만 너무 비싸요. Falsch in Bedeutung oder Ton: 가격까지 모두 만족해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2425,15 +2428,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "편리하기는 하지만 설명이 부족해요."
+              "편리하기는 하지만 설명이 부족해요.",
+              "편리하긴 하지만 설명이 부족해요."
             ],
             "rejectedAnswers": [
               "편리한 점도 전혀 없어요."
             ],
             "explanation": {
-              "ko": "예: 편리하기는 하지만 설명이 부족해요. 의미가 다른 예: 편리한 점도 전혀 없어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 편리하기는 하지만 설명이 부족해요. Meaning or register error: 편리한 점도 전혀 없어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 편리하기는 하지만 설명이 부족해요. Fehler bei Bedeutung oder Register: 편리한 점도 전혀 없어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 편리하기는 하지만 설명이 부족해요. 뜻이나 말투가 달라진 예: 편리한 점도 전혀 없어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 편리하기는 하지만 설명이 부족해요. Wrong meaning or register: 편리한 점도 전혀 없어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 편리하기는 하지만 설명이 부족해요. Falsch in Bedeutung oder Ton: 편리한 점도 전혀 없어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2449,7 +2453,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "에 대하여 문장 만들기",
@@ -2487,9 +2491,9 @@
               "모든 음식 문화에 찬성했어요."
             ],
             "explanation": {
-              "ko": "예: 음식 문화에 대하여 이야기했어요. 의미가 다른 예: 모든 음식 문화에 찬성했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 음식 문화에 대하여 이야기했어요. Meaning or register error: 모든 음식 문화에 찬성했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 음식 문화에 대하여 이야기했어요. Fehler bei Bedeutung oder Register: 모든 음식 문화에 찬성했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 음식 문화에 대하여 이야기했어요. 뜻이나 말투가 달라진 예: 모든 음식 문화에 찬성했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 음식 문화에 대하여 이야기했어요. Wrong meaning or register: 모든 음식 문화에 찬성했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 음식 문화에 대하여 이야기했어요. Falsch in Bedeutung oder Ton: 모든 음식 문화에 찬성했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2509,15 +2513,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "대중교통 요금에 대하여 의견을 나누었어요."
+              "대중교통 요금에 대하여 의견을 나누었어요.",
+              "대중교통 요금에 대하여 의견을 나눴어요."
             ],
             "rejectedAnswers": [
               "대중교통 요금 인상을 결정했어요."
             ],
             "explanation": {
-              "ko": "예: 대중교통 요금에 대하여 의견을 나누었어요. 의미가 다른 예: 대중교통 요금 인상을 결정했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 대중교통 요금에 대하여 의견을 나누었어요. Meaning or register error: 대중교통 요금 인상을 결정했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 대중교통 요금에 대하여 의견을 나누었어요. Fehler bei Bedeutung oder Register: 대중교통 요금 인상을 결정했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 대중교통 요금에 대하여 의견을 나누었어요. 뜻이나 말투가 달라진 예: 대중교통 요금 인상을 결정했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 대중교통 요금에 대하여 의견을 나누었어요. Wrong meaning or register: 대중교통 요금 인상을 결정했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 대중교통 요금에 대하여 의견을 나누었어요. Falsch in Bedeutung oder Ton: 대중교통 요금 인상을 결정했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2531,7 +2536,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "모임의 문화 프로그램 비교",
@@ -2539,9 +2544,9 @@
         "de": "Kulturangebote für eine Gruppe vergleichen"
       },
       "teaching": {
-        "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-        "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-        "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+        "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+        "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+        "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -2573,9 +2578,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-              "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+              "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
             }
           },
           {
@@ -2601,9 +2606,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-              "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+              "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
             }
           },
           {
@@ -2629,9 +2634,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-              "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+              "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
             }
           },
           {
@@ -2657,9 +2662,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-              "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+              "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
             }
           }
         ]
@@ -2691,9 +2696,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-              "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+              "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
             }
           },
           {
@@ -2719,9 +2724,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-              "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+              "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
             }
           },
           {
@@ -2747,9 +2752,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-              "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+              "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
             }
           },
           {
@@ -2775,9 +2780,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-              "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+              "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
             }
           }
         ]
@@ -3051,7 +3056,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "문화 참여 기사: 제도와 효과",
@@ -3068,7 +3073,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "text",
-        "sourceKo": "학습용 가상 기사 | 한빛센터 문화 참여 지원 시범 운영\n센터는 이번 달부터 무료 해설 자료를 제공하는 시범 제도를 시작했다. 기자가 만난 참가자 네명은 비용 부담이 줄면 더 자주 참여하고 싶다고 말했다. 센터 담당자는 \"무료 자료를 제공하지만 유료 프로그램의 요금은 그대로입니다\"라고 설명했다. 기자는 비용에 따른 참여 격차를 줄일 가능성이 있다고 해석했다. 다만 참가 횟수 변화는 아직 조사하지 않았다. 이 기사는 전체 지역 주민의 소비 금액을 조사한 결과가 아니다.",
+        "sourceKo": "학습용 가상 기사 | 한빛센터 문화 참여 지원 시범 운영\n센터는 이번 달부터 무료 해설 자료를 제공하는 시범 제도를 시작했다. 기자가 만난 참가자 네 명은 비용 부담이 줄면 더 자주 참여하고 싶다고 말했다. 센터 담당자는 \"무료 자료를 제공하지만 유료 프로그램의 요금은 그대로입니다\"라고 설명했다. 기자는 비용에 따른 참여 격차를 줄일 가능성이 있다고 해석했다. 다만 참가 횟수 변화는 아직 조사하지 않았다. 이 기사는 전체 지역 주민의 소비 금액을 조사한 결과가 아니다.",
         "questions": [
           {
             "id": "fact",
@@ -3110,7 +3115,7 @@
             "options": [
               {
                 "id": "0",
-                "text": "기자가 만난 참가자 네명"
+                "text": "기자가 만난 참가자 네 명"
               },
               {
                 "id": "1",
@@ -3158,7 +3163,7 @@
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "학습용 가상 기사 | 새봄센터 문화 참여 지원 시범 운영\n센터는 이번 달부터 무료 해설 자료를 제공하는 시범 제도를 시작했다. 기자가 만난 참가자 여섯명은 비용 부담이 줄면 더 자주 참여하고 싶다고 말했다. 센터 담당자는 \"무료 자료를 제공하지만 유료 프로그램의 요금은 그대로입니다\"라고 설명했다. 기자는 비용에 따른 참여 격차를 줄일 가능성이 있다고 해석했다. 다만 참가 횟수 변화는 아직 조사하지 않았다. 이 기사는 전체 지역 주민의 소비 금액을 조사한 결과가 아니다.",
+        "sourceKo": "학습용 가상 기사 | 새봄센터 문화 참여 지원 시범 운영\n센터는 이번 달부터 무료 해설 자료를 제공하는 시범 제도를 시작했다. 기자가 만난 참가자 여섯 명은 비용 부담이 줄면 더 자주 참여하고 싶다고 말했다. 센터 담당자는 \"무료 자료를 제공하지만 유료 프로그램의 요금은 그대로입니다\"라고 설명했다. 기자는 비용에 따른 참여 격차를 줄일 가능성이 있다고 해석했다. 다만 참가 횟수 변화는 아직 조사하지 않았다. 이 기사는 전체 지역 주민의 소비 금액을 조사한 결과가 아니다.",
         "questions": [
           {
             "id": "fact",
@@ -3200,7 +3205,7 @@
             "options": [
               {
                 "id": "0",
-                "text": "기자가 만난 참가자 여섯명"
+                "text": "기자가 만난 참가자 여섯 명"
               },
               {
                 "id": "1",
@@ -3255,7 +3260,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "부분 동의와 사람 평가 구별",
@@ -3263,9 +3268,9 @@
         "de": "Teilweise Zustimmung und Personenurteil unterscheiden"
       },
       "teaching": {
-        "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-        "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-        "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+        "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+        "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+        "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -3297,9 +3302,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-              "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+              "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
             }
           },
           {
@@ -3325,9 +3330,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-              "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+              "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
             }
           },
           {
@@ -3353,9 +3358,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-              "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+              "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
             }
           }
         ]
@@ -3387,9 +3392,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-              "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+              "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
             }
           },
           {
@@ -3415,9 +3420,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-              "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+              "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
             }
           },
           {
@@ -3443,9 +3448,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이 같은 제시된 수치, 이용한 사람의 평가, 겉으로 보이는 인상을 나누세요. 일부 장점에 동의해도 한계를 지우지 않고, 취향으로 사람의 성격을 평가하지 않아요.",
-              "en": "Compare the options using the same criteria. Separate supplied prices and durations, a user’s evaluation and an outward impression. Agreeing with one advantage does not remove a limitation; preferences do not establish someone’s character.",
-              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Trenne angegebene Preise und Laufzeiten, Nutzerurteil und äußeren Eindruck. Zustimmung zu einem Vorteil beseitigt keine Einschränkung; Vorlieben beweisen keinen Charakterzug."
+              "ko": "같은 기준으로 대안을 비교하세요. 가격·길이처럼 제시된 수치, 이용해 본 사람의 평가, 겉으로 보이는 인상을 나눠요. 장점 하나에 동의해도 한계가 사라지지 않고, 취향으로 그 사람의 성격을 판단하지 않아요.",
+              "en": "Compare the options using the same criteria. Keep given figures such as price and length apart from the opinion of someone who tried it and from how something looks. Agreeing with one advantage doesn’t make a drawback disappear, and someone’s taste says nothing about their character.",
+              "de": "Vergleiche die Möglichkeiten nach denselben Kriterien. Halte angegebene Zahlen wie Preis und Dauer, das Urteil von jemandem, der es ausprobiert hat, und den äußeren Eindruck auseinander. Wer einem Vorteil zustimmt, wischt damit keinen Nachteil weg, und Geschmack sagt nichts über den Charakter."
             }
           }
         ]

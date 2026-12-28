@@ -1,4 +1,5 @@
 import 'dart:convert';
+
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/services/phase_task_catalog.dart';
@@ -41,6 +42,21 @@ void main() {
     expect(catalog.forPhase('KP29').length, 26);
     expect(catalog.forPhase('KP30').length, 38);
   });
+  test('bounded sentences distinguish terminal omission from a different speech act', () {
+    final question = catalog
+        .byId('KP01:production:01')
+        .assessment
+        .questions
+        .single;
+    expect(question.accepts('준호는 학생이에요'), isTrue);
+    expect(question.accepts('준호는 학생이에요?'), isFalse);
+    expect(question.accepts('준호가 학생이에요.'), isTrue);
+    expect(question.isUnscored('준호는 선생님이에요'), isFalse);
+    expect(question.isUnscored('아직 등록되지 않은 표현'), isTrue);
+    final quote = catalog.byId('KP13:production:01').practice.questions.single;
+    expect(quote.accepts('지민은 “괜찮아요”라고 말했어요'), isTrue);
+  });
+
   test('a correct total never compensates for an unaffordable order', () {
     final menu = catalog.byId('KP03:reading:01');
     expect(
@@ -82,7 +98,7 @@ void main() {
           final question = task.assessment.questions.single;
           expect(
             task.evaluate({
-              question.id: question.acceptedAnswers.single,
+              question.id: question.acceptedAnswers.first,
             }, assessment: true).passed,
             isTrue,
             reason: task.id,
@@ -109,8 +125,7 @@ void main() {
           );
           expect(
             task.evaluate({
-              question.id:
-                  task.practice.questions.single.acceptedAnswers.single,
+              question.id: task.practice.questions.single.acceptedAnswers.first,
             }, assessment: false).passed,
             isFalse,
           );
@@ -164,9 +179,9 @@ void main() {
     },
   );
   test('a changed answer is rejected by the runtime hash check', () async {
-    final raw =
-        jsonDecode(await rootBundle.loadString(PhaseTaskCatalog.assetPath))
-            as Map<String, dynamic>;
+    final raw = jsonDecode(
+      await rootBundle.loadString(PhaseTaskCatalog.assetPath),
+    ) as Map<String, dynamic>;
     raw['tasks'][0]['assessment']['questions'][0]['acceptedAnswers'] = ['0'];
     expect(() => PhaseTaskCatalog.parse(raw), throwsFormatException);
   });
@@ -179,7 +194,7 @@ void main() {
       final task = catalog.byId(entry.key);
       final answers = {
         for (final q in task.assessment.questions)
-          q.id: q.acceptedAnswers.single,
+          q.id: q.acceptedAnswers.first,
       };
       expect(task.evaluate(answers, assessment: true).passed, isTrue);
       final critical = task.assessment.questions.firstWhere(
@@ -217,9 +232,9 @@ void main() {
   test(
     'free writing never grants mastery, even for copied rubric text',
     () async {
-      final bundle =
-          jsonDecode(await rootBundle.loadString(PhaseTaskCatalog.assetPath))
-              as Map<String, dynamic>;
+      final bundle = jsonDecode(
+        await rootBundle.loadString(PhaseTaskCatalog.assetPath),
+      ) as Map<String, dynamic>;
       final raw = Map<String, dynamic>.from(
         (bundle['tasks'] as List).firstWhere(
           (t) => t['id'] == 'KP01:writing:01',
@@ -308,35 +323,32 @@ void main() {
       }
     },
   );
-  test(
-    'alternative free sentence stays unscored while an explicit polarity reversal fails',
-    () {
-      final task = catalog.byId('KP01:writing:01');
-      final response = {
-        'name': '유나',
-        'country': '한국',
-        'occupation': '선생님',
-        'introduction': '저는 선생님이에요.',
-        'contrast': '저는 학생이 아니에요.',
-      };
-      final unknown = task.evaluate({
-        ...response,
-        'introduction': '저는 아이들을 가르치는 사람이에요.',
-      }, assessment: true);
-      expect(unknown.score, isNull);
-      expect(unknown.passed, isFalse);
-      expect(
-        unknown.evidence('unknown', DateTime.utc(2026)).passedCriterionIds,
-        isEmpty,
-      );
-      final reversed = task.evaluate({
-        ...response,
-        'contrast': '저는 학생이에요.',
-      }, assessment: true);
-      expect(reversed.score, .8);
-      expect(reversed.passed, isFalse);
-    },
-  );
+  test('alternative free sentence stays unscored while an explicit polarity reversal fails', () {
+    final task = catalog.byId('KP01:writing:01');
+    final response = {
+      'name': '유나',
+      'country': '한국',
+      'occupation': '선생님',
+      'introduction': '저는 선생님이에요.',
+      'contrast': '저는 학생이 아니에요.',
+    };
+    final unknown = task.evaluate({
+      ...response,
+      'introduction': '저는 아이들을 가르치는 사람이에요.',
+    }, assessment: true);
+    expect(unknown.score, isNull);
+    expect(unknown.passed, isFalse);
+    expect(
+      unknown.evidence('unknown', DateTime.utc(2026)).passedCriterionIds,
+      isEmpty,
+    );
+    final reversed = task.evaluate({
+      ...response,
+      'contrast': '저는 학생이에요.',
+    }, assessment: true);
+    expect(reversed.score, .8);
+    expect(reversed.passed, isFalse);
+  });
   test('speech and practice never become mastery', () {
     expect(
       catalog.byId('KP01:speaking:01').evaluate({}, assessment: true).score,

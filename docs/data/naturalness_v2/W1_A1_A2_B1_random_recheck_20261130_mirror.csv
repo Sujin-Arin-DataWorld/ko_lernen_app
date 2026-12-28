@@ -1,0 +1,51 @@
+vocab_id,kind,id,field,before,after
+vocab_a1_0229,cloze,cloze_a1_0117,de,"Es ist nichts Besonderes, aber bitte nehmen Sie es.",Es ist nur eine Kleinigkeit. Bitte nehmen Sie das an.
+vocab_a1_0229,cloze,cloze_a1_0117,en,"It's nothing special, but please take it.","It's just a little something, but please accept it."
+vocab_a1_0232,cloze,cloze_a1_0120,de,"Ein Kaufhausgutschein ist praktisch, wirkt aber schnell unpersönlich.","Ein Kaufhausgutschein ist praktisch, kann aber unpersönlich wirken."
+vocab_a1_0276,cloze,cloze_a1_0164,en,I wore comfortable shoes for the grave visit.,I wore comfortable shoes to pay my respects at the grave.
+vocab_a1_0294,cloze,cloze_a1_0182,de,"Im Scherz ahmten sie meine Aussprache nach, und wir lachten.","Jemand hat zum Spaß meine Aussprache nachgemacht, und wir haben zusammen gelacht."
+vocab_b1_0292,cloze,cloze_b1_0104,de,"Ich habe mein Gehalt nicht offengelegt, sondern nur eine Spanne genannt.","Ich habe mein Jahresgehalt nicht offengelegt, sondern nur eine Spanne genannt."
+vocab_b1_0292,cloze,cloze_b1_0104,en,I did not disclose the salary and only named a range.,I gave a range for my annual salary without disclosing the exact amount.
+vocab_b1_0324,cloze,cloze_b1_0136,de,"Weil ich die Decke am Morgen gefaltet hatte, bekam ich ein Lob.",Morgens habe ich vor dem Rausgehen die Decke gefaltet und dafür ein Kompliment bekommen.
+vocab_b1_0324,cloze,cloze_b1_0136,en,I folded the blanket in the morning and got a compliment.,I folded the bedding before I left that morning and got a compliment.
+vocab_a2_0400,cloze,cloze_a2_0207,fullKo,유산소 후에 숨이 고르게 돌아와요.,유산소 운동 뒤에는 숨이 다시 편해져요.
+vocab_a2_0400,cloze,cloze_a2_0207,de,Nach dem Ausdauertraining wird die Atmung wieder ruhig.,Nach dem Ausdauertraining fällt mir das Atmen wieder leichter.
+vocab_a2_0400,cloze,cloze_a2_0207,en,After cardio my breathing steadies again.,"After cardio, it's easier to breathe again."
+vocab_a2_0400,cloze,cloze_a2_0207,sentenceKo,＿＿＿ 후에 숨이 고르게 돌아와요.,＿＿＿ 운동 뒤에는 숨이 다시 편해져요.
+vocab_b1_0416,cloze,cloze_b1_0228,de,Die Ehrenamtsstunden diesen Monat trage ich in die Tabelle ein.,Ich trage die Ehrenamtsstunden für diesen Monat in die Tabelle ein.
+vocab_b1_0416,cloze,cloze_b1_0228,en,I write this month's volunteer hours in the chart.,I enter this month's volunteer hours in the table.
+vocab_b1_0445,cloze,cloze_b1_0257,fullKo,부품이 없어서 재방문을 잡았어요.,부품이 없어서 재방문 날짜를 잡았어요.
+vocab_b1_0445,cloze,cloze_b1_0257,de,"Weil das Teil fehlt, habe ich einen zweiten Termin vereinbart.","Das Teil war nicht verfügbar, also habe ich einen weiteren Besuch vereinbart."
+vocab_b1_0445,cloze,cloze_b1_0257,en,"The part is missing, so I booked a return visit.","The part wasn't available, so I scheduled a return visit."
+vocab_b1_0445,cloze,cloze_b1_0257,sentenceKo,부품이 없어서 ＿＿＿을 잡았어요.,부품이 없어서 ＿＿＿ 날짜를 잡았어요.
+vocab_a1_0658,cloze,cloze_a1_0592,de,Ich bereite morgen die Reise vor.,Morgen bereite ich die Reise vor.
+vocab_a1_0658,cloze,cloze_a1_0592,en,I prepare for the trip tomorrow.,Tomorrow I'll prepare for the trip.
+vocab_a2_0625,cloze,cloze_a2_0432,de,"Hyuna, meine Freundin ist Grundschullehrerin.","Hyuna, eine befreundete Lehrkraft unterrichtet an einer Grundschule."
+vocab_a2_0717,cloze,cloze_a2_0524,en,I got the calculation wrong and paid a thousand won too much.,I miscalculated and paid a thousand won too much.
+vocab_b1_0545,cloze,cloze_b1_0347,en,My stomach hurt so badly at night that I went to the emergency room.,My stomach hurt so badly during the night that I went to the ER.
+vocab_a1_0229,satz,satz_a1_0081,promptDe,"Es ist nichts Besonderes, aber bitte nehmen Sie es.",Es ist nur eine Kleinigkeit. Bitte nehmen Sie das an.
+vocab_a1_0229,satz,satz_a1_0081,promptEn,"It's nothing special, but please take it.","It's just a little something, but please accept it."
+vocab_a1_0232,satz,satz_a1_0084,promptDe,"Ein Kaufhausgutschein ist praktisch, wirkt aber schnell unpersönlich.","Ein Kaufhausgutschein ist praktisch, kann aber unpersönlich wirken."
+vocab_a1_0276,satz,satz_a1_0128,promptEn,I wore comfortable shoes for the grave visit.,I wore comfortable shoes to pay my respects at the grave.
+vocab_a1_0294,satz,satz_a1_0146,promptDe,"Im Scherz ahmten sie meine Aussprache nach, und wir lachten.","Jemand hat zum Spaß meine Aussprache nachgemacht, und wir haben zusammen gelacht."
+vocab_b1_0292,satz,satz_b1_0100,promptDe,"Ich habe mein Gehalt nicht offengelegt, sondern nur eine Spanne genannt.","Ich habe mein Jahresgehalt nicht offengelegt, sondern nur eine Spanne genannt."
+vocab_b1_0292,satz,satz_b1_0100,promptEn,I did not disclose the salary and only named a range.,I gave a range for my annual salary without disclosing the exact amount.
+vocab_b1_0324,satz,satz_b1_0132,promptDe,"Weil ich die Decke am Morgen gefaltet hatte, bekam ich ein Lob.",Morgens habe ich vor dem Rausgehen die Decke gefaltet und dafür ein Kompliment bekommen.
+vocab_b1_0324,satz,satz_b1_0132,promptEn,I folded the blanket in the morning and got a compliment.,I folded the bedding before I left that morning and got a compliment.
+vocab_a2_0400,satz,satz_a2_0170,targetKo,유산소 후에 숨이 고르게 돌아와요.,유산소 운동 뒤에는 숨이 다시 편해져요.
+vocab_a2_0400,satz,satz_a2_0170,promptDe,Nach dem Ausdauertraining wird die Atmung wieder ruhig.,Nach dem Ausdauertraining fällt mir das Atmen wieder leichter.
+vocab_a2_0400,satz,satz_a2_0170,promptEn,After cardio my breathing steadies again.,"After cardio, it's easier to breathe again."
+vocab_b1_0416,satz,satz_b1_0224,promptDe,Die Ehrenamtsstunden diesen Monat trage ich in die Tabelle ein.,Ich trage die Ehrenamtsstunden für diesen Monat in die Tabelle ein.
+vocab_b1_0416,satz,satz_b1_0224,promptEn,I write this month's volunteer hours in the chart.,I enter this month's volunteer hours in the table.
+vocab_b1_0445,satz,satz_b1_0253,targetKo,부품이 없어서 재방문을 잡았어요.,부품이 없어서 재방문 날짜를 잡았어요.
+vocab_b1_0445,satz,satz_b1_0253,promptDe,"Weil das Teil fehlt, habe ich einen zweiten Termin vereinbart.","Das Teil war nicht verfügbar, also habe ich einen weiteren Besuch vereinbart."
+vocab_b1_0445,satz,satz_b1_0253,promptEn,"The part is missing, so I booked a return visit.","The part wasn't available, so I scheduled a return visit."
+vocab_a1_0167,satz,satz_a1_0293,promptDe,Du hast heute viel geschafft. Schlaf gut.,Du hast dir heute viel Mühe gegeben. Schlaf gut.
+vocab_a1_0167,satz,satz_a1_0293,promptEn,You did a lot today. Sleep well.,You worked hard today. Sleep well.
+vocab_b1_0187,satz,satz_b1_0400,promptDe,"Heute gehen wir mit der Familie essen, deshalb habe ich ein Restaurant reserviert.","Wir essen heute mit der Familie auswärts, also habe ich einen Tisch reserviert."
+vocab_b1_0187,satz,satz_b1_0400,promptEn,"We decided to eat out with the family today, so I booked a restaurant.","We decided to eat out with the family today, so I booked a table."
+vocab_a1_0658,satz,satz_a1_0573,promptDe,Ich bereite morgen die Reise vor.,Morgen bereite ich die Reise vor.
+vocab_a1_0658,satz,satz_a1_0573,promptEn,I prepare for the trip tomorrow.,Tomorrow I'll prepare for the trip.
+vocab_a2_0625,satz,satz_a2_0617,promptDe,"Hyuna, meine Freundin ist Grundschullehrerin.","Hyuna, eine befreundete Lehrkraft unterrichtet an einer Grundschule."
+vocab_a2_0717,satz,satz_a2_0709,promptEn,I got the calculation wrong and paid a thousand won too much.,I miscalculated and paid a thousand won too much.
+vocab_b1_0545,satz,satz_b1_0540,promptEn,My stomach hurt so badly at night that I went to the emergency room.,My stomach hurt so badly during the night that I went to the ER.

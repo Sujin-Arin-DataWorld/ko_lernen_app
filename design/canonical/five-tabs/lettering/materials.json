@@ -1,0 +1,50 @@
+{
+  "display": {
+    "family": "Hanji",
+    "file": "HangulSori-Hanji",
+    "colors": [
+      "73301C",
+      "BD522C",
+      "FFF0CE",
+      "F9DFAD",
+      "E8C387"
+    ],
+    "depth": 0.058
+  },
+  "content": {
+    "family": "Jade",
+    "file": "HangulSori-Jade",
+    "colors": [
+      "544023",
+      "766044",
+      "57755C",
+      "214C3B",
+      "15382D"
+    ],
+    "depth": 0.014
+  },
+  "story": {
+    "family": "Ink",
+    "file": "HangulSori-Ink",
+    "colors": [
+      "522A18",
+      "825235",
+      "906949",
+      "56351F",
+      "382114"
+    ],
+    "depth": 0.019
+  },
+  "reward": {
+    "family": "Gold",
+    "file": "HangulSori-Gold",
+    "colors": [
+      "583117",
+      "9C5C20",
+      "FFF1B0",
+      "E9B251",
+      "BE802D"
+    ],
+    "depth": 0.033
+  }
+}

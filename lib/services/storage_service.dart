@@ -1,11 +1,13 @@
 import 'dart:async';
 import 'dart:convert';
+
 import 'package:crypto/crypto.dart';
 import 'package:flutter/foundation.dart'
     show debugPrint, visibleForTesting, ValueNotifier;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_platform_interface.dart';
 
+import '../data/vocab_headword_aliases.dart';
 import '../models/scenario_corpus_generation.dart';
 import '../models/grammar_study_plan.dart';
 import '../data/sori_activity_catalog.dart';
@@ -19,6 +21,7 @@ import 'diagnostics_service.dart';
 import 'account/cloud_write_session.dart';
 import 'catalog_history_lease.dart';
 import 'catalog_recommendations.dart';
+import 'course_study_progress.dart';
 import '../models/learner_level.dart';
 import '../models/personal_room.dart';
 import 'local_data_lifetime.dart';
@@ -222,6 +225,7 @@ class _XpRewardLedger {
     this.ordinaryDay,
     this.dailyChallenge,
     this.kkeunmariWins,
+    this.lastWordChainWinDay,
   });
 
   static const int schemaVersion = 1;
@@ -232,6 +236,7 @@ class _XpRewardLedger {
   final _OrdinaryXpDay? ordinaryDay;
   final _DailyChallengeState? dailyChallenge;
   final int? kkeunmariWins;
+  final String? lastWordChainWinDay;
 
   factory _XpRewardLedger.decode(String raw) {
     final value = jsonDecode(raw);
@@ -263,12 +268,18 @@ class _XpRewardLedger {
       }
       scenarios[entry.key] = _ScenarioRewardClaim.fromJson(entry.value);
     }
+    final winDay = value['lastWordChainWinDay'];
+    if (winDay != null &&
+        (winDay is! String || !Storage._isCanonicalStudyLogDate(winDay))) {
+      throw const FormatException('Invalid word chain receipt date.');
+    }
     final wins = value['kkeunmariWins'];
     if (value.containsKey('kkeunmariWins') && (wins is! int || wins < 0)) {
       throw const FormatException('Invalid kkeunmari win count.');
     }
     return _XpRewardLedger(
       kkeunmariWins: wins as int?,
+      lastWordChainWinDay: value['lastWordChainWinDay'] as String?,
       totalXp: value['totalXp'] as int,
       claims: Map.unmodifiable(claims),
       scenarioClaims: Map.unmodifiable(scenarios),
@@ -298,6 +309,8 @@ class _XpRewardLedger {
       if (ordinaryDay != null) 'ordinaryDay': ordinaryDay!.toJson(),
       if (dailyChallenge != null) 'dailyChallenge': dailyChallenge!.toJson(),
       if (kkeunmariWins != null) 'kkeunmariWins': kkeunmariWins,
+      if (lastWordChainWinDay != null)
+        'lastWordChainWinDay': lastWordChainWinDay,
     });
   }
 
@@ -308,6 +321,7 @@ class _XpRewardLedger {
     _OrdinaryXpDay? ordinaryDay,
     _DailyChallengeState? dailyChallenge,
     int? kkeunmariWins,
+    String? lastWordChainWinDay,
   }) => _XpRewardLedger(
     totalXp: totalXp ?? this.totalXp,
     claims: Map.unmodifiable(claims ?? this.claims),
@@ -315,6 +329,7 @@ class _XpRewardLedger {
     ordinaryDay: ordinaryDay ?? this.ordinaryDay,
     dailyChallenge: dailyChallenge ?? this.dailyChallenge,
     kkeunmariWins: kkeunmariWins ?? this.kkeunmariWins,
+    lastWordChainWinDay: lastWordChainWinDay ?? this.lastWordChainWinDay,
   );
 }
 
@@ -1230,6 +1245,25 @@ class Storage {
       'kl_scenario_corpus_generation_v1';
   static const String yeopjeonWalletPreferenceKey = 'kl_yeopjeon_wallet_v1';
 
+  static const _workbookChestReadKey = 'kl_workbook_chest_seen_coins_v1';
+
+  static Future<List<String>> readSeenWorkbookCoins() async {
+    final prefs = _prefs;
+    if (prefs == null) return const [];
+    final lifetime = LocalDataLifetime.capture();
+    await prefs.reload();
+    lifetime.assertCurrent();
+    return prefs.getStringList(_workbookChestReadKey) ?? const [];
+  }
+
+  static Future<void> writeSeenWorkbookCoins(List<String> ids) {
+    final lifetime = LocalDataLifetime.capture();
+    return _slStrict(
+      _workbookChestReadKey, ids,
+      assertCurrentWrite: lifetime.assertCurrent,
+    );
+  }
+
   static SharedPreferences? _prefs;
   static Future<void> _recoveredBookMutation = Future<void>.value();
   static Future<void> _recoveredWordMutation = Future<void>.value();
@@ -1240,6 +1274,10 @@ class Storage {
   static Future<void>? _contentLearningMutation;
   static String? _contentLearningConfirmedRaw;
   static final contentLearningChanges = ValueNotifier<int>(0);
+
+  // Invalidates readers after a confirmed XP write, recovery, or restore.
+  // The ledger (or the legacy total) remains the sole source of truth.
+  static final xpChanges = ValueNotifier<int>(0);
   static const contentLearningPreferenceKey = 'kl_content_learning_v1';
   static Future<void>? _hanokPracticeMutation;
   static String? _hanokPracticeConfirmedRaw;
@@ -1969,6 +2007,7 @@ class Storage {
     _wrongCountCache = null;
     _scenarioStarsCache = null;
     _completedScenariosCache = null;
+    xpChanges.value++;
   }
 
   // ───────── Generic helpers ─────────
@@ -2232,6 +2271,7 @@ class Storage {
     try {
       await _ssStrict(listeningRewardLedgerPreferenceKey, ledger.encode());
       _confirmedXpRewardLedger = ledger;
+      xpChanges.value++;
       // The ledger is the commit point; this older-build mirror is auxiliary.
       try {
         await _si('kl_xp', ledger.totalXp);
@@ -2265,6 +2305,7 @@ class Storage {
       }
       _pendingOrdinaryXpWrite = null;
     }
+    xpChanges.value++;
   }
 
   static Future<void> _mirrorListeningCompletion(String id) async {
@@ -3191,8 +3232,9 @@ class Storage {
       final current = vokSeenIds;
       final updated = List<String>.of(current);
       for (final id in additions) {
-        if (!updated.contains(id)) {
-          updated.add(id);
+        final key = VocabHeadwordAliases.storageKey(id);
+        if (!updated.contains(key)) {
+          updated.add(key);
         }
       }
       if (_preferenceValueEquals(current, updated)) {
@@ -3214,7 +3256,11 @@ class Storage {
     if (!attempt._wrongCountSaved) {
       if (attempt.wrongCountId case final id?) {
         final updated = Map<String, int>.of(_readWrongCountMap())
-          ..update(id, (count) => count + 1, ifAbsent: () => 1);
+          ..update(
+            VocabHeadwordAliases.storageKey(id),
+            (count) => count + 1,
+            ifAbsent: () => 1,
+          );
         await _writeVocabString(
           attempt,
           _wrongCountKey,
@@ -4466,6 +4512,17 @@ class Storage {
 
   // ───────── Onboarding ─────────
   static bool get hasCompletedOnboarding => _b('kl_onboarding_completed');
+  // Device-only, kept outside the cloud learning-progress payload.
+  static String get spielprofilRecord => _s('kl_spielprofil_v1');
+  static Future<void> setSpielprofilRecord(
+    String value, {
+    required void Function() assertCurrentWrite,
+  }) => _ssStrict(
+    'kl_spielprofil_v1',
+    value,
+    assertCurrentWrite: assertCurrentWrite,
+  );
+
   static Future<void> setHasCompletedOnboarding(bool v) =>
       _sb('kl_onboarding_completed', v);
   static Future<void> setHasCompletedOnboardingStrict(
@@ -4992,28 +5049,41 @@ class Storage {
       _si(_gyeUniqueMemberCountKey, value < 0 ? 0 : value);
 
   static Future<void> addPendingBox(String questId) async =>
-      _sl('kl_reward_boxes', [...pendingBoxes, questId]);
+      setPendingBoxes([...pendingBoxes, questId]);
 
   /// 검증·복구 서비스가 사용하는 미개봉 꾸러미 전체 교체 경계.
   ///
   /// UI는 이 메서드를 직접 쓰지 않고 [DecorationRewardService]를 통해
   /// 첫 상자를 소비한다. 새 퀘스트 보상이 수령 중 뒤에 추가됐을 때도 서비스가
   /// 해당 suffix를 보존한 완성 목록만 넘긴다.
-  static Future<void> setPendingBoxes(List<String> boxes) async =>
-      _sl('kl_reward_boxes', List<String>.from(boxes));
+  static Future<void> setPendingBoxes(List<String> boxes) {
+    final lifetime = LocalDataLifetime.capture();
+    return _slStrict(
+      'kl_reward_boxes', List<String>.of(boxes),
+      assertCurrentWrite: lifetime.assertCurrent,
+    );
+  }
 
   /// 수령 중단 복구용 versioned raw journal. 해석·유효성 검증은
   /// [DecorationRewardService]가 담당하고 Storage는 직렬화 경계만 맡는다.
   static String get decorationRewardClaimJournalRawJson =>
       _s('kl_reward_claim_v1');
 
-  static Future<void> setDecorationRewardClaimJournalRawJson(String json) =>
-      _ss('kl_reward_claim_v1', json);
+  static Future<void> setDecorationRewardClaimJournalRawJson(String json) {
+    final lifetime = LocalDataLifetime.capture();
+    return _ssStrict(
+      'kl_reward_claim_v1',
+      json,
+      assertCurrentWrite: lifetime.assertCurrent,
+    );
+  }
 
   static Future<void> clearDecorationRewardClaimJournal() async {
-    await PackCompletionStorage.trackWrite('kl_reward_claim_v1', () async {
-      await _prefs?.remove('kl_reward_claim_v1');
-    });
+    final lifetime = LocalDataLifetime.capture();
+    await _removeStringStrict(
+      'kl_reward_claim_v1',
+      assertCurrentWrite: lifetime.assertCurrent,
+    );
   }
 
   /// 꾸러미 하나를 소비한다. 없으면 false.
@@ -5031,7 +5101,46 @@ class Storage {
   static Future<void> addOwnedDecor(String slug) async {
     final list = ownedDecor;
     if (list.contains(slug)) return;
-    await _sl('kl_owned_decor', [...list, slug]);
+    final lifetime = LocalDataLifetime.capture();
+    await _slStrict(
+      'kl_owned_decor',
+      [...list, slug],
+      assertCurrentWrite: lifetime.assertCurrent,
+    );
+  }
+
+  /// Free Hanok beginnings and wall steps already done by this learner.
+  /// Unordered union, like [ownedDecor]; it never carries money or stages.
+  static List<String> get hanokRuinSteps => _l('kl_hanok_ruin_steps_v1');
+
+  /// The person travelling with the learner, or null while nobody is chosen.
+  /// The feature's catalog decides whether the id is known.
+  static String? get travelerId {
+    final id = _s('kl_traveler_v1');
+    return id.isEmpty ? null : id;
+  }
+
+  static Future<void> setTravelerId(String id) {
+    final lifetime = LocalDataLifetime.capture();
+    return _ssStrict(
+      'kl_traveler_v1',
+      id,
+      assertCurrentWrite: lifetime.assertCurrent,
+    );
+  }
+
+  static Future<void> addHanokRuinSteps(Iterable<String> steps) async {
+    final current = hanokRuinSteps;
+    final merged = {...current, ...steps};
+    if (merged.length == current.length) {
+      return;
+    }
+    final lifetime = LocalDataLifetime.capture();
+    await _slStrict(
+      'kl_hanok_ruin_steps_v1',
+      merged.toList()..sort(),
+      assertCurrentWrite: lifetime.assertCurrent,
+    );
   }
 
   /// 장식 slug → 획득 시각(ISO 8601). `reward_unused` 계측(며칠째 미배치인지)
@@ -6143,6 +6252,7 @@ class Storage {
     if (attempt._completed) {
       return true;
     }
+    final key = VocabHeadwordAliases.storageKey(attempt.id);
     if (_srsRecoveryClosed) {
       if (_srsNormalization != null) {
         if (!await _recoverSrsCommit(generation)) {
@@ -6178,11 +6288,11 @@ class Storage {
           return false;
         }
         afterHistory = List<String>.of(beforeHistory ?? const []);
-        if (!afterHistory.contains(attempt.id)) {
+        if (!afterHistory.contains(key)) {
           if (afterHistory.length >= _studyLogMaxIdsPerDay) {
             return false;
           }
-          afterHistory.add(attempt.id);
+          afterHistory.add(key);
         }
       }
       if (generation != _srsReviewMutationGeneration ||
@@ -6228,7 +6338,7 @@ class Storage {
         _loadSrs(confirmedRaw: beforeDeck.value ?? ''),
       );
       final old =
-          map[attempt.id] ??
+          map[key] ??
           const SrsCard(
             ease: 2.5,
             intervalDays: 0,
@@ -6242,7 +6352,7 @@ class Storage {
           : old.intervalDays == 1
           ? 3
           : (old.intervalDays * old.ease).round().clamp(1, 365);
-      map[attempt.id] = SrsCard(
+      map[key] = SrsCard(
         ease: (old.ease + (attempt.gotIt ? 0.05 : -0.2)).clamp(1.3, 3.5),
         intervalDays: interval,
         nextReviewIso: _isoOf(
@@ -6312,7 +6422,7 @@ class Storage {
     final map = _loadSrs();
     final today = _today();
     return allIds.where((id) {
-      final card = map[id];
+      final card = map[VocabHeadwordAliases.storageKey(id)];
       if (card == null) return true;
       return card.nextReviewIso.compareTo(today) <= 0;
     }).toSet();
@@ -6334,7 +6444,7 @@ class Storage {
     final map = _loadSrs();
     final out = <String>[];
     for (final id in allIds) {
-      if (map[id] == null) {
+      if (map[VocabHeadwordAliases.storageKey(id)] == null) {
         out.add(id);
         if (out.length >= max) break;
       }
@@ -6350,7 +6460,7 @@ class Storage {
     final today = _today();
     final out = <String>[];
     for (final id in allIds) {
-      final card = map[id];
+      final card = map[VocabHeadwordAliases.storageKey(id)];
       if (card == null) continue; // nie gesehen → "neu", nicht "review"
       if (card.reviewCount == 0) continue;
       if (card.nextReviewIso.isEmpty ||
@@ -6374,7 +6484,7 @@ class Storage {
     final seen = <String>{};
     final out = <String>[];
     for (final id in [...fresh, ...review]) {
-      if (seen.add(id)) out.add(id);
+      if (seen.add(VocabHeadwordAliases.storageKey(id))) out.add(id);
     }
     return out;
   }
@@ -6399,7 +6509,7 @@ class Storage {
     final seen = <String>{};
     final out = <String>[];
     for (final id in [...fresh, ...review]) {
-      if (seen.add(id)) {
+      if (seen.add(VocabHeadwordAliases.storageKey(id))) {
         out.add(id);
       }
     }
@@ -6407,7 +6517,8 @@ class Storage {
   }
 
   /// SRS-Status einer einzelnen Karte (z.B. für Debug/Anzeige).
-  static SrsCard? srsCard(String id) => _loadSrs()[id];
+  static SrsCard? srsCard(String id) =>
+      _loadSrs()[VocabHeadwordAliases.storageKey(id)];
 
   /// Anzahl aller Karten die jemals reviewed wurden.
   static int srsTotalReviewed() => _loadSrs().length;
@@ -6422,7 +6533,7 @@ class Storage {
     final map = _loadSrs();
     final out = <String>[];
     for (final id in allIds) {
-      final c = map[id];
+      final c = map[VocabHeadwordAliases.storageKey(id)];
       if (c == null) continue;
       if (c.reviewCount >= 3 && (c.ease <= 1.8 || c.intervalDays <= 1)) {
         out.add(id);
@@ -6438,7 +6549,7 @@ class Storage {
   /// - [MasteryState.reviewDue]  → Intervall > 3 Tage, fällig (heute/früher)
   /// - [MasteryState.strong]     → Intervall > 3 Tage, noch nicht fällig
   static MasteryState vocabMastery(String id, {DateTime? now}) {
-    final card = _loadSrs()[id];
+    final card = _loadSrs()[VocabHeadwordAliases.storageKey(id)];
     if (card == null || card.reviewCount == 0) return MasteryState.fresh;
     if (card.intervalDays <= 3) return MasteryState.learning;
     final today = _today(now);
@@ -6502,7 +6613,8 @@ class Storage {
   }
 
   /// 누적 실패 횟수 (모든 리트리벌 실패 — 같은 세션 내 반복 실패도 각각 셈).
-  static int wrongCountOf(String id) => _loadWrongCounts()[id] ?? 0;
+  static int wrongCountOf(String id) =>
+      _loadWrongCounts()[VocabHeadwordAliases.storageKey(id)] ?? 0;
 
   /// 실패 1회 기록. `srsReview(gotIt: false)` 를 부르는 지점 옆에 병치한다.
   static Future<void> incrementWrongCount(String id) async {
@@ -6523,7 +6635,7 @@ class Storage {
     if (map.isEmpty) return const [];
     final out = <String>[];
     for (final id in allIds) {
-      if ((map[id] ?? 0) < threshold) continue;
+      if ((map[VocabHeadwordAliases.storageKey(id)] ?? 0) < threshold) continue;
       if (vocabMastery(id) == MasteryState.strong) continue;
       out.add(id);
       if (out.length >= max) break;
@@ -7114,12 +7226,14 @@ class Storage {
   static Future<void> setBrowseLevelCodeStrict(
     String code, {
     PreferenceStringStore? preferences,
+    void Function()? assertCurrentWrite,
   }) async {
     final normalized = _requiredLearnerLevelCode(code);
     await _ssStrict(
       browseLevelPreferenceKey,
       normalized,
       preferences: preferences,
+      assertCurrentWrite: assertCurrentWrite,
     );
   }
 
@@ -7159,6 +7273,16 @@ class Storage {
     },
   );
 
+  /// Confirms a possibly interrupted placement write for this workbook owner.
+  static Future<String?> readWorkbookStartLevel(
+    SharedPreferences preferences,
+    String key,
+  ) async {
+    final store = _SharedPreferenceStringStore(preferences);
+    await _refreshUnknownStringKeys(store, [key]);
+    return _StringPreferenceState.read(store, key).value;
+  }
+
   /// Replaces the canonical course graph and its scalar compatibility mirrors
   /// as one recoverable local operation.
   ///
@@ -7171,6 +7295,7 @@ class Storage {
     required String canonicalSnapshotJson,
     required String? placementLevelCode,
     String? browseLevelCode,
+    String? workbookStartKey,
     required String? currentCourseUnitId,
     required bool mirrorLegacyUserLevel,
     PreferenceStringStore? preferences,
@@ -7206,6 +7331,7 @@ class Storage {
         if (mirrorLegacyUserLevel && placement != null)
           'kl_user_level': placement,
         if (browse != null) browseLevelPreferenceKey: browse,
+        if (workbookStartKey != null) workbookStartKey: placement,
         courseUnitPreferenceKey: unit,
         // The validated graph is the commit marker and must remain last.
         courseMasterySnapshotPreferenceKey: canonicalSnapshotJson,
@@ -7329,6 +7455,7 @@ class Storage {
     _courseMasteryCache = null;
     _confirmedXpRewardLedger = null;
     _confirmedRewardLists.clear();
+    xpChanges.value++;
   }
 
   static int get xp {
@@ -7336,8 +7463,9 @@ class Storage {
     return ledger == null ? _i('kl_xp') : _effectiveXpTotal(ledger);
   }
 
-  static int get xpLevel => (xp ~/ 100) + 1;
-  static int get xpToNext => 100 - (xp % 100);
+  static const xpPerLevel = 100;
+  static int get xpLevel => (xp ~/ xpPerLevel) + 1;
+  static int get xpToNext => xpPerLevel - (xp % xpPerLevel);
   static Future<void> setXp(int value) {
     if (value < 0) {
       throw ArgumentError.value(value, 'value', 'XP cannot be negative.');
@@ -7469,13 +7597,23 @@ class Storage {
         daily = _DailyChallengeState(last, streak < 1 ? 1 : streak);
       }
     }
-    final updated = _ordinaryXpAfter(
-      ledger,
-      earnedXp,
-      attempt._earnedOn,
-      daily: daily,
-      wins: wins,
-    );
+    final updated =
+        _ordinaryXpAfter(
+          ledger,
+          earnedXp,
+          attempt._earnedOn,
+          daily: daily,
+          wins: wins,
+        ).copyWith(
+          lastWordChainWinDay:
+              attempt.kkeunmariWin &&
+                  attempt._earnedOn.compareTo(
+                        ledger.lastWordChainWinDay ?? '',
+                      ) >
+                      0
+              ? attempt._earnedOn
+              : null,
+        );
     attempt._earnedXp = earnedXp;
     final pending = _PendingOrdinaryXpWrite(
       attempt: attempt,
@@ -8573,6 +8711,8 @@ class Storage {
   //
   // Wird in `kkeunmari_screen._endGame()` inkrementiert bei Sieg
   // (tigerStuck / deadEnd). Quest `q_punggyeong` braucht ≥ 10.
+  static String? get lastWordChainWinDay =>
+      _readXpRewardLedger(strict: true)?.lastWordChainWinDay;
   static int get kkeunmariWins =>
       _readXpRewardLedger(strict: false)?.kkeunmariWins ??
       _i('kl_kkeunmari_wins');
@@ -8604,7 +8744,11 @@ class Storage {
     final map = Map<String, String>.from(questCompletions);
     if (map.containsKey(id)) return; // idempotent
     map[id] = (at ?? DateTime.now().toUtc()).toIso8601String();
-    await _ss(_questCompletedKey, jsonEncode(map));
+    final lifetime = LocalDataLifetime.capture();
+    await _ssStrict(
+      _questCompletedKey, jsonEncode(map),
+      assertCurrentWrite: lifetime.assertCurrent,
+    );
   }
 
   // ── Phase 3 (stately-rising-jongga) ── Gesehene Hanok-Stages ─────────
@@ -8767,6 +8911,8 @@ class Storage {
             pendingPractice,
           if (_dataMigrationMutation case final migration?) migration,
           PrivacyChoiceStorage.drain(),
+          if (CourseStudyProgressStore.nativeWrite case final studyWrite?)
+            studyWrite,
           if (_packProgressMutationCount > 0) _packProgressMutation,
           if (PackCompletionStorage.hasNativeWrites)
             PackCompletionStorage.drainNative(),

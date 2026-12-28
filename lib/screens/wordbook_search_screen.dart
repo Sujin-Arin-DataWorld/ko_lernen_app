@@ -100,17 +100,17 @@ class _WordbookSearchBodyState extends State<WordbookSearchBody> {
 
   List<ExtractedWord> get _wordsForCurrentLanguage {
     final language = Localizations.localeOf(context).languageCode;
-    final byKorean = <String, ExtractedWord>{};
+    final bySource = <(String, String), ExtractedWord>{};
     for (final word in _all) {
-      final korean = word.korean.trim();
-      final previous = byKorean[korean];
+      final key = (word.korean.trim(), word.sourceUnitId);
+      final previous = bySource[key];
       if (previous == null ||
           (previous.translationFor(language).trim().isEmpty &&
               word.translationFor(language).trim().isNotEmpty)) {
-        byKorean[korean] = word;
+        bySource[key] = word;
       }
     }
-    return byKorean.values.toList();
+    return bySource.values.toList();
   }
 
   void _clearQuery() {
@@ -608,7 +608,7 @@ class _WordRow extends StatelessWidget {
     final ttsLabel = '${t.ttsListen}: ${word.korean}';
     void speak() {
       // ignore: discarded_futures
-      TtsService.speak(word.korean);
+      TtsService.speak(word.korean, voice: word.audioVoice);
     }
 
     final content = LayoutBuilder(

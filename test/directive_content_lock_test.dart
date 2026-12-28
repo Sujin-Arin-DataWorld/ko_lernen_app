@@ -107,7 +107,7 @@ void main() {
 
   group('"일정 충돌" → "의견 충돌" 교체 고정 (2.10)', () {
     test('cloze_b1_0172 answer', () {
-      expect(clozeById['cloze_b1_0172']!['answer'], '의견 충돌');
+      expect(clozeById['cloze_b1_0172']!['answer'], '의견 충돌이');
     });
 
     test('vocab_b1_0360 korean', () {
@@ -125,10 +125,19 @@ void main() {
     });
   });
 
-  // Jin supplied the contextual Seollal explanation. Vocabulary and both
-  // derived games share the same current sentence and its translations.
+  // Keep the short bowing example in sync across activities and the Seollal
+  // custom on its companion vocabulary card.
   group('cloze_a1_0154 — A1 절하기 원문과 게임 미러 동기화', () {
-    const fixed = '설날에는 친척들이 모여 어른들에게 절을 하는 풍습이 있어요.';
+    const fixed = '아이가 할머니께 절을 해요.';
+
+    test('같은 팩의 세배 카드에 설날 문화 맥락이 있다', () {
+      final bow = vocabById['vocab_a1_0266']!;
+      final newYearBow = vocabById['vocab_a1_0261']!;
+      final pack = vocabHeader.indexOf('pack_id');
+      expect(newYearBow[pack], bow[pack]);
+      expect(newYearBow[iKorean], '세배');
+      expect(newYearBow[iExampleKorean], '설날에 할아버지께 세배를 해요.');
+    });
 
     test('cloze_a1_0154 fullKo', () {
       expect(clozeById['cloze_a1_0154']!['fullKo'], fixed);

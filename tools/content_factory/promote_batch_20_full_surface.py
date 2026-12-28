@@ -29,6 +29,7 @@ if str(SCRIPT_DIR) not in sys.path:
 
 import promote_batch_19_loader_coverage as common
 import scenario_store
+from word_relation_context import apply_reviewed_context
 
 
 ROOT = SCRIPT_DIR.parents[1]
@@ -997,7 +998,7 @@ def relation_records(vocab_rows: list[dict[str, str]]) -> list[dict[str, Any]]:
     neighbor_context = {'rel_batch20_a1_02': {'nuanceDe': '전철 kann auch oberirdisch fahren. Deshalb ist 전철역 weiter gefasst als 지하철역.', 'nuanceEn': '전철 can also run above ground, so 전철역 is broader than 지하철역.'}, 'rel_batch20_a2_04': {'nuanceDe': 'Besichtigung eines ganzen Zuhauses, nicht nur eines einzelnen Zimmers.', 'nuanceEn': 'Viewing a whole home, not just a single room.'}}
     for record in result:
         record["synonyms"][0].update(neighbor_context.get(record["id"], {}))
-    return result
+    return apply_reviewed_context(result)
 
 
 GRAMMAR_PATTERNS = [

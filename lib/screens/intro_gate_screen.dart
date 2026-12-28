@@ -1,6 +1,8 @@
 import '../data/canonical_companion_art.dart';
+
 import 'dart:async';
 import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:video_player/video_player.dart';
@@ -16,7 +18,7 @@ import '../widgets/sori/tiger_video.dart' show TigerStageVideo;
 import '../widgets/sori/tokens.dart';
 import '../widgets/sori/video_lease.dart';
 import '../motion/transitions.dart';
-import 'app_shell.dart';
+import 'spielprofil/spielprofil_entry.dart';
 import '../l10n/generated/app_localizations.dart';
 
 const _courtyardAsset = 'assets/illustrations/hanok/gate_final.png';
@@ -223,7 +225,7 @@ class _IntroGateScreenState extends State<IntroGateScreen>
     Navigator.of(context).pushReplacement(
       SoriTransitions.firstRun(
         context,
-        (_) => AppShell(firstRunCoordinator: widget.firstRunCoordinator),
+        (_) => afterEinleitung(firstRunCoordinator: widget.firstRunCoordinator),
       ),
     );
   }

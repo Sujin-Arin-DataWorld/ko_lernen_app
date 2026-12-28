@@ -63,6 +63,58 @@ void main() {
     WordRelationService.resetForTesting();
   });
 
+  for (final (lang, correct) in [('de', false), ('en', true)]) {
+    testWidgets(
+      'the live Korean antonym uses the $lang situation and scores the selected option',
+      (tester) async {
+        final quality = corpus.singleWhere((c) => c.sourceKo == '좋다');
+        final item =
+            WordRelationService.buildQuiz(
+              clusters: [quality],
+              distractorClusters: corpus,
+            ).singleWhere(
+              (q) => q.kind == WordRelationKind.antonym && q.answerKo == '나쁘다',
+            );
+        await _pump(
+          tester,
+          WordWebQuizScreen(clusters: [quality], quizBuilder: (_) => [item]),
+          locale: Locale(lang),
+        );
+        final t = AppL10n.of(tester.element(find.byType(Scaffold).last));
+        expect(find.text('좋다'), findsOneWidget);
+        expect(find.text(item.promptGloss(lang)), findsOneWidget);
+        expect(item.promptGloss(lang), isNot(contains('나쁘다')));
+        await _save(tester, 'quality-context-$lang');
+        final ko = correct
+            ? item.answerKo
+            : item.options.firstWhere((ko) => ko != item.answerKo);
+        final choice = find.byKey(ValueKey('word-web-option-$ko'));
+        await tester.scrollUntilVisible(
+          choice,
+          96,
+          scrollable: find.byType(Scrollable).last,
+        );
+        await tester.ensureVisible(choice);
+        await tester.tap(choice);
+        await tester.pumpAndSettle();
+        expect(
+          find.text(
+            correct
+                ? t.wordWebQuizCorrectFeedback(item.answerKo)
+                : t.wordWebQuizWrongFeedback(item.answerKo),
+          ),
+          findsOneWidget,
+        );
+        await tester.tap(find.widgetWithText(SoriButton, t.wordWebQuizFinish));
+        await tester.pumpAndSettle();
+        expect(
+          find.text(t.wordWebQuizScore(correct ? 1 : 0, 1)),
+          findsOneWidget,
+        );
+      },
+    );
+  }
+
   for (final size in [
     const Size(390, 844),
     const Size(430, 932),
@@ -284,9 +336,9 @@ void main() {
   );
 
   testWidgets(
-    '114 authored clusters and all four study groups remain reachable',
+    '116 authored clusters and all four study groups remain reachable',
     (tester) async {
-      expect(corpus, hasLength(114));
+      expect(corpus, hasLength(116));
       await _pump(
         tester,
         WordWebScreen(
@@ -297,7 +349,7 @@ void main() {
       await tester.tap(find.byKey(const ValueKey('word-web-filter-level')));
       await tester.pump();
       await _save(tester, 'catalog-390-1.0');
-      expect(find.text('114 Wörter mit Nachbarn'), findsOneWidget);
+      expect(find.text('116 Wörter mit Nachbarn'), findsOneWidget);
       final quiz = tester.getRect(find.byKey(const ValueKey('word-web-quiz')));
       final nav = tester.getRect(find.byType(SoriLearningStageNavigation));
       expect(nav.top - quiz.bottom, greaterThanOrEqualTo(22));
@@ -452,7 +504,7 @@ void main() {
       expect(find.text('10/10 richtig'), findsOneWidget);
       await tester.tap(find.widgetWithText(SoriButton, 'Schließen'));
       await tester.pumpAndSettle();
-      expect(find.text('114 Wörter mit Nachbarn'), findsOneWidget);
+      expect(find.text('116 Wörter mit Nachbarn'), findsOneWidget);
       await tester.tap(find.byKey(const ValueKey('word-web-quiz')));
       await tester.pumpAndSettle();
       expect(find.text('1 / 10'), findsOneWidget);
@@ -637,6 +689,7 @@ Future<void> _pump(
   double scale = 1,
   bool reduceMotion = true,
   Key? appKey,
+  Locale locale = const Locale('de'),
 }) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
@@ -647,7 +700,7 @@ Future<void> _pump(
       key: appKey,
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light,
-      locale: const Locale('de'),
+      locale: locale,
       supportedLocales: AppL10n.supportedLocales,
       localizationsDelegates: AppL10n.localizationsDelegates,
       navigatorObservers: [soriRouteObserver],

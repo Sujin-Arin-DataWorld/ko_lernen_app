@@ -37,6 +37,56 @@ class PhaseContentContractTest(unittest.TestCase):
                 for answer in task['assessment']['questions'][0]['acceptedAnswers']:
                     self.assertNotIn(answer, '\n'.join(task['examplesKo']))
 
+    def test_c2_recasts_read_the_source_but_answer_in_modern_korean(self):
+        bundle = build(ROOT)
+        tasks = {task['id']: task for task in bundle['tasks']}
+        marked = r'자네|자넨|거들랑|구려|구먼|구만|리오|련마는|네그려|읽으오|받으오|않소|않았소'
+        for phase, count in [('KP29', 9), ('KP30', 13)]:
+            for index in range(1, count + 1):
+                task = tasks[f'{phase}:production:{index:02}']
+                for mode in ('practice', 'assessment'):
+                    with self.subTest(task=task['id'], mode=mode):
+                        material = task[mode]
+                        original = material['sourceKo'].split('“', 1)[1].split('”', 1)[0]
+                        answers = material['questions'][0]['acceptedAnswers']
+                        self.assertGreaterEqual(len(answers), 2)
+                        self.assertNotIn(original, answers)
+                        for answer in answers + task['examplesKo']:
+                            self.assertNotRegex(answer, marked)
+        ask = tasks['KP30:production:04']['practice']['questions'][0]
+        self.assertIn('어떻게 생각하세요?', ask['acceptedAnswers'])
+        self.assertNotIn('자네는 어떻게 생각하나?', ask['acceptedAnswers'])
+        paths = json.loads((ROOT / 'assets/data/onboarding_journey_paths.json').read_text('utf-8'))
+        examples = {entry['id']: entry['example']['ko'] for entry in paths['C2']}
+        for phase in ('KP29', 'KP30'):
+            self.assertIn(examples[phase], tasks[f'{phase}:production:01']['examplesKo'])
+
+    def test_marked_source_forms_are_not_required_in_everyday_rewrites(self):
+        bundle = build(ROOT)
+        by_id = {task['id']: task for task in bundle['tasks']}
+        source_forms = {
+            'KP17:production:04': ('가져가게?', '보여 주게?'),
+            'KP23:production:05': ('조용하데요.', '또렷하데요.'),
+            'KP24:production:01': ('들어가거라.', '앉거라.'),
+            'KP27:production:04': ('바쁘기로서니', '들기로서니'),
+            'KP28:production:04': ('걱정을랑', '일정을랑'),
+            'KP28:production:09': ('뭐라고 하던?', '많던?'),
+        }
+        for task_id, forms in source_forms.items():
+            task = by_id[task_id]
+            for mode, form in zip(('practice', 'assessment'), forms):
+                with self.subTest(task=task_id, mode=mode):
+                    material = task[mode]
+                    self.assertIn(form, material['sourceKo'])
+                    answers = material['questions'][0]['acceptedAnswers']
+                    self.assertGreaterEqual(len(answers), 2)
+                    for answer in answers + task['examplesKo']:
+                        self.assertNotIn(form, answer)
+        for mode in ('practice', 'assessment'):
+            material = by_id['KP28:listening:01'][mode]['sourceKo']
+            self.assertIn('그 일 하나로 실력까지 판단하려던 건 아니었어요.', material)
+            self.assertNotIn('당신의 모든 능력', material)
+
     def test_published_phases_keep_required_grammar_and_four_skill_paths(self):
         bundle = build(ROOT)
         phases = json.loads((ROOT / 'tools/content_factory/cefr_matrix/phases.json').read_text(encoding='utf-8'))['phases']

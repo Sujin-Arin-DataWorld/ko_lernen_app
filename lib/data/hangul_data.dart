@@ -66,8 +66,8 @@ const List<HangulChar> consonants = [
   HangulChar(
     'ㄹ',
     'r/l',
-    "zwischen 'r' und 'l', vor Vokal gerollt",
-    "between 'r' and 'l'",
+    'Zwischen Vokalen tippt die Zungenspitze einmal kurz an. Am Silbenende klingt ㄹ wie ein l.',
+    'Between vowels, tap the tip of your tongue once. At the end of a syllable, ㄹ sounds like an l.',
     '라디오',
     'Radio',
     'radio',
@@ -93,7 +93,7 @@ const List<HangulChar> consonants = [
   HangulChar(
     'ㅅ',
     's',
-    "wie 's' in Sonne",
+    "stimmloses s, etwa wie 'ss' in Wasser",
     "like 's' in sun",
     '사과',
     'Apfel',
@@ -111,8 +111,8 @@ const List<HangulChar> consonants = [
   HangulChar(
     'ㅈ',
     'j',
-    "wie 'j' in Jahr",
-    "like 'j' in jam",
+    'Kurzer Verschluss mit anschließendem Zischlaut. Vergleiche 자 mit dem behauchten 차 und dem gespannten 짜.',
+    'A brief closure followed by a hushing sound. Compare 자 with aspirated 차 and tense 짜.',
     '자동차',
     'Auto',
     'car',

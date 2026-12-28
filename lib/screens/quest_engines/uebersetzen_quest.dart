@@ -1,4 +1,5 @@
 import '../../services/haptic_service.dart';
+
 import 'package:flutter/material.dart';
 
 import '../../l10n/generated/app_localizations.dart';
@@ -149,6 +150,7 @@ class _UebersetzenQuestState extends State<UebersetzenQuest> {
     }
     final t = AppL10n.of(context);
     final langCode = Localizations.localeOf(context).languageCode;
+    final orderedOptions = questDisplayOrder(_options.length, _prompt('de'));
 
     return QuestLayout(
       action: ScenarioQuestAction(
@@ -167,14 +169,14 @@ class _UebersetzenQuestState extends State<UebersetzenQuest> {
         children: [
           SoriPromptCard(sentence: _prompt(langCode)),
           const SizedBox(height: SoriGaps.questionToOptions),
-          for (final entry in _options.asMap().entries) ...[
+          for (final (position, index) in orderedOptions.indexed) ...[
             SoriAnswerTile(
-              key: ValueKey('answer-${entry.key}'),
-              label: (entry.value['ko'] as String?) ?? '',
-              index: entry.key,
-              state: _stateFor(entry.key),
-              selected: _selected == entry.key,
-              onTap: _resolved == null ? () => _select(entry.key) : null,
+              key: ValueKey('answer-$index'),
+              label: (_options[index]['ko'] as String?) ?? '',
+              index: position,
+              state: _stateFor(index),
+              selected: _selected == index,
+              onTap: _resolved == null ? () => _select(index) : null,
             ),
             const SizedBox(height: SoriGaps.optionGap),
           ],

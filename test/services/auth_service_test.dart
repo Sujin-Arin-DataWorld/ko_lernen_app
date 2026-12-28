@@ -493,6 +493,23 @@ void main() {
     },
   );
 
+  test('Facebook-only deletion reauthenticates and persists its recovery provider', () async {
+    final events = <String>[];
+    final operations = _FakeDeletionOperations(events)
+      ..providers = AuthProviderState.fromProviderIds(['facebook.com'])
+      ..requestResults.add(_operation(AccountOperationPhase.deletionRequested));
+    final sessions = _readySessions();
+    await AccountDeletionCoordinator(
+      operations: operations,
+      ownershipTransitions: _ownership(events, sessions),
+      sessions: sessions,
+    ).deleteAccount();
+    expect(events.first, 'facebook-reauth');
+    expect(operations.requestCalls, 1);
+    final journal = AccountDeletionJournal.fromJson(operations.journal!.toJson());
+    expect(journal.sourceProviders, {'facebook'});
+  });
+
   test(
     'a stale-version Apple revocation failure is deferred; deletion still completes',
     () async {
@@ -1966,6 +1983,11 @@ class _FakeDeletionOperations implements AccountDeletionOperations {
     if (googleReauthFailure case final failure?) {
       throw failure;
     }
+  }
+
+  @override
+  Future<void> reauthenticateWithFacebook() async {
+    events.add('facebook-reauth');
   }
 
   @override

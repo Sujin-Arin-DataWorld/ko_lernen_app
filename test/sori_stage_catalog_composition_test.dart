@@ -3,6 +3,7 @@ import 'dart:async';
 import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
+import 'package:ko_lernen_app/services/course_activity_scope.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -59,13 +60,14 @@ void main() {
       final controller = LearningFocusController()..value = focus;
       addTearDown(controller.dispose);
       final opened = <(String?, String)>[];
+      final modes = <Object?>[];
       await tester.pumpWidget(
         catalogTestApp(
           locale: 'de',
           scale: scale,
           showAll: false,
           controller: controller,
-          onOpen: (destination, id) => opened.add((id, destination.route)),
+          onOpen: (destination, id) { opened.add((id, destination.route)); modes.add(destination.arguments); },
         ),
       );
       await tester.pumpAndSettle();
@@ -109,6 +111,16 @@ void main() {
       await tester.tap(reviewTile);
       await tester.pumpAndSettle();
       expect(opened.last, (review.id, review.route));
+      expect(modes.last, CourseActivityMode.guided);
+      final free = find.byKey(const ValueKey('course-shelf-free-mode'));
+      await tester.ensureVisible(free);
+      await tester.tap(free);
+      await tester.pumpAndSettle();
+      final freeReview = find.byKey(const ValueKey('free-learning-tile-srs'));
+      await tester.ensureVisible(freeReview);
+      await tester.tap(freeReview);
+      await tester.pumpAndSettle();
+      expect(modes.last, CourseActivityMode.free);
       expect(shelf, findsOneWidget);
       final back = find.descendant(
         of: shelf,
@@ -256,7 +268,7 @@ void main() {
         }
         if (tab == SoriStageTab.learn) {
           expect(
-            find.text(focus.brief!.unit.title.pick(language)),
+            find.text(lookupAppL10n(Locale(language)).courseStudyTitle),
             findsWidgets,
           );
         }
@@ -287,6 +299,67 @@ void main() {
         }
       });
     }
+  }
+
+  for (final (tab, primary, route) in [
+    (SoriStageTab.learn, 'c5-course-start', '/course/study'),
+    (SoriStageTab.games, 'c5-game-start', '/course/practice'),
+  ]) {
+    testWidgets(
+      '${tab.name} primary opens the canonical course; named games keep their own routes',
+      (tester) async {
+        await viewport(tester, const Size(390, 844));
+        final routes = <RouteSettings>[];
+        await tester.pumpWidget(
+          catalogTestApp(
+            tab: tab,
+            showAll: false,
+            onGenerateRoute: (settings) {
+              routes.add(settings);
+              return MaterialPageRoute<void>(
+                settings: settings,
+                builder: (_) => const Scaffold(body: BackButton()),
+              );
+            },
+          ),
+        );
+        await tester.pumpAndSettle();
+        await tester.tap(find.byKey(ValueKey(primary)));
+        await tester.pumpAndSettle();
+        expect(routes.single.name, route);
+        expect(routes.single.arguments, isNull);
+        if (tab == SoriStageTab.games) {
+          await tester.tap(find.byType(BackButton));
+          await tester.pumpAndSettle();
+          final namedGames = {
+            'c5-overview-details': '/wordle',
+            'c5-game-chosung': '/chosung',
+            'c5-game-speed_match': '/speed_match',
+            'c5-game-sentence_arcade': '/satz_arcade',
+          };
+          for (final game in namedGames.entries) {
+            final button = find.byKey(ValueKey(game.key));
+            await tester.ensureVisible(button);
+            await tester.tap(button);
+            await tester.pumpAndSettle();
+            final start = find.descendant(
+              of: find.byType(SoriSheetShell),
+              matching: find.text(
+                lookupAppL10n(const Locale('en')).soriStageActivityStart,
+              ),
+            );
+            await tester.ensureVisible(start);
+            await tester.tap(start);
+            await tester.pumpAndSettle();
+            expect(routes.last.name, game.value);
+            expect(routes.last.arguments, CourseActivityMode.guided);
+            await tester.tap(find.byType(BackButton));
+            await tester.pumpAndSettle();
+          }
+        }
+        expect(tester.takeException(), isNull);
+      },
+    );
   }
 
   testWidgets(

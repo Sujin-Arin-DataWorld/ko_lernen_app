@@ -101,13 +101,14 @@ class QuestTracker {
     List<QuestProgress> progresses,
   ) async {
     for (final p in progresses) {
-      if (p.completed && p.completedAtIso == null) {
+      if (p.completed && p.completionVerified && p.completedAtIso == null) {
         // p.completedAtIso == null 은 "방금 도달" 의미 (computeAll 의 mark 참고)
         // 완료 marker 보다 보상 상자를 먼저 기록한다. 두 저장 사이에 앱이 꺼져도
         // 다음 실행에서 아직 완료되지 않은 퀘스트가 다시 계산되고, 이미 저장된
         // 상자를 확인한 뒤 marker 만 마무리한다. 같은 퀘스트의 보상 중복도 막는다.
-        await DecorationRewardService.ensurePendingBoxForQuest(p.questId);
-        await Storage.markQuestCompleted(p.questId);
+        if (!await DecorationRewardService.completeQuest(p.questId)) {
+          continue;
+        }
         // 2픽: 방금 완료한 퀘스트를 계 피드에 broadcast (축하 유도) — best-effort.
         // 보상 상자·완료 마커는 위에서 이미 로컬에 기록됐으므로, 소셜 계층이
         // 없거나(오프라인·미로그인) 실패해도 학습 보상은 유실되지 않는다.

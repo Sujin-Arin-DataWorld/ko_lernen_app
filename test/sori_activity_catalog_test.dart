@@ -85,7 +85,13 @@ void main() {
       expect(entry.reward.activityId, entry.id, reason: entry.id);
       expect(entry.reward.condition.de.trim(), isNotEmpty, reason: entry.id);
       expect(entry.reward.condition.en.trim(), isNotEmpty, reason: entry.id);
-      expect(entry.reward.items, isNotEmpty, reason: entry.id);
+      // The workbook saves navigation and practice. Its catalog entry makes
+      // no reward promise for a self-checked answer or a reviewed gate.
+      expect(
+        entry.reward.items,
+        entry.id == 'course' ? isEmpty : isNotEmpty,
+        reason: entry.id,
+      );
       expect(entry.iconName.trim(), isNotEmpty, reason: entry.id);
     }
   });

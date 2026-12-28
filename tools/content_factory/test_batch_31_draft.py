@@ -77,6 +77,7 @@ from distractor_rules import (  # noqa: E402
 import scan_grammar_level as SGL  # noqa: E402
 import relevel_ledger  # noqa: E402
 from cefr_lexicon import CefrLexicon, GrammarIndex  # noqa: E402
+from vocab_headword_continuity import frozen_source_rows
 
 DRAFTS = REPO_ROOT / "tools/content_factory/drafts"
 VOCAB_CSV = REPO_ROOT / "assets/data/korean_vocab.csv"
@@ -190,7 +191,7 @@ class TestBatch31PromotedToLiveAssets(unittest.TestCase):
     def test_every_headword_is_live_exactly_once(self):
         from collections import Counter as _Counter
         draft_rows = _load_vocab_rows(DRAFTS / "batch_31_a2_rows.csv")
-        live_rows = _load_vocab_rows(VOCAB_CSV)
+        live_rows = frozen_source_rows(_load_vocab_rows(VOCAB_CSV))
         live_counts = _Counter(r["korean"] for r in live_rows)
         for row in draft_rows:
             self.assertEqual(
@@ -743,7 +744,7 @@ class TestBatch31Packs(unittest.TestCase):
         every order above 12 must be a ledger-recorded move INTO this level."""
         manifest = _load_json(DRAFTS / "batch_31_a2_reinforcement_manifest.json")
         draft_rows = _load_vocab_rows(DRAFTS / "batch_31_a2_rows.csv")
-        live_rows = _load_vocab_rows(VOCAB_CSV)
+        live_rows = frozen_source_rows(_load_vocab_rows(VOCAB_CSV))
         ledger = relevel_ledger.load_ledger()
         draft_counts = Counter(r["pack_id"] for r in draft_rows)
         live_by_pack: dict[str, list[dict]] = {}

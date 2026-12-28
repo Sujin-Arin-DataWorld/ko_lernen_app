@@ -93,7 +93,7 @@ abstract final class QuestActionResolver {
       QuestSource.streakDays => QuestAction(
         questId: questId,
         labelKey: QuestActionLabelKey.openToday,
-        route: '/course/mission',
+        route: '/course/study',
       ),
       QuestSource.friendsCount => QuestAction(
         questId: questId,

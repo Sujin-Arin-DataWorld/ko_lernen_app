@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark"><title>Han­geulSori · Lernen · Lernpfad</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#102e27}body{display:grid;place-items:center;overflow:hidden}
+[hidden]{display:none!important}button{touch-action:manipulation;border:0;background:transparent;padding:0;cursor:pointer;color:inherit}
+button:focus-visible,[tabindex]:focus-visible{outline:2px solid #c0893e;outline-offset:-3px;border-radius:4px}
+.phone{position:relative;isolation:isolate;width:min(100%,460px);height:min(100dvh,920px);overflow:hidden;background:#033f31 center/cover;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+.art{display:block;position:relative;pointer-events:none}.art img{position:absolute;display:block;pointer-events:none;user-select:none;max-width:none}
+.hub{position:absolute;inset:0;display:grid;place-items:center}.hubFrame{position:relative}.hubFrame>img{display:block;width:100%;height:100%;user-select:none}
+.enter{position:absolute;left:4%;top:68.9%;width:46%;height:20.9%;border-radius:8px}
+.page{height:100%;min-height:0;display:grid;grid-template-rows:clamp(77px,12.4dvh,109px) minmax(0,1fr) clamp(55px,7.8dvh,72px);position:relative}
+.tools{position:relative}.back{position:absolute;left:4px;top:0;width:48px;height:48px;display:grid;place-items:center}.back .art{width:12px;height:21px}
+.wallet{position:absolute;right:60px;top:9px;height:27px;width:77px;border:1px solid #ad8b4e;background:#123e32;border-radius:17px;display:flex;align-items:center;padding:2px 6px;gap:3px}
+.wallet .coin{width:22px;height:22px}.digits{display:flex;align-items:center;justify-content:center;gap:1px}.digits .art{height:100%;width:var(--w)}
+.wallet .digits{height:18px;flex:1}.gear{position:absolute;right:16px;top:8px;width:28px;height:28px}
+.heading{position:absolute;bottom:2px;left:4.7%;width:46%;height:53%}
+.level{position:absolute;right:18px;bottom:8px;height:31px;width:65px;display:flex;align-items:end;gap:1px}.level .base{width:43px;height:30px}.level .suffix{width:19px;height:21px}
+.sheet{position:relative;margin:0 6px 6px;min-height:0;isolation:isolate}.paper{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;filter:drop-shadow(0 2px 3px #162c22a0)}
+.themen{position:absolute;right:2px;top:0;z-index:3;width:31%;height:43px;transform:translateY(-27%)}.themen .plate{position:absolute;inset:0}.themen .word{position:absolute;inset:22% 17% 23% 23%}
+.stage-area{position:absolute;top:2.4%;left:5%;right:3%;height:55.3%;display:grid;place-items:center}
+.instrument{position:relative;aspect-ratio:1;touch-action:none;user-select:none;-webkit-tap-highlight-color:transparent;cursor:grab;
+mask-image:linear-gradient(to right,transparent 0%,black 8%,black 92%,transparent 100%),linear-gradient(to bottom,transparent 0%,black 8%,black 94%,transparent 100%);mask-composite:intersect}
+.instrument:active{cursor:grabbing}.instrument img,.instrument canvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;user-select:none}
+.topic{position:absolute;top:58.3%;bottom:3.7%;left:5.7%;right:3%;display:grid;grid-template-rows:clamp(39px,6.8dvh,61px) minmax(0,1fr);gap:3px}
+.topic-head{position:relative;display:grid;grid-template-columns:clamp(46px,15%,70px) minmax(0,1fr) 40px;align-items:center}
+.badge{width:100%;height:36px;position:relative}.badge>.art{position:absolute;inset:0}.badge .digits{position:absolute;inset:22% 19%;gap:2px}
+.title-art{height:91%;margin:0 4px;min-height:0}.scene-art{height:100%;width:100%;min-height:0}
+.step-controls{position:absolute;bottom:1.2%;right:2.4%;display:flex;gap:0;z-index:2}
+.step-controls button{width:48px;height:48px;display:grid;place-items:center}.step-controls .art{width:10px;height:17px;filter:brightness(.48)}
+.next .art{transform:rotate(180deg)}.step-controls button:disabled{opacity:.23;cursor:default}
+.dock{border-radius:8px 8px 0 0;background:linear-gradient(110deg,#f6dfbd,#fae8c8 48%,#f3dbb7);display:flex;align-items:center;justify-content:center;gap:2px;position:relative}
+.dock .calendar{width:12%;height:69%}.navGroup{height:83%;width:67%;position:relative}.navGroup>.art{position:absolute;inset:0}
+.book-home{height:100%;width:25%;position:absolute;top:0;left:0}.book-home:after{content:"";position:absolute;bottom:0;left:25%;right:25%;height:3px;background:#35745c;border-radius:4px}
+.index{position:absolute;inset:7.5% 3.8% 2.5% 6.5%;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,minmax(0,1fr));gap:0 5%}
+.index button{position:relative;padding:2px 1px 5px;display:grid;grid-template-rows:53% 45%;border-bottom:1px solid #a87b423a}
+.index button:last-child,.index button:nth-last-child(2){border-bottom:0}.index button[aria-current=true]:after{content:"";position:absolute;bottom:2px;left:40%;right:40%;height:3px;border-radius:2px;background:#3e6a51}
+.index button .art{width:100%;height:100%}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-height:520px) and (orientation:landscape){.phone{width:min(100%,780px)}.page{grid-template-rows:53px minmax(0,1fr) 48px}.heading{width:22%;height:72%;left:11%}.level{right:148px;bottom:10px}.stage-area{left:3%;right:50%;height:88%;top:5%}.topic{left:49%;right:5%;top:17%;bottom:6%}.index{grid-template-columns:repeat(5,1fr);grid-template-rows:1fr 1fr}}
+</style></head>
+<body><main class="phone">
+<section class="hub" aria-label="Lernen"><div class="hubFrame"><img id="hubArt" alt="Lernen. Auf der unteren linken Buchseite öffnet sich der Lernpfad."><button class="enter" aria-label="Lernpfad öffnen"></button></div></section>
+<section class="page" hidden aria-label="Lernpfad A1.1">
+ <header class="tools"><button class="back" aria-label="Zurück zu Lernen"><span class="art" data-art="back"></span></button>
+ <div class="wallet" role="img" aria-label="120 Yeopjeon, Beispielstand"><span class="art coin" data-art="coin"></span><span class="digits" data-number="120"></span></div>
+ <span class="art gear" data-art="gear" role="img" aria-label="Einstellungen"></span>
+ <span class="art heading" data-art="lernpfad" role="img" aria-label="Lernpfad"></span><span class="level" role="img" aria-label="A1.1"><span class="art base" data-art="level"></span><span class="art suffix" data-art="suffix"></span></span></header>
+ <section class="sheet"><img class="paper" alt="" draggable="false">
+ <button class="themen" aria-expanded="false" aria-label="Themenübersicht öffnen"><span class="art plate" data-art="tab-material"></span><span class="art word" data-art="tab-text"></span></button>
+ <div class="stage-area"><div class="instrument" role="group" tabindex="0" aria-label="Drehbare Sternkugel" aria-describedby="gesture"><img id="instrumentBase" alt=""><canvas aria-hidden="true"></canvas><img id="brass" alt=""></div></div>
+ <p class="sr" id="gesture">In jede Richtung drehen und zum Anhalten loslassen. Drehe auf demselben Weg zurück, um vorherige Themen zu sehen. Die Pfeiltasten wechseln das Thema.</p>
+ <section class="topic" aria-label="Aktuelles Thema"><div class="topic-head"><div class="badge"><span class="art" data-art="bookmark"></span><span class="digits" id="topicDigits" aria-hidden="true"></span></div><div class="art title-art"></div></div><div class="art scene-art"></div></section>
+ <div class="step-controls"><button class="previous" aria-label="Vorheriges Thema"><span class="art" data-art="back"></span></button><button class="next" aria-label="Nächstes Thema"><span class="art" data-art="back"></span></button></div>
+ <section class="index" aria-label="Zehn Themen in A1.1" hidden></section><span class="sr" id="spoken" aria-live="polite"></span>
+ </section>
+ <nav class="dock" aria-label="Navigation"><span class="art calendar" data-art="day"></span><div class="navGroup"><span class="art" data-art="nav-sheet"></span><button class="book-home" aria-label="Zurück zum Tab Lernen"></button></div></nav>
+</section></main>
+<script id="payload" type="application/json">@@ASSETS@@</script>
+<script>@@SKY@@</script><script>@@APP@@</script></body></html>

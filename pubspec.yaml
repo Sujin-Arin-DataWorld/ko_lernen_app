@@ -53,6 +53,7 @@ dependencies:
   # 6.x line in this maintenance batch so account-link/recovery semantics stay
   # stable across Android, iOS, and Web.
   google_sign_in:          ^6.3.0
+  flutter_facebook_auth:   ^7.3.2
   cloud_firestore:         ^6.10.2
   firebase_remote_config:  ^6.7.1   # v6.0 palette kill-switch (dancheong ↔ teal)
   firebase_analytics: ^12.6.1
@@ -93,6 +94,8 @@ dependencies:
   url_launcher: ^6.3.2
   sign_in_with_apple: ^8.1.0
   crypto: ^3.0.7
+  flutter_contacts: ^2.6.0
+  phone_numbers_parser: ^9.0.29
   video_player: ^2.11.1
   flutter_native_splash: ^2.4.2
   cloud_functions: ^6.5.1
@@ -126,6 +129,7 @@ dev_dependencies:
 flutter:
   shaders:
     - shaders/dokkaebi_flame_frame.frag
+    - shaders/course_globe.frag
   # Runner deliberately uses CocoaPods only. Flutter 3.44 enables SwiftPM by
   # default on macOS; without this project-level override, Xcode Cloud sends
   # supported plugins (including audioplayers_darwin) to the removed
@@ -137,6 +141,14 @@ flutter:
   generate: true                   # für ARB Localisations
 
   assets:
+    - assets/five_tabs/scenes.json
+    - assets/quests/lettering/de/
+    - assets/quests/lettering/en/
+    - assets/five_tabs/art/
+    - assets/five_tabs/globe/
+    - assets/spielprofil/
+    - assets/profile/
+    - assets/five_tabs/art/
     - assets/illustrations/ildu_r16_support/construction/left/
     - assets/illustrations/ildu_r16_support/construction/shrine/
     - assets/illustrations/ildu_r16_support/lessons/
@@ -167,7 +179,10 @@ flutter:
     - assets/illustrations/c_listening/
     - assets/illustrations/approved_games/
     - assets/illustrations/einleitung_generated/
+    - assets/illustrations/cta_images/
+    - assets/illustrations/cta_masters/gold-weiter.png
     - assets/data/
+    - assets/data/course_visuals/
     - assets/illustrations/concept_c/hangul_start/
     # Approved R16 renders, losslessly packaged with exact process identities.
     - assets/illustrations/ildu_r16/
@@ -179,6 +194,9 @@ flutter:
     - docs/data/cultural_glossary.json
     - assets/icons/
     - assets/illustrations/hanok/
+    # Ruin and rebuilding scenes, private until ENABLE_UNFINISHED_HANOK ships.
+    - assets/illustrations/hanok_ruin/
+    - assets/illustrations/travelers/
     # hanok_compound/ (동결 프로토타입, lib/ 참조 0건) — 번들에서 제외해 ~11MB 절감.
     # #208(360d61c8)에서 삭제됨 — 필요시 f29f87e7 참조.
     # - assets/illustrations/hanok_compound/
@@ -188,6 +206,7 @@ flutter:
     - assets/illustrations/reward/
     - assets/illustrations/rewards/najeon/
     - assets/illustrations/stamps/
+    - assets/illustrations/milestones/
     - assets/illustrations/dancheong_studio/v1/
     - assets/illustrations/concept_c/spiele_preview/
     - assets/illustrations/concept_c/
@@ -303,6 +322,36 @@ flutter:
   # OFL: Paperlogy for interface lettering; Noto Sans KR for learning copy.
   # Both families contain Korean, German and English glyphs (font bundle guard).
   fonts:
+    - family: FiveGold
+      fonts:
+        - asset: assets/five_tabs/fonts/gold.ttf
+    - family: FiveLevel
+      fonts:
+        - asset: assets/five_tabs/fonts/stufe.ttf
+    - family: FiveLesson
+      fonts:
+        - asset: assets/five_tabs/fonts/heutelektion.ttf
+    - family: FiveLearn
+      fonts:
+        - asset: assets/five_tabs/fonts/lerneninhalt.ttf
+    - family: FiveGame
+      fonts:
+        - asset: assets/five_tabs/fonts/spieleinhalt.ttf
+    - family: FiveHanokRegister
+      fonts:
+        - asset: assets/five_tabs/fonts/hanokregister.ttf
+    - family: FiveHanokAction
+      fonts:
+        - asset: assets/five_tabs/fonts/hanokaktion.ttf
+    - family: FiveQuest
+      fonts:
+        - asset: assets/five_tabs/fonts/belohnungenaufgabe.ttf
+    - family: FiveHeading
+      fonts:
+        - asset: assets/five_tabs/fonts/aufgabenkopf.ttf
+    - family: FiveNumber
+      fonts:
+        - asset: assets/five_tabs/fonts/lektionszahl.ttf
     - family: SilbenPlex
       fonts:
         - asset: assets/fonts/IBMPlexSans/IBMPlexSans-Variable.ttf

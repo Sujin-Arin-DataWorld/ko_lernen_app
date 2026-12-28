@@ -1,0 +1,971 @@
+[
+  {
+    "tab": "Heute",
+    "kind": "title",
+    "label": "Heute",
+    "png": "originals/Heute-1.png",
+    "bounds": [
+      53,
+      52,
+      2063,
+      629
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Heute-lettering.png",
+    "originalSha256": "a7839ad8c2ba7276634e8eef9091362051d183c8f60ea464b77a1f10d2d814c1",
+    "fontCodepoint": "U+E000"
+  },
+  {
+    "tab": "Heute",
+    "kind": "action",
+    "label": "Im Laden etwas finden",
+    "png": "originals/Heute-2.png",
+    "bounds": [
+      292,
+      112,
+      1611,
+      505
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Im-Laden-lesson-example.png",
+    "originalSha256": "44dc41df5b70b7a72f779762a77ebf105d6da7e7a081b4b085481d3a23961bcd",
+    "fontCodepoint": "U+E001"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "title",
+    "label": "Lernen",
+    "png": "originals/Lernen-3.png",
+    "bounds": [
+      73,
+      30,
+      2048,
+      644
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Lernen.png",
+    "originalSha256": "40fb11a11ae38ef4a604517f9a2dddf2d1e5f5822db5f9c823e632f4acddd984",
+    "fontCodepoint": "U+E000"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "content",
+    "label": "Aussprache",
+    "png": "originals/Lernen-4.png",
+    "bounds": [
+      49,
+      166,
+      2063,
+      408
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Aussprache.png",
+    "originalSha256": "9bb290967aa5396a091fbf6dafb9438107dd04a52aacf0c77ae2d9519a5e15e0",
+    "fontCodepoint": "U+E001"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "content",
+    "label": "Wortpakete",
+    "png": "originals/Lernen-5.png",
+    "bounds": [
+      50,
+      179,
+      2067,
+      393
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Wortpakete.png",
+    "originalSha256": "ebb61ad839e7d47059efa5806c5e481bc78f72076ed32f4d870b7e7c7e16a12e",
+    "fontCodepoint": "U+E002"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "content",
+    "label": "Hören",
+    "png": "originals/Lernen-6.png",
+    "bounds": [
+      318,
+      163,
+      1535,
+      401
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Hoeren.png",
+    "originalSha256": "d2fa9280c571c45ed332c567ed8a4e21228c0836bf0caac6a099325575b9c296",
+    "fontCodepoint": "U+E003"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "content",
+    "label": "Grammatik",
+    "png": "originals/Lernen-7.png",
+    "bounds": [
+      70,
+      177,
+      2037,
+      328
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Grammatik.png",
+    "originalSha256": "3240a8513f3d9713f01495e5099bb8bd6acb3550c8420375a0596976f92f3cee",
+    "fontCodepoint": "U+E004"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "content",
+    "label": "Alltagsszenen",
+    "png": "originals/Lernen-8.png",
+    "bounds": [
+      52,
+      171,
+      2086,
+      388
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Alltagsszenen.png",
+    "originalSha256": "a0d88343e761b8dc6a23f12aefcb1fa67c539a93f9a3852c1bc71154d3f49fcf",
+    "fontCodepoint": "U+E005"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "content",
+    "label": "Hangul",
+    "png": "originals/Lernen-9.png",
+    "bounds": [
+      264,
+      129,
+      1644,
+      512
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Hangul.png",
+    "originalSha256": "0d73bac52c3dc1164b2b6a3d094eb392a3fbc71def36c792c87fc09f1c8072c5",
+    "fontCodepoint": "U+E006"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "content",
+    "label": "Buchstabe des Tages",
+    "png": "originals/Lernen-10.png",
+    "bounds": [
+      41,
+      221,
+      2091,
+      277
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "buchstabe.png",
+    "originalSha256": "35ee391c272005027e9c1fd874b9374ece69f04d77edd5883dbbdf1cd940d447",
+    "fontCodepoint": "U+E007"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "content",
+    "label": "Wiederholen",
+    "png": "originals/Lernen-11.png",
+    "bounds": [
+      52,
+      188,
+      2079,
+      318
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "wiederholen.png",
+    "originalSha256": "08244a99516727f1eaecfb50d58e4077009dc82c574241a34654fd05e8b1c77a",
+    "fontCodepoint": "U+E008"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "content",
+    "label": "Meine Wörter",
+    "png": "originals/Lernen-12.png",
+    "bounds": [
+      41,
+      201,
+      2102,
+      303
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "meine-woerter.png",
+    "originalSha256": "482676c68eda62fa217ad2b88b94f1292a86a259805e3376ff5bf38670f9718e",
+    "fontCodepoint": "U+E009"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "content",
+    "label": "Buch fotografieren",
+    "png": "originals/Lernen-13.png",
+    "bounds": [
+      39,
+      208,
+      2103,
+      310
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "buch-fotografieren.png",
+    "originalSha256": "4d221c6d19e11a0f14bed4b3b6a573599d2093c3931e48d2daaf121ce0950dea",
+    "fontCodepoint": "U+E00A"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "content",
+    "label": "Small Talk",
+    "png": "originals/Lernen-14.png",
+    "bounds": [
+      113,
+      176,
+      1952,
+      346
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "small-talk.png",
+    "originalSha256": "6934ad8fadd7b7a4ada65ef003a739bf61ef11874abc4c8ee428cf3e6322d540",
+    "fontCodepoint": "U+E00B"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "content",
+    "label": "Nuancen & Gegenteile",
+    "png": "originals/Lernen-15.png",
+    "bounds": [
+      40,
+      239,
+      2099,
+      245
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "nuancen.png",
+    "originalSha256": "cdeacdaef5c70214b30187915067b7986623d498b7d829519b90bd91fbd9bb86",
+    "fontCodepoint": "U+E00C"
+  },
+  {
+    "tab": "Spiele",
+    "kind": "content",
+    "label": "Silben-Rätsel",
+    "png": "originals/Spiele-16.png",
+    "bounds": [
+      46,
+      208,
+      2096,
+      323
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "silben.png",
+    "originalSha256": "c38538ba4dfa5edce7cd4c5df4f13eb032472386b260d75b46c977c5f71ffe8a",
+    "fontCodepoint": "U+E000"
+  },
+  {
+    "tab": "Spiele",
+    "kind": "content",
+    "label": "Anlaut-Quiz",
+    "png": "originals/Spiele-17.png",
+    "bounds": [
+      77,
+      175,
+      2017,
+      390
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "anlaut.png",
+    "originalSha256": "70bd625ae635ebacac1dcf5154d53298473b05c4dbb45fe4e5b4f0dfb3a71019",
+    "fontCodepoint": "U+E001"
+  },
+  {
+    "tab": "Spiele",
+    "kind": "content",
+    "label": "Lückentext",
+    "png": "originals/Spiele-18.png",
+    "bounds": [
+      77,
+      185,
+      2024,
+      342
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "luecken.png",
+    "originalSha256": "e1ae645d0a3207ac432e76db2525a9d5eb28c29081dd4425af4e898727064e5f",
+    "fontCodepoint": "U+E002"
+  },
+  {
+    "tab": "Spiele",
+    "kind": "content",
+    "label": "Satz-Arcade",
+    "png": "originals/Spiele-19.png",
+    "bounds": [
+      75,
+      179,
+      2024,
+      337
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "satz.png",
+    "originalSha256": "508500b07d101427239a102e108420be762e682eef6c5e10d06510768ba5a835",
+    "fontCodepoint": "U+E003"
+  },
+  {
+    "tab": "Spiele",
+    "kind": "content",
+    "label": "Blitz-Paare",
+    "png": "originals/Spiele-20.png",
+    "bounds": [
+      84,
+      180,
+      2021,
+      348
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "blitz.png",
+    "originalSha256": "fd8abe1feac4d7528f15762bf4dcdcafaf964d1fd9289c052631045550bfdfaa",
+    "fontCodepoint": "U+E004"
+  },
+  {
+    "tab": "Spiele",
+    "kind": "content",
+    "label": "Wortkette",
+    "png": "originals/Spiele-21.png",
+    "bounds": [
+      97,
+      176,
+      2002,
+      360
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "wortkette.png",
+    "originalSha256": "391663edd27ea3747ed26cb83fa2e3af0a0e40abe070713104a59246677e6015",
+    "fontCodepoint": "U+E005"
+  },
+  {
+    "tab": "Spiele",
+    "kind": "content",
+    "label": "Tageschallenge",
+    "png": "originals/Spiele-22.png",
+    "bounds": [
+      52,
+      193,
+      2086,
+      356
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "daily-ivory.png",
+    "originalSha256": "fdbdd50529da94d6960e9f0f3f8acaa152cdbab1dac9b48b0b63b6fd84f603b3",
+    "fontCodepoint": "U+E006"
+  },
+  {
+    "tab": "Spiele",
+    "kind": "content",
+    "label": "Eigene Wörter üben",
+    "png": "originals/Spiele-23.png",
+    "bounds": [
+      50,
+      224,
+      2081,
+      286
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "own.png",
+    "originalSha256": "1be0229de07881f2e87fffdf567eaf510c602d7b933aa4fe819764df8032d36d",
+    "fontCodepoint": "U+E007"
+  },
+  {
+    "tab": "Spiele",
+    "kind": "content",
+    "label": "Karten lernen",
+    "png": "originals/Spiele-24.png",
+    "bounds": [
+      71,
+      187,
+      2046,
+      315
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "cards.png",
+    "originalSha256": "c203061ea61fffd6ef614f5a0a3228281f9edf0db19a5c50851906b0150c29a4",
+    "fontCodepoint": "U+E008"
+  },
+  {
+    "tab": "Spiele",
+    "kind": "content",
+    "label": "Paare finden",
+    "png": "originals/Spiele-25.png",
+    "bounds": [
+      85,
+      191,
+      2023,
+      315
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "pairs.png",
+    "originalSha256": "b8d8ed485619e05f0467327f38d99578a1833834ac34416816d1be435f6cb0d5",
+    "fontCodepoint": "U+E009"
+  },
+  {
+    "tab": "Spiele",
+    "kind": "content",
+    "label": "Schreiben",
+    "png": "originals/Spiele-26.png",
+    "bounds": [
+      104,
+      175,
+      1972,
+      372
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "typing.png",
+    "originalSha256": "51c436de239816fa52a5c4631c24d69f9ef89e16853c082b0635954801a6b467",
+    "fontCodepoint": "U+E00A"
+  },
+  {
+    "tab": "Spiele",
+    "kind": "content",
+    "label": "Quiz",
+    "png": "originals/Spiele-27.png",
+    "bounds": [
+      439,
+      134,
+      1274,
+      512
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "quiz.png",
+    "originalSha256": "e66df4251d9ad4576c4aec7aafcd2a7721c79ce1b8c00c0ca7ef31fad5ebd078",
+    "fontCodepoint": "U+E00B"
+  },
+  {
+    "tab": "Hanok",
+    "kind": "title",
+    "label": "Mein Hanok",
+    "png": "originals/Hanok-28.png",
+    "bounds": [
+      151,
+      200,
+      1876,
+      301
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Mein-Hanok.png",
+    "originalSha256": "c789272403e6705f195a30052619200ee15b8b863e7ec3e08781783876f40c73",
+    "fontCodepoint": "U+E000"
+  },
+  {
+    "tab": "Hanok",
+    "kind": "title",
+    "label": "Gye",
+    "png": "originals/Hanok-29.png",
+    "bounds": [
+      347,
+      106,
+      1016,
+      624
+    ],
+    "size": [
+      1774,
+      887
+    ],
+    "original": "Gye.png",
+    "originalSha256": "2e67e47666b7e4284521e9d8586bcfcaccd741e19314b2d544048bd481156aa0",
+    "fontCodepoint": "U+E001"
+  },
+  {
+    "tab": "Hanok",
+    "kind": "title",
+    "label": "Dancheong",
+    "png": "originals/Hanok-30.png",
+    "bounds": [
+      101,
+      193,
+      1972,
+      397
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Dancheong.png",
+    "originalSha256": "24cf1b992edbbe7903536960896fb72e098cc1ddfd810add5110a10c12ef89c2",
+    "fontCodepoint": "U+E002"
+  },
+  {
+    "tab": "Hanok",
+    "kind": "action",
+    "label": "Muster",
+    "png": "originals/Hanok-31.png",
+    "bounds": [
+      401,
+      187,
+      1377,
+      343
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Muster.png",
+    "originalSha256": "1eb2ebb8e698a2e75b929616e657ae67e553eaf2571ffe8cfc768882c2bfa49c",
+    "fontCodepoint": "U+E003"
+  },
+  {
+    "tab": "Hanok",
+    "kind": "action",
+    "label": "Kunstwerke",
+    "png": "originals/Hanok-32.png",
+    "bounds": [
+      194,
+      222,
+      1778,
+      268
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Kunstwerke.png",
+    "originalSha256": "b2688028421785a285e1668adb73c565e3cee4e951f00468013d9c5db9ea1243",
+    "fontCodepoint": "U+E004"
+  },
+  {
+    "tab": "Hanok",
+    "kind": "action",
+    "label": "Ohne Gruppe weiterlernen",
+    "png": "originals/Hanok-33.png",
+    "bounds": [
+      45,
+      254,
+      2082,
+      212
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "solo.png",
+    "originalSha256": "a07d7784301cc5a5fd568df17379c2caf66251fa9300a6d6311f05c428fc6a23",
+    "fontCodepoint": "U+E005"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "level",
+    "label": "A1",
+    "png": "originals/Lernen-34.png",
+    "bounds": [
+      108,
+      112,
+      1348,
+      813
+    ],
+    "size": [
+      1536,
+      1024
+    ],
+    "original": "A1.png",
+    "originalSha256": "c220f27affa19e4f911ea210f7296235cb2d5ab6d2da14c86a443c438d4c184d",
+    "fontCodepoint": "U+E00D"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "level",
+    "label": "A2",
+    "png": "originals/Lernen-35.png",
+    "bounds": [
+      95,
+      106,
+      1368,
+      816
+    ],
+    "size": [
+      1536,
+      1024
+    ],
+    "original": "A2.png",
+    "originalSha256": "2e402cd5fd681d8453dd3c8c6ced0c26ff356414e07a516411e79b024e4e3518",
+    "fontCodepoint": "U+E00E"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "level",
+    "label": "B1",
+    "png": "originals/Lernen-36.png",
+    "bounds": [
+      148,
+      109,
+      1308,
+      817
+    ],
+    "size": [
+      1536,
+      1024
+    ],
+    "original": "B1.png",
+    "originalSha256": "bb8e42a635d062acdbb8bf0d4927014951ec662fb67c3c63303e4775ff2d1366",
+    "fontCodepoint": "U+E00F"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "level",
+    "label": "B2",
+    "png": "originals/Lernen-37.png",
+    "bounds": [
+      133,
+      107,
+      1308,
+      816
+    ],
+    "size": [
+      1536,
+      1024
+    ],
+    "original": "B2.png",
+    "originalSha256": "9dfdd6d943b4397e6cac35a50cda2f564a9d83e66e3acf212bb77d9b1020f172",
+    "fontCodepoint": "U+E010"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "level",
+    "label": "C1",
+    "png": "originals/Lernen-38.png",
+    "bounds": [
+      115,
+      113,
+      1332,
+      823
+    ],
+    "size": [
+      1536,
+      1024
+    ],
+    "original": "C1.png",
+    "originalSha256": "422b4bca424e2bdcf4e86f7d07bd52b4d7af310b61170883525ea83f3e1f3114",
+    "fontCodepoint": "U+E011"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "level",
+    "label": "C2",
+    "png": "originals/Lernen-39.png",
+    "bounds": [
+      118,
+      118,
+      1320,
+      823
+    ],
+    "size": [
+      1536,
+      1024
+    ],
+    "original": "C2.png",
+    "originalSha256": "7a7c6de4c0ef0c8a3662ceefae359a428ee910e16688637c5b8ed70c74fea48f",
+    "fontCodepoint": "U+E012"
+  },
+  {
+    "tab": "Belohnungen",
+    "kind": "quest",
+    "label": "Erste neue Einheit",
+    "png": "originals/Belohnungen-40.png",
+    "bounds": [
+      68,
+      243,
+      2048,
+      211
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "unit1.png",
+    "originalSha256": "b7f2f24d8e56c977d59ac119880c0e3af4d33d5895cce5e2828de5feae3d908b",
+    "fontCodepoint": "U+E000"
+  },
+  {
+    "tab": "Belohnungen",
+    "kind": "quest",
+    "label": "Zweite neue Einheit",
+    "png": "originals/Belohnungen-41.png",
+    "bounds": [
+      66,
+      241,
+      2043,
+      212
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "unit2.png",
+    "originalSha256": "99cd7eb6e4a6cc19a54c0953573d701d09a6e4c3e50ee56f41262a72d8138b7e",
+    "fontCodepoint": "U+E001"
+  },
+  {
+    "tab": "Belohnungen",
+    "kind": "quest",
+    "label": "Wortkette",
+    "png": "originals/Belohnungen-42.png",
+    "bounds": [
+      115,
+      182,
+      1942,
+      361
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "wordchain.png",
+    "originalSha256": "43214f8d3ac3da72f23ac6236b13ed6134ff29989f8fece8facbf9edbeb7e209",
+    "fontCodepoint": "U+E002"
+  },
+  {
+    "tab": "Belohnungen",
+    "kind": "amount",
+    "label": "+20",
+    "png": "originals/Belohnungen-43.png",
+    "bounds": [
+      123,
+      70,
+      1665,
+      735
+    ],
+    "size": [
+      1920,
+      819
+    ],
+    "original": "plus20.png",
+    "originalSha256": "6a56b1543669c3e658b9d590336cc3ff2f022b1a96b024602d6d80ec5e442ce9",
+    "fontCodepoint": "U+E003"
+  },
+  {
+    "tab": "Belohnungen",
+    "kind": "amount",
+    "label": "+10",
+    "png": "originals/Belohnungen-44.png",
+    "bounds": [
+      241,
+      173,
+      1264,
+      594
+    ],
+    "size": [
+      1756,
+      896
+    ],
+    "original": "plus10.png",
+    "originalSha256": "0d4ccd1c6ec115ce101cbfb33138f448f8e2f93123e6dbf84cdba869e59eb085",
+    "fontCodepoint": "U+E004"
+  },
+  {
+    "tab": "Belohnungen",
+    "kind": "title",
+    "label": "Belohnungen",
+    "png": "originals/Belohnungen-45.png",
+    "bounds": [
+      34,
+      142,
+      2115,
+      473
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Belohnungen.png",
+    "originalSha256": "f77741d807704dd7f829645c081a4677a000f083524205e671e72a93d712b7ad",
+    "fontCodepoint": "U+E005"
+  },
+  {
+    "tab": "Belohnungen",
+    "kind": "quest",
+    "label": "Aufgaben",
+    "png": "originals/Belohnungen-46.png",
+    "bounds": [
+      148,
+      148,
+      1871,
+      473
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "Aufgaben.png",
+    "originalSha256": "f717fbb8bef378f7ede560f96033120381c87d990fd9dfe34dbefd1f29c1f611",
+    "fontCodepoint": "U+E006"
+  },
+  {
+    "tab": "Hanok",
+    "kind": "action",
+    "label": "Dein erstes Buch wartet",
+    "png": "originals/Hanok-47.png",
+    "bounds": [
+      35,
+      249,
+      2103,
+      192
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "HanokTitle.png",
+    "originalSha256": "3e6859f000becbb3cbf454170236c4fcb49809755b068eb99964eeb321706a13",
+    "fontCodepoint": "U+E006"
+  },
+  {
+    "tab": "Hanok",
+    "kind": "action",
+    "label": "Ein Team, ein Wochenziel",
+    "png": "originals/Hanok-48.png",
+    "bounds": [
+      43,
+      251,
+      2089,
+      212
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "GyeTitle.png",
+    "originalSha256": "fc0a4f348df58dbc91e39d139ca2a7502f0f6397ab1397f71c1589b024a4c617",
+    "fontCodepoint": "U+E007"
+  },
+  {
+    "tab": "Hanok",
+    "kind": "action",
+    "label": "Ran an die Farben!",
+    "png": "originals/Hanok-49.png",
+    "bounds": [
+      59,
+      227,
+      2059,
+      248
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "DancheongTitle.png",
+    "originalSha256": "553522be659aeedc49807cd3070d95ba40c49c2231002b013e5dc49b797bd6b5",
+    "fontCodepoint": "U+E008"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "title",
+    "label": "Lernpfad",
+    "png": "originals/Lernen-50.png",
+    "bounds": [
+      151,
+      132,
+      1870,
+      479
+    ],
+    "size": [
+      2172,
+      724
+    ],
+    "original": "atlasWord.png",
+    "originalSha256": "207b46c083cfb4bb54fb9cf14c48363e072539bb59df6527b0ee4ce2ee24fa70",
+    "fontCodepoint": "U+E013"
+  },
+  {
+    "tab": "Lernen",
+    "kind": "level",
+    "label": "03",
+    "png": "originals/Lernen-51.png",
+    "bounds": [
+      487,
+      196,
+      777,
+      507
+    ],
+    "size": [
+      1774,
+      887
+    ],
+    "original": "lesson03.png",
+    "originalSha256": "1aed9b92eff3e3b2fdff575f74e8c10104e57b183f74e079f16ae8aeb9562895",
+    "fontCodepoint": "U+E014"
+  }
+]

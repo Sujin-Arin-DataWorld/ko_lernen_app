@@ -1,6 +1,7 @@
 import 'dart:ui' show Tristate;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -10,6 +11,7 @@ import 'package:ko_lernen_app/models/custom_pack.dart';
 import 'package:ko_lernen_app/screens/vocab_notebook_practice_screen.dart';
 import 'package:ko_lernen_app/services/custom_pack_service.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
+import 'package:ko_lernen_app/services/word_relation_service.dart';
 import 'package:ko_lernen_app/theme.dart';
 import 'package:ko_lernen_app/widgets/sori/button.dart';
 import 'package:ko_lernen_app/widgets/sori/screen_background.dart';
@@ -45,8 +47,7 @@ void main() {
     const cases = <({Locale locale, String hint, List<String> labels})>[
       (
         locale: Locale('de'),
-        hint:
-            '4 Wörter aus deinem Heft. Spiele damit, statt neue Vokabeln zu bekommen.',
+        hint: '4 Wörter aus deinem Heft. Spiele damit, statt neue Vokabeln zu bekommen.',
         labels: <String>[
           'Karten lernen',
           'Paare finden',
@@ -60,8 +61,7 @@ void main() {
       ),
       (
         locale: Locale('en'),
-        hint:
-            '4 words from your notebook. Play with them instead of getting new vocabulary.',
+        hint: '4 words from your notebook. Play with them instead of getting new vocabulary.',
         labels: <String>[
           'Study cards',
           'Match pairs',
@@ -280,6 +280,53 @@ void main() {
     }
     semantics.dispose();
   });
+
+  testWidgets(
+    'a loaded catalog opens comparison reading only for a saved sense pair',
+    (tester) async {
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+      rootBundle.evict(WordRelationService.assetPath);
+      await tester.runAsync(
+        () => WordRelationService.loadFromBundle(rootBundle),
+      );
+      final words = [
+        ExtractedWord.manual(
+          korean: '좀',
+          translationDe: 'ein bisschen',
+          translationEn: 'a bit',
+        ),
+        ExtractedWord.manual(
+          korean: '조금',
+          translationDe: 'ein wenig',
+          translationEn: 'a little',
+        ),
+      ];
+      for (final (label, pack, available) in [
+        ('school and student', _packWithWordCount(2, name: 'School'), false),
+        (
+          'single source',
+          CustomPack.manual(id: _packId, name: 'Source', words: [words.first]),
+          false,
+        ),
+        (
+          'matched pair',
+          CustomPack.manual(id: _packId, name: 'Pair', words: words),
+          true,
+        ),
+      ]) {
+        await CustomPackService.save(pack);
+        await _pumpPractice(
+          tester,
+          key: ValueKey(label),
+          locale: const Locale('en'),
+          size: const Size(390, 844),
+          textScale: 1,
+        );
+        await _expectActionEnabled(tester, 'Hanja and nuance', available);
+      }
+    },
+  );
 
   testWidgets('all eight actions preserve their exact routes and arguments', (
     tester,

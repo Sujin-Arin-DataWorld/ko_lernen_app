@@ -1,0 +1,337 @@
+id	status	dimension	rationale
+L00.U01.recall	aligned	listening	“Which word do you hear?” elicits 아우 from three word buttons. The second-syllable cue distinguishes it from 아이.
+L00.U01.transfer	aligned	reading	The right-arrow button answers “where is ㅣ relative to ㅇ?” in 이. “Cucumber” gives the relevant meaning of 오이.
+L00.U01.D3	aligned	dictation	The two separate sounds 아 and 이 map to “in order with a space.” The feedback locates the vertical stroke beside ㅇ.
+L00.U02.recall	aligned	listening	Hearing 모기 calls for a word selection. “Your lips close for 모” gives the same initial-sound cue as 입술을 붙여.
+L00.U02.transfer	aligned	reading	“Just before 나무” singles out 소 in 소나무. “A pine tree” is a precise, correct gloss for this type of tree.
+L00.U02.H3	aligned	dictation	“Space between them” applies to 누나 and 이마 as words. The block feedback addresses the spelling of their individual syllables.
+L00.R02.1	revise	response_mode	“Build one block” suggests assembling letters. There are no movable letters or writing field. Specify writing 이 and 무 by hand before comparing.
+L00.R02.2	aligned	listening	The spoken 고기 matches the last of the three named options. “Starts with 고” directs attention to the decisive syllable.
+L00.R02.3	aligned	dictation	The ordered pair 아이 나무 fits the field. The feedback correctly contrasts the positions of ㅏ in 아/나 and ㅜ in 무.
+L00.R02.4	aligned	speaking	The learner can point to 오이 and 이마 while reading aloud. “Initial ㅇ is silent” explains the opening syllables of both.
+L00.U03.recall	aligned	listening	“Matching card” refers to the word buttons, and the 지-then-도 cue matches the audio 지도.
+L00.U03.transfer	aligned	reading	Only ㅍ starts the first block of 파도. The prompt asks for a consonant, which matches the three single-letter choices.
+L00.U03.1	revise	response_mode	“Build a block” and “Change the first letter” imply manipulation on screen. The handwritten activity should say to write the two blocks by hand.
+L00.U03.2	aligned	speaking	Reading the displayed five words aloud before playing the model allows comparison. “피, 아, 노” supplies the intended three-block cue.
+L00.U03.4	aligned	handwriting	The bent upper stroke, inside stroke and space below ㅋ specify the writing sequence for 코.
+L00.U03.5	aligned	dictation	The audio supplies 모자 and 다리 in order. The feedback names ㅈ and ㄹ in the correct second blocks.
+L00.U04.recall	aligned	listening	The audio 요리 and the cue “two short strokes” distinguish 요 from the 오 in 오리.
+L00.U04.transfer	aligned	reading	“How many short strokes” can be answered with the 2 button. The feedback accurately locates them on the right of 야.
+L00.U04.1	aligned	handwriting	“Add a second short stroke” retains the existing stroke in 아/우. The directions right and down agree with 야/유.
+L00.U04.2	aligned	speaking	The spoken list starts with 여우 and 우유. The English feedback preserves their reversed vowel sequences and the final 계 in 시계.
+L00.U04.4	aligned	handwriting	“Write ㅇ” identifies handwriting, then orders both short horizontal strokes. The feedback specifies the right side for 야.
+L00.U04.5	aligned	dictation	야구 and 휴지 are two spoken words. The feedback preserves both the number and direction of the strokes in 야/휴.
+L00.R04.1	revise	response_mode	“Combine ㅇ with ㅕ” describes construction but gives no way to do it. Tell learners to write 여 and the next block by hand before comparing.
+L00.R04.2	aligned	listening	The 기차 recording can be matched against the three word choices. The English feedback isolates the ㅊ in 차.
+L00.R04.3	revise	feedback	“Strokes below ㅜ” implies a stroke outside the vowel. Ask learners to compare how many strokes point down in ㅜ and ㅠ, as 아래쪽 획 수 does.
+L00.R04.4	aligned	speaking	카메라 and 노래 are visible for reading aloud. “메 ... has ㅔ” and “래 ... has ㅐ” correctly identify the vowels when comparing.
+L00.U05.recall	aligned	listening	돼지 alone ends in 지 among these options. The English feedback also preserves the orthographic cue ㅙ.
+L00.U05.transfer	revise	interface	“Point to the block” can be completed on the source word without registering an answer. “Choose the syllable with a compound vowel” directs the learner to the 위 button.
+L00.U05.1	revise	response_mode	“Build one block ... Then use” suggests manipulable tiles. This handwritten self-check needs an explicit instruction to write both blocks, 과 and 귀, on paper.
+L00.U05.2	aligned	speaking	The listed words are shown before the model. The instruction to point to one block per compound vowel works for 위 in 가위 and 의 in 의자.
+L00.U05.4	aligned	handwriting	“Within the same block” correctly places ㅏ after ㄱ and ㅗ in 과. The instruction explicitly calls for writing.
+L00.U05.5	aligned	dictation	The recording has 과자 followed by 귀. “Two blocks” and “one” give useful spelling checks for the two typed words.
+L00.U06.recall	revise	media	“Listen to the three syllables again” cannot be done on this item. Replay contains only 까. Supply 가/카/까 audio or cue just the single recording.
+L00.U06.transfer	aligned	reading	The meaning cue “to taste salty” selects the relevant sense of 짜다. The answer ㅉ is shown among the three consonants.
+L00.U06.1	revise	response_mode	“Make a block ... then change” gives no indication to write by hand. This view has no editable letters for turning 가 into 까.
+L00.U06.2	aligned	speaking	The read-before-model sequence fits 토끼/아빠/찌개. The English feedback accurately locates the tense consonant in each.
+L00.U06.4	aligned	handwriting	“Write two small ㄱ ... just one ㅏ” gives a concrete sequence for 까. “Single block” reinforces the target layout.
+L00.U06.5	aligned	dictation	꼬리 and 뿌리 both end in 리. The feedback correctly directs the learner to the two distinct first blocks.
+L00.R06.1	revise	response_mode	“Build the first block” and “the second” imply assembly. Tell the learner to write both blocks, 까 and 과, before self-checking.
+L00.R06.2	aligned	listening	찌 can be selected after audio. Calling ㅉ “the doubled form of ㅈ” preserves the orthographic explanation.
+L00.R06.3	aligned	dictation	사과 followed by 토끼 is accepted. The cue distinguishes the compound vowel ㅘ from the doubled initial ㄲ.
+L00.R06.4	aligned	speaking	The one-block/two-block contrast for 귀 and 어깨 supports reading aloud. The instruction treats 깨 as a single syllable.
+L00.U07.recall	revise	media	The feedback asks to hear “바 and 밥 again,” while the replay supplies only 밥. A comparative replay or a revised cue is needed.
+L00.U07.transfer	revise	interface	“Arrange the three letters” suggests movable letters. The screen offers three complete words. Ask which word ㅂ, ㅏ, ㄹ form, then have the learner say it.
+L00.U07.1	revise	response_mode	The prompt assumes a prebuilt ㅂ+ㅏ block to read and then modify. The handwritten view shows none. Ask learners to write 바, read it, then write 밥 and read it.
+L00.U07.2	aligned	speaking	The three bracketed finals in 물, 방, 꽃 match the Korean feedback. “Without adding a vowel” is an actionable pronunciation cue.
+L00.U07.4	aligned	handwriting	The specified top-middle-bottom order accommodates ㅁ, ㅜ and ㄹ in 물. “Leave room” explains the final consonant placement.
+L00.U07.5	aligned	dictation	For 사람 김밥, the English cue gives the correct finals of 람, 김 and 밥, with an input field for both words.
+L00.U08.recall	aligned	listening	The playback of 앉아요 begins with [안] and [자]. Both the choice action and feedback point to that spoken sequence.
+L00.U08.transfer	aligned	reading	The learner can select 우러요 as the linked reading of 울어요. The feedback distinguishes the spelling from the pronounced form.
+L00.U08.1	revise	response_mode	“Put the particle 이 to the right of 옷” implies tile placement. Specify writing 옷이 by hand and reading it aloud. The supplied sentence audio does support the feedback.
+L00.U08.2	aligned	speaking	The feedback correctly covers liaison in 옷이/집에 and silent ㅎ in 좋아요. The learner can compare after reading aloud.
+L00.U08.4	aligned	handwriting	“Copy 밥, then add 을” makes the writing action clear. The feedback preserves both [바블] and the written final ㅂ.
+L00.U08.5	aligned	dictation	음악 and 좋아요 can be typed as heard. “Keep ㅎ at the bottom” explains why the spelling differs from the sound.
+L00.R08.1	revise	response_mode	“Build 옷, then add the particle” suggests editable tiles. Ask for the two handwritten forms 옷 and 옷이. The feedback models their contrasting readings.
+L00.R08.2	aligned	listening	The prompt asks for a matching choice, and the [조아요] cue explicitly connects the heard form to 좋아요 with written ㅎ.
+L00.R08.3	aligned	dictation	물 밥 is the ordered audio pair. “Finish ... at the bottom” correctly identifies the syllable-final consonants.
+L00.R08.4	aligned	speaking	“Before 이” correctly describes the environment where the final ㅊ in 꽃 starts the next syllable in 꽃이.
+L00.U09.recall	aligned	listening	“A place to get coffee” and the second syllable 페 identify the café sign 카페. The choice does not require an English translation.
+L00.U09.transfer	revise	interface	“Point the way” invites a gesture, but scoring requires an arrow button. Ask which arrow to choose. “Go straight ahead” correctly conveys the 안내 sign.
+L00.U09.1	revise	interface	“You have two cards ... Put them in order” promises manipulable cards that this handwritten view never displays. Ask learners to write the exit sign using 구 and 출.
+L00.U09.2	aligned	speaking	Counting two blocks in 카페 and three in 화장실, then locating ㄴ in 라면, supports the requested oral comparison.
+L00.U09.4	revise	scaffolding	“Then 린” gives the whole second block. The Korean asks the learner to assemble ㄹ and ㅣ and add ㄴ underneath. Retain the steps and identify the physical writing surface.
+L00.U09.5	aligned	dictation	Each recorded word, 출구 and 라면, takes two blocks. The feedback identifies ㄹ and ㄴ in their correct blocks.
+L00.G.read1	revise	rubric	The 두부 reading prompt and model work. The displayed Korean-only rubric withholds from English users the first-attempt criterion and the distinction between self-check and facilitator scoring.
+L00.G.read2	revise	rubric	A beginner reading 비누 can follow the English prompt but cannot read the Korean-only instructions explaining who counts the first attempt and what self-comparison records.
+L00.G.read3	revise	rubric	두루미 has three open syllables. Their order matters under the displayed scoring rule, which is available only in Korean to the beginner.
+L00.G.read4	revise	rubric	고래 can be read aloud and compared. The first-attempt audibility rule and facilitator role appear exclusively in the Korean scoring text.
+L00.G.read5	revise	rubric	For 바구니 the listener must recognize the sequence of all three blocks, but the English feedback never explains the Korean-only first-attempt or scoring rules.
+L00.G.read6	revise	rubric	별 puts the final ㄹ to the test. The English tip mentions a final letter but omits the displayed facilitator criterion for recognizing it on the first attempt.
+L00.G.read7	revise	rubric	In 우산 the second block has final ㄴ. The English self-check lacks the Korean rubric explaining recognition of the whole word versus recording practice.
+L00.G.read8	revise	rubric	연필 contains two final consonants. “Check for a final letter” is a tip, while the actual first-attempt intelligibility and self-check rules are shown only in Korean.
+L00.G.read9	revise	rubric	The model 어름 shows the linked reading of 얼음. Explain the linkage and first-attempt scoring criterion in English to make the pronunciation model and assessment usable.
+L00.G.read10	revise	rubric	The cue for 수박 to check for a final letter fits final ㄱ. Localize the displayed rule distinguishing facilitator recognition from self-comparison.
+L00.G.dict1	revise	cue	“Fork” gives the object outright for 포크. The Korean clue is “a utensil used for eating.” The displayed Korean-only scoring text also describes handwriting although this gate checks typed input.
+L00.G.dict2	revise	cue	“Plum” identifies 자두 outright. “A round summer fruit” preserves the clue. The Korean-only scoring text about handwriting does not describe the typed check.
+L00.G.dict3	revise	rubric	“Spoon and chopsticks” matches 숟가락과 젓가락 for 수저. Translate or replace the Korean-only facilitator/handwriting rubric and make clear that the answer is typed.
+L00.G.dict4	revise	cue	“Road” supplies the gloss of 도로. The Korean cue describes a path that vehicles travel on. The facilitator/handwriting rubric is also untranslated.
+L00.G.dict5	revise	cue	“Balloon” names 풍선. The source leaves learners to identify “a toy that swells when filled with air.” The typed exercise also displays an unexplained Korean handwriting rubric.
+L00.G.dict6	revise	cue	“Drawing” identifies 그림 directly. The Korean describes an artwork drawn on paper. English learners also see Korean-only examiner and handwriting instructions.
+L00.G.dict7	revise	cue	“Salt” supplies 소금 as a direct translation. The Korean gives a clue about adding a salty taste to food. Adapt the displayed handwritten scoring directions to typed input.
+L00.G.dict8	revise	cue	“Carrot” names 당근 where 주황색 뿌리채소 gives only the color and vegetable category. The Korean-only feedback rubric is a second accessibility problem.
+L00.G.sound1	revise	media	Only 포 can be replayed. A learner who chose 보 or 뽀 cannot “alternate” that sound with 포. “First sounds” is clearer than “onsets.” The rubric is Korean-only.
+L00.G.sound2	revise	media	Replay supplies 두 alone, so the learner cannot hear a chosen 투 or 뚜. Use a single-clip cue or provide comparison controls. Localize the examiner instructions.
+L00.G.sound3	revise	media	Selecting 구 or 쿠 produces no audio of the choice to compare with 꾸. The English feedback assumes a missing control and leaves the scoring bullets in Korean.
+L00.G.sound4	revise	media	저 and 쩌 are silent answer buttons. Only 처 plays, so “alternate the sound you chose” cannot be followed. Translate the rubric separately from the Korean choices.
+L00.G.sound5	revise	media	The app plays 부 but cannot alternate that with 뿌 or 푸. Replace the replay instruction or provide option audio and localize the Korean-only scoring note.
+L00.G.sound6	revise	media	다 and 타 remain text while 따 plays. Ask the learner to replay the target and notice its first sound, or provide both clips. Scoring directions are untranslated.
+L00.G.sign1	revise	rubric	The prompt allows pointing left at 입구. Only the Korean rubric says any answer language is accepted and a tense [꾸] is optional. These matter to a beginner.
+L00.G.name1	revise	rubric	The blank name tag is static text. Ask learners to use paper and explain in English that an alias and a personally used spelling are accepted. The Maria example embeds those directions in Korean.
+L01.U01.recall	aligned	listening	“Which badge has the right name and occupation?” matches both pieces of the introduction. Only 마리아 · 회사원 contains both.
+L01.U01.transfer	revise	idiom	“Introduce your name” is unnatural US English. Ask learners to introduce themselves, give their name, country and job, and ask their partner's name. Keep the card/personal choice.
+L01.U02.recall	revise	prompt	“Which response answers the following question or task?” is clumsy and unnecessary before the clear pencil question. “What does Hyeonu say the object is?” suffices for the three buttons.
+L01.U02.transfer	revise	stimulus	Sophie’s book/notebook scenario requires the learner to first hear an unintroduced, unrelated pen/pencil exchange. Mark the recording as an example and signal the switch of object.
+L01.U03.recall	revise	prompt	“Answers the following question or task” is boilerplate before “Who is watching a film?” Use the direct question. Christian’s name is the intended choice.
+L01.U03.transfer	revise	stimulus	Before the coffee response the audio forces learners to hear a film/book exchange. Introduce that exchange as a model so “Answer Sophie” clearly refers to the new situation.
+L01.U04.recall	revise	prompt	The bank/library question “Where is Maria going?” already tells the learner what to choose. Remove the awkward “answers the following question or task” lead-in.
+L01.U04.transfer	revise	idiom	“On your way to school, Hyeonu texts” grammatically attaches the opening phrase to Hyeonu. “You’re on your way to school when Hyeonu texts you” preserves who is going.
+L01.U05.recall	revise	feedback	“열쇠 is enough” suggests a valid short input even though the only correct button is 열쇠가 있어요. Mark it as an oral alternative and simplify the boilerplate lead-in.
+L01.U05.transfer	revise	stimulus	The written scenario concerns an umbrella by a chair, but the required audio asks about a wallet and keys. Label it as a different example before asking for the spoken transfer.
+L01.R01	revise	rubric	The visible card supports chair and door. Only the Korean rubric explicitly allows a role name and short answers such as 의자 옆이에요. Localize these self-check conditions.
+L01.U06.recall	revise	feedback	“Accept 삼 층 or 3층” speaks to a grader and implies two selectable alternatives. The only correct button reads 삼 층에 있어요. Identify the other forms as valid spoken answers.
+L01.U06.transfer	aligned	speaking	The sign supplies 5,000원 for the book and 2,000원 for the notebook. “Tell her the price” and the accepted short 오천 원 align.
+L01.U07.recall	revise	prompt	“How many glasses ... are on the order?” can stand alone. The stock “answers the following question or task” and “quantity of water” sound less natural than asking directly and saying the water comes in a bottle.
+L01.U07.transfer	aligned	speaking	The new order explicitly calls for three apple juices, distinct from the example order's two. The feedback correctly permits one or two sentences.
+L01.U08.recall	revise	prompt	“How does it taste to Hyeonu?” awkwardly repeats his name after the first question. Ask what he says about the taste, directly, without the boilerplate.
+L01.U08.transfer	aligned	writing	The learner can choose two foods for a lunch message. “One food you like and one you do not eat” and the feedback leave the choices open.
+L01.U09.recall	revise	prompt	The direct question about Thursday’s start and end times covers both details. Remove “Which response answers the following question or task?” The half-hour explanation is accurate.
+L01.U09.transfer	aligned	writing	“Right after Tuesday’s class” means 10 a.m. on the schedule. The English feedback allows the same short text message as the Korean.
+L01.U10.recall	revise	feedback	“집에서 is enough” proposes a fragment unavailable as a button. Identify it as an oral alternative and keep just the direct question about where Maria reads.
+L01.U10.transfer	revise	stimulus	The oral task asks a teacher to repeat the next location slowly. The required recording is a completed exchange about school and home, with no teacher or unclear announcement. Signpost it as background or remove it here.
+L01.R02	revise	rubric	The English role switch and 900-won example work. The checklist linking each individual answer to its question is displayed in Korean even for this beginner's self-assessment.
+L01.G01	revise	rubric	“Play the person on the card or introduce yourself” implies two choices. The untranslated rubric also accepts consistent invented details and permits both repeated and omitted subjects.
+L01.G02	revise	rubric	Korean-only scoring text grants optional comma and spacing in 2,500원, all accepted by the field. Tell English users how those formats are treated.
+L01.G03	revise	rubric	The café prompt correctly asks for a correction from one to two coffees. Only the Korean assessment bullets explicitly allow placing the water and coffee orders separately.
+L01.G04	revise	rubric	The role switch and the pronunciation 유월 are clear. Localize the criterion accepting both 두 시 반 and 두 시 삼십 분 so a beginner can assess their answer.
+L02.U01.recall	revise	prompt	“On which day did Christian do something ...?” is awkwardly vague. Ask when he was with his friend and what they did. The Sunday bike ride and Saturday book are correctly distinguished.
+L02.U01.transfer	aligned	writing	“Write back with a place and an activity” leaves both details open. The weekend example audio and past-tense cues 봤어요/쉬었어요 fit the target.
+L02.U02.recall	revise	prompt	The two questions on Sophie’s current activity and Saturday plan suffice. Drop the stock “Which response answers the following question or task?” The swim/hike contrast is correct.
+L02.U02.transfer	revise	response_freedom	“Use your own details” makes personal disclosure sound required. 자기 이야기로 바꿔도 돼요 says you may use your own details. Preserve that option for the hobby and weekend plan.
+L02.U03.recall	revise	prompt	“Who is at home now? Who is going to work?” maps directly to 할머니 and 아버지. The preceding “answers the following question or task” adds awkward phrasing.
+L02.U03.transfer	aligned	speaking	The family-photo role is hypothetical and supplies both relatives’ actions. “Honorific forms” and the optional 께서 example maintain the register task.
+L02.U04.recall	revise	prompt	“What time and place do they agree on?” is sufficient for the options. Remove the preceding generic “question or task.” The change to four and unchanged theater location are accurate.
+L02.U04.transfer	aligned	writing	Any time before 6 p.m. and a meeting spot are explicitly allowed. The message field and suggested 어때요? ending preserve that freedom.
+L02.U05.recall	revise	prompt	The direct questions about today and tomorrow work. Remove the generic lead-in and phrase “The rain tomorrow is a prediction” as Hyeonu’s prediction of rain to retain uncertainty.
+L02.U05.transfer	revise	stimulus	Today’s spoken example is sunny with a prediction of rain. The transfer requires cold wind and snow. Identify which forecast is an example before requiring the audio and answer.
+L02.U06.recall	revise	en_US	“Favourite colour” occurs in both prompt and feedback. Use “favorite color” for US English and break up “Sophie’s younger sibling’s” in the question about the white hat.
+L02.U06.transfer	aligned	speaking	The price comparison must be accurate, but either hat can be the gift. “Either choice works” correctly preserves that freedom despite the sibling’s preference.
+L02.U07.recall	revise	prompt	“Why couldn’t Arin come?” works in Maria’s frame and the cold is the correct reason. Drop the awkward stock lead-in so the direct question stands on its own.
+L02.U07.transfer	aligned	writing	The apology concerns yesterday’s walk and leg pain. “The pain kept you from going” accurately cues inability and preserves alternative wording.
+L02.U08.recall	revise	prompt	Keep the two direct questions about class and what to do beforehand. “Answers the following question or task” adds no action. Label 이름을 씁니다 as a possible oral answer.
+L02.U08.transfer	aligned	speaking	“Using the formal speech style” and the examples 입니다/할 수 있습니다 cue a first-class introduction. The learner may supply their own name and ability.
+L02.G01	revise	rubric	The prompt preserves the minimum of three past-tense sentences. Translate the rubric that allows imagined activities and a freely chosen sequence, and avoid implying that the learner must stop after three.
+L02.G02	revise	rubric	The role switch and 4–5 p.m. window are clear. Only the Korean scoring text specifies that the agreed day as well as time and place must match the initial proposal.
+L02.G03	revise	en_US	“Apologise” should be “apologize.” The two headache explanations are valid. Localize the displayed rubric, including its expectation of an appropriate tone toward a teacher.
+L02.G04	revise	idiom	“Where and what each is doing” needs “where each person is and what they’re doing.” The Korean-only rubric also permits 할머니는 … 읽으세요 without requiring 께서는.
+L03.U01.recall	revise	prompt	Ask which gift fits Arin and why, or which answer gives the best reason. The generic lead-in and “use ... to explain why” obscure that learners select an existing explanation.
+L03.U01.transfer	aligned	speaking	The friend likes reading. Two gifts, one choice and the learner’s own reason are all explicitly requested without fixing the gifts.
+L03.U02.recall	revise	prompt	The direct question about the messenger and the news is sufficient. The English feedback accurately distinguishes Arin as source from Sophie as the person who moved.
+L03.U02.transfer	aligned	speaking	A former teacher is the listener. “Choose any piece of news” and the two honorific questions preserve both the open content and required register.
+L03.U03.recall	revise	prompt	“Which option in the app ...?” can imply opening a map app. Refer to the routes shown and remove the stock lead-in. Ten by bus versus 25 on foot is accurate.
+L03.U03.transfer	revise	interface	“Use the app” suggests an interactive map. Refer to the route shown in the exercise. The learner needs only the indicated boarding and exit stops.
+L03.U04.recall	revise	en_US	“Flavour” is UK spelling and “have the flavour adjusted” is stilted. Ask what Arin orders and how spicy Arin wants it. The feedback correctly specifies one stew.
+L03.U04.transfer	aligned	speaking	The two requests are in chronological order: order milder bibimbap, then ask for more side dishes. The audio is a relevant model for adjusting the spice level.
+L03.U05.recall	revise	prompt	Keep Maria’s two timeline questions without the “answers ... task” preamble. The notes support 7:30 and checking her bag.
+L03.U05.transfer	aligned	writing	The kitchen note allows a different schedule. “Before and after” keeps the learner’s own two routines distinct.
+L03.U06.recall	revise	prompt	“What will Sophie take to wear?” narrows 무엇을 가져가요 and sounds awkward. Ask what she is taking, then what weather and symptom are mentioned.
+L03.U06.transfer	revise	stimulus	The required recording is about chilly weather, a hat and a cough. Label it as a different example before asking the learner to cancel a walk because of a fever.
+L03.U07.recall	revise	prompt	“What time and what kind of table” is understandable, but the contrast in 자리 위치 is table location. Ask what time and where Maria wants to sit. Remove the generic lead-in.
+L03.U07.transfer	revise	idiom	“You are calling for two people to eat at six” can mean calling on others to eat. Say the learner is calling to reserve a table for two at six. The one-question option is valid.
+L03.G01	revise	rubric	The second request for more water is clear. Only the Korean rubric explicitly allows either menu item in any quantity and asks for a suitable tone toward the server.
+L03.G02	revise	rubric	For the left turn and bank, the English prompt omits the Korean rubric’s crucial permission to type just left and bank in Korean. The hidden transcript is implemented correctly.
+L03.G03	revise	rubric	The two written staff turns support the role-play. Only the Korean criteria clarify that 창문 옆 alone suffices and that an explicit confirmation question is required.
+L03.G04	revise	en_US	Use US “organize” for “organise.” The visible Korean-only rubric also specifies the permitted work/school/day-off substitutions and morning-to-evening sequence.
+L04.U01.recall	revise	interface	“Match 부산 and 경주” implies a matching interaction. These are whole-response buttons. Ask which sentence correctly identifies where Hyeonu has been and where he plans to go.
+L04.U01.transfer	revise	idiom	“Tell Hyeonu one place” is awkward, as is “belongs to your experience.” Ask learners to tell him about a place they’ve been and a place they’d like to go. Keep imagined trips optional.
+L04.U02.recall	revise	idiom	“When and where is Arin’s invitation for?” reads unnaturally. Ask when and where the housewarming is and what Sophie promises. The 6 p.m. invitation and fruit are evidenced.
+L04.U02.transfer	aligned	writing	“Say whether you can come” keeps declining open. The example of promising to call after declining matches the Korean open-response rule.
+L04.U03.recall	revise	prompt	The direct home and housemate questions already describe what to choose. Drop the generic lead-in. The feedback correctly separates quiet surroundings from liking cats.
+L04.U03.transfer	aligned	writing	The short ad can specify any desired home and one habit. The feedback distinguishes the noun modified by 가까운 from the person described by 설거지하는.
+L04.U04.recall	revise	idiom	“From what time are loud phone calls prohibited?” is stiff US English. Ask when the quiet rule starts, keeping “loud phone calls” explicit. The trash container is correctly located by the door.
+L04.U04.transfer	aligned	speaking	The new kitchen user needs both rules in polite speech. The feedback keeps phone volume and time restrictions together and illustrates converting the written imperative.
+L04.U05.recall	revise	en_US	“Neighbourhood” should be “neighborhood.” The actual comparison, one hour on the bus versus a ten-minute walk after three months, is correctly described.
+L04.U05.transfer	revise	stimulus	Mandatory audio concerns three months since moving and a commute. The speaking task instead concerns two months attending class and finding the room. Introduce the audio as a separate model.
+L04.U06.recall	revise	prompt	Remove “Which response answers the following question or task?” The two wallet questions already distinguish where it was found from where its owner can claim it.
+L04.U06.transfer	revise	en_US	“Mention the colour” should read “Mention the color.” In US English “on the first floor” is more natural here than “on level 1.” The request to inspect the wallet is faithful.
+L04.U07.recall	revise	en_US	Use “practiced” in the question about Arin. The feedback correctly reads 5 to 8, unchanged reading and daily listening. Remove the generic lead-in.
+L04.U07.transfer	revise	en_US	Change “practise next week” to “practice next week.” The learner is free to choose a new activity and either a surprised or pleased reaction.
+L04.G01	revise	rubric	The English prompt gives two trips. Only the Korean rubric specifies a timing, transportation or activity detail for the next trip and allows equivalent experience expressions.
+L04.G02	revise	rubric	For the lost phone, the Korean rubric warns against alleging theft or blaming someone without evidence. Localize that condition and remove the stray period after the Korean question mark in the feedback.
+L04.G03	revise	rubric	“When does the second floor reopen?” fits US English better than “From what time ... level 2.” The Korean-only checklist permits the fragment 1층 / 오후 1시.
+L04.G04	revise	rubric	The English picnic directions say “time” while scoring requires Sunday as well as 3 p.m. The Korean rubric also accepts an invitation question that itself asks about availability.
+L05.U01.recall	revise	interface	“Cover the transcript” asks users to hide something already invisible until review. Ask them to listen for Christian’s current activities and unconfirmed graduate-school plan.
+L05.U01.transfer	aligned	speaking	The learner supplies two ongoing activities and a possible plan. The tentative -을까 해요 cue gives an example without converting the plan into a commitment.
+L05.U02.recall	revise	interface	“Explain what changes” sounds like an open response, though the learner chooses an explanation for Hyeonu’s Wednesday walk. Ask which option contrasts his mood before and after.
+L05.U02.transfer	revise	meaning	“Something you do in your free time” drops both enjoying it and 쉬는 날, a day off. Use “something you enjoy doing on a day off” so the prompt matches its own feedback.
+L05.U03.recall	revise	prompt	Keep just the questions on the revised time and place. The stock “answers ... task” is awkward, while the two-to-three change outside the library is accurately presented.
+L05.U03.transfer	aligned	writing	“Three works” is idiomatic for accepting the time. The close friendship, casual Korean and a different place are retained.
+L05.U04.recall	revise	en_US	Maria “takes out the rubbish” should be “takes out the trash” in US copy. The laundry timing and the split between Arin and Maria are otherwise clear.
+L05.U04.transfer	aligned	writing	“Where you hung the laundry” and “one other household job” keep the completed action separate from the new request. The two Korean forms are appropriately optional.
+L05.U05.recall	revise	interface	The transcript for Hyeonu’s market visit is already hidden. “Cover the transcript” is redundant. Directly ask about entering without waiting and his guess about the weather.
+L05.U05.transfer	aligned	speaking	A surprising personal trip, the action, its observed result and a possible explanation can all be expressed aloud. “Might” preserves the guess.
+L05.U06.recall	revise	interface	“Explain using ...” implies composing an explanation for the shirt exchange. Ask which offered explanation uses the deadline, box and tag conditions. “Allows a missing box” is stilted.
+L05.U06.transfer	aligned	writing	The message to the shop asks why, which new size and whether the box can differ. These details preserve both the request and uncertainty about sending the package.
+L05.U07.recall	revise	prompt	The direct questions distinguish Maria completing a week of walking from hoping her sibling joins next time. Remove the generic “Which response answers ... task?” before them.
+L05.U07.transfer	aligned	writing	“Imagine it’s over” marks the timeline shift from initial challenge goal to reflection. The difficulty, feeling and future wish can all be provided in one field.
+L05.G01	revise	rubric	English covers the four-to-five change and contrasting registers. Localize the displayed rule that learners must ask whether the employee can change it without presuming approval.
+L05.G02	revise	idiom	“Check the exchange condition” is unclear. Ask whether shoes tried on only indoors can be exchanged. The Korean-only checklist further requires a polite request and yesterday’s arrival.
+L05.G03	revise	interface	The exercise has one response box, not the “three fields” it tells users to fill. Ask for three labeled lines for name, time and photo subject, and localize the rubric.
+L05.G04	revise	rubric	The photo-walk post and the distinction between feeling and future wish are clear. The required past-tense account of a specific scene appears only in the Korean scoring bullets.
+L06.U01.recall	revise	interface	There is no transcript to cover at submission time. Ask what worries Sophie and why Arin suggests teaching one child. “Explaining how to draw to her” also has an awkward attachment.
+L06.U01.transfer	revise	feedback	The example ends “-는 게 어때?.” with double terminal punctuation. Label the compulsory drawing-lesson dialogue as an example before the new meetup scenario.
+L06.U02.recall	revise	prompt	Remove the stock “Which response answers ... task?” and use the direct cooking question. “State of the onions” would read more naturally as “how you know the onions are ready.”
+L06.U02.transfer	aligned	speaking	No captions are shown here, which supports the recall task. The prompt asks for the onion-before-soy-sauce sequence and the warning about burning. Polite Korean remains allowed.
+L06.U03.recall	revise	prompt	Arin’s interpretation and the observed seat location make a clear direct question. Remove the generic lead-in. The feedback correctly limits the inference to this particular gathering.
+L06.U03.transfer	aligned	speaking	The English assigns Sophie’s role and distinguishes prior expectations from observed food photos. “At a gathering Sophie is new to” keeps the interpretation local.
+L06.U04.recall	revise	interface	The theater transcript is already hidden. Remove “Cover the transcript” and the generic choice lead-in. The feedback correctly distinguishes availability and an unfulfilled offer.
+L06.U04.transfer	aligned	writing	Sophie is the recipient of a relay. Venue availability and Maria’s proposal and future booking are distinct, and the same conversation is available to listen to.
+L06.U05.recall	revise	interface	“Cover the transcript” is unnecessary for the hidden dialogue. The ankle question and feedback accurately separate yesterday’s fall from right-side swelling and pain this morning.
+L06.U05.transfer	revise	stimulus	The forced listening is about the right ankle on stairs, while the task specifies a left wrist and a box. Introduce the recording as a separate model. The feedback appropriately leaves the precise incident and painful movement open.
+L06.U06.recall	revise	interface	“Give one benefit and one drawback” implies entering an answer. Ask which option gives both. The 40,000-won saving and extra preparation time match the notes.
+L06.U06.transfer	revise	meaning	“Use Christian’s monthly figures” implies a quantified drawback, but only spending is quantified. Refer to the notes and retain the Korean instruction to avoid promising anyone the same savings.
+L06.U07.recall	revise	prompt	Hyeonu’s reaction is captured by the direct question. Remove “Which response answers ... task?” The feedback correctly describes useful corrections that nevertheless discourage speaking.
+L06.U07.transfer	aligned	speaking	The friend is gently discouraged from quitting. Feedback gives a concrete but open choice about the timing or amount of correction.
+L06.G01	revise	rubric	The onion cue and four-scene order are clear. Translate the scoring requirement for viewer-directed instructions and transitions signaling sequence or purpose.
+L06.G02	revise	media	“Cover the transcript and listen to all three speakers” is impossible. There is no item audio and the widget displays the three-person transcript before answering. Localize the assessment bullets as well.
+L06.G03	revise	en_US	“Practise” should be “practice.” Both turns are printed on a role card, so “Hear Sophie out” can imply unavailable audio. The Korean-only rubric also excludes late-night loud practice.
+L06.G04	revise	rubric	The spoken task correctly distinguishes right-knee symptoms on two days. The checklist specifying yesterday’s ability to walk, today’s swelling and pain going downstairs needs an English version.
+L07.U01.recall	revise	meaning	The Korean question explicitly identifies quietness as the observation. The English leaves that part generic and focuses on consideration. Include both, and ask which offered action supports the interpretation.
+L07.U01.transfer	revise	idiom	“Explain the difference with one action” could mean performing an action. Ask for one thing Sophie did that changed the first impression. “Mark the first impression as an impression” is circular.
+L07.U02.recall	revise	prompt	The direct questions about the silent friend and Sophie’s future behavior are enough. “Answers ... task” is awkward. The feedback preserves asking before posting.
+L07.U02.transfer	aligned	speaking	The prompt identifies a close friend and asks for a possible concern, not a reported objection. The feedback keeps that distinction and leaves the proposed action open.
+L07.U03.recall	revise	feedback	“Other supported descriptions ... work” is pedagogically reasonable but cannot be entered into this choice task. Frame it as an oral or writing note and remove the generic preamble.
+L07.U03.transfer	aligned	writing	The diary prompt allows a personal situation and asks for the feeling, turning point and later action. “Changes gradually” accurately explains -을수록.
+L07.U04.recall	revise	interface	The exhibit transcript is already hidden. “Give one thing ... and one piece of news” should ask users to choose the option identifying each. The direct/indirect distinction is accurate.
+L07.U04.transfer	aligned	speaking	The same exhibit audio supplies material to introduce the photographer. Purpose, observation and admiration remain distinct without prescribing a single rationale.
+L07.U05.recall	revise	prompt	Hyeonu and Arin can identify rewriting wet tags as the cause of the delay without attributing their fall. The two direct questions suffice without the stock “answers ... task.”
+L07.U05.transfer	aligned	writing	The incident report can be typed in chronological order. “Did not see how they got there” correctly limits what Hyeonu can claim about the tags.
+L07.U06.recall	revise	interface	Remove the instruction to cover the already-hidden transcript. The alarm, hour of videos and oversleeping support the three otherwise clear listening questions.
+L07.U06.transfer	aligned	speaking	A habit can be freely chosen. “One concrete effect on daily life” preserves the difference between the starting action and what followed through repetition.
+L07.U07.recall	revise	prompt	The questions about Sophie’s review and Maria’s unconfirmed claim already identify the task. Remove the generic lead-in. The Saturday/weekday evidence boundary is clear.
+L07.U07.transfer	aligned	speaking	The two listeners have different roles. The learner confirms Saturday’s report with Sophie before relaying it to Hyeonu, with weekday waits still open.
+L07.G01	revise	rubric	The English feedback preserves the difference between the wind and the unverified detour. The Korean-only scoring list explicitly requires the sign’s restoration and the attendees’ arrival in the sequence.
+L07.G02	revise	rubric	“Saw or heard” appropriately accommodates the sound exhibit. Localize the rubric requiring attribution of information and barring unsupported claims about the listener’s thoughts.
+L07.G03	revise	response_mode	The Korean asks the learner to say the reported opening and wait times, but English only asks questions and the listening self-check requires typed input. Clarify the response mode, remove “Cover the transcript,” and localize the rubric.
+L08.U01.recall	revise	prompt	“The other job” lacks an antecedent until the learner reads the source. Ask when Arin would consider the farther job, and remove the generic lead-in. The family-time value is preserved.
+L08.U01.transfer	aligned	speaking	Either job may be chosen, and the English asks for an individual priority and a condition for reconsidering. These are exactly the three elements assessed.
+L08.U02.recall	revise	idiom	“A résumé by email by Friday afternoon is required” and “Certificates are listed if held” read like administrative notes. Ask applicants to email their résumés and list relevant certifications if they have any.
+L08.U02.transfer	aligned	speaking	The library notice explicitly permits first-time applicants without certificates. The résumé deadline and eventual interview notification remain separate and no interview is promised outright.
+L08.U03.recall	revise	prompt	The direct questions distinguish the flooded walking path from the open bridge road and unknown reopening time. Remove the awkward generic “answers ... task” lead-in.
+L08.U03.transfer	revise	model	The prompt says to use -대 “once” but the model uses it in both 잠겼대 and 갈 수 있대. Say “at least once” if this model is acceptable or use the ending only once.
+L08.U04.recall	revise	interface	The Thursday/Friday condition is audibly available, but its transcript is already hidden. Ask learners to listen for roles and deadlines without a “cover” step.
+L08.U04.transfer	aligned	speaking	The dialogue supplies the three-question Thursday agreement. Two additional questions trigger a possible Friday deadline that Sophie must still negotiate with Hyeonu.
+L08.U05.recall	revise	prompt	The direct questions already separate the Save trigger, reopening attempt and uncertain outcome. Remove the boilerplate lead-in. Feedback appropriately does not assert data loss.
+L08.U05.transfer	revise	meaning	“Check the text” can mean proofread what was written. Ask how to tell whether it was saved and how to get saving to work. Match the same wording in feedback.
+L08.U06.recall	revise	prompt	Remove the stock preamble to the Arin question. The direct wording accurately distinguishes a faster first draft from checking names against the recording.
+L08.U06.transfer	aligned	speaking	The time comparison, name verification and coworkers’ consent can all be sourced from Arin’s note. The English limits the claim to her experience.
+L08.U07.recall	revise	en_US	“Practising” should be “practicing.” The Christian recording has no transcript to cover before submission. The distinction between past effort and future intent is otherwise faithful.
+L08.U07.transfer	aligned	writing	The formal volunteer-application introduction leaves the example open. The feedback illustrates ongoing effort with 해 왔습니다 and intent with -고자 합니다.
+L08.G01	revise	rubric	The closure starts at six and the road status is reported at eight. Remove the redundant “Cover the transcript” and localize the Korean-only requirement to identify both closed entrances.
+L08.G02	revise	meaning	“Deadline for a room change” implies a rule about when changes are allowed. The note says what to do if the layout has changed by noon. Clarify that contingency and translate the displayed checklist.
+L08.G03	revise	rubric	The English email instructions preserve all three sections and keep repair/exchange conditional. The scoring reminders about last week, yesterday and trying a replacement cable are displayed only in Korean.
+L09.U01.recall	revise	prompt	The direct evidence questions cover the 20 respondents and Maria’s individual experience. The generic “Which response answers ... task?” weakens otherwise clear wording.
+L09.U01.transfer	revise	idiom	“Write to the careers group. Give your criterion” reads like translated assessment jargon. Ask the learner to write a post explaining what matters to them when choosing a job. Keep fictional examples allowed.
+L09.U02.recall	revise	en_US	“Equipment induction” is unusual US wording for training on new equipment. The setting is the week new staff first use it. Make that explicit and omit the generic preamble.
+L09.U02.transfer	aligned	speaking	As Hyeonu the learner agrees with Sophie’s goal while proposing a concrete point to settle. The option of suggesting a different day remains explicit.
+L09.U03.recall	revise	prompt	Maria’s independent counterexample versus last week’s polished paragraph is clear in the direct question. Remove “Which response answers ... task?” and use “don’t need to” for “needn’t.”
+L09.U03.transfer	revise	meaning	“Use AI in the course newsletter” can mean using AI to produce the newsletter. Ask the learner to write a newsletter recommendation about using AI for learning, citing the class log.
+L09.U04.recall	revise	prompt	Keep the direct comparison about switching today or waiting for the current term to expire. Remove the generic lead-in. The feedback correctly leaves an early-exit fee unspecified.
+L09.U04.transfer	aligned	speaking	As Arin, postponing the decision and asking one relevant question are feasible. “Might move” keeps the relocation uncertain without implying cancellation.
+L09.U05.recall	revise	interface	“Give two reasons” reads like an open-ended task. The exercise offers complete explanations. Ask which one gives both reasons while retaining possible selection bias and a change in work hours.
+L09.U05.transfer	aligned	writing	“Identify the source, limit the claim” preserves attribution to two seller-selected reviews. The editor’s short item can mention other factors to check.
+L09.U06.recall	revise	prompt	The direct question usefully separates worry about a backlog from late assignment of work. Remove the stock lead-in. “Handoff” is the more usual US term for this work context.
+L09.U06.transfer	aligned	speaking	Maria can acknowledge the risk of a morning backlog and propose a team change. “Could protect” leaves Hyeonu room to respond.
+L09.U07.recall	revise	response_freedom	The lyrics task offers one keyed interpretation, but feedback says other grounded readings work. Distinguish the choice among examples from an invitation to give a different reading.
+L09.U07.transfer	aligned	writing	The songwriter’s award comments and the learner’s own reaction are explicitly separate. Any line that stayed with the writer can be quoted.
+L09.U08.recall	revise	prompt	“Explain the role the height plays” implies a written interpretation, while the learner selects one. Ask which response links the reachable handles to Arin reaching out.
+L09.U08.transfer	aligned	writing	Choosing a placement or sign detail to support a visitor-facing review matches the brief. The learner can use the provided account without pretending to have visited.
+L09.U09.recall	revise	interface	“Give one clue” implies producing two examples and an interpretation. Here the user selects a complete account. Ask which answer connects each speaker’s experience with Christian’s revised assumption.
+L09.U09.transfer	revise	idiom	“Give a brief experience” is unnatural. Ask learners to share a brief example from experience and say when their idea about happiness might not apply. Keep fictional experiences permitted.
+L09.U10.recall	revise	prompt	The direct questions about the twelve-month comparison and Hyeonu’s four months of use are sufficient. “Actual saving” reads more naturally as “savings” in this US context.
+L09.U10.transfer	aligned	writing	The reply distinguishes the ad’s annual-price comparison from Hyeonu’s observed usage and permits any decision rule based on the member’s needs.
+L09.G01	revise	stimulus	“Respond to Sophie’s questions” requires partner turns, but the item displays only the background, with no audio or Sophie questions. Supply the actual turns and localize the Korean-only rubric.
+L09.G02	revise	length	“Including your own view” fixes the 300-character limit on the combined response. The Korean asks for about 300 characters of summary and then a view. Reconcile this explicitly and localize the rubric.
+L09.G03	revise	rubric	The pro/con presentation and three-minute brief are clear. Localize the permission for a different well-supported conclusion and the requirement to avoid extrapolating from attendance data the source never supplies.
+L10.U01.recall	revise	prompt	The two direct questions capture the Tuesday habit and rainy-day exception. Drop the generic “Which response answers the following question or task?”
+L10.U01.transfer	aligned	writing	The friend’s invitation, running on Tuesdays and watching videos when it rains all support the profile. “Keeping your claim about this one person” captures the original limit.
+L10.U02.recall	revise	prompt	“Calculate their share” could refer to births as well as single-person households. Say to calculate the percentage of all households consisting of one person for each year.
+L10.U02.transfer	aligned	writing	The newsletter task distinguishes counts from shares. It asks for a conditional projection and keeps young people moving out a possibility from the survey note.
+L10.U03.recall	revise	idiom	“Why might the same transport links matter differently?” is awkward in US English. Ask why the same transit options matter more on night shifts than day shifts. Remove the stock preamble.
+L10.U03.transfer	aligned	speaking	The learner may recommend either home to Maria. The comparative priority and condition under which it could reverse are explicit.
+L10.U04.recall	revise	idiom	“What benefit and what difficulty can keeping the building as it was entail?” is cumbersome and implies the whole building was preserved. Ask about an advantage and a problem caused by keeping original features.
+L10.U04.transfer	revise	meaning	“Suggest a specific location for an access improvement” could be satisfied by naming a location alone. Ask for one concrete improvement and say where it belongs, as the Korean does.
+L10.U05.recall	revise	prompt	The source contrasts the restaurant with eating at home while preserving introductions before the meal. The full-answer buttons call for choosing which account explains the change, not separately explaining it.
+L10.U05.transfer	revise	interface	“Record a short contribution” asks for recording, but the app offers only a spoken self-check. Restore the Korean “imagine you are recording” framing for the family bulletin.
+L10.U06.recall	revise	interface	The listening choice asks learners to “use her answer to explain why,” though they choose a prepared analysis. Ask which one distinguishes satisfaction with resting from regret about not sharing work.
+L10.U06.transfer	revise	interface	“Leave a voice message” suggests recording and sending one. Frame it as an imagined voice message and ask the learner to say it aloud. The real/imagined choice is preserved.
+L10.U07.recall	revise	response_freedom	For the cup and bread, feedback invites alternative interpretations even though only one option scores. Ask which offered interpretation the cited detail supports, or allow the learner to write a different one.
+L10.U07.transfer	aligned	writing	Returning to the same object with a different feeling captures the structure of the original essay task. The feedback appropriately allows the feeling to remain implicit.
+L10.U08.recall	revise	prompt	The direct questions distinguish uncertainty about photo requirements from misunderstanding entry eligibility. The generic “answers ... task” opening is unnecessary.
+L10.U08.transfer	aligned	speaking	The revised announcement can be spoken aloud for an organizer. Registration eligibility and optional photos are preserved, as is the friendly tone.
+L10.U09.recall	revise	prompt	The direct cap questions cover wet notes, forgetting to set the dial and what one test cannot show. Remove the generic lead-in before these specific questions.
+L10.U09.transfer	revise	meaning	“Preserve one advantage and describe an observable behavior” omits the explicit direction to propose an improvement. Ask for the change itself, the advantage it preserves and a way to test it.
+L10.U10.recall	revise	interface	“Compare ... Separate ...” sounds like an open analysis. Ask which response gives the two drops and distinguishes measurement from a possible heat-loss mechanism. The feedback is accurate.
+L10.U10.transfer	aligned	speaking	Comparing both measured temperatures and giving a tentative reason is feasible in the oral response. “Hypothesis” correctly preserves the evidential limit.
+L10.G01	revise	rubric	“Graph commentary” is stiff. Ask for a short bulletin article explaining the graph. The rubric, including its news-article style and 75/60/75 rates, needs an English version.
+L10.G02	revise	rubric	The ticket audio supports a Korean summary. The scoring distinction between a future shelf-label trial and a finding is important enough to preserve in the learner’s language throughout the rubric.
+L10.G03	revise	rubric	The blue umbrella is an optional essay prompt and the ending may be an image. Localize the displayed additional criteria about stable narrative perspective and distinguishing invention from observation.
+L11.U01.recall	revise	prompt	The direct questions correctly test the two unwarranted inferences about introversion and enjoyment of presenting. Remove the boilerplate about a response answering a task.
+L11.U01.transfer	revise	idiom	“Propose an alternative for the minutes” sounds like replacing the minutes. Ask for an alternative way to assign the presenter that the group could record in its minutes.
+L11.U02.recall	revise	prompt	The direct reward question fits Arin’s completed file list and avoids asserting other people’s motives. The stock choice preamble can be removed.
+L11.U02.transfer	aligned	speaking	A one-week trial, a change in what feels rewarding and a measure of the result are all explicit. Feedback keeps Arin’s willpower out of the explanation.
+L11.U03.recall	revise	prompt	“What time does support still want to communicate?” may elicit 4 p.m. as a promised update despite the feedback. Ask what kind of time support wants customers to know and distinguish it from the internal check.
+L11.U03.transfer	aligned	writing	The customer notice and single management rationale have distinct audiences. The exercise preserves uncertainty about recovery and asks for a next action the company can control.
+L11.U04.recall	revise	prompt	“What information is missing between the overall average and an individual case?” is abstract. Ask what an individual cannot learn from the average about their assignment or wait. Remove the generic lead-in.
+L11.U04.transfer	aligned	speaking	The learner proposes a responsible decision-maker, grounds for an objection and a review criterion. The English feedback keeps the policy hypothetical despite improved averages.
+L11.U05.recall	revise	en_US	“A visible queue” is less idiomatic here than “a line of people.” Keep the photo distinct from the visitor’s account and remove the generic multiple-choice preamble.
+L11.U05.transfer	aligned	writing	The hillside proposal asks for a potential objection and how to investigate it, including whom to ask. The English feedback includes residents who never reach the shelter.
+L11.U06.recall	revise	prompt	The two questions correctly distinguish installation cost from unmeasured energy use. Leave out the stock lead-in. Feedback appropriately avoids blaming users for linked lights.
+L11.U06.transfer	aligned	writing	Both users and management need a role. A justified first step and a comparison adjusted for use faithfully reflect the source’s distinction between behavior and equipment.
+L11.U07.recall	revise	interface	“Give a reading ... and identify a question” sounds like an open response, though the learner picks a supplied interpretation. Ask which option reconciles the news report and the merchant’s later recollection.
+L11.U07.transfer	aligned	writing	A local-archive label can separately attribute the newsletter and Maria’s later recollection. The prompt leaves room to identify a missing voice and give the writer’s own interpretation.
+L11.U08.recall	revise	idiom	“How far does Sophie’s account support a claim?” leaves “a claim” unspecified. Ask what her account establishes about this group and how broadly it applies. Omit the stock lead-in.
+L11.U08.transfer	revise	meaning	“Introduce the group” changes the task from presenting the group’s example to introducing its members. Ask learners to tell the festival audience what happened in this particular gimbap group.
+L11.U09.recall	revise	meaning	“Which contribution disappears” narrows 창작 과정 to one contributor. Ask which parts of the creative process go uncredited, including Sophie’s sketch and Arin’s selection and recoloring.
+L11.U09.transfer	aligned	writing	The organizers are being asked to consider a proposed attribution rule, possible pushback and a check with the contributors. The feedback correctly avoids assertions of existing legal rights.
+L11.U10.recall	revise	idiom	“What collection does he question?” needs “what data does he question collecting?” The audio concerns chapter-by-chapter reading time. The search/recommendation distinction is otherwise clear.
+L11.U10.transfer	aligned	speaking	The consent-screen proposal names a purpose for each type of data and what declining changes. Feedback correctly separates the existing service from proposed controls.
+L11.G01	revise	rubric	The editorial prompt preserves the competing arguments and concession. Localize the displayed rubric, including its explicit test of how location and absent residents affect the inference from visitor counts.
+L11.G02	revise	meaning	“Conclude with responsibility and review criteria” obscures the requested implementing party. Ask who would put the proposal into effect and how it would be evaluated. Localize the rubric.
+L11.G03	revise	interface	A real five-minute debate requires a partner’s unscripted replies. This view has no partner interaction. State that an external partner is needed or provide both turns; translate the scoring rubric.
+L12.U01.recall	revise	interface	“Give evidence” and feedback saying “in your own words” cannot be completed by selecting one prepared answer. Ask which option explains the same remark as notice versus request, or accept a written answer.
+L12.U01.transfer	aligned	writing	The facilitator brief correctly separates the utterance from its implied requested action. The learner writes a neutral clarification question that allows either interpretation.
+L12.U02.recall	revise	prompt	The direct questions appropriately distinguish address terms, peer reactions and sign-off authority. Remove the generic lead-in. “Term of address” reads more naturally than “an address term” here.
+L12.U02.transfer	aligned	speaking	The learner thanks Hyeonu for taking over a presentation and mediates between speaking freely and sign-off power. The final question must encompass both perspectives.
+L12.U03.recall	revise	meaning	“Shipping label” commonly means the physical address label on a package. The issue is the “ships today” message on the listing. Name the on-screen claim explicitly.
+L12.U03.transfer	revise	meaning	“Prevent duplicate requests” can mean blocking a customer from contacting support again. Ask how to ensure Sophie only has to report the problem once while the seller can respond.
+L12.U04.recall	revise	prompt	“Already in place under the draft” suggests implementation under a proposed policy. Ask what is already happening and which disclosure rule is still being considered.
+L12.U04.transfer	aligned	writing	The opinion letter can recommend different levels of disclosure. The feedback accepts another conclusion if the objection and reconsideration condition support it.
+L12.U05.recall	revise	interface	“Explain one limitation” invites composition, but only prepared answers can be selected. Ask which answer contrasts residents’ stated barriers with the headline and identifies the sampling limit.
+L12.U05.transfer	aligned	writing	The revised headline and editor’s note must identify the library-visitor sample and whose experience is missing. The feedback accurately distinguishes missed gatherings from proof of isolation.
+L12.U06.recall	revise	interface	Feedback asks learners to put the 15 g measure “in your own words,” which this choice item cannot accept. Frame it as guidance on interpreting the options or use an open response.
+L12.U06.transfer	aligned	speaking	The council recommendation can favor extending or stopping the trial. A comparison and conditions for changing course match the Korean brief.
+L12.U07.recall	revise	idiom	“What problem survives an accurate count?” is stilted. Ask what an accurate count still cannot tell us about residents. The distinction between self-selected viewers and residents is crucial.
+L12.U07.transfer	aligned	writing	The article opening and headline can identify 68 of 100 viewers who responded. The further survey is explicitly intended to reach those missing from that sample.
+L12.U08.recall	revise	interface	“Match the notice, recollection and timetables” suggests a matching game. Only full analyses can be selected. Ask which one attributes the three claims and accounts for missing attendance records.
+L12.U08.transfer	aligned	writing	A biographical profile can connect Maria’s initiative with participants’ request for a later time. The feedback leaves the effect on attendance undetermined.
+L12.U09.recall	revise	response_freedom	“A different reading can work” conflicts with one keyed choice about the chalk-dusted hand and wind. Specify selection among supplied interpretations or offer a written alternative.
+L12.U09.transfer	revise	meaning	“White hand” suggests complexion in US English. Use “chalk-dusted palm” or “the white chalk on Arin’s hand” to preserve the story’s image for the competing readings.
+L12.U10.recall	revise	interface	“Give evidence for and an objection” implies composing film criticism. Ask which option gives both for the camera shift, or provide an open response. The withheld note and conversation are good evidence.
+L12.U10.transfer	revise	meaning	“Write a film review” omits the requested film-newsletter audience. Ask for a review for that newsletter, with an argument about framing or sound and a supported counterreading.
+L12.U11.recall	revise	prompt	The direct questions on the invitation to sit, the pupil’s report and the teacher’s realization suffice. Remove the awkward generic preamble. The three historical endings are correctly distinguished.
+L12.U11.transfer	aligned	speaking	Reading both roles aloud is possible. Modern endings may vary so long as the question, invitation, report, realization and teacher–student relationship survive.
+L12.G01	revise	rubric	The academic essay brief preserves the 1,000-character target and conditional conclusion. Localize the displayed additional requirement to avoid generalizing one meeting to society as a whole.
+L12.G02	revise	rubric	The English feedback accurately distinguishes 19 genuine mentions from total search results. The scored rules about keeping the denominator and avoiding generalization to other speakers remain Korean-only.
+L12.G03	revise	rubric	The modern-dialogue task and feedback preserve the conditional window instruction. Translate the scored distinction between public speech and private resolve and between the first book and those still to move.

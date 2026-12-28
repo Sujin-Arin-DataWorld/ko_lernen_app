@@ -6,9 +6,9 @@
   "humanReviewStatus": "required_before_native-quality-claim",
   "predecessorGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
   "predecessorLedgerSha256": "5ab0dc738ce392b03cbb5a84c4bd18eee481a0588180be25eaf94df8addd707b",
-  "firstAmendmentLedgerSha256": "0dcf40ff3cabb90c0d1d6b27ddc61401bb7bd647bc2637c4baad72b20d253487",
-  "firstFollowupLedgerSha256": "e43c409c4623d32f39426efeead2cb1416774443d53b3bd9482d6f6a921135ed",
-  "copyRevisionLedgerSha256": "4cc4ec4cdc3a8df86ebe020732d11806126bfe305211696320e2c9ba2c486c15",
+  "firstAmendmentLedgerSha256": "b9b8c7a3ef51d528e7a1f20d315086d6c20fa449c8456afc4cc3e0e7d90a1c03",
+  "firstFollowupLedgerSha256": "9397acb118f757062ff5eeda038e09b78be446c86f5ff18c1e58a0f7ea655847",
+  "copyRevisionLedgerSha256": "ad78653d9752b9a4ab67526e5c51ebc92161823252474863ffe40eb4bc9eb16f",
   "entries": [
     {
       "manifest": "tools/content_factory/drafts/batch_01_manifest.json",
@@ -35,7 +35,7 @@
         "sentenceKo": "집주인과 상의해서 계약 기간을 1년 더 ＿＿＿.",
         "answer": "연장했어요",
         "fullKo": "집주인과 상의해서 계약 기간을 1년 더 연장했어요.",
-        "de": "Nach Rücksprache mit der Vermieterseite habe ich die Vertragslaufzeit um ein Jahr verlängert.",
+        "de": "Nach Rücksprache mit dem Vermieter habe ich die Vertragslaufzeit um ein Jahr verlängert.",
         "en": "After talking with the landlord I extended the contract term by another year.",
         "distractors": [
           "퇴거했어요",
@@ -45,10 +45,11 @@
         "topic": "Wohnen & Vertrag"
       },
       "fields": [
+        "de",
         "en"
       ],
       "beforeSha256": "f074d9e44fa04e2e9407fea92a12152585e7ab8784029dbcd8624c7ce2254087",
-      "afterSha256": "9aa5ad40154cb6d0a92a154b4d5e276f3dfa57d638901f85650e7bc378a81247",
+      "afterSha256": "1a9714023404d4aa31b2a04d6b81445ede20451d63d5fde90b8fffa652e96cae",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": "58e263f7e636831ed4f7a26cc099682de4838e7cbc17903baff9b970f4ecbe85",
@@ -120,7 +121,7 @@
         "id": "satz_b1_0055",
         "level": "b1",
         "targetKo": "집주인과 상의해서 계약 기간을 1년 더 연장했어요.",
-        "promptDe": "Nach Rücksprache mit der Vermieterseite habe ich die Vertragslaufzeit um ein Jahr verlängert.",
+        "promptDe": "Nach Rücksprache mit dem Vermieter habe ich die Vertragslaufzeit um ein Jahr verlängert.",
         "promptEn": "After talking with the landlord I extended the contract term by another year.",
         "distractors": [
           "퇴거해야",
@@ -129,10 +130,11 @@
         "vocabKo": "연장하다"
       },
       "fields": [
+        "promptDe",
         "promptEn"
       ],
       "beforeSha256": "d699239c33cbbec07dda8e9e310ef1686675bd443732bd59ce823a558aefa6c7",
-      "afterSha256": "e05ab7fd9539b8f71d20e26b0bbb27011eba74c5a640cb7a1b0c772d6cf20479",
+      "afterSha256": "141c69f591364b8df77c6d1c263c2ab2bdf902a086c944df1e143b9d47cfb529",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "14f7bcf4ef4129a1ac2c0edcc31514746d18fb9432ae71ce7044dabc3c8f7adb",
@@ -385,11 +387,11 @@
       "after": {
         "id": "cloze_b2_0095",
         "level": "b2",
-        "sentenceKo": "이 장면에는 직접 말하지 않은 ＿＿＿이 있어요.",
+        "sentenceKo": "두 인물의 대화를 자세히 읽어 보면 이 장면의 ＿＿＿이 드러나요.",
         "answer": "숨은 뜻",
-        "fullKo": "이 장면에는 직접 말하지 않은 숨은 뜻이 있어요.",
-        "de": "Diese Szene hat eine verborgene Bedeutung, die nicht direkt ausgesprochen wird.",
-        "en": "This scene has a hidden meaning that is not stated directly.",
+        "fullKo": "두 인물의 대화를 자세히 읽어 보면 이 장면의 숨은 뜻이 드러나요.",
+        "de": "Wenn man den Dialog zwischen den beiden Figuren genau liest, erschließt sich die verborgene Bedeutung der Szene.",
+        "en": "Reading the dialogue between the two characters closely reveals the scene's hidden meaning.",
         "distractors": [
           "배경 음악",
           "밝은 조명",
@@ -406,7 +408,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "cb7220050665a82a049a5243be1780385070818c8c9b7b023390172d5e1d1d59",
-      "afterSha256": "bf5d73fd924b63b9172ebaae885a04e89c548740a7387b380409c295628c8821",
+      "afterSha256": "5fed60d43e45817765b54332eab21ea8b681f473eb0f9f5e88c9b2eaa3d868da",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": null,
@@ -482,9 +484,9 @@
       "after": {
         "id": "satz_b2_0079",
         "level": "b2",
-        "targetKo": "이 장면에는 직접 말하지 않은 숨은 뜻이 있어요.",
-        "promptDe": "Diese Szene hat eine verborgene Bedeutung, die nicht direkt ausgesprochen wird.",
-        "promptEn": "This scene has a hidden meaning that is not stated directly.",
+        "targetKo": "두 인물의 대화를 자세히 읽어 보면 이 장면의 숨은 뜻이 드러나요.",
+        "promptDe": "Wenn man den Dialog zwischen den beiden Figuren genau liest, erschließt sich die verborgene Bedeutung der Szene.",
+        "promptEn": "Reading the dialogue between the two characters closely reveals the scene's hidden meaning.",
         "distractors": [
           "한 문장에",
           "반복했어요"
@@ -498,7 +500,7 @@
         "vocabKo"
       ],
       "beforeSha256": "0a382f4574bccec7c4a3cd4626a1be4f52ee13f7ce18d7626a4c662d409d8899",
-      "afterSha256": "486c8298cc4365c5f0d1be4c264f70857c55865f60145aeafcc3bd43b110ab3c",
+      "afterSha256": "aa6ec56aaeb97f2b750db335d9a448d1fbc4a1ced99f855dcbe64a0014f92a87",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -574,15 +576,15 @@
         "german": "verborgene Bedeutung",
         "level": "B2",
         "pos_de": "Nomen",
-        "example_korean": "이 장면에는 직접 말하지 않은 숨은 뜻이 있어요.",
-        "example_german": "Diese Szene hat eine verborgene Bedeutung, die nicht direkt ausgesprochen wird.",
+        "example_korean": "두 인물의 대화를 자세히 읽어 보면 이 장면의 숨은 뜻이 드러나요.",
+        "example_german": "Wenn man den Dialog zwischen den beiden Figuren genau liest, erschließt sich die verborgene Bedeutung der Szene.",
         "topic": "Lesen & Reaktionen",
         "pack_id": "b2_reading_response_1",
         "pack_order": "2",
         "is_review_boss": "false",
         "english": "hidden meaning",
         "pos_en": "Noun",
-        "example_english": "This scene has a hidden meaning that is not stated directly.",
+        "example_english": "Reading the dialogue between the two characters closely reveals the scene's hidden meaning.",
         "id": "vocab_b2_0242"
       },
       "fields": [
@@ -595,7 +597,7 @@
         "romanization"
       ],
       "beforeSha256": "006565519a3b2a2a1b45f0328258e6f62958f604fddcf72f8079955028678cb0",
-      "afterSha256": "e85edab18c377d5070ca3813293110997d7143c18501af255f8bf4fdd95342e4",
+      "afterSha256": "d23bd4f20fd359ace4eef337815ff5a022f485e6b6c55c3939bb212bbd94db5a",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": null,
@@ -795,11 +797,11 @@
       "after": {
         "id": "cloze_a1_0180",
         "level": "a1",
-        "sentenceKo": "남편이 ＿＿＿을 소개했어요. 악수를 해도 될까요?",
+        "sentenceKo": "저분은 남편의 ＿＿＿이에요. 악수를 해도 될까요?",
         "answer": "동생",
-        "fullKo": "남편이 동생을 소개했어요. 악수를 해도 될까요?",
-        "de": "Mein Mann hat mir seinen jüngeren Bruder vorgestellt. Darf ich ihm die Hand geben?",
-        "en": "My husband introduced me to his younger brother. Is it okay to shake his hand?",
+        "fullKo": "저분은 남편의 동생이에요. 악수를 해도 될까요?",
+        "de": "Das ist der jüngere Bruder meines Mannes. Darf ich ihm die Hand geben?",
+        "en": "That is my husband's younger brother. Is it okay to shake his hand?",
         "distractors": [
           "처남",
           "매형",
@@ -809,10 +811,12 @@
       },
       "fields": [
         "de",
-        "en"
+        "en",
+        "fullKo",
+        "sentenceKo"
       ],
       "beforeSha256": "201328f05dea3630671ce380ddee18ce9b1d3ca0e07fbdc83dde94ae3de7a383",
-      "afterSha256": "b4c8ce040cd8e94e0b1178e15f76397756c40c4b3428736dcc512e375b7c8fab",
+      "afterSha256": "185a2a50bcc6dc57ee07226602464dc319fd6390cfecf8c103fc40f3da4a6436",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": "cee407c9b032a13f27b4100ff4bce9ec0f658323e3204814e48ec6848e097692",
@@ -935,8 +939,8 @@
         "sentenceKo": "＿＿＿이 길어질까 봐 짧게라도 답했어요.",
         "answer": "읽씹",
         "fullKo": "읽씹이 길어질까 봐 짧게라도 답했어요.",
-        "de": "Ich antwortete wenigstens kurz, weil ich die Nachricht nicht zu lange auf „gelesen“ stehen lassen wollte.",
-        "en": "I sent at least a quick reply because I didn't want to leave it on read for too long.",
+        "de": "Ich antwortete wenigstens kurz, damit es nicht ewig bei „gelesen“ blieb.",
+        "en": "I replied briefly so it wouldn't sit on read too long.",
         "distractors": [
           "폭음",
           "취향",
@@ -949,7 +953,7 @@
         "en"
       ],
       "beforeSha256": "6a6138cd819dccb86f4f43afcef7ab693085a11dd880ad8d07431696df9b5c1d",
-      "afterSha256": "6b169f585287d48a6cf21439dee932069c99168d9b41e024a6f5a8bc7a127c75",
+      "afterSha256": "7ad06dc8d29e0c6a2f442f8621dc4d6c7a92262c9243bee8f1ef41face97e98a",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": "76a81d78e712b20022c4aa35ba092de4fde30a263291d9a7e3edeb6939a848cd",
@@ -1126,11 +1130,11 @@
       "after": {
         "id": "cloze_b2_0264",
         "level": "b2",
-        "sentenceKo": "＿＿＿ 악수 타이밍이 맞았어요.",
+        "sentenceKo": "같이 온 사람과의 ＿＿＿ 부모님이 인사를 편하게 받아 주셨어요.",
         "answer": "관계부터 말하니",
-        "fullKo": "관계부터 말하니 악수 타이밍이 맞았어요.",
-        "de": "Als ich zuerst erklärte, wie wir zueinander standen, ergab sich der passende Moment für den Handschlag.",
-        "en": "Once I explained our relationship, the timing for a handshake felt right.",
+        "fullKo": "같이 온 사람과의 관계부터 말하니 부모님이 인사를 편하게 받아 주셨어요.",
+        "de": "Ich erklärte zuerst, woher ich meine Begleitung kannte. Meine Eltern nahmen die Begrüßung daraufhin unbefangen auf.",
+        "en": "I explained how I knew the person I'd come with, and my parents seemed at ease when greeting them.",
         "distractors": [
           "예를 갖추니",
           "용돈 드리니",
@@ -1140,10 +1144,12 @@
       },
       "fields": [
         "de",
-        "en"
+        "en",
+        "fullKo",
+        "sentenceKo"
       ],
       "beforeSha256": "3e465d233eb7fce4455904210d34b6d5c83637b00d26ba253615621b79667420",
-      "afterSha256": "2d9f1fe3640f7b699bf462859fda60d6a65f475f14e2a99facc19ffd181d9e70",
+      "afterSha256": "93e390426e027770ce8a18e1d63136f2f634f3f4ebd6351a478bffbb391a526b",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": "516260dac6e1b17b6c45959843069367a1c86479cf8c8b36388f90ae8ceeee53",
@@ -1249,9 +1255,9 @@
       "after": {
         "id": "satz_a1_0144",
         "level": "a1",
-        "targetKo": "남편이 동생을 소개했어요. 악수를 해도 될까요?",
-        "promptDe": "Mein Mann hat mir seinen jüngeren Bruder vorgestellt. Darf ich ihm die Hand geben?",
-        "promptEn": "My husband introduced me to his younger brother. Is it okay to shake his hand?",
+        "targetKo": "저분은 남편의 동생이에요. 악수를 해도 될까요?",
+        "promptDe": "Das ist der jüngere Bruder meines Mannes. Darf ich ihm die Hand geben?",
+        "promptEn": "That is my husband's younger brother. Is it okay to shake his hand?",
         "distractors": [
           "처음",
           "처음에는"
@@ -1260,10 +1266,11 @@
       },
       "fields": [
         "promptDe",
-        "promptEn"
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "1197a08b6c0919699bbbb7e31fd2a6124de028287711b32d7e56c330e7c077b7",
-      "afterSha256": "c3c6cced7c5ce07c1c7f0f9116f5fca94278e610c791b43e24d5c0fdfc8a2cc5",
+      "afterSha256": "0bf7c1c5869d7a24e0c4e10debde91a94d0a6cd10527384f75118336640d61d8",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "79a338c7eb2041321c597cae6292fc5bd3676234f6c69a8625ce7163360e3caa",
@@ -1369,8 +1376,8 @@
         "id": "satz_b1_0153",
         "level": "b1",
         "targetKo": "읽씹이 길어질까 봐 짧게라도 답했어요.",
-        "promptDe": "Ich antwortete wenigstens kurz, weil ich die Nachricht nicht zu lange auf „gelesen“ stehen lassen wollte.",
-        "promptEn": "I sent at least a quick reply because I didn't want to leave it on read for too long.",
+        "promptDe": "Ich antwortete wenigstens kurz, damit es nicht ewig bei „gelesen“ blieb.",
+        "promptEn": "I replied briefly so it wouldn't sit on read too long.",
         "distractors": [
           "다음엔",
           "다음이"
@@ -1382,7 +1389,7 @@
         "promptEn"
       ],
       "beforeSha256": "ecbf31c44ef8508517378c2cb92eff11d25940c92bf4c76e8d17c200fc0b1670",
-      "afterSha256": "90cbc7abbe79b565c7ded1146b7fe7c5e1465c3c460115cf503849f7b3ec7a15",
+      "afterSha256": "7ba8513f082929ec181d781d7ec20cc376480b1e4e25daf8c4d560aa0df35e3f",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "d4a3df5f2428c697820c6222aa025cd73564a19f24fde11308cf3e4cc20bc9a2",
@@ -1534,9 +1541,9 @@
       "after": {
         "id": "satz_b2_0250",
         "level": "b2",
-        "targetKo": "관계부터 말하니 악수 타이밍이 맞았어요.",
-        "promptDe": "Als ich zuerst erklärte, wie wir zueinander standen, ergab sich der passende Moment für den Handschlag.",
-        "promptEn": "Once I explained our relationship, the timing for a handshake felt right.",
+        "targetKo": "같이 온 사람과의 관계부터 말하니 부모님이 인사를 편하게 받아 주셨어요.",
+        "promptDe": "Ich erklärte zuerst, woher ich meine Begleitung kannte. Meine Eltern nahmen die Begrüßung daraufhin unbefangen auf.",
+        "promptEn": "I explained how I knew the person I'd come with, and my parents seemed at ease when greeting them.",
         "distractors": [
           "냈어요",
           "넘겼어요"
@@ -1545,10 +1552,11 @@
       },
       "fields": [
         "promptDe",
-        "promptEn"
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "9cc09b0239900ef3c257a47407d884749152a14f1d71e0e484eb7099efc7f97c",
-      "afterSha256": "6f25c2a717772b716bf8906599d7bfe3b2a2b36312463a8f099026024cd196ca",
+      "afterSha256": "032466317ca449632a422aae8cf94570c111da0492436cadbe078f2e5cf86178",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "0b6a909a26b00744e0c15825cfc781c3121b3d38e61efc14324205ffb6a35907",
@@ -2289,14 +2297,14 @@
         "level": "B1",
         "pos_de": "Nomen",
         "example_korean": "읽씹이 길어질까 봐 짧게라도 답했어요.",
-        "example_german": "Ich antwortete wenigstens kurz, weil ich die Nachricht nicht zu lange auf „gelesen“ stehen lassen wollte.",
+        "example_german": "Ich antwortete wenigstens kurz, damit es nicht ewig bei „gelesen“ blieb.",
         "topic": "Partnerschaft & koreanische Familie",
         "pack_id": "b1_partner_group_chat_1",
         "pack_order": "2",
         "is_review_boss": "false",
         "english": "read without reply",
         "pos_en": "Noun",
-        "example_english": "I sent at least a quick reply because I didn't want to leave it on read for too long.",
+        "example_english": "I replied briefly so it wouldn't sit on read too long.",
         "id": "vocab_b1_0345"
       },
       "fields": [
@@ -2304,7 +2312,7 @@
         "example_german"
       ],
       "beforeSha256": "bf0775af9388de3f4b9fe8713bac431c411a01e05a859369874076cf3dcf989c",
-      "afterSha256": "264230538630c1f80679d6bacee96cbc88ffbd42bb73fde9e1864dcf139d872b",
+      "afterSha256": "feeb15206bfc1fa86474b39f4de019ea68949761fe36de6d5dfe2e0c625ccd6e",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": "3cac1233357f230516adff9d5f576ce59c4c90fa2939fbaae8edabf0fa417df4",
@@ -2507,23 +2515,24 @@
         "german": "zuerst die Beziehung nennen",
         "level": "B2",
         "pos_de": "Ausdruck",
-        "example_korean": "관계부터 말하니 악수 타이밍이 맞았어요.",
-        "example_german": "Als ich zuerst erklärte, wie wir zueinander standen, ergab sich der passende Moment für den Handschlag.",
+        "example_korean": "같이 온 사람과의 관계부터 말하니 부모님이 인사를 편하게 받아 주셨어요.",
+        "example_german": "Ich erklärte zuerst, woher ich meine Begleitung kannte. Meine Eltern nahmen die Begrüßung daraufhin unbefangen auf.",
         "topic": "Partnerschaft & koreanische Familie",
         "pack_id": "b2_partner_public_intro_1",
         "pack_order": "11",
         "is_review_boss": "true",
         "english": "to name the relationship first",
         "pos_en": "Expression",
-        "example_english": "Once I explained our relationship, the timing for a handshake felt right.",
+        "example_english": "I explained how I knew the person I'd come with, and my parents seemed at ease when greeting them.",
         "id": "vocab_b2_0525"
       },
       "fields": [
         "example_english",
-        "example_german"
+        "example_german",
+        "example_korean"
       ],
       "beforeSha256": "afcf62bdeb29d0ff1f21b1f861b2a21631df170345de06e29c0d9c067b2541a0",
-      "afterSha256": "68f0757dac3eb50b277112a71e9afddb6dccf5d270611792811ec3b5de8e2818",
+      "afterSha256": "da457d544f7757cf2fd827c2a3cf3b71877ebc6708d0524209f6514ce77ca58d",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": "030e485e2d829d87cba6a6f62d5b0351077bb43cb397943dddaf36142c14f079",
@@ -2555,8 +2564,8 @@
         "sentenceKo": "독일까지 ＿＿＿ 걸려요?",
         "answer": "며칠",
         "fullKo": "독일까지 며칠 걸려요?",
-        "de": "Wie viele Tage braucht das Paket nach Deutschland?",
-        "en": "How many days does it take to Germany?",
+        "de": "Wie viele Tage dauert es bis Deutschland?",
+        "en": "How many days does it take to get to Germany?",
         "distractors": [
           "언제",
           "어디",
@@ -2565,10 +2574,10 @@
         "topic": "Postamt"
       },
       "fields": [
-        "de"
+        "en"
       ],
       "beforeSha256": "e2eba7cca0a0aa63de0ddab2053afb4f21ae9b2017d5c496d337a0704d5702b6",
-      "afterSha256": "ca84319592e6a76339f3996d2e2ea7af3c62d203ad40654b92c83938974389e3",
+      "afterSha256": "60bd4a7b305ba08b36fe25dc9b605194591b72939f80171f25cf5289489965b3",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": null,
@@ -2600,8 +2609,8 @@
         "sentenceKo": "＿＿＿을 세 시로 바꿀까요?",
         "answer": "약속 시간",
         "fullKo": "약속 시간을 세 시로 바꿀까요?",
-        "de": "Sollen wir die Uhrzeit unseres Treffens auf drei Uhr ändern?",
-        "en": "Shall we change the meeting time to three?",
+        "de": "Sollen wir unser Treffen auf drei Uhr verlegen?",
+        "en": "Should we change the meeting time to three?",
         "distractors": [
           "지갑",
           "여권",
@@ -2610,10 +2619,11 @@
         "topic": "Wochenendzusage"
       },
       "fields": [
-        "de"
+        "de",
+        "en"
       ],
       "beforeSha256": "2a529b496ad975104f161d13de32cf88c1e3cb42aecf1bbf60caccbc90cf5bea",
-      "afterSha256": "d142bdda4e2ee51c3e4fe637534124431ba7f6a1b029dca1a9cbddfd458bab9e",
+      "afterSha256": "946299b7d1ba312121717a975a440eb198825da2b570dec86ffc5fba2336c8d8",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": null,
@@ -2687,11 +2697,11 @@
       "after": {
         "id": "cloze_a1_0255",
         "level": "a1",
-        "sentenceKo": "수업 시작 전에 ＿＿＿?",
+        "sentenceKo": "곧 수업이 시작돼요. ＿＿＿?",
         "answer": "준비됐나요",
-        "fullKo": "수업 시작 전에 준비됐나요?",
-        "de": "Sind Sie bereit, bevor der Unterricht beginnt?",
-        "en": "Are you ready before class starts?",
+        "fullKo": "곧 수업이 시작돼요. 준비됐나요?",
+        "de": "Der Unterricht fängt gleich an. Seid ihr bereit?",
+        "en": "Class is about to start. Are you ready?",
         "distractors": [
           "타다",
           "읽다",
@@ -2700,10 +2710,13 @@
         "topic": "Schultasche"
       },
       "fields": [
-        "de"
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
       ],
       "beforeSha256": "cfac50e24bd16450e4786bd64971b80d049def0fd72a1be78ef844567cdd5b1a",
-      "afterSha256": "3245655847a1485f6b9eb825b94564ef844a7d56973d0524d610a87896982892",
+      "afterSha256": "44cfa473fef5092a0e972d9a525d86db7976d5b899d0ffcc3301f69df3818432",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": null,
@@ -2778,11 +2791,11 @@
       "after": {
         "id": "cloze_a2_0181",
         "level": "a2",
-        "sentenceKo": "＿＿＿에 오전에 전화했어요.",
+        "sentenceKo": "＿＿＿에 전화했더니 직원이 요금을 확인해 줬어요.",
         "answer": "고객센터",
-        "fullKo": "고객센터에 오전에 전화했어요.",
-        "de": "Ich habe am Vormittag beim Kundenservice angerufen.",
-        "en": "I called customer service in the morning.",
+        "fullKo": "고객센터에 전화했더니 직원이 요금을 확인해 줬어요.",
+        "de": "Als ich beim Kundenservice anrief, hat ein Mitarbeiter die Gebühren für mich geprüft.",
+        "en": "When I called customer service, a staff member checked the charges for me.",
         "distractors": [
           "요금제",
           "데이터량",
@@ -2792,10 +2805,12 @@
       },
       "fields": [
         "de",
-        "en"
+        "en",
+        "fullKo",
+        "sentenceKo"
       ],
       "beforeSha256": "ed0f3e80f0cb4c07e90a85fe5d5e36deb991510534d02e3bc54ee6dbd5be32f6",
-      "afterSha256": "ff6d33d9ebd8be2dc82fe7dcc4b86889efffe5e6952676020c5991786274ab86",
+      "afterSha256": "103c8e314ec505bc212b5c6b61036f1c7c43be334f3c525dc5604292a30d830e",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": null,
@@ -2873,7 +2888,7 @@
         "sentenceKo": "향이 약한 ＿＿＿로 감겨 주세요.",
         "answer": "샴푸",
         "fullKo": "향이 약한 샴푸로 감겨 주세요.",
-        "de": "Bitte waschen Sie mir die Haare mit einem Shampoo mit mildem Duft.",
+        "de": "Bitte waschen Sie mir die Haare mit einem dezent duftenden Shampoo.",
         "en": "Please wash my hair with a lightly scented shampoo.",
         "distractors": [
           "택시",
@@ -2887,7 +2902,7 @@
         "en"
       ],
       "beforeSha256": "673f5fa008d2fe2a152f914486fad81b55ed3a6729fadd8ce4c7a68985391765",
-      "afterSha256": "06716dbcfdb0018de55a221cc8d488cfc45335c392be25d228ec6f6f7aa1e818",
+      "afterSha256": "685a449b45aabadcdd6a6227e5f65dd1ac6397d98cfb0c47e8b2daaa8967abf2",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": null,
@@ -3257,11 +3272,11 @@
       "after": {
         "id": "cloze_b1_0216",
         "level": "b1",
-        "sentenceKo": "＿＿＿에서 번호표를 뽑고 기다려요.",
+        "sentenceKo": "＿＿＿에서 번호표를 뽑은 뒤 어느 창구로 가야 하는지 확인해요.",
         "answer": "민원실",
-        "fullKo": "민원실에서 번호표를 뽑고 기다려요.",
-        "de": "Im Bürgerbüro ziehe ich eine Nummer und warte.",
-        "en": "I take a number at the public service desk and wait.",
+        "fullKo": "민원실에서 번호표를 뽑은 뒤 어느 창구로 가야 하는지 확인해요.",
+        "de": "Im Bürgerbüro zieht man zuerst eine Nummer und schaut dann nach, an welchen Schalter man muss.",
+        "en": "At the public service office, take a number and check which counter to go to.",
         "distractors": [
           "구비 서류",
           "접수증",
@@ -3270,10 +3285,13 @@
         "topic": "Amtgang"
       },
       "fields": [
-        "en"
+        "de",
+        "en",
+        "fullKo",
+        "sentenceKo"
       ],
       "beforeSha256": "859be325d6dd4335438ee80b91d43222ea3a3f5331aaba0bbc47141bd2e546c8",
-      "afterSha256": "26f37a311ecedd219b1483314c5226876efa64eff8da21009e195adcf0310870",
+      "afterSha256": "0dcab88a9fdedf7c39d7aca9928b5b2d9cf044565836ced14c4cb8263b6bb4b6",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": null,
@@ -3401,7 +3419,7 @@
         "answer": "알림장",
         "fullKo": "알림장에 준비물을 적어 보내요.",
         "de": "Ins Mitteilungsheft schreibe ich, was mitzubringen ist.",
-        "en": "I write the things to bring in the school communication notebook and send it home.",
+        "en": "I list what to bring in the home note.",
         "distractors": [
           "학부모 면담",
           "상담 시간",
@@ -3413,7 +3431,7 @@
         "en"
       ],
       "beforeSha256": "f3fafc6ac48c649817b8e0357477a835eeebdb51e9a2af7ab826f1740e414880",
-      "afterSha256": "9fc2dad9bd6199ec706aedfc679b7f502d05e09af181f2fb93b179b5587cb5be",
+      "afterSha256": "ebb8f70e049ad4cd7590099aa987f68d6f8ec4849ea54deb8fca93fd8f17eb11",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": null,
@@ -3630,8 +3648,8 @@
         "sentenceKo": "＿＿＿가 바뀌어서 발표 자료의 순서도 조정했어요.",
         "answer": "안건 순서",
         "fullKo": "안건 순서가 바뀌어서 발표 자료의 순서도 조정했어요.",
-        "de": "Da sich die Reihenfolge der Tagesordnungspunkte änderte, habe ich auch meine Präsentationsunterlagen angepasst.",
-        "en": "The agenda changed, so I rearranged my presentation materials too.",
+        "de": "Da sich die Reihenfolge der Tagesordnungspunkte änderte, habe ich auch meine Präsentationsunterlagen neu geordnet.",
+        "en": "The order of the agenda items changed, so I rearranged my presentation materials too.",
         "distractors": [
           "경찰서",
           "소화제",
@@ -3640,10 +3658,11 @@
         "topic": "Bürgerversammlung"
       },
       "fields": [
+        "de",
         "en"
       ],
       "beforeSha256": "83b8ec00a9e2fee7a71718383bc388f22ddba86e79570a312e031e5b9d15e6ab",
-      "afterSha256": "42249fc068e694e607fc6084611fe206a0de56c1d2fe51bc7f92d50295bbb5f7",
+      "afterSha256": "68f3559d3f7d2995134c0b29b4e8c3cc341dfa1457780053db46e866ff3b813b",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": "b824ea61a699eb7f8b42dcead601bf0ad904e902e1addc1048f6f1e2ad659570",
@@ -3672,11 +3691,11 @@
       "after": {
         "id": "cloze_b2_0311",
         "level": "b2",
-        "sentenceKo": "회의에 필요한 ＿＿＿가 부족해서 표결을 다음 회의로 미뤘어요.",
+        "sentenceKo": "표결에 필요한 ＿＿＿ 수가 모자라서 다음 회의로 미뤘어요.",
         "answer": "참석자",
-        "fullKo": "회의에 필요한 참석자가 부족해서 표결을 다음 회의로 미뤘어요.",
-        "de": "Weil nicht genug Teilnehmende da waren, haben wir die Abstimmung auf die nächste Sitzung verschoben.",
-        "en": "Because there were not enough attendees, we postponed the vote until the next meeting.",
+        "fullKo": "표결에 필요한 참석자 수가 모자라서 다음 회의로 미뤘어요.",
+        "de": "Da nicht genug Teilnehmer für eine Abstimmung anwesend waren, haben wir sie auf die nächste Sitzung verschoben.",
+        "en": "We didn't have enough attendees to hold a vote, so we postponed it until the next meeting.",
         "distractors": [
           "커피",
           "과자",
@@ -3693,7 +3712,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "bd02723c68be01e904e4d1358906e48a55a36c5a97c0b4d946aa538ecb69fc63",
-      "afterSha256": "545ad4f44e35e311873b121eff1bf360a92c2c2bae22a03f1c22ece8f6a020ae",
+      "afterSha256": "a96bf658f2fd382c5235fde6f88034d50553d3530e4ecc39e45dde91aa545b23",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": "652e6d1e932e69f49f3a54ee3d22293981d39f33186222245e2bf8f742779ca1",
@@ -3725,7 +3744,7 @@
         "sentenceKo": "처리가 계속 지연되어 ＿＿＿자에게 문의를 전달해 달라고 요청했어요.",
         "answer": "상위 담당",
         "fullKo": "처리가 계속 지연되어 상위 담당자에게 문의를 전달해 달라고 요청했어요.",
-        "de": "Da sich die Bearbeitung weiter verzögerte, bat ich darum, meine Anfrage an eine übergeordnete Ansprechperson weiterzuleiten.",
+        "de": "Weil sich die Bearbeitung weiter verzögerte, bat ich darum, meine Anfrage an eine verantwortliche Person auf der nächsthöheren Ebene weiterzuleiten.",
         "en": "My case kept being delayed, so I asked for my inquiry to be passed on to a senior staff member.",
         "distractors": [
           "사건 번호",
@@ -3739,7 +3758,7 @@
         "en"
       ],
       "beforeSha256": "0bba04880b2cd185a9f9842d5f06f797e98f682781ffc3961c990024e6d670cb",
-      "afterSha256": "dbe87b772b1e6ed7c2dc7893624651bcbc87e4ca4f1ab2e87756b6fa49d4d1e3",
+      "afterSha256": "b99dccc38fce990c0dbb7b0195f1b5889cad75a1d6ce314067107f8dd9bfec55",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": "528d42870b03922e06167e67b2188368f29431183110cc077991609e4021e95a",
@@ -3771,7 +3790,7 @@
         "sentenceKo": "＿＿＿을 늘릴 때는 보행 안전과 주변 주민의 수면에 미칠 영향을 함께 살펴요.",
         "answer": "야간 조명",
         "fullKo": "야간 조명을 늘릴 때는 보행 안전과 주변 주민의 수면에 미칠 영향을 함께 살펴요.",
-        "de": "Bei zusätzlicher Nachtbeleuchtung prüfen wir sowohl die Sicherheit der zu Fuß Gehenden als auch mögliche Auswirkungen auf den Schlaf der Anwohnenden.",
+        "de": "Wenn die Beleuchtung nachts ausgeweitet wird, berücksichtigen wir sowohl die Sicherheit im Fußverkehr als auch die möglichen Folgen für den Schlaf der Anwohner.",
         "en": "When adding night lighting, we consider both pedestrian safety and possible effects on nearby residents’ sleep.",
         "distractors": [
           "시행",
@@ -3781,10 +3800,11 @@
         "topic": "Ortliche Abwägung"
       },
       "fields": [
+        "de",
         "en"
       ],
       "beforeSha256": "d276bbd8cd956102acd3feb4543c54423a0c117670a3bd7539553568b941b389",
-      "afterSha256": "d0de096884c9bc4246b4331af49296675e3a7e854a4dfb5bb1a45ca65589902a",
+      "afterSha256": "31a2a41131b78018f7a1e12b2107cdb3f07840e3aace089f4255349161ef579b",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": "bf732f42dd0be8f14ae383b2194df734b4d6705d744efa639a3a9a4d034e092c",
@@ -3811,8 +3831,8 @@
         "id": "satz_a1_0169",
         "level": "a1",
         "targetKo": "독일까지 며칠 걸려요?",
-        "promptDe": "Wie viele Tage braucht das Paket nach Deutschland?",
-        "promptEn": "How many days does it take to Germany?",
+        "promptDe": "Wie viele Tage dauert es bis Deutschland?",
+        "promptEn": "How many days does it take to get to Germany?",
         "distractors": [
           "학교",
           "어제"
@@ -3820,10 +3840,10 @@
         "vocabKo": "며칠"
       },
       "fields": [
-        "promptDe"
+        "promptEn"
       ],
       "beforeSha256": "a640fafe9770a53bb014dfda40780e630fc5bf8b6b3ebbf5c716e79992a2cc08",
-      "afterSha256": "c7bd06798b580643cafb9baa9075a572a51105dcaf2c07ecd7ffa56f68084eae",
+      "afterSha256": "02dcf60c9c17f2c2dc058a5bb9a0c775518d43f3041ba17f48462236fc0af4ff",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -3850,8 +3870,8 @@
         "id": "satz_a1_0185",
         "level": "a1",
         "targetKo": "약속 시간을 세 시로 바꿀까요?",
-        "promptDe": "Sollen wir die Uhrzeit unseres Treffens auf drei Uhr ändern?",
-        "promptEn": "Shall we change the meeting time to three?",
+        "promptDe": "Sollen wir unser Treffen auf drei Uhr verlegen?",
+        "promptEn": "Should we change the meeting time to three?",
         "distractors": [
           "늦잠",
           "약속 장소"
@@ -3859,10 +3879,11 @@
         "vocabKo": "약속 시간"
       },
       "fields": [
-        "promptDe"
+        "promptDe",
+        "promptEn"
       ],
       "beforeSha256": "850859fd9cafc9c400152b17100d628a49b9ed03e25200e3f6872a9d543ed1f9",
-      "afterSha256": "90acf1ff2b643c52eb648b6a253aa488d425ca8699fa91d0200f5d0eb959e76f",
+      "afterSha256": "4efa64cf33cd454304cc108237189839629f26e9b7f9df3e21431611f04ac5ef",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -3967,9 +3988,9 @@
       "after": {
         "id": "satz_a1_0219",
         "level": "a1",
-        "targetKo": "수업 시작 전에 준비됐나요?",
-        "promptDe": "Sind Sie bereit, bevor der Unterricht beginnt?",
-        "promptEn": "Are you ready before class starts?",
+        "targetKo": "곧 수업이 시작돼요. 준비됐나요?",
+        "promptDe": "Der Unterricht fängt gleich an. Seid ihr bereit?",
+        "promptEn": "Class is about to start. Are you ready?",
         "distractors": [
           "필통",
           "지우개"
@@ -3977,10 +3998,12 @@
         "vocabKo": "준비됐나요"
       },
       "fields": [
-        "promptDe"
+        "promptDe",
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "90ddb6a292df857585aaa97ceafb1fd81d051c69ed000900364ef3d1a55373ce",
-      "afterSha256": "524f7c3d962c986f483e9008ae11e4f24fdab7add1ea85ecf2649693dec96f44",
+      "afterSha256": "a79929aa0a7c785cb74c588b26671ace55fe9a96e05e9d6065ae8914f668ffc3",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -4046,9 +4069,9 @@
       "after": {
         "id": "satz_a2_0144",
         "level": "a2",
-        "targetKo": "고객센터에 오전에 전화했어요.",
-        "promptDe": "Ich habe am Vormittag beim Kundenservice angerufen.",
-        "promptEn": "I called customer service in the morning.",
+        "targetKo": "고객센터에 전화했더니 직원이 요금을 확인해 줬어요.",
+        "promptDe": "Als ich beim Kundenservice anrief, hat ein Mitarbeiter die Gebühren für mich geprüft.",
+        "promptEn": "When I called customer service, a staff member checked the charges for me.",
         "distractors": [
           "요금제",
           "데이터량"
@@ -4057,10 +4080,11 @@
       },
       "fields": [
         "promptDe",
-        "promptEn"
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "d2267a74ca9d1f61f6dea0024c25b59ae0f4cc812a0fec6bc2b75f49c85b80e4",
-      "afterSha256": "4885c1861609338c8b93aa99bca3712f055dfc5db9dd395263bdfa7dc0abc05d",
+      "afterSha256": "f5294240131f6d7af2242dd890ca1aed765343995c66ed61fd3009215565ab9d",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -4127,7 +4151,7 @@
         "id": "satz_a2_0179",
         "level": "a2",
         "targetKo": "향이 약한 샴푸로 감겨 주세요.",
-        "promptDe": "Bitte waschen Sie mir die Haare mit einem Shampoo mit mildem Duft.",
+        "promptDe": "Bitte waschen Sie mir die Haare mit einem dezent duftenden Shampoo.",
         "promptEn": "Please wash my hair with a lightly scented shampoo.",
         "distractors": [
           "미용실",
@@ -4140,7 +4164,7 @@
         "promptEn"
       ],
       "beforeSha256": "5d68c9acbd370e73c5fbc237cbd2f0da4fae1d7d6498e6ecdc01ef15bbb3d14d",
-      "afterSha256": "617ca416b4dd93c99d00c5fe780c15e434530932def8275e55d63a7c6ede2132",
+      "afterSha256": "d0648eb88a3370c810fe25dc9d6429973fbfa7a991b872e1bbd23e90e17e6266",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -4415,9 +4439,9 @@
       "after": {
         "id": "satz_b1_0212",
         "level": "b1",
-        "targetKo": "민원실에서 번호표를 뽑고 기다려요.",
-        "promptDe": "Im Bürgerbüro ziehe ich eine Nummer und warte.",
-        "promptEn": "I take a number at the public service desk and wait.",
+        "targetKo": "민원실에서 번호표를 뽑은 뒤 어느 창구로 가야 하는지 확인해요.",
+        "promptDe": "Im Bürgerbüro zieht man zuerst eine Nummer und schaut dann nach, an welchen Schalter man muss.",
+        "promptEn": "At the public service office, take a number and check which counter to go to.",
         "distractors": [
           "구비 서류",
           "접수증"
@@ -4425,10 +4449,12 @@
         "vocabKo": "민원실"
       },
       "fields": [
-        "promptEn"
+        "promptDe",
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "c0e8e0ffe776c0e7f6203a12cca114df187f2cd49cd7e4fadbed2db7f6a6a294",
-      "afterSha256": "8f9330d047718f2bbacd48177c8fcd8d987d786f0fae51b2e7f0dba4fc3de9ef",
+      "afterSha256": "9ed30cc50eb681e37a459a93e9af57fc0edfd5ac58cc7fd46ccc7a54baaf7ab0",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -4538,7 +4564,7 @@
         "level": "b1",
         "targetKo": "알림장에 준비물을 적어 보내요.",
         "promptDe": "Ins Mitteilungsheft schreibe ich, was mitzubringen ist.",
-        "promptEn": "I write the things to bring in the school communication notebook and send it home.",
+        "promptEn": "I list what to bring in the home note.",
         "distractors": [
           "학부모 면담",
           "상담 시간"
@@ -4549,7 +4575,7 @@
         "promptEn"
       ],
       "beforeSha256": "76465f2393bc49a2e00b3cbca347f32a00edd0164c8b42fc2903e9b84446b917",
-      "afterSha256": "66e9976ef02c0f3e593da1c0bcffb330677d9dc819f5f7c0c272c72725459289",
+      "afterSha256": "4d0e408f21e492c55701bbbb19ac0c747fd937146b60b9ae4a32eb4a91418935",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -4735,8 +4761,8 @@
         "id": "satz_b2_0289",
         "level": "b2",
         "targetKo": "안건 순서가 바뀌어서 발표 자료의 순서도 조정했어요.",
-        "promptDe": "Da sich die Reihenfolge der Tagesordnungspunkte änderte, habe ich auch meine Präsentationsunterlagen angepasst.",
-        "promptEn": "The agenda changed, so I rearranged my presentation materials too.",
+        "promptDe": "Da sich die Reihenfolge der Tagesordnungspunkte änderte, habe ich auch meine Präsentationsunterlagen neu geordnet.",
+        "promptEn": "The order of the agenda items changed, so I rearranged my presentation materials too.",
         "distractors": [
           "주민 의견",
           "발언권"
@@ -4744,10 +4770,11 @@
         "vocabKo": "안건 순서"
       },
       "fields": [
+        "promptDe",
         "promptEn"
       ],
       "beforeSha256": "b0dc31e36fdce9e56a05c8a38f1fb3fb1936c66975a23b7bb387b164e0f4dbef",
-      "afterSha256": "62ce9fda66b3ef7ee697b2ab84ff44536730968e5a52a473676ad8db849a72b0",
+      "afterSha256": "26402610e5ca787652906d8f13f814deb5c9f815845bd94b0c1b81a84e316cab",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "85ff427f7b49690283818d53e9f65a2f570cce846e8bb5df1cbda6572615415b",
@@ -4773,9 +4800,9 @@
       "after": {
         "id": "satz_b2_0297",
         "level": "b2",
-        "targetKo": "회의에 필요한 참석자가 부족해서 표결을 다음 회의로 미뤘어요.",
-        "promptDe": "Weil nicht genug Teilnehmende da waren, haben wir die Abstimmung auf die nächste Sitzung verschoben.",
-        "promptEn": "Because there were not enough attendees, we postponed the vote until the next meeting.",
+        "targetKo": "표결에 필요한 참석자 수가 모자라서 다음 회의로 미뤘어요.",
+        "promptDe": "Da nicht genug Teilnehmer für eine Abstimmung anwesend waren, haben wir sie auf die nächste Sitzung verschoben.",
+        "promptEn": "We didn't have enough attendees to hold a vote, so we postponed it until the next meeting.",
         "distractors": [
           "주민 의견",
           "안건 순서"
@@ -4789,7 +4816,7 @@
         "vocabKo"
       ],
       "beforeSha256": "6d9e35bb9fd2bf2ac75a8c1fab5202804a0b429d38df467f453c503f56c7718d",
-      "afterSha256": "959498efa5a67fae96038def025c20d27a4264d603d8699c4e94f7f6cd699632",
+      "afterSha256": "7bb24adf778a06da937b4751de9f7d301504299ecf6c17efbbe1bbb71176df70",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "f0f4c2b0c79cccccb17eb0e0349f0709e0b24229278e4a0025c23cab918bf897",
@@ -4816,7 +4843,7 @@
         "id": "satz_b2_0324",
         "level": "b2",
         "targetKo": "처리가 계속 지연되어 상위 담당자에게 문의를 전달해 달라고 요청했어요.",
-        "promptDe": "Da sich die Bearbeitung weiter verzögerte, bat ich darum, meine Anfrage an eine übergeordnete Ansprechperson weiterzuleiten.",
+        "promptDe": "Weil sich die Bearbeitung weiter verzögerte, bat ich darum, meine Anfrage an eine verantwortliche Person auf der nächsthöheren Ebene weiterzuleiten.",
         "promptEn": "My case kept being delayed, so I asked for my inquiry to be passed on to a senior staff member.",
         "distractors": [
           "사건 번호",
@@ -4829,7 +4856,7 @@
         "promptEn"
       ],
       "beforeSha256": "2624218307ce35e6202bffa9cdca9d8691cb9a09889b1c3f35a2d5607e9e8ee6",
-      "afterSha256": "7c682a8220f40f1424bd0a3a5b863a2326f66075249c9a011474634087f90a81",
+      "afterSha256": "bd80e22992032bc1d5d05ef7634ec42e8ef1eb46dbba8be7384f47c40e3aba52",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": "7e323ef4ee23fe308443a0e2719f2cb036d74dc7cf3e1b7ded48d99dc90f4903",
@@ -5088,25 +5115,26 @@
         "german": "Kundenservice",
         "level": "A2",
         "pos_de": "Nomen",
-        "example_korean": "고객센터에 오전에 전화했어요.",
-        "example_german": "Ich habe am Vormittag beim Kundenservice angerufen.",
+        "example_korean": "고객센터에 전화했더니 직원이 요금을 확인해 줬어요.",
+        "example_german": "Als ich beim Kundenservice anrief, hat ein Mitarbeiter die Gebühren für mich geprüft.",
         "topic": "Handytarif",
         "pack_id": "a2_phone_plan_1",
         "pack_order": "10",
         "is_review_boss": "true",
         "english": "customer service",
         "pos_en": "Noun",
-        "example_english": "I called customer service in the morning.",
+        "example_english": "When I called customer service, a staff member checked the charges for me.",
         "id": "vocab_a2_0374"
       },
       "fields": [
         "english",
         "example_english",
         "example_german",
+        "example_korean",
         "german"
       ],
       "beforeSha256": "e6706e1ce7ad26f997304f81b3a8d15c9216a47507f53d52c69bf46b9bc0c1a9",
-      "afterSha256": "3c8cb7b7c7e31179ccab4f2266d29297a9e21f79c46ef6c5d5997e85341e3f22",
+      "afterSha256": "4e2dee9c02f2e6e4e3def7f0758d19c8e21aa22ac5a4592066240ca831fdcc4b",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": null,
@@ -5526,23 +5554,25 @@
         "german": "Bürgerbüro",
         "level": "B1",
         "pos_de": "Nomen",
-        "example_korean": "민원실에서 번호표를 뽑고 기다려요.",
-        "example_german": "Im Bürgerbüro ziehe ich eine Nummer und warte.",
+        "example_korean": "민원실에서 번호표를 뽑은 뒤 어느 창구로 가야 하는지 확인해요.",
+        "example_german": "Im Bürgerbüro zieht man zuerst eine Nummer und schaut dann nach, an welchen Schalter man muss.",
         "topic": "Amtgang",
         "pack_id": "b1_public_office_1",
         "pack_order": "1",
         "is_review_boss": "false",
         "english": "public service desk",
         "pos_en": "Noun",
-        "example_english": "I take a number at the public service desk and wait.",
+        "example_english": "At the public service office, take a number and check which counter to go to.",
         "id": "vocab_b1_0404"
       },
       "fields": [
         "english",
-        "example_english"
+        "example_english",
+        "example_german",
+        "example_korean"
       ],
       "beforeSha256": "87348b36ffc2550c34208f607a902aa0d5785f86acd567ce683e326765062097",
-      "afterSha256": "00cd739ee11dd86d2dd350fb0159ff29913a0de5f3075ff0f9f69eef18f269ab",
+      "afterSha256": "d601634a65b542ecf9d8c0d814bf1d482716f97f67abea7aefde6e7c7c91abaf",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": null,
@@ -5689,14 +5719,14 @@
         "is_review_boss": "false",
         "english": "home note",
         "pos_en": "Noun",
-        "example_english": "I write the things to bring in the school communication notebook and send it home.",
+        "example_english": "I list what to bring in the home note.",
         "id": "vocab_b1_0429"
       },
       "fields": [
         "example_english"
       ],
       "beforeSha256": "8f26dd6ceaceac4dbfb3054c241dc037fe503cb0b9da0f314975077310a7d22a",
-      "afterSha256": "f7f8a1f78973638de8cfeb3ac02474b6f6a6fc915af11dff8b318b296fd8d47e",
+      "afterSha256": "4e73f3d66caa15a08029e2d6d4a8c91dc4e0a478fbb80a452980c160e917cbf5",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": null,
@@ -5935,21 +5965,22 @@
         "level": "B2",
         "pos_de": "Ausdruck",
         "example_korean": "안건 순서가 바뀌어서 발표 자료의 순서도 조정했어요.",
-        "example_german": "Da sich die Reihenfolge der Tagesordnungspunkte änderte, habe ich auch meine Präsentationsunterlagen angepasst.",
+        "example_german": "Da sich die Reihenfolge der Tagesordnungspunkte änderte, habe ich auch meine Präsentationsunterlagen neu geordnet.",
         "topic": "Bürgerversammlung",
         "pack_id": "b2_civic_meeting_1",
         "pack_order": "2",
         "is_review_boss": "false",
         "english": "agenda order",
         "pos_en": "Expression",
-        "example_english": "The agenda changed, so I rearranged my presentation materials too.",
+        "example_english": "The order of the agenda items changed, so I rearranged my presentation materials too.",
         "id": "vocab_b2_0564"
       },
       "fields": [
-        "example_english"
+        "example_english",
+        "example_german"
       ],
       "beforeSha256": "7b7a5bb5c4fd9f62cceca5573a8677cdb6b0b58641a60a6ae5a90d0a77116167",
-      "afterSha256": "930924b420bf3c93b91bbe262dde8f7b05e258afc1428b8339e787ad21219bea",
+      "afterSha256": "fcceb562e006240d32d32168800b14c5cf89e14a85f02c807fa2230bdd98e401",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": "560d4ada19bdcd96d11d7354c563329348b1dce15fe292586b40931e6b46c940",
@@ -5983,15 +6014,15 @@
         "german": "Teilnehmende",
         "level": "B2",
         "pos_de": "Ausdruck",
-        "example_korean": "회의에 필요한 참석자가 부족해서 표결을 다음 회의로 미뤘어요.",
-        "example_german": "Weil nicht genug Teilnehmende da waren, haben wir die Abstimmung auf die nächste Sitzung verschoben.",
+        "example_korean": "표결에 필요한 참석자 수가 모자라서 다음 회의로 미뤘어요.",
+        "example_german": "Da nicht genug Teilnehmer für eine Abstimmung anwesend waren, haben wir sie auf die nächste Sitzung verschoben.",
         "topic": "Bürgerversammlung",
         "pack_id": "b2_civic_meeting_1",
         "pack_order": "10",
         "is_review_boss": "true",
         "english": "attendees",
         "pos_en": "Expression",
-        "example_english": "Because there were not enough attendees, we postponed the vote until the next meeting.",
+        "example_english": "We didn't have enough attendees to hold a vote, so we postponed it until the next meeting.",
         "id": "vocab_b2_0572"
       },
       "fields": [
@@ -6004,7 +6035,7 @@
         "romanization"
       ],
       "beforeSha256": "688a5e8bfccbf7c1df0e69906b23cebc734428c7f5641f1cdfb65795c0425898",
-      "afterSha256": "5a306d9d802aa9cda82736dca9d8128beaa1e09c594f091d49cab7c9740f6c3c",
+      "afterSha256": "1aa8f7a8250f33fff910a0b17d61181fbcd293b045ba7c5498ea9c5a93fac54f",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": "74c04eef364fa83b020158fe169740bf443862dcb74e62eefba4a2980fa853d9",
@@ -6035,11 +6066,11 @@
       "after": {
         "korean": "상위 담당자",
         "romanization": "sangwi damdangja",
-        "german": "übergeordnete zuständige Person",
+        "german": "zuständige Person auf der nächsthöheren Ebene",
         "level": "B2",
         "pos_de": "Ausdruck",
         "example_korean": "처리가 계속 지연되어 상위 담당자에게 문의를 전달해 달라고 요청했어요.",
-        "example_german": "Da sich die Bearbeitung weiter verzögerte, bat ich darum, meine Anfrage an eine übergeordnete Ansprechperson weiterzuleiten.",
+        "example_german": "Weil sich die Bearbeitung weiter verzögerte, bat ich darum, meine Anfrage an eine verantwortliche Person auf der nächsthöheren Ebene weiterzuleiten.",
         "topic": "Eskalation",
         "pack_id": "b2_customer_escalation_1",
         "pack_order": "1",
@@ -6051,10 +6082,11 @@
       },
       "fields": [
         "example_english",
-        "example_german"
+        "example_german",
+        "german"
       ],
       "beforeSha256": "bd099a5f4e4d686f516c9f2d5fff8bd50ef4e035f6c95ca6d54fd42613f517dc",
-      "afterSha256": "4e3aa9bf7475fa4c19fffc7c0fb5c8c1593928579d70135672f0bcc3ffd53ea9",
+      "afterSha256": "8c851bc2cd662043975e39918f5f175750abf51600d3dc721284a0ad9d3956bd",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": "79d867eb5da453ec1214f24d4dc5f434ada21d3794985267a9cabdd375ad7ec4",
@@ -6120,8 +6152,8 @@
         "id": "satz_a1_0284",
         "level": "a1",
         "targetKo": "여기 잠깐 서 있어요.",
-        "promptDe": "Bleiben Sie hier bitte kurz stehen.",
-        "promptEn": "Please stand here for a moment.",
+        "promptDe": "Ich stehe kurz hier.",
+        "promptEn": "I'm standing here for a moment.",
         "distractors": [
           "안녕하세요",
           "안녕"
@@ -6129,10 +6161,11 @@
         "vocabKo": "서다"
       },
       "fields": [
+        "promptDe",
         "promptEn"
       ],
       "beforeSha256": "7b9137e71b4fee309abb490e27eb9ee1e8c88cc2357c9cbb55bcddb36bc158bd",
-      "afterSha256": "2e6d4467672a0ce266cc87e591be738662ad16d90f70c06257f96de384de92c8",
+      "afterSha256": "237a6cc2d5bce4a1f07df2cc7a34e9a0c79b1b7e65337fc1de4ebafa49d9efdc",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6159,8 +6192,8 @@
         "id": "satz_a1_0293",
         "level": "a1",
         "targetKo": "오늘 수고했어요. 잘 자요.",
-        "promptDe": "Du hast heute viel geschafft. Schlaf gut.",
-        "promptEn": "You did a lot today. Sleep well.",
+        "promptDe": "Du hast dir heute viel Mühe gegeben. Schlaf gut.",
+        "promptEn": "You worked hard today. Sleep well.",
         "distractors": [
           "안녕하세요",
           "안녕"
@@ -6168,10 +6201,11 @@
         "vocabKo": "잘 자요"
       },
       "fields": [
-        "promptDe"
+        "promptDe",
+        "promptEn"
       ],
       "beforeSha256": "bdf95705e360087751dc403f5817a0128a44cb77f690063ce6782d3d9afcafc6",
-      "afterSha256": "1b87505efcf33ad278489a895f617c7f82e90211e6d4670e4372d43b5af19b0f",
+      "afterSha256": "6193d5cdd7c7b789f3b8e730334b65b9eeed72a60dcb4edbc111d3854ef797b5",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6355,7 +6389,7 @@
         "id": "satz_a2_0440",
         "level": "a2",
         "targetKo": "교수님 수업이 재미있어요.",
-        "promptDe": "Die Vorlesung ist interessant.",
+        "promptDe": "Die Vorlesung vom Professor ist interessant.",
         "promptEn": "The professor's lecture is interesting.",
         "distractors": [
           "회사",
@@ -6367,7 +6401,7 @@
         "promptDe"
       ],
       "beforeSha256": "cec13e86bc8ccf65469af4200f6bff4d10a0466923972bc0c01400da2cc4b3b4",
-      "afterSha256": "f837324452928513445c8f5a7b4dbe3b4fef657b63bd8f316022c8eb3c20fe1b",
+      "afterSha256": "a89297c68ba2546ed674c2204bbdfdeb640edb17794d053c239ee63129a4988a",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6433,9 +6467,9 @@
       "after": {
         "id": "satz_b1_0299",
         "level": "b1",
-        "targetKo": "결국 오늘도 야근이네요.",
-        "promptDe": "Am Ende mache ich heute also doch wieder Überstunden.",
-        "promptEn": "Looks like I'm working overtime again today after all.",
+        "targetKo": "일찍 가려고 했는데 결국 오늘도 야근이에요.",
+        "promptDe": "Ich wollte früh gehen, aber am Ende mache ich heute auch wieder Überstunden.",
+        "promptEn": "I was trying to leave early, but I'm working overtime again today after all.",
         "distractors": [
           "경험",
           "문화"
@@ -6443,10 +6477,12 @@
         "vocabKo": "결국"
       },
       "fields": [
-        "promptEn"
+        "promptDe",
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "220d3d8ab86020dedec348fa0fc293ea67f3fa62a753410b182030ff70775a91",
-      "afterSha256": "28cdac62d4ef2db54d8f1cd2ca821cb3e0d07db3f7d8aa4eca8b8c1962f407a8",
+      "afterSha256": "c0656fe8ccfd7089944928704dc378b7466f06989435bca621e0eaca25eca70a",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6513,9 +6549,9 @@
       "after": {
         "id": "satz_b1_0337",
         "level": "b1",
-        "targetKo": "시청 앞에서 만나요.",
-        "promptDe": "Treffen wir uns vor dem Rathaus.",
-        "promptEn": "Let's meet in front of city hall.",
+        "targetKo": "시청에서 서류를 받은 후에 은행에 갈 거예요.",
+        "promptDe": "Nachdem ich im Rathaus die Unterlagen bekommen habe, gehe ich zur Bank.",
+        "promptEn": "After I get the documents at city hall, I'm going to the bank.",
         "distractors": [
           "경험",
           "문화"
@@ -6523,10 +6559,12 @@
         "vocabKo": "시청"
       },
       "fields": [
-        "promptEn"
+        "promptDe",
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "a55674d3c2f634d5e54fbd642c8c33f31eab8c23d2eacc9a27be1120d6c5d91e",
-      "afterSha256": "099b899302cce0b1d158f3fc8ca57707b36b2a0a6ee66c055f86eab9d73491dd",
+      "afterSha256": "9e7d89fd734efa9992c38db5658bd52a6959f262b5b212387db6113181e7f59f",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6552,9 +6590,9 @@
       "after": {
         "id": "satz_b1_0346",
         "level": "b1",
-        "targetKo": "우체국에서 소포를 보냈어요.",
-        "promptDe": "Ich habe bei der Post ein Paket verschickt.",
-        "promptEn": "I mailed a package at the post office.",
+        "targetKo": "우체국에 가서 소포를 보내야 하는데 시간이 없어요.",
+        "promptDe": "Ich muss bei der Post ein Paket aufgeben, habe aber keine Zeit.",
+        "promptEn": "I have to go to the post office and send a package, but I don't have time.",
         "distractors": [
           "경험",
           "문화"
@@ -6562,10 +6600,12 @@
         "vocabKo": "우체국"
       },
       "fields": [
-        "promptEn"
+        "promptDe",
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "6fd491f3b503a44fcf5e2dc1cb203de6ef712f2cefad159cddf3632c9ca996fe",
-      "afterSha256": "2274c73ea1135430f87e3dd4bbb898f1b3f4cb6d57ca6ba56c00a3b208df01e2",
+      "afterSha256": "e59a8a846ba4d8dfef0d85eb640267b56e7365f3ae1311dfeb9e151cfb70a0d0",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6591,9 +6631,9 @@
       "after": {
         "id": "satz_b1_0393",
         "level": "b1",
-        "targetKo": "부장님 송별회가 금요일이에요.",
-        "promptDe": "Die Abschiedsfeier für die Abteilungsleitung ist am Freitag.",
-        "promptEn": "The department head’s farewell party is on Friday.",
+        "targetKo": "부장님 송별회가 금요일이라서 모두 선물을 준비했어요.",
+        "promptDe": "Die Abschiedsfeier für unseren Abteilungsleiter ist am Freitag, deshalb haben alle ein Geschenk vorbereitet.",
+        "promptEn": "Since the department head's farewell party is on Friday, everyone prepared a gift.",
         "distractors": [
           "경험",
           "문화"
@@ -6602,10 +6642,11 @@
       },
       "fields": [
         "promptDe",
-        "promptEn"
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "2c38551305f27cdb9908d2bf23333eb4264d8c81d5d865b24e90c33f42e6d952",
-      "afterSha256": "271768bb58998d171f29dcaf31e0d582b5b668a68c2319329375334356834516",
+      "afterSha256": "549f22f1822506e4b40d277731134cfcbe7873ccf58756d929a6b7a56b7c448c",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6632,8 +6673,8 @@
         "id": "satz_b1_0417",
         "level": "b1",
         "targetKo": "여행 사진을 보니까 정말 부러워요.",
-        "promptDe": "Wenn ich deine Reisefotos sehe, bin ich wirklich neidisch.",
-        "promptEn": "Your travel photos make me really envious.",
+        "promptDe": "Wenn ich die Reisefotos sehe, bin ich wirklich neidisch.",
+        "promptEn": "Looking at the travel photos makes me really envious.",
         "distractors": [
           "경험",
           "문화"
@@ -6645,7 +6686,7 @@
         "promptEn"
       ],
       "beforeSha256": "dc48cad913ca3b54a5aa9e1d0dd9a4fed632acf8689e0a674c518bf04e6fca39",
-      "afterSha256": "2400a666966ce732664179e0f500d931ad5e91440e286527cd1c82584fb9a8e2",
+      "afterSha256": "30b35c03fa172bb6c7b195782816fe498c7506a8630815b4107930018caeec27",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6671,9 +6712,9 @@
       "after": {
         "id": "satz_b2_0401",
         "level": "b2",
-        "targetKo": "버스에서 자리를 양보했어요.",
-        "promptDe": "Im Bus habe ich meinen Platz überlassen.",
-        "promptEn": "I gave my seat to someone on the bus.",
+        "targetKo": "회의 시간이 겹쳐서 먼저 예약한 회의실을 다른 팀에 양보했어요.",
+        "promptDe": "Da die Sitzungen zur selben Zeit stattfanden, habe ich den bereits gebuchten Besprechungsraum dem anderen Team überlassen.",
+        "promptEn": "Because the meetings overlapped, I let the other team use the conference room I had booked first.",
         "distractors": [
           "갈등",
           "관점"
@@ -6681,10 +6722,12 @@
         "vocabKo": "양보하다"
       },
       "fields": [
-        "promptEn"
+        "promptDe",
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "dc497ef93e76f01120035a1a99966413d048e9c02df0f6504ed62a07240be35d",
-      "afterSha256": "1ff1fcea2dc029e74f808f3c73b236f8598f17fb7807ff6ffa74d7a43b3c0bfd",
+      "afterSha256": "6bbba4d81512de4b77a173d4d9ee0490beba1a024d7433eadfb01fba72d07561",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6710,9 +6753,9 @@
       "after": {
         "id": "satz_b2_0437",
         "level": "b2",
-        "targetKo": "애인과 영화를 봤어요.",
-        "promptDe": "Ich habe mit meiner Partnerin oder meinem Partner einen Film gesehen.",
-        "promptEn": "I watched a movie with my partner.",
+        "targetKo": "애인과 함께 살기로 했지만 생활비를 어떻게 나눌지는 정하지 않았어요.",
+        "promptDe": "Wir haben beschlossen, zusammenzuziehen. Wie wir uns die Lebenshaltungskosten teilen, steht noch nicht fest.",
+        "promptEn": "My partner and I have decided to move in together, but we haven't decided how to split our living expenses.",
         "distractors": [
           "갈등",
           "관점"
@@ -6720,10 +6763,12 @@
         "vocabKo": "애인"
       },
       "fields": [
-        "promptDe"
+        "promptDe",
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "129b8af8b24b7b338ea5c251cb8a9ad53c9e8229626215ac8c09f13b655df472",
-      "afterSha256": "9c8e03e13bec0838e2e526046ad671801ee78097b74721415f151938e55225c0",
+      "afterSha256": "035e3d9f86603cd0a0dfe00cb0a7618bc5fecbca1b71328a8df6db76cf6ab0fe",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6749,9 +6794,9 @@
       "after": {
         "id": "satz_b2_0443",
         "level": "b2",
-        "targetKo": "아직 한국어가 서툴러요.",
-        "promptDe": "Ich bin im Koreanischen noch nicht so sicher.",
-        "promptEn": "I'm still not very good at Korean.",
+        "targetKo": "아직 의견을 한국어로 설명하는 데 서툴러서 회의 전에 연습해요.",
+        "promptDe": "Mir fällt es noch schwer, meine Meinung auf Koreanisch zu erklären. Deshalb übe ich vor Besprechungen.",
+        "promptEn": "I'm still not good at explaining my views in Korean, so I practice before meetings.",
         "distractors": [
           "갈등",
           "관점"
@@ -6760,10 +6805,11 @@
       },
       "fields": [
         "promptDe",
-        "promptEn"
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "5ca38c6feef6bd154481ff09d273d12c9d62760cc854b3f581d07a4cd75582e6",
-      "afterSha256": "fea57170d88144f21d9d079d0a98762ddb127c32a750dda2807d9f3490464743",
+      "afterSha256": "056e4e121c17719b009f28de09321de0382a818edb54aff876103370e282ca8e",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6789,9 +6835,9 @@
       "after": {
         "id": "satz_b2_0464",
         "level": "b2",
-        "targetKo": "광복절에 국기를 달아요.",
-        "promptDe": "Am Gwangbokjeol (dem koreanischen Befreiungstag) hängen wir die Nationalflagge auf.",
-        "promptEn": "On Gwangbokjeol (Liberation Day), we fly the national flag.",
+        "targetKo": "공공기관은 광복절을 맞아 건물 앞에 국기를 내걸었어요.",
+        "promptDe": "Zum koreanischen Befreiungstag haben öffentliche Einrichtungen vor ihren Gebäuden die Nationalflagge gehisst.",
+        "promptEn": "Public institutions flew the national flag in front of their buildings for Korea's Liberation Day.",
         "distractors": [
           "갈등",
           "관점"
@@ -6800,10 +6846,11 @@
       },
       "fields": [
         "promptDe",
-        "promptEn"
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "6ee7868a230f31f72e2a50c44399fbb47737e6e5efb3f8c09af9eb129b1fdcae",
-      "afterSha256": "a53d04430ab1fed9c30387ef24f3bd766ba884985d4a5c83fca3dbcac7b0b284",
+      "afterSha256": "dbef9d13b8555339b328694c468828063d39a10a428d1838d912e3d50adeca09",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6829,9 +6876,9 @@
       "after": {
         "id": "satz_b2_0466",
         "level": "b2",
-        "targetKo": "내일은 공휴일이라서 쉬어요.",
-        "promptDe": "Morgen ist Feiertag und wir haben frei.",
-        "promptEn": "Tomorrow is a public holiday so we have the day off.",
+        "targetKo": "공휴일에는 문을 닫으니 신청 마감일이 언제인지 미리 확인하세요.",
+        "promptDe": "Da an Feiertagen geschlossen ist, prüfen Sie bitte im Voraus, wann die Antragsfrist endet.",
+        "promptEn": "We're closed on public holidays, so please check the application deadline in advance.",
         "distractors": [
           "갈등",
           "관점"
@@ -6839,10 +6886,12 @@
         "vocabKo": "공휴일"
       },
       "fields": [
-        "promptEn"
+        "promptDe",
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "8a03e8401628fa636a12ce611d3b11fea92420b8ad04368d11b7cde1068fa2f9",
-      "afterSha256": "b78791be2e784c4f67a01dadbc667d12aefde9d8e9d780980c3aae4a5bf44009",
+      "afterSha256": "11028306dbd64c9540d316de52b2b8e63ebab7ca46015c78ebf9708236091fad",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6868,9 +6917,9 @@
       "after": {
         "id": "satz_b2_0470",
         "level": "b2",
-        "targetKo": "회의가 밤까지 이어졌어요.",
-        "promptDe": "Die Sitzung dauerte bis in die Nacht.",
-        "promptEn": "The meeting continued into the night.",
+        "targetKo": "의견이 좁혀지지 않아 회의가 예정된 종료 시간을 넘겨 이어졌어요.",
+        "promptDe": "Die Meinungen blieben geteilt, sodass die Sitzung länger dauerte als geplant.",
+        "promptEn": "The meeting went on past its scheduled end because the participants couldn't narrow their differences.",
         "distractors": [
           "갈등",
           "관점"
@@ -6878,10 +6927,12 @@
         "vocabKo": "이어지다"
       },
       "fields": [
-        "promptDe"
+        "promptDe",
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "f18d7aab62411d2b797855376dd37d243d0cf21083b4f3e45433e31d34f0de8b",
-      "afterSha256": "621712bd3bf82c4bef206fdb66456cc46a1ef92a1d2b25f040f88b7f63634cdc",
+      "afterSha256": "fba0e75ed7ebb038f4cf9258304fa0fbcebe21ce2614a001239a9a58a74a3894",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -6907,9 +6958,9 @@
       "after": {
         "id": "satz_b2_0477",
         "level": "b2",
-        "targetKo": "약속 시간을 정합시다.",
-        "promptDe": "Legen wir fest, wann wir uns treffen.",
-        "promptEn": "Let's decide on a time to meet.",
+        "targetKo": "참석자 일정을 모두 확인한 뒤에 회의 날짜를 정합시다.",
+        "promptDe": "Legen wir den Sitzungstermin fest, sobald wir wissen, wann alle Zeit haben.",
+        "promptEn": "Let's set the meeting date after checking everyone's availability.",
         "distractors": [
           "갈등",
           "관점"
@@ -6918,10 +6969,11 @@
       },
       "fields": [
         "promptDe",
-        "promptEn"
+        "promptEn",
+        "targetKo"
       ],
       "beforeSha256": "db3dfbff58eb4ae29eb64344c3e9e8555f2ad7e946e52296bd7f23f090c97441",
-      "afterSha256": "7bfa914e926952122078bcaf2a8463a3becf06d81e226e8ea3f0dd948405a876",
+      "afterSha256": "e40a12cd6fbefeefe105be5b7fc35bdb119f80f5c699d8a0ebabd5c2e7bcd2d7",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -7190,18 +7242,18 @@
       "after": {
         "korean": "과다",
         "romanization": "gwada",
-        "german": "Übermaß / übermäßig",
+        "german": "ein Übermaß",
         "level": "C2",
         "pos_de": "Nomen",
-        "example_korean": "과다 제재는 문제를 해결하기보다 반발을 키울 수 있다.",
-        "example_german": "Übermäßige Sanktionen können eher Widerstand verstärken als das Problem lösen.",
+        "example_korean": "위반 정도에 비해 과다한 제재는 문제를 해결하기보다 집행 기준에 대한 반발을 키울 수 있다.",
+        "example_german": "Sanktionen, die außer Verhältnis zur Schwere des Verstoßes stehen, können den Widerstand gegen die Durchsetzungskriterien verstärken, statt das Problem zu lösen.",
         "topic": "Sanktion & Rechenschaft",
         "pack_id": "c2_sanction_accountability_1",
         "pack_order": "1",
         "is_review_boss": "false",
-        "english": "excess / excessive",
+        "english": "excess",
         "pos_en": "Noun",
-        "example_english": "Excessive sanctions can increase resistance rather than solve the problem.",
+        "example_english": "Sanctions that are excessive for the severity of the violation can deepen opposition to the enforcement criteria rather than solve the problem.",
         "id": "vocab_c2_0181"
       },
       "fields": [
@@ -7214,7 +7266,7 @@
         "romanization"
       ],
       "beforeSha256": "928c5e8332874c6b906c6638f7b76c3b77005c61e76632202d887aa3feeab65e",
-      "afterSha256": "04d43aab1216041345009a6cd34d482d38ea6fc5256c1084736e793dfdf773db",
+      "afterSha256": "ceb6f416a43bd7a6d341439abfd2d1bbcd015b5c9e676958c8d328c2fc30f4c9",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": "71f0ec1ec493400a237dd57b972ab1cbb052b1fb62c0090d06bb1cced580bd64",
@@ -7245,7 +7297,7 @@
       "after": {
         "korean": "함축",
         "romanization": "hamchuk",
-        "german": "Implikation / Verdichtung",
+        "german": "implizite Bedeutung",
         "level": "C2",
         "pos_de": "Nomen",
         "example_korean": "짧은 대사의 함축을 이해하려면 앞뒤 장면을 함께 봐야 한다.",
@@ -7254,7 +7306,7 @@
         "pack_id": "c2_relationship_narratives_1",
         "pack_order": "1",
         "is_review_boss": "false",
-        "english": "implication / compression",
+        "english": "implied meaning",
         "pos_en": "Noun",
         "example_english": "To understand the implication of a short line, you need to consider the surrounding scenes.",
         "id": "vocab_c2_0193"
@@ -7269,7 +7321,7 @@
         "romanization"
       ],
       "beforeSha256": "04325648b9fa2f92bdff6e98c9e57802897b99835622ab7dad406a1994f65313",
-      "afterSha256": "23de1a3d2f83f2727a32ee6d7df30bfac4e8c68284a75e1ec74ab314ecf31d90",
+      "afterSha256": "51056cd611fa687db8ea56627831d83bfccff9b62f4172e71e097ba94ff6668e",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": "00309ef7ce9d805b9673e2a5438345e9fad24dd1fe12971cdb1b2165b2ad2f6d",
@@ -8419,7 +8471,7 @@
         "fullKo": "같은 높임 표현도 용례를 비교하면 쓰이는 상황의 차이가 보인다.",
         "answer": "용례",
         "sentenceKo": "같은 높임 표현도 ＿＿＿를 비교하면 쓰이는 상황의 차이가 보인다.",
-        "de": "Vergleicht man die Verwendungsbeispiele derselben Höflichkeitsform, werden die Unterschiede zwischen den Verwendungssituationen sichtbar.",
+        "de": "Ein Vergleich der Verwendungsbeispiele zeigt, in welchen unterschiedlichen Situationen dieselbe koreanische Honorifikform gebraucht wird.",
         "en": "Comparing usage examples of the same honorific form reveals differences in when it is used.",
         "distractors": [
           "철자",
@@ -8437,7 +8489,7 @@
         "sentenceKo"
       ],
       "beforeSha256": "6a9f44526900cc8adcfb60a848c420feb8694d2cb26acbd35578e107d1c21e68",
-      "afterSha256": "93a0647c431804cc548ece945445bc599220b0a72c5a529e91937230e4b6bb4d",
+      "afterSha256": "f5a368119ebb498134b2acfdbc2e3850e6bdbd70f39bf5c2c042bb758abfdf93",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/cloze.json",
       "predecessorSuccessorSha256": "9278debc9a042d9340d18315a04f8d2db4181ebe22540c3299e8ffeccbdeb7ac",
@@ -8468,7 +8520,7 @@
         "level": "c2",
         "vocabKo": "용례",
         "targetKo": "같은 높임 표현도 용례를 비교하면 쓰이는 상황의 차이가 보인다.",
-        "promptDe": "Vergleicht man die Verwendungsbeispiele derselben Höflichkeitsform, werden die Unterschiede zwischen den Verwendungssituationen sichtbar.",
+        "promptDe": "Ein Vergleich der Verwendungsbeispiele zeigt, in welchen unterschiedlichen Situationen dieselbe koreanische Honorifikform gebraucht wird.",
         "promptEn": "Comparing usage examples of the same honorific form reveals differences in when it is used.",
         "distractors": [
           "규칙 하나를",
@@ -8483,7 +8535,7 @@
         "vocabKo"
       ],
       "beforeSha256": "b9757ceddf4ca1152ee242ba0c2328f1a04c301a4bb94a8bd72f86a40ce140a7",
-      "afterSha256": "bd03dc8207dd620207849909cc62379bff07f2c70856f9feb9b6c76444379e79",
+      "afterSha256": "c7f4dc319c60015a1e39856c31f513474c49c1d087a1109761b27bac3c18dda6",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/satz_sentences.json",
       "predecessorSuccessorSha256": null,
@@ -8518,7 +8570,7 @@
         "level": "C2",
         "pos_de": "Nomen",
         "example_korean": "같은 높임 표현도 용례를 비교하면 쓰이는 상황의 차이가 보인다.",
-        "example_german": "Vergleicht man die Verwendungsbeispiele derselben Höflichkeitsform, werden die Unterschiede zwischen den Verwendungssituationen sichtbar.",
+        "example_german": "Ein Vergleich der Verwendungsbeispiele zeigt, in welchen unterschiedlichen Situationen dieselbe koreanische Honorifikform gebraucht wird.",
         "topic": "Ehrensprache",
         "pack_id": "c2_honorific_context_1",
         "pack_order": "3",
@@ -8538,7 +8590,7 @@
         "romanization"
       ],
       "beforeSha256": "ca741141a91ca6ff114fbe4584358136198b083ee646fbcdfa0bf500558c1e5e",
-      "afterSha256": "edd26c553f2852de24e840482ded9b6353612b906c28ca8acd48fa5d092abbbb",
+      "afterSha256": "99680c18aa4bf536f765a07c97dd421e053dcdd0288e2109d3b726517268e2c0",
       "sourceGitCommit": "b77e7d4ea6c931d5a81251f8b9038d75f0caf839",
       "sourceGitPath": "assets/data/korean_vocab.csv",
       "predecessorSuccessorSha256": null,

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../../data/sori_activity_catalog.dart';
 import '../../l10n/generated/app_localizations.dart';
 import '../../services/learning_focus.dart';
@@ -60,6 +61,7 @@ class SoriLearningFocus extends StatelessWidget {
         focus?.brief?.unit.title.pick(language) ??
         switch (focus?.today.pick) {
           HangulIntroPick() => t.screenHangulTitle,
+          WorkbookPick(:final title) => title.pick(language),
           PackPick(:final pack) => VocabPackService.displayLabel(
             pack.id,
             lang: language,
@@ -107,6 +109,8 @@ class SoriLearningFocus extends StatelessWidget {
           ? null
           : switch (focus!.today.pick) {
               ReviewPick() => t.homeReviewDue(focus.today.dueCount),
+              WorkbookPick(:final checkpoint, :final id) =>
+                checkpoint ? t.courseStudyGate : id,
               CoursePick() => focus.brief?.unit.canDo.pick(language),
               _ => null,
             };

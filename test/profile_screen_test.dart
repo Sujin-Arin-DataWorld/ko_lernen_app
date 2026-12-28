@@ -6,8 +6,14 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:ko_lernen_app/data/learner_motivation.dart';
+import 'package:ko_lernen_app/features/spielprofil/spielprofil_draft.dart';
 import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:ko_lernen_app/models/gye.dart';
+import 'package:ko_lernen_app/models/course_study_catalog.dart';
+import 'package:ko_lernen_app/models/course_practice_context.dart';
+import 'package:ko_lernen_app/services/course_study_progress.dart';
+import 'package:ko_lernen_app/services/course_progress_service.dart';
+import 'package:ko_lernen_app/services/curriculum_catalog.dart';
 import 'package:ko_lernen_app/models/scenario.dart';
 import 'package:ko_lernen_app/screens/consent_screen.dart';
 import 'package:ko_lernen_app/screens/profile_screen.dart';
@@ -17,12 +23,14 @@ import 'package:ko_lernen_app/services/account/account_transition_coordinator.da
 import 'package:ko_lernen_app/services/account/account_ui_operations.dart';
 import 'package:ko_lernen_app/services/account/cloud_backup_deletion.dart';
 import 'package:ko_lernen_app/services/auth_service.dart';
+import 'package:ko_lernen_app/services/local_data_lifetime.dart';
 import 'package:ko_lernen_app/services/storage_service.dart';
 import 'package:ko_lernen_app/theme.dart';
 import 'package:ko_lernen_app/widgets/sori/button.dart';
 import 'package:ko_lernen_app/widgets/sori/character_clip.dart';
 import 'package:ko_lernen_app/widgets/sori/mascot.dart';
 import 'package:ko_lernen_app/widgets/sori/mascot_preference.dart';
+import 'package:ko_lernen_app/widgets/sori/profile_hopae.dart';
 import 'package:ko_lernen_app/widgets/sori/responsive.dart';
 
 /// Smoke-Test für den Profil-Hub (Tier 1 — 2026-06-03).
@@ -41,6 +49,77 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await Storage.init();
     MascotPreference.load();
+  });
+
+  testWidgets('Only the current learner sees their completed onboarding name', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(320, 640);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    const guest = AuthProviderState(
+      isGoogleLinked: false,
+      isAppleLinked: false,
+    );
+    const member = AuthProviderState(
+      isGoogleLinked: true,
+      isAppleLinked: false,
+    );
+    const offline = AuthAccountSnapshot(providers: guest);
+    const anonymous = AuthAccountSnapshot(
+      providers: guest,
+      uid: 'owner',
+      isAnonymous: true,
+    );
+    const linked = AuthAccountSnapshot(
+      providers: member,
+      uid: 'owner',
+      displayName: 'Google Name',
+    );
+    const otherMember = AuthAccountSnapshot(
+      providers: member,
+      uid: 'other',
+      displayName: 'Another Name',
+    );
+    const completed = SpielprofilDraft(
+      step: SpielprofilStep.complete,
+      accountUid: 'owner',
+      name: ' 수진 Marie ',
+    );
+    await completed.save(LocalDataLifetime.capture());
+    for (final (account, expected, hasNameTag) in [
+      (anonymous, '수진 Marie', true),
+      (linked, '수진 Marie', true),
+      (otherMember, 'Another Name', false),
+      (offline, _l10n.profileGuestName, false),
+    ]) {
+      await tester.pumpWidget(
+        _wrap(ProfileScreen(account: account, enableCoach: false)),
+      );
+      await tester.pump();
+      final title = _l10n.profileJourneyTitle(expected);
+      if (hasNameTag) {
+        final tag = tester.widget<ProfileHopae>(find.byType(ProfileHopae));
+        expect(tag.name, expected);
+        expect(find.text(title), findsNothing);
+        expect(find.bySemanticsLabel(title), findsOneWidget);
+      } else {
+        expect(find.byType(ProfileHopae), findsNothing);
+        expect(find.text(title), findsOneWidget);
+      }
+    }
+
+    await completed.copyWith(accountUid: '').save(LocalDataLifetime.capture());
+    expect(SpielprofilDraft.completedNameFor(offline), '수진 Marie');
+    expect(SpielprofilDraft.completedNameFor(anonymous), '수진 Marie');
+    expect(SpielprofilDraft.completedNameFor(linked), isNull);
+    await completed
+        .copyWith(step: SpielprofilStep.account)
+        .save(LocalDataLifetime.capture());
+    expect(SpielprofilDraft.completedNameFor(linked), isNull);
+    await completed.copyWith(name: ' ').save(LocalDataLifetime.capture());
+    expect(SpielprofilDraft.completedNameFor(linked), isNull);
   });
 
   testWidgets('ProfileScreen baut im Gast-Modus ohne Firebase fehlerfrei', (
@@ -101,6 +180,13 @@ void main() {
       ),
     );
     await tester.pump();
+    expect(
+      find.text(_l10n.profileLearningStartPointConfirmTitle),
+      findsOneWidget,
+    );
+    await tester.tap(find.text(_l10n.profileLearningStartPointConfirmCancel));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
 
     await tester.scrollUntilVisible(
       find.text('Mein Fortschritt'),
@@ -186,49 +272,44 @@ void main() {
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.resetPhysicalSize);
       addTearDown(tester.view.resetDevicePixelRatio);
-      const existingSnapshot =
-          '{"version":2,"placementLevel":"a1",'
-          '"currentCourseUnitId":"a1_02_self_intro_identity",'
-          '"completedUnitIds":["a1_01_greetings_hangul"],'
-          '"bypassedPrerequisiteUnitIds":[],"evidence":[],'
-          '"scenarioCheckpoints":[]}';
-      await Storage.setCourseMasteryStateAtomically(
-        canonicalSnapshotJson: existingSnapshot,
-        placementLevelCode: 'a1',
-        browseLevelCode: 'b1',
-        currentCourseUnitId: 'a1_02_self_intro_identity',
-        mirrorLegacyUserLevel: true,
+      final progress = CourseProgressService.shared;
+      progress.resetForTesting();
+      final (catalog, workbook) = (await tester.runAsync(
+        () => (CurriculumCatalog.load(), CourseStudyCatalog.load()).wait,
+      ))!;
+      await progress.initializeForPlacement('a1');
+      final first = catalog.courseUnitFor('a1_01_greetings_hangul')!;
+      final link = catalog
+          .linksForCourseUnit(first.id)
+          .singleWhere(
+            (link) =>
+                link.contentId == 'airport_arrival' &&
+                link.exactlyAssesses(first),
+          );
+      final context = CoursePracticeContext.fromLink(link);
+      for (final concept in first.requiredConceptIds) {
+        await progress.recordContentAttempt(
+          link.contentKind,
+          link.contentId,
+          true,
+          conceptId: concept,
+          courseContext: context,
+        );
+      }
+      await progress.recordScenarioCheckpoint(
+        link.contentId,
+        .70,
+        courseContext: context,
       );
-      bool? requestedBrowseSync;
-
-      await tester.pumpWidget(
-        _wrap(
-          ProfileScreen(
-            initializePlacement: (levelCode, {required syncBrowseLevel}) async {
-              requestedBrowseSync = syncBrowseLevel;
-              await Storage.setCourseMasteryStateAtomically(
-                canonicalSnapshotJson:
-                    '{"version":2,"placementLevel":"$levelCode",'
-                    '"currentCourseUnitId":"a2_01_polite_daily",'
-                    '"completedUnitIds":[],'
-                    '"bypassedPrerequisiteUnitIds":[],'
-                    '"evidence":[],"scenarioCheckpoints":[]}',
-                placementLevelCode: levelCode,
-                browseLevelCode: syncBrowseLevel ? levelCode : null,
-                currentCourseUnitId: 'a2_01_polite_daily',
-                mirrorLegacyUserLevel: true,
-              );
-            },
-            enableCoach: false,
-          ),
-        ),
-      );
+      await Storage.setBrowseLevelCode('b1');
+      final before = (await progress.readForDisplay())!;
+      expect(before.completedUnitIds, contains('a1_01_greetings_hangul'));
+      await tester.pumpWidget(_wrap(const ProfileScreen(enableCoach: false)));
       await tester.pump();
 
       await _chooseProfileLevel(tester, 'A2 · Grundkenntnisse');
       await tester.pump();
 
-      expect(requestedBrowseSync, isFalse);
       expect(Storage.userLevelCode, 'a2');
       expect(Storage.dedicatedCoursePlacementLevelCode, 'a2');
       expect(Storage.browseLevelCode, 'b1');
@@ -241,11 +322,19 @@ void main() {
         Storage.courseMasterySnapshotRawJson,
         contains('"currentCourseUnitId":"${Storage.courseUnitId}"'),
       );
-      expect(Storage.courseMasterySnapshotRawJson, isNot(existingSnapshot));
+      final after = (await progress.readForDisplay())!;
+      expect(after.completedUnitIds, before.completedUnitIds);
       expect(
-        Storage.courseMasterySnapshotRawJson,
-        contains('"completedUnitIds":[]'),
+        after.evidence.map((e) => e.toJson()),
+        before.evidence.map((e) => e.toJson()),
       );
+      expect(
+        after.scenarioCheckpoints.map((e) => e.toJson()),
+        before.scenarioCheckpoints.map((e) => e.toJson()),
+      );
+      final state = await CourseStudyProgressStore().load(workbook);
+      expect(state.currentUnitId, 'L03.U01');
+      expect(state.gameUnitIds, isEmpty);
 
       await tester.pumpWidget(const SizedBox.shrink());
       await tester.pump();

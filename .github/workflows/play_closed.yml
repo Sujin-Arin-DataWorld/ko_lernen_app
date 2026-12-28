@@ -27,6 +27,9 @@ concurrency:
   group: google-play-public-testing
   cancel-in-progress: false
 
+env:
+  HANGUL_PUBLIC_BUNDLE: '1'
+
 jobs:
   release-closed:
     name: Signed AAB to Play Public Testing
@@ -239,6 +242,7 @@ jobs:
       - name: Install dependencies and generate localizations
         run: |
           python3 tool/prepare_fontshare_fonts.py
+          python3 tool/prepare_public_hanok_bundle.py --android
           flutter pub get
           python3 tool/verify_firebase_security_patch.py
           flutter gen-l10n
@@ -279,6 +283,8 @@ jobs:
       - name: Build signed public-testing bundle
         env:
           PLAY_TRACK: ${{ inputs.target_track }}
+          FACEBOOK_APP_ID: ${{ vars.FACEBOOK_APP_ID }}
+          FACEBOOK_CLIENT_TOKEN: ${{ secrets.FACEBOOK_CLIENT_TOKEN }}
         run: >-
           flutter build appbundle --release --obfuscate
           --split-debug-info=build/app/outputs/symbols
@@ -336,6 +342,7 @@ jobs:
           aab=build/app/outputs/bundle/release/app-release.aab
           evidence=build/app/outputs/bundle/release
           artwork_manifest=android/c_artwork/artwork_manifest.tsv
+          python3 tool/prepare_public_hanok_bundle.py --verify "$aab"
           measurement="$(mktemp -d "$RUNNER_TEMP/artwork-size.XXXXXX")"
           trap 'rm -rf "$measurement"' EXIT
           # This ephemeral key signs size-measurement APKs only. The uploaded

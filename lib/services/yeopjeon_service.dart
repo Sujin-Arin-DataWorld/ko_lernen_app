@@ -3,8 +3,11 @@ import '../features/content_learning/content_learning_models.dart';
 import '../features/content_learning/content_learning_service.dart';
 import '../features/content_learning/content_learning_state.dart';
 import '../models/hanok_competence.dart';
+import '../models/hanok_estate.dart';
+import '../models/sarangchae_construction.dart';
 import '../models/yeopjeon_wallet.dart';
 import 'course_mastery_service.dart';
+import 'course_study_progress.dart';
 import 'curriculum_catalog.dart';
 import 'hanok_competence_projection_service.dart';
 import 'local_data_lifetime.dart';
@@ -160,12 +163,13 @@ abstract final class YeopjeonService {
       }
       final baseline =
           YeopjeonWallet.grandfather(
-            sarangchaeStage: projection.sarangchaeConstructionStage,
+            sarangchaeStage: projection.courseConstructionStage,
             b2Stage: projection.b2ConstructionStage,
           ).copyWith(
             completedSourceIds: {
               ...?local?.completedSourceIds,
-              ...(await (evidenceScanner ?? _scanCompletedSources)()).keys,
+              ...(await (evidenceScanner ?? _scanCompletedSources)()).keys
+                  .where(_preEconomySource),
             },
           );
       beforeWrite?.call();
@@ -368,11 +372,17 @@ abstract final class YeopjeonService {
         assertCurrent: lifetime.assertCurrent,
       );
       final owned = wallet.ownedStage(building);
-      final max = building == YeopjeonBuilding.sarangchae ? 16 : 34;
+      final max = switch (building) {
+        YeopjeonBuilding.sarangchae => 16,
+        YeopjeonBuilding.b2 => 34,
+        YeopjeonBuilding.estate => HanokEstate.stageCount,
+      };
       if (owned >= max) {
         return _out(YeopjeonTransactionStatus.alreadyBuilt, wallet);
       }
-      if (owned >= wallet.eligibleStage(building)) {
+      if (owned >= wallet.eligibleStage(building) ||
+          (building == YeopjeonBuilding.estate &&
+              !_estateOpen(projection, wallet))) {
         return _out(YeopjeonTransactionStatus.locked, wallet);
       }
       if (wallet.balance < YeopjeonWallet.nextConstructionCost) {
@@ -384,6 +394,9 @@ abstract final class YeopjeonService {
             ? owned + 1
             : null,
         b2OwnedStage: building == YeopjeonBuilding.b2 ? owned + 1 : null,
+        estateOwnedStage: building == YeopjeonBuilding.estate
+            ? owned + 1
+            : null,
       );
       await _write(candidate, preferences, lifetime.assertCurrent);
       return YeopjeonTransactionResult(
@@ -393,6 +406,22 @@ abstract final class YeopjeonService {
       );
     });
   });
+
+  /// Season order is part of the purchase, not only of the screen: the previous
+  /// building is complete and the free work on the new site is saved.
+  static bool _estateOpen(
+    HanokCompetenceProjection projection,
+    YeopjeonWallet wallet,
+  ) {
+    if (!projection.buildsEstate ||
+        wallet.sarangchaeOwnedStage < SarangchaeConstruction.stageCount ||
+        wallet.estateOwnedStage >= HanokEstate.readyStage) {
+      return false;
+    }
+    final (building, stage) = HanokEstate.at(wallet.seasonOwnedStage + 1);
+    return stage > 1 ||
+        Storage.hanokRuinSteps.toSet().containsAll(building.requiredSteps);
+  }
 
   /// Retries durable learning proofs that completed after the wallet baseline
   /// but whose money commit failed or lost its native reply. Existing sources
@@ -416,7 +445,7 @@ abstract final class YeopjeonService {
         preferences: preferences,
         assertCurrent: lifetime.assertCurrent,
       );
-      final sources = await (evidenceScanner ?? _scanCompletedSources)();
+      final sources = await (evidenceScanner ?? _scanRecoverableSources)();
       lifetime.assertCurrent();
       final missing =
           sources.entries
@@ -477,24 +506,28 @@ abstract final class YeopjeonService {
       preferences: preferences,
     );
     assertCurrent();
+    final YeopjeonWallet current;
     if (raw == null) {
-      final baseline =
+      current =
           YeopjeonWallet.grandfather(
-            sarangchaeStage: projection.sarangchaeConstructionStage,
+            sarangchaeStage: projection.courseConstructionStage,
             b2Stage: projection.b2ConstructionStage,
           ).copyWith(
             completedSourceIds:
                 (await (evidenceScanner ?? _scanCompletedSources)()).keys
+                    .where(_preEconomySource)
                     .toSet(),
           );
-      await _write(baseline, preferences, assertCurrent);
-      return baseline;
+      await _write(current, preferences, assertCurrent);
+    } else {
+      current = YeopjeonWallet.decode(raw);
     }
-    final current = YeopjeonWallet.decode(raw);
     final sarangchae = projection.sarangchaeConstructionStage;
     final b2 = projection.b2ConstructionStage;
+    final estate = projection.estateConstructionStage;
     if (sarangchae <= current.sarangchaeEligibleStage &&
-        b2 <= current.b2EligibleStage) {
+        b2 <= current.b2EligibleStage &&
+        estate <= current.estateEligibleStage) {
       return current;
     }
     final claims = {...current.claims};
@@ -511,12 +544,23 @@ abstract final class YeopjeonService {
       claims['milestone:b:$stage'] = YeopjeonWallet.nextConstructionCost;
       amount += YeopjeonWallet.nextConstructionCost;
     }
+    for (
+      var stage = current.estateEligibleStage + 1;
+      stage <= estate;
+      stage++
+    ) {
+      claims['milestone:e:$stage'] = YeopjeonWallet.nextConstructionCost;
+      amount += YeopjeonWallet.nextConstructionCost;
+    }
     final candidate = current.copyWith(
       balance: current.balance + amount,
       sarangchaeEligibleStage: sarangchae > current.sarangchaeEligibleStage
           ? sarangchae
           : null,
       b2EligibleStage: b2 > current.b2EligibleStage ? b2 : null,
+      estateEligibleStage: estate > current.estateEligibleStage
+          ? estate
+          : null,
       claims: claims,
     );
     await _write(candidate, preferences, assertCurrent);
@@ -571,6 +615,11 @@ abstract final class YeopjeonService {
       (source.startsWith('unit:') && source.length > 5 ||
           source.startsWith('lesson:') && source.length > 7);
 
+  // Workbook receipts are created by this economy version only. A receipt
+  // written before the first wallet read is still owed, including after a crash.
+  static bool _preEconomySource(String id) =>
+      !RegExp(r'^unit:L\d{2}\.U\d{2}$').hasMatch(id);
+
   static Future<Map<String, DateTime?>> _scanCompletedSources() async {
     final sources = <String, DateTime?>{};
     final catalog = await CurriculumCatalog.load();
@@ -597,6 +646,12 @@ abstract final class YeopjeonService {
         }
       }
     }
+    return sources;
+  }
+
+  static Future<Map<String, DateTime?>> _scanRecoverableSources() async {
+    final sources = await _scanCompletedSources();
+    sources.addAll(await CourseStudyProgressStore().confirmedRewardSources());
     return sources;
   }
 

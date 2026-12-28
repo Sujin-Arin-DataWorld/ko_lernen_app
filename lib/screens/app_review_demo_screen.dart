@@ -1,3 +1,5 @@
+import '../config/hanok_release.dart';
+
 import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
@@ -42,7 +44,8 @@ class _AppReviewDemoScreenState extends State<AppReviewDemoScreen> {
       onGenerateRoute: (settings) => MaterialPageRoute<void>(
         settings: settings,
         builder: (_) => switch (settings.name) {
-          '/hanok/construction' => const IlDuConstructionScreen(),
+          '/hanok/construction' when showUnfinishedHanok =>
+            const IlDuConstructionScreen(),
           _ => UxPreviewNavigationBoundary(routeName: settings.name),
         },
       ),
@@ -94,9 +97,12 @@ const _reviewDemoPanelIds = <String>[
 // `singleWhere` throws a StateError otherwise, so retired catalog ids must be
 // removed from this list in the same change.
 final _reviewDemoPanels = List<UxPreviewPanel>.unmodifiable(
-  _reviewDemoPanelIds.map(
-    (id) => uxPreviewPanels.singleWhere((panel) => panel.id == id),
-  ),
+  _reviewDemoPanelIds
+      .map((id) => uxPreviewPanels.singleWhere((panel) => panel.id == id))
+      .where(
+        (panel) =>
+            showUnfinishedHanok || panel.section != UxPreviewSection.hanok,
+      ),
 );
 
 String _sectionLabel(AppL10n t, UxPreviewSection section) => switch (section) {

@@ -1,3 +1,5 @@
+import '../config/hanok_release.dart';
+
 import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
@@ -436,13 +438,14 @@ class _PracticeHubScreenState extends State<PracticeHubScreen>
       accent: SoriColors.goldOnLight,
       route: '/dojangcheop',
     ),
-    _HubItem(
-      icon: Icons.chair_outlined,
-      title: t.sarangbangTitle,
-      subtitle: t.sarangbangHubDesc,
-      accent: SoriColors.goldOnLight,
-      route: '/sarangbang',
-    ),
+    if (showUnfinishedHanok)
+      _HubItem(
+        icon: Icons.chair_outlined,
+        title: t.sarangbangTitle,
+        subtitle: t.sarangbangHubDesc,
+        accent: SoriColors.goldOnLight,
+        route: '/sarangbang',
+      ),
   ];
 }
 

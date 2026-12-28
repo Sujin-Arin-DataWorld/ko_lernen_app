@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>한글소리 · 레터링 견본</title><style>
+/*SYSTEM_STYLE*/
+*{box-sizing:border-box}
+:root{color-scheme:light;--green:#164338;--ink:#252d27;--line:#cfc4aa;--paper:#fbefd8;--base:#f8f6ef}
+body{margin:0;color:var(--ink);background:var(--base);font:15px/1.5 system-ui,sans-serif}
+main{width:min(100%,1120px);padding:36px clamp(16px,4vw,48px) 48px;margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding-bottom:16px}
+h1,h2,p{margin:0}h1{font-size:clamp(23px,3vw,34px);letter-spacing:-.055em;font-weight:690}
+header small,figcaption,.note{color:#5c645a}header small{white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:17px 0}
+button,select,input{font:inherit}button{cursor:pointer}
+nav button,.controls select,.controls input,.controls button{border:1px solid #baaf95;border-radius:5px;color:var(--green);background:transparent;min-height:44px}
+nav button{padding:7px 17px}nav button[aria-pressed=true],.controls .save{background:var(--green);color:#fff8e4}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #a95029;outline-offset:3px}
+.spread{background:var(--paper);border:1px solid var(--line);border-radius:8px;display:grid;grid-template-columns:1fr 1fr}
+.proof{margin:0;min-width:0;min-height:180px;padding:20px 24px 24px;display:flex;flex-direction:column;justify-content:flex-start;gap:14px}
+.proof+ .proof{border-left:1px solid var(--line)}
+.proof figcaption{font-size:13px;font-weight:650}
+.inkline{min-width:0;display:grid;align-content:center;flex:1}
+sori-lettering{letter-spacing:normal}
+.inkline sori-lettering{font-size:var(--em,46px);line-height:1.32}
+.optical .sori-master{width:var(--artw)!important;max-height:none;object-fit:contain}
+.spread[data-dark=true],.proofrow[data-dark=true]{background:#143f34;border-color:#53675a;color:#fff4d6}
+[data-dark=true] figcaption,[data-dark=true] .row-tab{color:#f1dfbd}
+.controls{margin:14px 0 0;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,.84fr) auto;gap:12px;align-items:end}
+.controls label{display:grid;gap:4px;font-size:13px;color:#444d41}.controls label input,.controls label select{width:100%;min-width:0;padding:7px 10px;font-size:15px;color:var(--ink);background:#fffaf0}
+.controls .save{padding:8px 18px;font-size:14px;font-weight:650}.controls button:disabled{opacity:.52}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px;margin:10px 0 0;font-size:13px;color:#4d584d;min-height:34px}
+.tools button{font:inherit;color:var(--green);background:transparent;border:0;text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+#feedback:empty{display:none}.sectiontitle{display:flex;justify-content:space-between;align-items:baseline;gap:6px;flex-wrap:wrap;margin:27px 0 10px}
+h2{font-size:17px} .note{font-size:13px}
+#examples{border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.proofrow{display:grid;grid-template-columns:100px minmax(0,1fr) minmax(0,1fr);column-gap:18px;align-items:center;background:var(--paper);padding:14px 20px;min-height:88px;border-top:1px solid var(--line)}
+.proofrow:first-child{border-top:0}.row-tab{font-size:13px;font-weight:650;color:#354a3c}
+.proofrow .inkline{--em:38px;min-height:46px}.proofrow sori-lettering{overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(max-width:780px){main{padding-top:18px}.controls{grid-template-columns:1fr 1fr}.proof{min-height:148px;padding:14px;gap:8px}.proofrow{grid-template-columns:76px minmax(0,1fr) minmax(0,1fr);padding:12px;column-gap:10px}.proofrow .inkline{--em:30px}}
+@media(max-width:580px){header{flex-wrap:wrap}.spread{grid-template-columns:1fr}.proof{min-height:116px}.proof+.proof{border-left:0;border-top:1px solid var(--line)}.inkline{--em:35px}.controls{gap:9px}.controls label:first-child{grid-column:1/-1}.controls .save{grid-column:1/-1}.tools{align-items:flex-start}nav{gap:2px}nav button{font-size:13px;padding:5px 8px}.proofrow{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:4px}.row-tab{grid-column:1/-1}.proofrow .inkline{--em:clamp(20px,4.8vw,27px);min-height:32px}.sectiontitle .note{font-size:11px}}
+</style></head><body><main>
+<header><h1>한글소리 레터링</h1><small>다섯 탭 글자 견본</small></header>
+<nav aria-label="탭 선택"></nav>
+<div class="spread" id="stage">
+  <figure class="proof"><figcaption>승인 원본</figcaption><div class="inkline"><sori-lettering class="optical" id="reference"></sori-lettering></div></figure>
+  <figure class="proof"><figcaption id="source" aria-live="polite"></figcaption><div class="inkline"><sori-lettering class="optical" id="preview"></sori-lettering></div></figure>
+</div>
+<div class="controls">
+  <label>입력할 문구<input id="phrase" maxlength="160" autocomplete="off" lang="de"></label>
+  <label>비교할 원본<select id="masterChoice"></select></label>
+  <label>글자의 쓰임<select id="kind"></select></label>
+  <button class="save" id="download" type="button">투명 PNG 저장</button>
+</div>
+<div class="tools"><button id="retype" type="button">원본 문구를 낱글자로 비교</button><span id="coverage"></span><span id="feedback" aria-live="polite"></span></div>
+<section aria-label="다섯 탭의 원본과 새 문구"><div class="sectiontitle"><h2>다섯 탭 비교</h2><p class="note">왼쪽은 승인 원본, 오른쪽은 새로 입력한 문구입니다.</p></div><div id="examples"></div></section>
+</main><script>
+/*SYSTEM_JS*/
+/*MASTERS*/
+const catalog=/*CATALOG*/;
+const api=HangulSoriLettering, $=id=>document.getElementById(id);
+const examples=[
+ ['Heute','title','Heute','Morgen'],
+ ['Lernen','content','Wortpakete','Wortreise'],
+ ['Spiele','content','Wortkette','Wortduell'],
+ ['Hanok','action','Muster','Musterbuch'],
+ ['Belohnungen','quest','Erste neue Einheit','Neue Wörter sammeln']
+];
+const names={title:'제목',content:'콘텐츠 이름',action:'행동 문구',quest:'퀘스트 이름',level:'레벨',amount:'보상 숫자',path:'별지도',lessonNumber:'단원 번호',daily:'오늘의 게임',section:'퀘스트 제목'};
+let active=4, force=false;
+function art(el,tab,kind,label,typeset=false){
+ el.setAttribute('tab',tab);el.setAttribute('kind',kind);el.setAttribute('label',label);el.toggleAttribute('typeset',typeset);
+ const rec=catalog.find(r=>r.tab===tab&&r.label===label&&(r.kind===kind||api.roleFor(tab,r.kind,label)===kind));
+ if(rec){
+   const optical=SoriReferenceFaces.optical[rec.png];
+   const w=optical?optical[0]:rec.bounds[2]/rec.bounds[3]*.72;
+   el.style.setProperty('--artw',w+'em');
+ }
+ el.lang='de';
+}
+function dark(kind){return ['title','path','level','lessonNumber','daily'].includes(kind)}
+function choices(){return catalog.filter(row=>row.tab===api.tabs[active])}
+function ref(){return choices()[$('masterChoice').selectedIndex]}
+function update(){
+ const tab=api.tabs[active],kind=$('kind').value,label=$('phrase').value.trim(),r=ref();
+ art($('reference'),tab,r.kind,r.label);art($('preview'),tab,kind,label,force);
+ $('stage').dataset.dark=String(dark(kind));
+ const status=$('preview').dataset.source;
+ $('source').textContent=!label?'입력할 문구':status==='master'?'입력 결과 · 승인 원본':status==='composed'?'입력 결과 · 승인 단어 조합':'입력 결과 · 낱글자 조판';
+ $('download').disabled=!label;$('download').textContent=status==='master'?'원본 PNG 저장':'투명 PNG 저장';
+ $('retype').textContent=force?'새 문구로 돌아가기':'원본 문구를 낱글자로 비교';
+ let message='';
+ if(label && status==='typeset'){
+   const p=api.provenance(tab,kind,label);
+   message='원본에서 측정한 글자 '+p.measured+' / '+p.total;
+   if(p.fallback)message+=' · 보조 글꼴 '+p.fallback+'자';
+ }
+ $('coverage').textContent=message;$('feedback').textContent='';
+}
+function setReference(row){$('masterChoice').selectedIndex=choices().indexOf(row);$('kind').value=api.roleFor(row.tab,row.kind,row.label)}
+function selectTab(i){
+ active=i;force=false;document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ const rows=choices(),[tab,role,label,newText]=examples[i];
+ $('masterChoice').replaceChildren(...rows.map((r,j)=>new Option(r.label,String(j))));
+ $('kind').replaceChildren(...Object.keys(SoriReferenceFaces.tabs[tab]).map(k=>new Option(names[k],k)));
+ setReference(rows.find(r=>r.label===label&&r.kind===role));$('phrase').value=newText;update();
+}
+for(const [i,[tab,kind,sample,fresh]] of examples.entries()){
+ const b=document.createElement('button');b.type='button';b.textContent=tab;b.onclick=()=>selectTab(i);document.querySelector('nav').append(b);
+ const row=document.createElement('div'),tag=document.createElement('span');row.className='proofrow';row.dataset.dark=String(dark(kind));tag.className='row-tab';tag.textContent=tab;row.append(tag);
+ for(const text of [sample,fresh]){const cell=document.createElement('div'),word=document.createElement('sori-lettering');cell.className='inkline';word.className='optical';art(word,tab,kind,text);cell.append(word);row.append(cell)}
+ $('examples').append(row);
+}
+$('masterChoice').onchange=()=>{force=false;const r=ref();setReference(r);$('phrase').value=r.label;update()};
+$('phrase').oninput=()=>{force=false;update()};
+$('kind').onchange=()=>{force=false;const r=choices().find(x=>api.roleFor(x.tab,x.kind,x.label)===$('kind').value);if(r)$('masterChoice').selectedIndex=choices().indexOf(r);update()};
+$('retype').onclick=()=>{force=!force;const r=ref();setReference(r);$('phrase').value=force?r.label:examples[active][3];update()};
+$('download').onclick=async()=>{const text=$('phrase').value.trim();try{
+ const link=document.createElement('a');link.download=text.replace(/[^\p{L}\p{N}+_-]+/gu,'-')+'.png';
+ link.href=await api.png(api.tabs[active],$('kind').value,text,{typeset:force});link.click();$('feedback').textContent='PNG를 저장했습니다.';
+}catch{$('feedback').textContent='이 문구를 내보내지 못했습니다.'}};
+selectTab(4);
+</script></body></html>
+

@@ -95,6 +95,7 @@ class TodayLearningCard extends StatelessWidget {
         focus.brief?.unit.title.pick(lang) ??
         switch (pick) {
           HangulIntroPick() => t.todayFirstSyllable,
+          WorkbookPick(:final title) => title.pick(lang),
           ReviewPick() => t.todayMissionReviewTitle,
           PackPick(:final pack) => VocabPackService.displayLabel(
             pack.id,
@@ -108,11 +109,14 @@ class TodayLearningCard extends StatelessWidget {
     final description = switch (pick) {
       HangulIntroPick() => t.todayFirstSyllableBody,
       ReviewPick(:final dueCount) => t.homeReviewDue(dueCount),
+      WorkbookPick(:final checkpoint, :final id) =>
+        checkpoint ? t.courseStudyGate : id,
       CoursePick() => editorial?.$2 ?? focus.brief?.unit.canDo.pick(lang),
       _ => null,
     };
     final label = switch (pick) {
       HangulIntroPick() => t.todayStartHangul,
+      WorkbookPick(started: true) => t.todayResumeStage,
       ReviewPick() => t.todayStartReview,
       CoursePick() when focus.brief?.hasStarted == true => t.todayResumeStage,
       _ => t.todayBeginStage,

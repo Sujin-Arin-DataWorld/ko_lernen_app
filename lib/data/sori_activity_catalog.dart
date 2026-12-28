@@ -119,8 +119,10 @@ final List<ActivityCatalogEntry> soriActivityCatalog = List.unmodifiable([
     en: 'Course',
     descriptionDe: 'Dein geführter Weg durch echte Situationen.',
     descriptionEn: 'Your guided path through real situations.',
-    route: '/path',
+    route: '/course/study',
     detailRouteAliases: const [
+      '/path',
+      '/course/legacy-path',
       '/course/mission',
       '/course/phases',
       '/course/phase',
@@ -128,7 +130,7 @@ final List<ActivityCatalogEntry> soriActivityCatalog = List.unmodifiable([
     minutes: 8,
     color: SoriActivityColorRole.completion,
     icon: 'route',
-    reward: _contract('course', _verifiedLearning, [_xp, _hanok, _quest]),
+    reward: _contract('course', _finishSession, const []),
   ),
   _entry(
     id: 'hangul',

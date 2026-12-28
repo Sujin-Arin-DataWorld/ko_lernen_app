@@ -25,6 +25,7 @@ RIEUL_JONG = 8
 # with "이".
 ALTERNATING_PARTICLES = [
     ("이에요", "예요", "binary"),
+    ("이어서", "여서", "binary"),
     ("이", "가", "binary"),
     ("을", "를", "binary"),
     ("은", "는", "binary"),

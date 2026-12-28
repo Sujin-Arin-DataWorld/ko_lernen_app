@@ -1,5 +1,7 @@
+import '../config/hanok_release.dart';
 import 'course_mastery.dart';
 import 'curriculum.dart';
+import 'hanok_estate.dart';
 import 'hanok_stage.dart';
 import 'ildu_construction_art.dart';
 import 'sarangchae_construction.dart';
@@ -20,6 +22,8 @@ class HanokCompetenceProjection {
     required this.completedUnitCount,
     required this.totalUnitCount,
     required this.stage,
+    required this.workbookUnitIds,
+    required this.buildsEstate,
   });
 
   const HanokCompetenceProjection.empty()
@@ -29,7 +33,9 @@ class HanokCompetenceProjection {
       b2Ratio = 0,
       completedUnitCount = 0,
       totalUnitCount = 0,
-      stage = HanokStage.empty;
+      stage = HanokStage.empty,
+      workbookUnitIds = const {},
+      buildsEstate = showUnfinishedHanok;
 
   final double a1Ratio;
   final double a2Ratio;
@@ -37,6 +43,19 @@ class HanokCompetenceProjection {
   final double b2Ratio;
   final int completedUnitCount;
   final int totalUnitCount;
+
+  /// Distinct workbook units (L00.U01 …) with a confirmed completion. They
+  /// have their own ids and never overlap the curriculum units above.
+  final Set<String> workbookUnitIds;
+
+  /// Whether units beyond the Sarangchae raise the next buildings. Off in the
+  /// public release, so its wallets never receive an estate stage.
+  final bool buildsEstate;
+
+  /// Everything that raises the house: one completed unit, one stage.
+  int get constructionUnitCount => completedUnitCount + workbookUnitIds.length;
+
+  static final _workbookUnit = RegExp(r'^L\d{2}\.U\d{2}$');
 
   /// The stage supported by course-unit completion alone. It is deliberately
   /// separate from the legacy pack-derived [HanokStage].
@@ -48,6 +67,19 @@ class HanokCompetenceProjection {
   /// completion. It has no counter of its own, so a reinstall, reconciliation,
   /// or replay always derives the same owned stage from the mastery snapshot.
   int get sarangchaeConstructionStage =>
+      constructionUnitCount.clamp(0, SarangchaeConstruction.stageCount).toInt();
+
+  /// Stages after the Sarangchae, as far as their buildings are delivered.
+  int get estateConstructionStage => !buildsEstate
+      ? 0
+      : (constructionUnitCount - SarangchaeConstruction.stageCount)
+            .clamp(0, HanokEstate.readyStage)
+            .toInt();
+
+  /// The part proven by curriculum units alone. Only this may be handed over
+  /// as already built when an account from before the economy gets its ledger;
+  /// workbook units are newer and are always credited instead.
+  int get courseConstructionStage =>
       completedUnitCount.clamp(0, SarangchaeConstruction.stageCount).toInt();
 
   /// The B2 estate sequence is a read-only projection of the verified B2
@@ -61,6 +93,8 @@ class HanokCompetenceProjection {
   factory HanokCompetenceProjection.fromSnapshot({
     required CourseMasterySnapshot snapshot,
     required Iterable<CourseUnit> courseUnits,
+    Iterable<String> workbookUnitIds = const [],
+    bool buildsEstate = showUnfinishedHanok,
   }) {
     const levels = <String>{'a1', 'a2', 'b1', 'b2'};
     final unitsById = <String, CourseUnit>{
@@ -102,6 +136,10 @@ class HanokCompetenceProjection {
       completedUnitCount: completedByLevel.values.fold(0, (a, b) => a + b),
       totalUnitCount: totals.values.fold(0, (a, b) => a + b),
       stage: computeStage(a1Ratio: a1, a2Ratio: a2, b1Ratio: b1, b2Ratio: b2),
+      workbookUnitIds: Set.unmodifiable(
+        workbookUnitIds.where(_workbookUnit.hasMatch),
+      ),
+      buildsEstate: buildsEstate,
     );
   }
 }

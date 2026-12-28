@@ -58,6 +58,7 @@ abstract final class LearningDataExportService {
         'dailyGoalMinutes': Storage.dailyGoalMinutes,
         'motivation': Storage.motivation,
         'companion': Storage.preferredMascot,
+        'traveler': Storage.travelerId,
         'interests': Storage.interests,
       },
       'progress': {
@@ -86,6 +87,7 @@ abstract final class LearningDataExportService {
           'badges': Storage.earnedBadges,
           'questCompletions': Storage.questCompletions,
           'ownedDecor': Storage.ownedDecor,
+          'hanokRuinSteps': Storage.hanokRuinSteps,
         },
         'pronunciation': {
           'passedAssessments': Storage.pronunciationPassCount,

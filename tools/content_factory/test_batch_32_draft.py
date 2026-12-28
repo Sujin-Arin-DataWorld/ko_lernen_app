@@ -36,6 +36,8 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
+from tools.content_factory.validate_promoted_batch import validate as validate_promotion
+
 REPO_ROOT = Path(__file__).resolve().parents[2]
 SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
@@ -225,14 +227,15 @@ class TestBatch32NeverTouchesLiveAssets(unittest.TestCase):
         self.assertTrue(manifest["promotion"]["runtime"])
 
     def test_every_headword_is_live_exactly_once_with_matching_row(self):
-        # C3-T6 (2026-11-25): Batches 32-34 were Jin-approved ('표본 승인') and promoted.
         draft_rows = _load_vocab_rows(DRAFTS / "batch_32_a2_rows.csv")
         live_rows = _load_vocab_rows(VOCAB_CSV)
-        live_counts = Counter(r["korean"] for r in live_rows)
-        live_by_id = {r["id"]: r for r in live_rows}
+        # The validator accepts only registered editorial adjustments to the frozen draft.
+        validate_promotion(DRAFTS / "batch_32_a2_reinforcement_manifest.json", root=REPO_ROOT)
+        counts = Counter(row["korean"] for row in live_rows)
+        by_id = {row["id"]: row for row in live_rows}
         for row in draft_rows:
-            self.assertEqual(live_counts.get(row["korean"], 0), 1, row["korean"])
-            self.assertEqual(live_by_id.get(row["id"]), row, f"{row['id']}: live row differs from draft")
+            self.assertIn(row["id"], by_id)
+            self.assertEqual(counts[by_id[row["id"]]["korean"]], 1, row["id"])
 
     def test_no_overlap_with_prior_reinforcement_drafts(self):
         draft_rows = _load_vocab_rows(DRAFTS / "batch_32_a2_rows.csv")

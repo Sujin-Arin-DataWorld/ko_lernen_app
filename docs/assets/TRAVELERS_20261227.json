@@ -1,0 +1,286 @@
+{
+  "purpose": "Twelve travelers to choose from and their open hands",
+  "release": "Excluded from the public bundle by tool/prepare_public_hanok_bundle.py",
+  "travelers": {
+    "magnolia": {
+      "source": "exec-18bd5963",
+      "hand": "sand-bloom",
+      "exact": false,
+      "difference": "same sleeve; hand a little lighter than the face"
+    },
+    "willow": {
+      "source": "exec-219aa36d",
+      "hand": "sand-green",
+      "exact": true,
+      "difference": ""
+    },
+    "river": {
+      "source": "exec-3708bf6d",
+      "hand": "slate-cuff",
+      "exact": false,
+      "difference": "sleeve is more violet and has a white cuff"
+    },
+    "azalea": {
+      "source": "exec-45fbc962",
+      "hand": "coral",
+      "exact": false,
+      "difference": "plain sleeve; the jacket has embroidered blossoms"
+    },
+    "persimmon": {
+      "source": "exec-61cfce24",
+      "hand": "ochre-bloom",
+      "exact": true,
+      "difference": ""
+    },
+    "plum-blossom": {
+      "source": "exec-706e8c3a",
+      "hand": "lilac",
+      "exact": false,
+      "difference": "plain sleeve; the jacket has an embroidered pale cuff"
+    },
+    "pine": {
+      "source": "exec-16d4f414",
+      "hand": "pine",
+      "exact": false,
+      "difference": "same sleeve; hand a little lighter than the face"
+    },
+    "midnight": {
+      "source": "exec-5c508d25",
+      "hand": "indigo",
+      "exact": false,
+      "difference": "sleeve is slightly greyer than the coat"
+    },
+    "maple": {
+      "source": "exec-7880a952",
+      "hand": "rust",
+      "exact": true,
+      "difference": ""
+    },
+    "harvest": {
+      "source": "exec-21bf9e9f",
+      "hand": "indigo-cuff",
+      "exact": false,
+      "difference": "sleeve is greyer, has a white cuff; hand a little lighter"
+    },
+    "reed": {
+      "source": "exec-88cc6adc",
+      "hand": "sand",
+      "exact": true,
+      "difference": ""
+    },
+    "moonrise": {
+      "source": "exec-20bbde20",
+      "hand": "plum",
+      "exact": true,
+      "difference": ""
+    }
+  },
+  "spareHands": [
+    "midnight",
+    "ochre-bloom-light",
+    "sand-bloom-cuff",
+    "slate-fold"
+  ],
+  "assets": [
+    {
+      "asset": "assets/illustrations/travelers/figure-azalea.webp",
+      "sha256": "8ed5757fe9c9a576534940a808922261d3fb6b7053a567a0fff3ef3818c9fda7",
+      "bytes": 148954
+    },
+    {
+      "asset": "assets/illustrations/travelers/figure-harvest.webp",
+      "sha256": "d6b16af09f0955f3c3ad7f69d9ef2a550f3eef3edcf96376b5c658a7ccd585ae",
+      "bytes": 83428
+    },
+    {
+      "asset": "assets/illustrations/travelers/figure-magnolia.webp",
+      "sha256": "6e731a0982a33ef214dcf5e02995f9e3d8292826db85c39607f720d174372b8b",
+      "bytes": 117996
+    },
+    {
+      "asset": "assets/illustrations/travelers/figure-maple.webp",
+      "sha256": "7f4ab97dd167839c4c9cb8e346efd0cba1c967c2506d6f910a41494990948233",
+      "bytes": 125248
+    },
+    {
+      "asset": "assets/illustrations/travelers/figure-midnight.webp",
+      "sha256": "53b18e53a0d41ac34b9623ec82905f9af799c54b5cc2645d9eb5fb03da747d08",
+      "bytes": 62608
+    },
+    {
+      "asset": "assets/illustrations/travelers/figure-moonrise.webp",
+      "sha256": "27ad982d8e537c5e87b592d8b66f32f8da9b2aeaabd66821ee69a7f052208acc",
+      "bytes": 77702
+    },
+    {
+      "asset": "assets/illustrations/travelers/figure-persimmon.webp",
+      "sha256": "30d66c03369bcadf1414afd2842d0435b8dbf27724b93bfc5f0cb06478fc9779",
+      "bytes": 94094
+    },
+    {
+      "asset": "assets/illustrations/travelers/figure-pine.webp",
+      "sha256": "db148782c2496d78398b16d5f9a0d3a885534f72127bd1b2ffc61191108f352d",
+      "bytes": 92130
+    },
+    {
+      "asset": "assets/illustrations/travelers/figure-plum-blossom.webp",
+      "sha256": "ecf6babe48c2fea933a2aedb234d25881b825c028f3f4c4fb73ccf0a19559c1f",
+      "bytes": 123088
+    },
+    {
+      "asset": "assets/illustrations/travelers/figure-reed.webp",
+      "sha256": "3d0c062dd978cc7d93c57b26ba700f91c946f710406a7da8b658474f7535e1ca",
+      "bytes": 69822
+    },
+    {
+      "asset": "assets/illustrations/travelers/figure-river.webp",
+      "sha256": "0aa3964411a64a9c2399ea1b7f8562065f7246825bee4431339454b76acee53d",
+      "bytes": 72926
+    },
+    {
+      "asset": "assets/illustrations/travelers/figure-willow.webp",
+      "sha256": "5e1d93121350739b2f85d8dd73654ea316631ad345f2c6edcb0978f60889d428",
+      "bytes": 79478
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-coral.webp",
+      "sha256": "d375a831d0224595e9deb03e51a2024237fff174a7b5a26891173000a081f07f",
+      "bytes": 44338
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-indigo-cuff.webp",
+      "sha256": "5d7dd8f11a00d1331a0c8b94a9f92caeae7bb6069556d374013895e4f3a9b0c8",
+      "bytes": 38964
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-indigo.webp",
+      "sha256": "9c81015ade89025f4aa0c8b8bfcce5a6b5c36aee7fc80249e4d0c1a8ccf4b9ae",
+      "bytes": 31966
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-lilac.webp",
+      "sha256": "04671c130a52ca188992cd2b9bf8e08b8b6a01b141c8d1a9090bab237d3c4ac1",
+      "bytes": 42374
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-midnight.webp",
+      "sha256": "f235f52e01bef040a9d8b237a1275a5c16043cbb3c043b6cd3895c67c3942b6e",
+      "bytes": 37016
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-ochre-bloom-light.webp",
+      "sha256": "3fe7de1271d782b1105b029acbe4f21ec45577f31de0d464394cea4d8628c3ac",
+      "bytes": 36104
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-ochre-bloom.webp",
+      "sha256": "6766aa6c77edb5702c25dd5c0eee66a640b1ee45cc2cfdf78170f0ffdf2c214b",
+      "bytes": 45280
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-pine.webp",
+      "sha256": "1aa74c7e920cd391be55307aa735b127c5f97bf31c07889324618d53013fd00e",
+      "bytes": 42784
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-plum.webp",
+      "sha256": "d97e5c594531598401e573fa2c3eb0799dc2d2769ea70c0d23374a451376216b",
+      "bytes": 37828
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-rust.webp",
+      "sha256": "6f9436ac8be40b3591b1bd33c018a327a7fdce81c28e33f361ea1fb2e28a9c5a",
+      "bytes": 52208
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-sand-bloom-cuff.webp",
+      "sha256": "3846ceaebd3f799b79f4d0911141d9a6edaa67daf40fe618c61dc38aac652172",
+      "bytes": 47318
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-sand-bloom.webp",
+      "sha256": "fc5629f8925795d1567335495a11eda525e307359558ffed91ed01b64df2683b",
+      "bytes": 36114
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-sand-green.webp",
+      "sha256": "087144ebe90a971124a09101b48c78d48dc76ad64032d3db59dfea55490f5589",
+      "bytes": 38584
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-sand.webp",
+      "sha256": "04320a60b64f30138f34fa2def584a174b12bacedeb36629c51e4108f92b8319",
+      "bytes": 36236
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-slate-cuff.webp",
+      "sha256": "2e7f6d4b0d7974d7eb14b1fb7db2d22e5f044c728d1dbdb14f2c9f0172e7118f",
+      "bytes": 37148
+    },
+    {
+      "asset": "assets/illustrations/travelers/hand-slate-fold.webp",
+      "sha256": "78859fa943fcecaa85c78e533e60a7c109bc82de27b2d9cfaf001427d4ab9100",
+      "bytes": 31404
+    },
+    {
+      "asset": "assets/illustrations/travelers/portrait-azalea.webp",
+      "sha256": "0a766e5257ec1cab1a579a952b3a05dc56d73146c1fb6ba602685f2d641cb091",
+      "bytes": 39494
+    },
+    {
+      "asset": "assets/illustrations/travelers/portrait-harvest.webp",
+      "sha256": "1e8c57259c38748e7df0724d98df847147184a4e93d424726f38f02e8b794b68",
+      "bytes": 27524
+    },
+    {
+      "asset": "assets/illustrations/travelers/portrait-magnolia.webp",
+      "sha256": "e24557a13349144fddfad3187c558854990b565f00727d9e0d51b5807f71f738",
+      "bytes": 31364
+    },
+    {
+      "asset": "assets/illustrations/travelers/portrait-maple.webp",
+      "sha256": "6a70c08bafafe5a1dd521ec58f629a999b5c2db684fedd88cd74645e30ab4421",
+      "bytes": 21598
+    },
+    {
+      "asset": "assets/illustrations/travelers/portrait-midnight.webp",
+      "sha256": "4b4d435be5c9ac87635c39371445967d142468524008e7c7c307244937b2300e",
+      "bytes": 21412
+    },
+    {
+      "asset": "assets/illustrations/travelers/portrait-moonrise.webp",
+      "sha256": "005a809864f5891018490557138b7b0a6fbb31b5febab8adfce350b4ce69ef50",
+      "bytes": 26640
+    },
+    {
+      "asset": "assets/illustrations/travelers/portrait-persimmon.webp",
+      "sha256": "2c29ab48668424602ef5c8cfc7dd40b93e2cc1ea94614e4424095ac2dde66cb4",
+      "bytes": 31556
+    },
+    {
+      "asset": "assets/illustrations/travelers/portrait-pine.webp",
+      "sha256": "69784d8eb912ee7a6b54924996d6db30fde69460c7ac596c8d6c7a66766bcdf8",
+      "bytes": 24294
+    },
+    {
+      "asset": "assets/illustrations/travelers/portrait-plum-blossom.webp",
+      "sha256": "915d718720749103c59d53ab4bd1b57edffd818bad294520d60265f8628a0789",
+      "bytes": 29836
+    },
+    {
+      "asset": "assets/illustrations/travelers/portrait-reed.webp",
+      "sha256": "e7c19ac46501e74fc623fd23418c13e0da589eae7bbe4c48ca84a018094f6faa",
+      "bytes": 22540
+    },
+    {
+      "asset": "assets/illustrations/travelers/portrait-river.webp",
+      "sha256": "dcc72d64bd0a33ce78351885af75e3055051ce1659914fdef4be34ce30790b3e",
+      "bytes": 23718
+    },
+    {
+      "asset": "assets/illustrations/travelers/portrait-willow.webp",
+      "sha256": "692f7036ae60734b1abb5761b51766aab0fd3d5b76b95d57e948739fb7080624",
+      "bytes": 23600
+    }
+  ]
+}

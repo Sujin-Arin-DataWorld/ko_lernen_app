@@ -1,0 +1,357 @@
+{
+  "description": "2026-12-24 follow-up naturalness pass for Small Talk rows held in the 2026-12-23 review (promoted-batch rows, branch-ledger rows, casual discourse markers). Model review only; Jin native sign-off pending.",
+  "entries": [
+    {
+      "id": "smalltalk_a1_0075",
+      "changes": {
+        "followUp.ko": "와, 저도 송편 같이 만들고 싶어요.",
+        "followUp.de": "Oh, beim Songpyeon würde ich gern mithelfen.",
+        "followUp.en": "Oh, I'd love to help make the songpyeon."
+      },
+      "reason": "후속이 ‘송편이랑 전이 많이 나오는군요’로 대답을 되풀이했다. 추석 준비에 함께하고 싶다는 반응으로 바꿨다."
+    },
+    {
+      "id": "smalltalk_a2_0058",
+      "changes": {
+        "followUp.ko": "아, 대구요! 저도 꼭 한번 가 보고 싶어요.",
+        "followUp.de": "Oh, Daegu! Da möchte ich unbedingt mal hin.",
+        "followUp.en": "Oh, Daegu! I'd love to go there sometime."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0070",
+      "changes": {
+        "followUp.ko": "생각보다 금방 가네요. 중간에 휴게소에서 쉬어요?",
+        "followUp.de": "Das geht ja schneller als gedacht. Machen Sie unterwegs an einer Raststätte Pause?",
+        "followUp.en": "That's quicker than I thought. Do you stop at a rest area on the way?"
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 반응으로 바꾸고 DE/EN을 맞췄다. 고속버스 휴게소 문화를 살렸다."
+    },
+    {
+      "id": "smalltalk_b1_0061",
+      "changes": {
+        "followUp.ko": "아, 그건 처음 알았어요. 오늘 저녁에 한번 해 볼게요.",
+        "followUp.de": "Oh, das wusste ich noch nicht. Das probiere ich heute Abend gleich mal aus.",
+        "followUp.en": "Oh, I didn't know that. I'll try it tonight."
+      },
+      "reason": "후속이 대답을 요약해 되풀이했다. 새로 배운 예절을 직접 해 보겠다는 반응으로 바꿨다."
+    },
+    {
+      "id": "smalltalk_b2_0054",
+      "changes": {
+        "followUp.ko": "그럴 땐 절대 양보 못 하는 것 하나만 먼저 정해 보세요. 나머지는 의외로 쉽게 풀려요.",
+        "followUp.de": "Legen Sie dann erst einmal fest, was für Sie wirklich nicht verhandelbar ist. Der Rest klärt sich oft leichter als gedacht.",
+        "followUp.en": "Then start by deciding the one thing you really won't give up. The rest often falls into place more easily than you'd think."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0062",
+      "changes": {
+        "followUp.ko": "맞아요. 저도 카톡에 ‘네.’라고만 보냈다가 화났냐는 말을 들은 적 있어요.",
+        "followUp.de": "Stimmt. Ich habe mal nur „Ja.“ geschrieben, und prompt kam die Frage, ob ich sauer bin.",
+        "followUp.en": "True. I once replied with just “Okay.” and got asked if I was mad."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다. 마침표 하나로 차갑게 읽히는 2026년 메신저 감각을 살렸다."
+    },
+    {
+      "id": "smalltalk_b2_0064",
+      "changes": {
+        "followUp.ko": "맞아요. 친구끼리는 웃자고 한 말이 처음 보는 사람한테는 무례하게 들릴 수 있죠.",
+        "followUp.de": "Stimmt. Was unter Freunden ein Witz ist, kann bei Fremden ziemlich respektlos rüberkommen.",
+        "followUp.en": "True. What's a joke between friends can come across as rude to someone you've just met."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0073",
+      "changes": {
+        "followUp.ko": "그럼 저는 아홉 시 전에 꼭 빼 놓을게요. 고마워요.",
+        "followUp.de": "Dann hole ich meine Wäsche auf jeden Fall vor neun raus. Danke!",
+        "followUp.en": "Then I'll make sure my laundry is out before nine. Thanks!"
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0076",
+      "changes": {
+        "followUp.ko": "그게 좋겠네요. 길게 변명하는 것보다 훨씬 깔끔하겠어요.",
+        "followUp.de": "Gute Idee. Das wirkt viel besser, als sich lange zu rechtfertigen.",
+        "followUp.en": "Good idea. That's much cleaner than over-explaining."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0079",
+      "changes": {
+        "followUp.ko": "그니까요. 화났을 때 한 말은 나중에 꼭 후회하게 되잖아요.",
+        "followUp.de": "Eben. Was man im Ärger sagt, bereut man hinterher fast immer.",
+        "followUp.en": "Exactly. You almost always regret what you say in anger."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다. 친한 사이의 해요체라 ‘그니까요’로 맞장구를 살렸다."
+    },
+    {
+      "id": "smalltalk_b2_0080",
+      "changes": {
+        "followUp.ko": "아, 그거 좋네요. 예를 들면 ‘퇴근하면 카톡 한 번’ 이런 식으로요?",
+        "followUp.de": "Oh, gute Idee. Also zum Beispiel: „Nach Feierabend einmal kurz schreiben“?",
+        "followUp.en": "Oh, I like that. Like, “one text after work,” something like that?"
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0104",
+      "changes": {
+        "followUp.ko": "맞아요. 저도 면접 때 재택이 되는지부터 물어봤어요.",
+        "followUp.de": "Stimmt. Ich habe im Vorstellungsgespräch auch als Erstes gefragt, ob Homeoffice möglich ist.",
+        "followUp.en": "True. In my interview, the first thing I asked was whether remote work was an option."
+      },
+      "reason": "후속이 앞 대화에 없던 ‘세대 이름’을 끌어와 맥락이 끊겼다. 자기 경험으로 공감하는 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c1_0002",
+      "changes": {
+        "followUp.ko": "좋은 질문이네요. 그걸 물어보면 저희가 미처 생각 못 한 부분이 나올 것 같아요.",
+        "followUp.de": "Gute Frage. Da kommen bestimmt Punkte zur Sprache, an die wir selbst gar nicht gedacht haben.",
+        "followUp.en": "Good question. That would probably bring up things we hadn't even thought of."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c1_0003",
+      "changes": {
+        "followUp.ko": "그럼 보고서에는 ‘예비 결과’라고 분명히 적어 둘게요.",
+        "followUp.de": "Dann kennzeichne ich es im Bericht klar als vorläufiges Ergebnis.",
+        "followUp.en": "Then I'll clearly label it as a preliminary result in the report."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c1_0007",
+      "changes": {
+        "followUp.ko": "그렇네요. 똑같이 대하는 것과 공정하게 대하는 건 다른 문제니까요.",
+        "followUp.de": "Stimmt. Alle gleich zu behandeln heißt ja noch nicht, alle fair zu behandeln.",
+        "followUp.en": "True. Treating everyone the same isn't the same as treating everyone fairly."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c1_0010",
+      "changes": {
+        "followUp.ko": "예를 들면 ‘가능은 하지만 백 명 중 한 명꼴이에요’처럼요?",
+        "followUp.de": "Also zum Beispiel: „Es ist möglich, betrifft aber etwa einen von hundert“?",
+        "followUp.en": "So something like, “It's possible, but it affects about one in a hundred”?"
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c1_0011",
+      "changes": {
+        "followUp.ko": "결론이 그대로라면 그것도 분명히 적어 두는 게 좋겠네요.",
+        "followUp.de": "Und wenn sich an der Schlussfolgerung nichts ändert, sollten wir das auch ausdrücklich dazuschreiben.",
+        "followUp.en": "And if the conclusion stays the same, we should say that explicitly too."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c1_0013",
+      "changes": {
+        "followUp.ko": "맞아요. 끝나고 정하자고 하면 결국 아무도 안 맡더라고요.",
+        "followUp.de": "Stimmt. Wenn man sagt, wir klären das hinterher, kümmert sich am Ende keiner.",
+        "followUp.en": "True. If you say you'll sort it out afterward, nobody ends up taking it on."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c1_0033",
+      "changes": {
+        "followUp.ko": "그럼 발표에서 ‘안정적’이라고 단정하기는 어렵겠네요.",
+        "followUp.de": "Dann können wir in der Präsentation nicht pauschal von „stabil“ sprechen.",
+        "followUp.en": "Then we can't flatly call it “stable” in the presentation."
+      },
+      "reason": "후속이 대답에 없던 ‘그 지표들’과 지원 대상을 끌어와 연결이 끊겼다. 알 수 없다는 대답에서 바로 나오는 결론으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c1_0034",
+      "changes": {
+        "followUp.ko": "맞아요. 서류만 열 장이 넘으면 시작도 안 하는 사람이 많을 거예요.",
+        "followUp.de": "Genau. Wenn allein der Antrag zehn Seiten hat, fangen viele gar nicht erst an.",
+        "followUp.en": "Exactly. If the application alone runs over ten pages, a lot of people won't even start."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c1_0035",
+      "changes": {
+        "followUp.ko": "그럼 표본이 쌓일 때까지는 사람이 결과를 한 번 더 보는 게 안전하겠네요.",
+        "followUp.de": "Dann wäre es sicherer, die Ergebnisse noch einmal von Menschen prüfen zu lassen, bis genug Daten da sind.",
+        "followUp.en": "Then it'd be safer to have a person double-check the results until there's enough data."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c2_0003",
+      "changes": {
+        "followUp.ko": "그렇네요. 서둘러 합의하면 나중에 각자 다르게 해석할 수도 있고요.",
+        "followUp.de": "Stimmt. Eine schnelle Einigung legt hinterher womöglich jeder anders aus.",
+        "followUp.en": "Right. And with a rushed agreement, everyone might read it differently later."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c2_0004",
+      "changes": {
+        "followUp.ko": "맞아요. 사실은 같아도 무엇을 앞에 두느냐에 따라 이야기가 완전히 달라지죠.",
+        "followUp.de": "Stimmt. Selbst bei denselben Fakten wird es eine ganz andere Geschichte, je nachdem, was vorne steht.",
+        "followUp.en": "Right. Even with the same facts, it becomes a different story depending on what comes first."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c2_0006",
+      "changes": {
+        "followUp.ko": "그럼 결국 해석의 자유에도 본문이라는 울타리가 있는 셈이네요.",
+        "followUp.de": "Dann hat die Deutungsfreiheit am Ende doch einen Rahmen: den Text selbst.",
+        "followUp.en": "So in the end, even interpretive freedom has a fence around it: the text itself."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c2_0007",
+      "changes": {
+        "followUp.ko": "맞아요. 글로는 공정해 보여도 실제로는 한쪽에만 불리하게 작동할 수 있으니까요.",
+        "followUp.de": "Genau. Auf dem Papier kann etwas fair aussehen und in der Praxis trotzdem nur eine Seite benachteiligen.",
+        "followUp.en": "Exactly. Something can look fair on paper and still work against one side in practice."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c2_0011",
+      "changes": {
+        "followUp.ko": "그렇네요. 직급 차이가 있으면 반대 의견을 말하기가 더 어렵기도 하고요.",
+        "followUp.de": "Stimmt. Bei Hierarchieunterschieden fällt es ohnehin schwerer, zu widersprechen.",
+        "followUp.en": "True. And when there's a difference in rank, it's even harder to disagree."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c2_0014",
+      "changes": {
+        "followUp.ko": "특히 처리 기한이 없으면 신청한 사람은 하염없이 기다리게 되겠네요.",
+        "followUp.de": "Gerade ohne Bearbeitungsfrist hängen Antragstellende sonst endlos in der Luft.",
+        "followUp.en": "Without a processing deadline in particular, applicants would just be left waiting indefinitely."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c2_0015",
+      "changes": {
+        "followUp.ko": "맞아요. 틀릴 때도 빨리 틀리니까 오히려 피해가 금방 커질 수 있죠.",
+        "followUp.de": "Genau. Wenn es falsch liegt, dann eben auch schnell, und der Schaden kann sich rasch ausweiten.",
+        "followUp.en": "Right. When it's wrong, it's wrong fast, so the damage can spread quickly."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c2_0016",
+      "changes": {
+        "followUp.ko": "특히 ‘필요가 끝나는 시점’을 누가 정하는지가 핵심이겠네요.",
+        "followUp.de": "Entscheidend ist dann wohl, wer festlegt, wann der Bedarf endet.",
+        "followUp.en": "The key question, then, is who decides when the need has ended."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문이나 앞말의 반복에 걸려 있었다. 앞 대답에 바로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0044",
+      "changes": {
+        "ko": "사이즈가 안 맞아요. 교환할 수 있어요?",
+        "followUp.ko": "네, 여기 있어요.",
+        "followUp.de": "Ja, hier ist er.",
+        "followUp.en": "Yes, here it is."
+      },
+      "reason": "옷 가게에서는 ‘치수’보다 ‘사이즈’를 쓴다. 영수증이 있느냐는 물음에 손님이 ‘확인해 볼게요’라고 직원처럼 답하던 후속을 영수증을 내미는 말로 바꿨다."
+    },
+    {
+      "id": "smalltalk_a1_0004",
+      "changes": {
+        "followUp.ko": "저도 주말에는 집이 제일 좋아요.",
+        "followUp.de": "Ich auch. Am Wochenende ist es zu Hause am schönsten.",
+        "followUp.en": "Same here. Home is the best place on weekends."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0006",
+      "changes": {
+        "followUp.ko": "아, 그거 진짜 좋다고 들었어요. 이번 주말에 정주행해 볼게요.",
+        "followUp.de": "Oh, von der habe ich echt nur Gutes gehört. Die schaue ich mir am Wochenende am Stück an.",
+        "followUp.en": "Oh, I've heard it's really good. I'll binge it this weekend."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0026",
+      "changes": {
+        "followUp.ko": "아, 메인보컬이요? 라이브 무대 보면 반할 수밖에 없죠.",
+        "followUp.de": "Oh, Main Vocal? Wer die Live-Auftritte sieht, wird ja zwangsläufig Fan.",
+        "followUp.en": "Oh, the main vocalist? Once you see them live, how could you not be a fan?"
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0005",
+      "changes": {
+        "followUp.ko": "좋네요. 어디 커피예요?",
+        "followUp.de": "Schön! Wo hast du den Kaffee her?",
+        "followUp.en": "Nice! Where's it from?"
+      },
+      "reason": "후속이 ‘맛있는 커피로 시작하셨네요’로 앞말을 되풀이했다. 커피에 관심을 보이며 대화를 잇는 질문으로 바꿨다."
+    },
+    {
+      "id": "smalltalk_a2_0093",
+      "changes": {
+        "followUp.ko": "그러게, 생각보다 오래 안 기다렸네.",
+        "followUp.de": "Stimmt, wir mussten gar nicht so lange warten wie gedacht.",
+        "followUp.en": "Yeah, we didn't wait nearly as long as I expected."
+      },
+      "reason": "편한 반말 대화인데 담화 표지 없이 문어처럼 들렸다. ‘그러게/진짜/아니 근데’처럼 실제 대화에서 쓰는 말버릇을 살리고 DE/EN 어조를 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0088",
+      "changes": {
+        "followUp.ko": "그러게. 그래도 손 흔들어 주는 거 진짜 귀엽다.",
+        "followUp.de": "Echt. Aber wie die Figur uns zuwinkt, ist trotzdem total süß.",
+        "followUp.en": "I know. Still, the way the character waves at us is so cute."
+      },
+      "reason": "편한 반말 대화인데 담화 표지 없이 문어처럼 들렸다. ‘그러게/진짜/아니 근데’처럼 실제 대화에서 쓰는 말버릇을 살리고 DE/EN 어조를 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0080",
+      "changes": {
+        "followUp.ko": "그니까. 주말에 왔으면 진짜 장난 아니었겠다.",
+        "followUp.de": "Eben. Am Wochenende wäre es hier echt der Wahnsinn gewesen.",
+        "followUp.en": "Right? If we'd come on the weekend, it would've been insane."
+      },
+      "reason": "편한 반말 대화인데 담화 표지 없이 문어처럼 들렸다. ‘그러게/진짜/아니 근데’처럼 실제 대화에서 쓰는 말버릇을 살리고 DE/EN 어조를 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0088",
+      "changes": {
+        "followUp.ko": "진짜. 무섭긴 했는데 또 타고 싶어.",
+        "followUp.de": "Echt. Es war zwar gruselig, aber ich will gleich noch mal.",
+        "followUp.en": "Seriously. It was scary, but I want to go again."
+      },
+      "reason": "편한 반말 대화인데 담화 표지 없이 문어처럼 들렸다. ‘그러게/진짜/아니 근데’처럼 실제 대화에서 쓰는 말버릇을 살리고 DE/EN 어조를 맞췄다."
+    },
+    {
+      "id": "smalltalk_c1_0081",
+      "changes": {
+        "followUp.ko": "아니 근데, 결국 네 목적은 츄러스였구나.",
+        "followUp.de": "Moment mal, dann ging es dir also die ganze Zeit um die Churros.",
+        "followUp.en": "Wait, so it was about the churros all along."
+      },
+      "reason": "편한 반말 대화인데 담화 표지 없이 문어처럼 들렸다. ‘그러게/진짜/아니 근데’처럼 실제 대화에서 쓰는 말버릇을 살리고 DE/EN 어조를 맞췄다. 장난스럽게 정곡을 찌르는 ‘아니 근데’를 넣었다."
+    }
+  ]
+}

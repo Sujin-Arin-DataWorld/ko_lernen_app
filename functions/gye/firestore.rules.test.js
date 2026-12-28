@@ -1296,6 +1296,26 @@ test("tester feedback rate limits are server-only at every depth", async () => {
   )));
 });
 
+test("Spielprofil discovery visibility and quota are server-only", async () => {
+  const uid = "discovery-owner";
+  const path = `users/${uid}/spielprofil_discovery`;
+  await seedUser(uid, []);
+  await environment.withSecurityRulesDisabled(async (context) => {
+    for (const id of ["visibility", "quota"]) {
+      await setDoc(doc(context.firestore(), path, id), { serverOwned: true });
+    }
+  });
+  const db = client(uid);
+  for (const id of ["visibility", "quota"]) {
+    const ref = doc(db, path, id);
+    await assertFails(getDoc(ref));
+    await assertFails(setDoc(ref, { serverOwned: false }));
+    await assertFails(deleteDoc(ref));
+  }
+  await assertFails(setDoc(doc(db, path, "new"), { serverOwned: false }));
+  await assertFails(getDocs(collection(db, path)));
+});
+
 test("tester passport state permits only an owner get", async () => {
   const uid = "passport-owner";
   const emptyUid = "passport-empty";

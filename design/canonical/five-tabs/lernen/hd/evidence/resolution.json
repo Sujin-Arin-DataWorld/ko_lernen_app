@@ -1,0 +1,192 @@
+{
+  "canvas": [
+    2048,
+    3072
+  ],
+  "frame": [
+    1024,
+    1536
+  ],
+  "objects": [
+    {
+      "part": "horn",
+      "source": [
+        1536,
+        1024
+      ],
+      "visibleBounds": [
+        1001,
+        877
+      ],
+      "outputScale": 0.511
+    },
+    {
+      "part": "sound-wave",
+      "source": [
+        1536,
+        1024
+      ],
+      "visibleBounds": [
+        242,
+        696
+      ],
+      "outputScale": 0.14
+    },
+    {
+      "part": "sound-wave",
+      "source": [
+        1536,
+        1024
+      ],
+      "visibleBounds": [
+        242,
+        696
+      ],
+      "outputScale": 0.198
+    },
+    {
+      "part": "sound-wave",
+      "source": [
+        1536,
+        1024
+      ],
+      "visibleBounds": [
+        242,
+        696
+      ],
+      "outputScale": 0.256
+    },
+    {
+      "part": "word-deck",
+      "source": [
+        1536,
+        1024
+      ],
+      "visibleBounds": [
+        1324,
+        925
+      ],
+      "outputScale": 0.499
+    },
+    {
+      "part": "word-card",
+      "source": [
+        1536,
+        1024
+      ],
+      "visibleBounds": [
+        788,
+        770
+      ],
+      "outputScale": 0.234
+    },
+    {
+      "part": "Hoeren",
+      "source": [
+        1254,
+        1254
+      ],
+      "visibleBounds": [
+        1095,
+        1202
+      ],
+      "outputScale": 0.469
+    },
+    {
+      "part": "Grammatik",
+      "source": [
+        1448,
+        1086
+      ],
+      "visibleBounds": [
+        1361,
+        830
+      ],
+      "outputScale": 0.55
+    },
+    {
+      "part": "Alltagsszenen",
+      "source": [
+        1448,
+        1086
+      ],
+      "visibleBounds": [
+        1382,
+        886
+      ],
+      "outputScale": 0.553
+    },
+    {
+      "part": "hangul-board",
+      "source": [
+        1536,
+        1024
+      ],
+      "visibleBounds": [
+        1224,
+        895
+      ],
+      "outputScale": 0.585
+    },
+    {
+      "part": "hangul-giyeok",
+      "source": [
+        1536,
+        1024
+      ],
+      "visibleBounds": [
+        635,
+        673
+      ],
+      "outputScale": 0.192
+    },
+    {
+      "part": "Sternkugel",
+      "source": [
+        1254,
+        1254
+      ],
+      "visibleBounds": [
+        959,
+        1199
+      ],
+      "outputScale": 0.502
+    },
+    {
+      "part": "Markt",
+      "source": [
+        1536,
+        1024
+      ],
+      "visibleBounds": [
+        1278,
+        982
+      ],
+      "outputScale": 0.489
+    },
+    {
+      "part": "0",
+      "source": [
+        1312,
+        1199
+      ],
+      "visibleBounds": [
+        695,
+        925
+      ],
+      "outputScale": 0.112
+    },
+    {
+      "part": "3",
+      "source": [
+        1273,
+        1236
+      ],
+      "visibleBounds": [
+        642,
+        923
+      ],
+      "outputScale": 0.113
+    }
+  ]
+}

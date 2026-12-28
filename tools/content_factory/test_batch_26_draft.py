@@ -44,6 +44,7 @@ from distractor_rules import (  # noqa: E402
     batchim_class as _batchim_class,
     detect_required_class as _detect_required_class,
 )
+from vocab_headword_continuity import frozen_source_rows
 DRAFTS = REPO_ROOT / "tools/content_factory/drafts"
 VOCAB_CSV = REPO_ROOT / "assets/data/korean_vocab.csv"
 CHARACTER_PROFILES = (
@@ -260,7 +261,7 @@ class TestBatch26PromotedToLiveAssets(unittest.TestCase):
         promotion."""
         from collections import Counter
         draft_rows = _load_vocab_rows(DRAFTS / "batch_26_a1_rows.csv")
-        live_rows = _load_vocab_rows(VOCAB_CSV)
+        live_rows = frozen_source_rows(_load_vocab_rows(VOCAB_CSV))
         live_counts = Counter(r["korean"] for r in live_rows)
         for row in draft_rows:
             self.assertEqual(

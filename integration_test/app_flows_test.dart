@@ -12,6 +12,7 @@ import 'package:ko_lernen_app/features/onboarding_v2/onboarding_journey_state.da
 import 'package:ko_lernen_app/screens/app_shell.dart';
 import 'package:ko_lernen_app/screens/consent_screen.dart';
 import 'package:ko_lernen_app/screens/intro_gate_screen.dart';
+import 'package:ko_lernen_app/screens/spielprofil/spielprofil_screen.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/onboarding_companion_screen.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/onboarding_setup_screen.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/onboarding_story_screen.dart';
@@ -158,71 +159,70 @@ void main() {
     expect(find.byType(ConsentScreen), findsOneWidget);
   });
 
-  screenFlowTest('신규 V2 전체 흐름 — 5장부터 Today까지 도달한다', 'onboarding_frames', (
-    tester,
-  ) async {
-    Storage.resetForTesting();
-    SharedPreferences.setMockInitialValues({'kl_consent_accepted': true});
-    await Storage.init();
-    final journeyEvents = _RecordingJourneyEventSink();
-    final coordinator = fullV2Coordinator(journeyEventSink: journeyEvents);
+  screenFlowTest(
+    '신규 V2 전체 흐름 — 동행과 프로필 선택 후 게스트 학습에 진입한다',
+    'onboarding_frames',
+    (tester) async {
+      Storage.resetForTesting();
+      SharedPreferences.setMockInitialValues({'kl_consent_accepted': true});
+      await Storage.init();
+      final journeyEvents = _RecordingJourneyEventSink();
+      final coordinator = fullV2Coordinator(journeyEventSink: journeyEvents);
 
-    await launch(
-      tester,
-      firstRunCoordinator: coordinator,
-      splashDuration: Duration.zero,
-    );
-    await pumpUntilFound(tester, find.byType(OnboardingStoryScreen));
-    expect(find.byType(OnboardingV2JourneyScreen), findsOneWidget);
+      await launch(
+        tester,
+        firstRunCoordinator: coordinator,
+        splashDuration: Duration.zero,
+      );
+      await pumpUntilFound(tester, find.byType(OnboardingSetupScreen));
+      expect(find.byType(OnboardingV2JourneyScreen), findsOneWidget);
 
-    const storyPageIds = [
-      'personalCurriculum',
-      'learn',
-      'saveAndReview',
-      'gamesAndRewards',
-      'heritageJourney',
-    ];
-    for (final pageId in storyPageIds) {
-      await pumpUntilFound(tester, find.byKey(ValueKey(pageId)));
-      await tapKey(tester, 'onboarding-v2-story-next');
-    }
+      await tapKey(tester, 'onboarding-purpose-lifeTravel');
+      await tapKey(tester, 'c-onboarding-change-level');
+      await tapKey(tester, 'onboarding-v2-level-A1');
+      await tapKey(tester, 'intro-level-apply');
+      await tapKey(tester, 'onboarding-v2-setup-continue');
 
-    await pumpUntilFound(tester, find.byType(OnboardingSetupScreen));
-    await tapKey(tester, 'onboarding-v2-purpose-lifeTravel');
-    await tapKey(tester, 'onboarding-v2-level-A1');
-    await pumpUntilFound(
-      tester,
-      find.byKey(const ValueKey('onboarding-v2-selected-level')),
-    );
-    await tapKey(tester, 'onboarding-v2-setup-continue');
+      await pumpUntilFound(tester, find.byType(OnboardingStoryScreen));
+      for (final page in StoryPageId.values) {
+        await pumpUntilFound(
+          tester,
+          find.byWidgetPredicate(
+            (widget) =>
+                widget is OnboardingStoryScreen &&
+                widget.pageIndex == page.index,
+          ),
+        );
+        await tapKey(tester, 'onboarding-v2-story-next');
+      }
 
-    await pumpUntilFound(tester, find.byType(OnboardingCompanionScreen));
-    await tapKey(tester, 'onboarding-v2-companion-taego');
-    await tapKey(tester, 'onboarding-v2-companion-continue');
+      await pumpUntilFound(tester, find.byType(OnboardingCompanionScreen));
+      await tapKey(tester, 'onboarding-v2-companion-taego');
+      await tapKey(tester, 'onboarding-v2-companion-continue');
 
-    await pumpUntilFound(
-      tester,
-      find.byType(OnboardingCompanionConfirmationScreen),
-    );
-    await Future<void>.delayed(const Duration(seconds: 6));
-    await tester.pump();
-    expect(
-      find.byKey(const ValueKey('onboarding-v2-confirmation-start')),
-      findsOneWidget,
-    );
-    await tapKey(tester, 'onboarding-v2-confirmation-start');
+      await pumpUntilFound(tester, find.byType(SpielprofilScreen));
+      expect(find.byType(IntroGateScreen, skipOffstage: false), findsNothing);
+      await tapKey(tester, 'spielprofil-das-bin-ich');
+      final name = find.byKey(const ValueKey('spielprofil-input-name'));
+      await pumpUntilFound(tester, name);
+      await tester.enterText(name, 'Mika');
+      await tester.enterText(
+        find.byKey(const ValueKey('spielprofil-input-age')),
+        '24',
+      );
+      FocusManager.instance.primaryFocus?.unfocus();
+      await tester.pump();
+      await tapKey(tester, 'spielprofil-weiter');
+      await tapKey(tester, 'spielprofil-als-gast-weiterlernen');
+      await pumpUntilFound(tester, find.byType(AppShell));
 
-    await pumpUntilFound(tester, find.byType(IntroGateScreen));
-    await Future<void>.delayed(const Duration(seconds: 10));
-    await tester.pump();
-    await pumpUntilFound(tester, find.byType(AppShell));
-
-    expect(Storage.hasCompletedOnboarding, isTrue);
-    expect(Storage.userLevelCode, 'a1');
-    expect(Storage.motivation, 'travel');
-    expect(Storage.explicitSelectedCompanion, 'tiger');
-    expect(journeyEvents.previewFailures, isEmpty);
-  });
+      expect(Storage.hasCompletedOnboarding, isTrue);
+      expect(Storage.userLevelCode, 'a1');
+      expect(Storage.motivation, 'travel');
+      expect(Storage.explicitSelectedCompanion, 'tiger');
+      expect(journeyEvents.previewFailures, isEmpty);
+    },
+  );
 
   screenFlowTest('cold start — 기존 사용자가 홈에 도달한다', 'returning_user_frames', (
     tester,

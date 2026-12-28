@@ -64,6 +64,7 @@ from distractor_rules import (  # noqa: E402
     detect_required_class as _detect_required_class,
 )
 import relevel_ledger  # noqa: E402
+from vocab_headword_continuity import frozen_source_rows
 
 DRAFTS = REPO_ROOT / "tools/content_factory/drafts"
 VOCAB_CSV = REPO_ROOT / "assets/data/korean_vocab.csv"
@@ -164,7 +165,7 @@ class TestBatch28PromotedToLiveAssets(unittest.TestCase):
     def test_every_headword_is_live_exactly_once(self):
         from collections import Counter
         draft_rows = _load_vocab_rows(DRAFTS / "batch_28_a1_rows.csv")
-        live_rows = _load_vocab_rows(VOCAB_CSV)
+        live_rows = frozen_source_rows(_load_vocab_rows(VOCAB_CSV))
         live_counts = Counter(r["korean"] for r in live_rows)
         for row in draft_rows:
             self.assertEqual(

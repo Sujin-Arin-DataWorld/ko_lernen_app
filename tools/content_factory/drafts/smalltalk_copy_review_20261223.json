@@ -1,0 +1,781 @@
+{
+  "description": "2026-12 naturalness review of Small Talk copy (model review only; Jin native sign-off pending).",
+  "entries": [
+    {
+      "id": "smalltalk_a1_0006",
+      "changes": {
+        "followUp.ko": "저도 한 잔 마셨어요.",
+        "followUp.de": "Ich hab auch schon eine getrunken.",
+        "followUp.en": "I've had one too."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a1_0009",
+      "changes": {
+        "followUp.ko": "와, 저도 사진 좋아해요.",
+        "followUp.de": "Oh, ich fotografiere auch gern.",
+        "followUp.en": "Oh, I like taking photos too."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a1_0011",
+      "changes": {
+        "followUp.ko": "아, 그래요? 힘내세요.",
+        "followUp.de": "Ach echt? Halt durch.",
+        "followUp.en": "Oh really? Hang in there."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a1_0013",
+      "changes": {
+        "followUp.ko": "저도요. 같이 운동해요!",
+        "followUp.de": "Ich auch. Lass uns mal zusammen trainieren!",
+        "followUp.en": "Me too. Let's work out together sometime!"
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a1_0027",
+      "changes": {
+        "followUp.ko": "아, 저도 알아요!",
+        "followUp.de": "Ach, das kenne ich auch!",
+        "followUp.en": "Oh, I know that one too!"
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a1_0028",
+      "changes": {
+        "followUp.ko": "아, 그래요? 저도 없어요.",
+        "followUp.de": "Ach echt? Ich auch nicht.",
+        "followUp.en": "Oh really? Me neither."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a1_0029",
+      "changes": {
+        "followUp.ko": "와, 좋겠어요!",
+        "followUp.de": "Oh, wie schön!",
+        "followUp.en": "Oh, lucky you!"
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a1_0030",
+      "changes": {
+        "followUp.ko": "괜찮아요. 크게 숨 한번 쉬어요.",
+        "followUp.de": "Ganz ruhig. Atme einmal tief durch.",
+        "followUp.en": "It's okay. Take a deep breath."
+      },
+      "reason": "‘숨 돌려요’는 바쁜 일 사이에 쉬라는 말이라 면접 전 긴장을 달래는 말로는 어색했다. 심호흡을 권하는 말로 바꿨다."
+    },
+    {
+      "id": "smalltalk_a1_0032",
+      "changes": {
+        "followUp.ko": "힘내세요! 응원해요.",
+        "followUp.de": "Viel Kraft dabei! Ich drück dir die Daumen.",
+        "followUp.en": "Hang in there! I'm rooting for you."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a1_0033",
+      "changes": {
+        "followUp.ko": "와, 힘내세요! 저도 응원해요.",
+        "followUp.de": "Oh, viel Erfolg! Ich drück dir die Daumen.",
+        "followUp.en": "Oh, good luck! I'm rooting for you."
+      },
+      "reason": "A1 후속에 2급 이상인 ‘-(으)면 좋겠어요’가 쓰였다. 1급 문형으로 같은 응원을 전하게 했다."
+    },
+    {
+      "id": "smalltalk_a1_0037",
+      "changes": {
+        "ko": "어디가 아프세요?",
+        "followUp.ko": "네, 목을 한번 볼게요.",
+        "followUp.de": "Gut, ich schaue mir Ihren Hals einmal an.",
+        "followUp.en": "All right, let me take a look at your throat."
+      },
+      "reason": "병원 접수·진료 장면인데 직원이 환자에게 높임 없이 물었고 후속이 ‘네, 알겠습니다’로 끝났다. 서비스 높임으로 고치고 실제 다음 말로 바꿨다."
+    },
+    {
+      "id": "smalltalk_a1_0038",
+      "changes": {
+        "reply.ko": "네, 알겠습니다."
+      },
+      "reason": "‘네 알겠습니다’처럼 호흡 자리가 없던 대답에 쉼표를 넣어 낭독·TTS 호흡을 자연스럽게 했다."
+    },
+    {
+      "id": "smalltalk_a1_0040",
+      "changes": {
+        "reply.ko": "네, 가요."
+      },
+      "reason": "‘네 알겠습니다’처럼 호흡 자리가 없던 대답에 쉼표를 넣어 낭독·TTS 호흡을 자연스럽게 했다."
+    },
+    {
+      "id": "smalltalk_a1_0043",
+      "changes": {
+        "reply.ko": "네, 손님."
+      },
+      "reason": "‘네 알겠습니다’처럼 호흡 자리가 없던 대답에 쉼표를 넣어 낭독·TTS 호흡을 자연스럽게 했다."
+    },
+    {
+      "id": "smalltalk_a1_0045",
+      "changes": {
+        "ko": "저거 좀 보여 주세요.",
+        "reply.ko": "네, 여기 있어요."
+      },
+      "reason": "‘저것’은 글말에 가깝다. 매장에서 실제로 쓰는 ‘저거’로 바꾸고 대답에 호흡 쉼표를 넣었다."
+    },
+    {
+      "id": "smalltalk_a1_0053",
+      "changes": {
+        "reply.ko": "네, 다시 말씀드릴게요.",
+        "reply.de": "Gern, ich sage es noch einmal.",
+        "reply.en": "Sure, I'll say it again."
+      },
+      "reason": "정중한 부탁에 ‘다시 말할게요’로 낮춰 답해 높임이 어긋났다. ‘말씀드릴게요’로 맞췄다."
+    },
+    {
+      "id": "smalltalk_a1_0059",
+      "changes": {
+        "reply.ko": "네, 찍어요. 하나, 둘, 셋!"
+      },
+      "reason": "‘네 찍습니다’는 쉼표가 없고 딱딱했다. 실제로 사진 찍어 줄 때 하는 말로 바꾸고 숫자 사이에 호흡을 넣었다."
+    },
+    {
+      "id": "smalltalk_a1_0063",
+      "changes": {
+        "followUp.ko": "네, 가요!"
+      },
+      "reason": "‘네 갑니다’에 호흡 쉼표가 없었다. 식당 직원이 실제로 하는 ‘네, 가요!’로 바꿨다."
+    },
+    {
+      "id": "smalltalk_a1_0064",
+      "changes": {
+        "reply.ko": "네, 알겠습니다."
+      },
+      "reason": "‘네 알겠습니다’처럼 호흡 자리가 없던 대답에 쉼표를 넣어 낭독·TTS 호흡을 자연스럽게 했다."
+    },
+    {
+      "id": "smalltalk_a2_0005",
+      "changes": {
+        "followUp.ko": "와, 몇 시에 일어났어요?",
+        "followUp.de": "Wow, wann bist du denn aufgestanden?",
+        "followUp.en": "Wow, what time did you get up?"
+      },
+      "reason": "‘일찍 일어나니까 어때요?’는 뜻이 흐릿한 질문이었다. 실제로 이어지는 궁금증으로 바꿨다."
+    },
+    {
+      "id": "smalltalk_a2_0007",
+      "changes": {
+        "followUp.ko": "저도 케이팝 좋아해요.",
+        "followUp.de": "Ich mag K-Pop auch.",
+        "followUp.en": "I like K-pop too."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0008",
+      "changes": {
+        "followUp.ko": "저도 영화 보는 거 좋아해요.",
+        "followUp.de": "Ich schaue auch gern Filme.",
+        "followUp.en": "I like watching movies too."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0009",
+      "changes": {
+        "followUp.ko": "제주도 좋죠. 저도 가 보고 싶어요.",
+        "followUp.de": "Jeju ist toll. Da will ich auch mal hin.",
+        "followUp.en": "Jeju's great. I'd love to go too."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0010",
+      "changes": {
+        "followUp.ko": "아, 재미있겠어요.",
+        "followUp.de": "Oh, das klingt spannend.",
+        "followUp.en": "Oh, that sounds interesting."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0012",
+      "changes": {
+        "followUp.ko": "와, 저는 달리기가 제일 힘들어요.",
+        "followUp.de": "Wow, Laufen finde ich am anstrengendsten.",
+        "followUp.en": "Wow, running is the hardest for me."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0013",
+      "changes": {
+        "followUp.ko": "다행이에요. 저는 깜빡했어요.",
+        "followUp.de": "Zum Glück. Ich hab meinen vergessen.",
+        "followUp.en": "Good thing. I forgot mine."
+      },
+      "reason": "후속 반응이 상대 말을 ‘-시군요’로 되풀이하는 교과서식 메아리였다. 실제 대화처럼 공감이나 다음 말로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0016",
+      "changes": {
+        "followUp.ko": "그럼 다음에 떡볶이 먹으러 가요.",
+        "followUp.de": "Dann lass uns mal Tteokbokki essen gehen.",
+        "followUp.en": "Then let's go get tteokbokki sometime."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0017",
+      "changes": {
+        "followUp.de": "Kein Problem. Komm in Ruhe.",
+        "followUp.en": "No problem. Take your time getting here."
+      },
+      "reason": "DE ‘Komm vorsichtig her’는 직역투였다. 기다리는 쪽이 실제로 하는 말로 바꿨다."
+    },
+    {
+      "id": "smalltalk_a2_0023",
+      "changes": {
+        "followUp.ko": "저는 외동이에요.",
+        "followUp.de": "Ich bin Einzelkind.",
+        "followUp.en": "I'm an only child."
+      },
+      "reason": "후속 반응이 상대 말을 ‘-시군요’로 되풀이하는 교과서식 메아리였다. 실제 대화처럼 공감이나 다음 말로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0024",
+      "changes": {
+        "followUp.ko": "다행이에요. 저는 요즘 잠을 잘 못 자요.",
+        "followUp.de": "Schön. Ich schlafe gerade nicht so gut.",
+        "followUp.en": "Good. I haven't been sleeping well lately."
+      },
+      "reason": "A2 후속에 3급 ‘-다니’가 쓰였다. 2급 안에서 대화가 이어지는 말로 바꿨다."
+    },
+    {
+      "id": "smalltalk_a2_0026",
+      "changes": {
+        "followUp.ko": "와, 진짜 부러워요!",
+        "followUp.de": "Wow, ich bin echt neidisch!",
+        "followUp.en": "Wow, I'm so jealous!"
+      },
+      "reason": "티켓팅에 성공한 친구에게 ‘표를 구해서 다행이네요’는 밋밋했다. 실제 반응인 ‘부러워요’로 바꿨다."
+    },
+    {
+      "id": "smalltalk_a2_0027",
+      "changes": {
+        "followUp.ko": "저도 웃긴 사람이 좋아요.",
+        "followUp.de": "Ich mag auch Leute, die lustig sind.",
+        "followUp.en": "I like funny people too."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0028",
+      "changes": {
+        "followUp.ko": "와, 저는 한 번도 안 해 봤어요.",
+        "followUp.de": "Wow, ich hatte noch nie eins.",
+        "followUp.en": "Wow, I've never been on one."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0031",
+      "changes": {
+        "followUp.ko": "IT 쪽이요? 요즘 인기가 많죠.",
+        "followUp.de": "IT? Das ist gerade sehr gefragt.",
+        "followUp.en": "IT? That's really popular these days."
+      },
+      "reason": "후속 반응이 상대 말을 ‘-시군요’로 되풀이하는 교과서식 메아리였다. 실제 대화처럼 공감이나 다음 말로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0032",
+      "changes": {
+        "de": "Ist dein Motivationsschreiben schon fertig?",
+        "en": "Have you finished your cover letter yet?",
+        "followUp.ko": "조금만 더 힘내요!",
+        "followUp.de": "Nur noch ein bisschen, du schaffst das!",
+        "followUp.en": "Just a bit more, you've got this!"
+      },
+      "reason": "DE ‘den Text über dich selbst für die Bewerbung’는 풀어 쓴 직역이었고 후속은 메아리였다. 자소서에 해당하는 말과 응원으로 바꿨다."
+    },
+    {
+      "id": "smalltalk_a2_0034",
+      "changes": {
+        "followUp.ko": "필요하면 제가 도와줄게요.",
+        "followUp.de": "Wenn du Hilfe brauchst, helfe ich dir.",
+        "followUp.en": "If you need help, I'll give you a hand."
+      },
+      "reason": "후속 반응이 상대 말을 ‘-시군요’로 되풀이하는 교과서식 메아리였다. 실제 대화처럼 공감이나 다음 말로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0035",
+      "changes": {
+        "ko": "예약하셨어요?",
+        "followUp.ko": "네, 확인해 볼게요. 잠시만 기다려 주세요.",
+        "followUp.de": "Gut, ich sehe nach. Einen Moment bitte.",
+        "followUp.en": "All right, let me check. One moment, please."
+      },
+      "reason": "병원 접수·진료 장면인데 직원이 환자에게 높임 없이 물었고 후속이 ‘네, 알겠습니다’로 끝났다. 서비스 높임으로 고치고 실제 다음 말로 바꿨다."
+    },
+    {
+      "id": "smalltalk_a2_0036",
+      "changes": {
+        "ko": "건강보험 있으세요?",
+        "followUp.ko": "그럼 신분증 좀 보여 주세요.",
+        "followUp.de": "Dann zeigen Sie mir bitte Ihren Ausweis.",
+        "followUp.en": "Then may I see your ID, please?"
+      },
+      "reason": "병원 접수·진료 장면인데 직원이 환자에게 높임 없이 물었고 후속이 ‘네, 알겠습니다’로 끝났다. 서비스 높임으로 고치고 실제 다음 말로 바꿨다."
+    },
+    {
+      "id": "smalltalk_a2_0043",
+      "changes": {
+        "followUp.de": "Dann zahlen Sie nur 18.000 Won."
+      },
+      "reason": "DE 숫자 표기를 독일어식 18.000으로 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0045",
+      "changes": {
+        "ko": "한국 사이즈를 잘 몰라요."
+      },
+      "reason": "옷 가게에서는 ‘치수’보다 ‘사이즈’를 쓴다. 지금 쓰는 말로 바꿨다."
+    },
+    {
+      "id": "smalltalk_a2_0052",
+      "changes": {
+        "ko": "카톡 보냈어요.",
+        "de": "Ich hab dir auf Kakao geschrieben.",
+        "en": "I sent you a KakaoTalk message.",
+        "safeAlternativeQuestions.0.ko": "카톡 봤어요?",
+        "safeAlternativeQuestions.0.de": "Hast du meine Nachricht gesehen?",
+        "safeAlternativeQuestions.0.en": "Did you see my message?"
+      },
+      "reason": "2026년 한국에서 친구끼리 ‘문자 메시지’를 보냈다고 하는 일은 드물다. 실제로 쓰는 카톡으로 바꿨다."
+    },
+    {
+      "id": "smalltalk_b1_0002",
+      "changes": {
+        "followUp.ko": "고생 많으셨어요. 오늘은 푹 쉬세요.",
+        "followUp.de": "Klingt nach einem vollen Tag. Ruhen Sie sich heute gut aus.",
+        "followUp.en": "Sounds like a long day. Get some good rest tonight."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0003",
+      "changes": {
+        "followUp.ko": "저도 요즘 산책을 자주 해요.",
+        "followUp.de": "Ich gehe in letzter Zeit auch oft spazieren.",
+        "followUp.en": "I've been going on a lot of walks lately too."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0004",
+      "changes": {
+        "followUp.ko": "오, 어디서 먹었는지 궁금하네요.",
+        "followUp.de": "Oh, wo denn? Jetzt bin ich neugierig.",
+        "followUp.en": "Ooh, now I'm curious where you had it."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0006",
+      "changes": {
+        "followUp.ko": "아, 그거 진짜 유명하죠. 저도 보고 싶었어요.",
+        "followUp.de": "Ach, die ist ja richtig bekannt. Die wollte ich auch schon immer sehen.",
+        "followUp.en": "Oh, that one's really famous. I've been wanting to watch it."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0007",
+      "changes": {
+        "followUp.ko": "재즈 좋죠. 비 오는 날에 들으면 딱이에요.",
+        "followUp.de": "Jazz ist toll. An Regentagen passt er perfekt.",
+        "followUp.en": "Jazz is great. It's perfect for a rainy day."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0008",
+      "changes": {
+        "followUp.ko": "음악 들으면 마음이 편해지죠.",
+        "followUp.de": "Musik entspannt einen wirklich.",
+        "followUp.en": "Music really helps you unwind."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0009",
+      "changes": {
+        "followUp.ko": "부산 좋죠. 바다도 있고 음식도 맛있잖아요.",
+        "followUp.de": "Busan ist schön. Da hat man das Meer und richtig gutes Essen.",
+        "followUp.en": "Busan's lovely. You've got the sea and great food."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0010",
+      "changes": {
+        "followUp.ko": "그 기분 알아요. 그 맛에 일하는 거죠.",
+        "followUp.de": "Das Gefühl kenne ich. Dafür arbeitet man ja.",
+        "followUp.en": "I know that feeling. That's what makes it worth it."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0011",
+      "changes": {
+        "followUp.ko": "가족이랑 사이가 좋으신가 봐요.",
+        "followUp.de": "Sie scheinen sich gut mit Ihrer Familie zu verstehen.",
+        "followUp.en": "Sounds like you're close to your family."
+      },
+      "reason": "후속 반응이 상대 말을 ‘-시군요’로 되풀이하는 교과서식 메아리였다. 실제 대화처럼 공감이나 다음 말로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0012",
+      "changes": {
+        "followUp.ko": "요가 좋죠. 저도 한번 해 보고 싶었어요.",
+        "followUp.de": "Yoga ist super. Das wollte ich auch schon immer mal ausprobieren.",
+        "followUp.en": "Yoga's great. I've always wanted to try it."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0015",
+      "changes": {
+        "followUp.ko": "좋죠. 가끔은 그런 주말도 필요해요.",
+        "followUp.de": "Gute Idee. So ein Wochenende braucht man auch mal.",
+        "followUp.en": "Good idea. Sometimes you need a weekend like that."
+      },
+      "reason": "후속 반응이 상대 말을 ‘-시군요’로 되풀이하는 교과서식 메아리였다. 실제 대화처럼 공감이나 다음 말로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0019",
+      "changes": {
+        "followUp.ko": "저도 그 노래 좋아해요. 들으면 마음이 차분해져요.",
+        "followUp.de": "Das Lied mag ich auch. Es beruhigt mich immer.",
+        "followUp.en": "I love that song too. It always calms me down."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0021",
+      "changes": {
+        "followUp.ko": "친구랑 가면 더 재미있죠.",
+        "followUp.de": "Mit Freunden macht es auch mehr Spaß.",
+        "followUp.en": "It's more fun with friends."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0023",
+      "changes": {
+        "followUp.ko": "가족이 다 모이면 북적북적하겠어요.",
+        "followUp.de": "Da ist bestimmt richtig was los, wenn alle zusammenkommen.",
+        "followUp.en": "It must get lively when everyone gets together."
+      },
+      "reason": "후속 반응이 상대 말을 ‘-시군요’로 되풀이하는 교과서식 메아리였다. 실제 대화처럼 공감이나 다음 말로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0024",
+      "changes": {
+        "followUp.ko": "좋은 습관이네요. 저도 따라 해 볼게요.",
+        "followUp.de": "Gute Angewohnheit. Das probiere ich auch mal.",
+        "followUp.en": "Good habit. I'll give it a try too."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0027",
+      "changes": {
+        "followUp.ko": "잘 웃는 사람 좋죠. 같이 있으면 기분이 좋아지잖아요.",
+        "followUp.de": "Jemand, der viel lacht, ist toll. Da hat man gleich bessere Laune.",
+        "followUp.en": "Someone who smiles a lot is great. They put you in a good mood."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0028",
+      "changes": {
+        "followUp.ko": "좋은 사람 곧 나타날 거예요.",
+        "followUp.de": "Da kommt bestimmt bald jemand Nettes.",
+        "followUp.en": "Someone great will come along soon."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0029",
+      "changes": {
+        "followUp.ko": "그럼 잘될 거예요. 결과 나오면 알려 줘요.",
+        "followUp.de": "Dann klappt das bestimmt. Sag Bescheid, wenn du was hörst.",
+        "followUp.en": "Then it'll go well. Let me know how it turns out."
+      },
+      "reason": "후속 반응이 상대 말을 ‘-시군요’로 되풀이하는 교과서식 메아리였다. 실제 대화처럼 공감이나 다음 말로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0030",
+      "changes": {
+        "followUp.ko": "좋네요. 구체적인 경험이 있으면 기억에 잘 남아요.",
+        "followUp.de": "Gut. Konkrete Erfahrungen bleiben im Gedächtnis.",
+        "followUp.en": "Good idea. Concrete examples stick in people's minds."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0031",
+      "changes": {
+        "followUp.ko": "그렇죠. 요즘 다들 힘들어해요.",
+        "followUp.de": "Ja, gerade tun sich alle schwer.",
+        "followUp.en": "Yeah, everyone's having a hard time right now."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0032",
+      "changes": {
+        "followUp.ko": "마케팅이요? 잘 어울릴 것 같아요.",
+        "followUp.de": "Marketing? Das passt bestimmt gut zu dir.",
+        "followUp.en": "Marketing? That suits you."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0033",
+      "changes": {
+        "followUp.ko": "잘됐네요. 집들이 할 때 꼭 불러 줘요.",
+        "followUp.de": "Wie schön. Lad mich unbedingt zur Einweihungsparty ein.",
+        "followUp.en": "That's great. Invite me to the housewarming!"
+      },
+      "reason": "후속 반응이 상대 말을 ‘-시군요’로 되풀이하는 교과서식 메아리였다. 실제 대화처럼 공감이나 다음 말로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0034",
+      "changes": {
+        "followUp.ko": "이사하면 생각보다 돈이 많이 들죠.",
+        "followUp.de": "Ein Umzug kostet immer mehr, als man denkt.",
+        "followUp.en": "Moving always costs more than you think."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b1_0035",
+      "changes": {
+        "ko": "언제부터 아프셨어요?",
+        "followUp.ko": "그럼 열부터 한번 재 볼게요.",
+        "followUp.de": "Dann messen wir zuerst einmal Fieber.",
+        "followUp.en": "Then let's take your temperature first."
+      },
+      "reason": "병원 접수·진료 장면인데 직원이 환자에게 높임 없이 물었고 후속이 ‘네, 알겠습니다’로 끝났다. 서비스 높임으로 고치고 실제 다음 말로 바꿨다."
+    },
+    {
+      "id": "smalltalk_b1_0036",
+      "changes": {
+        "followUp.ko": "약 잘 챙겨 먹고 푹 쉬어요.",
+        "followUp.de": "Nimm deine Medikamente und ruh dich gut aus.",
+        "followUp.en": "Take your medicine and get plenty of rest."
+      },
+      "reason": "후속 반응이 상대 말을 ‘-시군요’로 되풀이하는 교과서식 메아리였다. 실제 대화처럼 공감이나 다음 말로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0001",
+      "changes": {
+        "de": "Bei den großen Temperaturschwankungen gerade erkältet man sich leicht.",
+        "en": "With the big temperature swings lately, it's easy to catch a cold.",
+        "followUp.ko": "맞아요. 저도 아침저녁으로 겉옷을 꼭 챙겨요.",
+        "followUp.de": "Stimmt. Ich nehme morgens und abends immer eine Jacke mit.",
+        "followUp.en": "True. I always bring a jacket for the mornings and evenings."
+      },
+      "reason": "DE/EN이 ‘~하는 인상이다’로 늘어진 직역이었고 후속은 기계적 맞장구였다. 말맛을 살리고 실제 공감으로 바꿨다."
+    },
+    {
+      "id": "smalltalk_b2_0008",
+      "changes": {
+        "followUp.ko": "운동이 최고죠. 땀 흘리고 나면 개운하잖아요.",
+        "followUp.de": "Sport ist das Beste. Nach dem Schwitzen fühlt man sich wie neu.",
+        "followUp.en": "Exercise is the best. You feel so refreshed after a good sweat."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0013",
+      "changes": {
+        "followUp.ko": "맞아요. 저도 나가기 전에 미세먼지 앱부터 확인해요.",
+        "followUp.de": "Stimmt. Ich schaue vor dem Rausgehen auch zuerst in die Feinstaub-App.",
+        "followUp.en": "Same. I check the air quality app before I head out."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0015",
+      "changes": {
+        "followUp.ko": "다들 그렇죠. 저도 주말엔 늦잠이 제일 좋아요.",
+        "followUp.de": "Geht doch allen so. Ich finde Ausschlafen am Wochenende auch am schönsten.",
+        "followUp.en": "Everyone does. Sleeping in is the best part of my weekend too."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0017",
+      "changes": {
+        "followUp.ko": "그럴 땐 그냥 푹 쉬는 게 답이에요.",
+        "followUp.de": "Dann hilft nur eins: einfach ausruhen.",
+        "followUp.en": "Then the only answer is to rest."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0018",
+      "changes": {
+        "followUp.ko": "저도 그래요. 한 편만 보려다가 새벽 세 시가 돼요.",
+        "followUp.de": "Kenn ich. Eigentlich nur eine Folge, und plötzlich ist es drei Uhr nachts.",
+        "followUp.en": "Same here. Just one episode, and suddenly it's 3 a.m."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0019",
+      "changes": {
+        "followUp.ko": "음악 없이 지하철 타면 너무 길게 느껴지죠.",
+        "followUp.de": "Ohne Musik zieht sich die U-Bahn-Fahrt endlos.",
+        "followUp.en": "Without music, the subway ride feels endless."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0020",
+      "changes": {
+        "followUp.ko": "그래도 한 달에 한 번이라도 시간을 내 보세요.",
+        "followUp.de": "Nimm dir trotzdem wenigstens einmal im Monat Zeit dafür.",
+        "followUp.en": "Still, try to make time for it at least once a month."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0021",
+      "changes": {
+        "followUp.ko": "맞아요. 저도 길을 잃었던 날이 제일 기억에 남아요.",
+        "followUp.de": "Stimmt. Am besten erinnere ich mich an den Tag, an dem wir uns verlaufen haben.",
+        "followUp.en": "True. The day we got lost is the one I remember most."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0022",
+      "changes": {
+        "followUp.ko": "맞아요. 퇴근하고도 업무 카톡이 계속 오잖아요.",
+        "followUp.de": "Stimmt. Selbst nach Feierabend kommen ständig Arbeitsnachrichten.",
+        "followUp.en": "Right. Even after work, work messages keep coming in."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0024",
+      "changes": {
+        "followUp.ko": "무리하지 말고 쉬엄쉬엄 하세요.",
+        "followUp.de": "Mach langsam und übernimm dich nicht.",
+        "followUp.en": "Take it easy and don't overdo it."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0025",
+      "changes": {
+        "followUp.ko": "저도요. 컴백 주간엔 음방 다시보기까지 챙겨 봐요.",
+        "followUp.de": "Ich auch. In der Comeback-Woche schaue ich sogar die Musiksendungen nachträglich an.",
+        "followUp.en": "Me too. During comeback week I even catch the music show replays."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0026",
+      "changes": {
+        "followUp.ko": "맞아요. 그래도 그게 덕질의 재미죠.",
+        "followUp.de": "Stimmt. Aber genau das macht das Fan-Sein aus.",
+        "followUp.en": "True. But that's the fun of being a fan."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0027",
+      "changes": {
+        "followUp.ko": "맞아요. 연락 하나에도 하루 종일 두근거리잖아요.",
+        "followUp.de": "Stimmt. Da reicht eine Nachricht, und man ist den ganzen Tag aufgeregt.",
+        "followUp.en": "True. One text and you're giddy all day."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0028",
+      "changes": {
+        "followUp.ko": "맞아요. 아무리 잘 맞아도 타이밍이 안 맞으면 어려운 것 같아요.",
+        "followUp.de": "Stimmt. Auch wenn man gut zusammenpasst, wird es schwierig, wenn das Timing nicht stimmt.",
+        "followUp.en": "True. Even if you click, it's hard when the timing's off."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0030",
+      "changes": {
+        "followUp.ko": "맞아요. 모르는 건 솔직하게 말하는 게 오히려 나아요.",
+        "followUp.de": "Stimmt. Wenn man etwas nicht weiß, ist Ehrlichkeit oft besser.",
+        "followUp.en": "Right. If you don't know something, it's better to just say so."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0031",
+      "changes": {
+        "followUp.ko": "속상하겠어요. 필요하면 모의 면접 같이 해 줄게요.",
+        "followUp.de": "Das ist bestimmt frustrierend. Wenn du willst, üben wir zusammen ein Probegespräch.",
+        "followUp.en": "That must be frustrating. If you want, we can do a mock interview together."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_b2_0034",
+      "changes": {
+        "followUp.ko": "맞아요. 조건 맞는 집 찾기가 정말 어렵죠.",
+        "followUp.de": "Stimmt. Eine passende Wohnung zu finden ist echt schwer.",
+        "followUp.en": "True. Finding a place that fits is really hard."
+      },
+      "reason": "후속 반응이 ‘그렇군요/Ach so’ 같은 기계적 맞장구였다. 앞 대답에 실제로 이어지는 자연스러운 반응으로 바꾸고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_a2_0084",
+      "changes": {
+        "followUp.ko": "그럼 저기 빈자리에 좀 앉자.",
+        "followUp.de": "Dann setzen wir uns kurz da drüben hin, da ist frei.",
+        "followUp.en": "Then let's sit down over there. There's a free spot."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문에 걸려 있어 ‘그/그렇게’가 가리키는 대상이 없었다. 앞 대답에 바로 이어지도록 고치고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c1_0084",
+      "changes": {
+        "followUp.ko": "맞아, 앞사람들 젖는 거 보면 더 떨려.",
+        "followUp.de": "Stimmt, wenn man sieht, wie nass die vor uns werden, wird man noch nervöser.",
+        "followUp.en": "Right, watching the people ahead get soaked makes it even worse."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문에 걸려 있어 ‘그/그렇게’가 가리키는 대상이 없었다. 앞 대답에 바로 이어지도록 고치고 DE/EN을 맞췄다."
+    },
+    {
+      "id": "smalltalk_c2_0081",
+      "changes": {
+        "followUp.ko": "맞아, 그 소리가 들리면 이제 곧이라는 걸 아니까 더 떨려.",
+        "followUp.de": "Genau. Bei dem Geräusch weiß man, gleich geht es los, und wird noch nervöser.",
+        "followUp.en": "Exactly. When you hear it, you know it's coming, and that makes it even more thrilling."
+      },
+      "reason": "후속 발화가 앞 대답이 아니라 대체 질문에 걸려 있어 ‘그/그렇게’가 가리키는 대상이 없었다. 앞 대답에 바로 이어지도록 고치고 DE/EN을 맞췄다."
+    }
+  ]
+}

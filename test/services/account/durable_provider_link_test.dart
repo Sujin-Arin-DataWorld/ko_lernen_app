@@ -97,6 +97,32 @@ void main() {
     }
   }
 
+  test('Facebook web popup adds the verified provider to the original durable UID', () async {
+    final outcome = await linkAdditionalDurableProvider<String>(
+      provider: AccountLinkProvider.facebook,
+      sourceUid: 'original',
+      sessions: sessions,
+      currentUid: () => uid,
+      currentProviderIds: () => providers,
+      acquireCredential: (p, assertCurrent) async {
+        expect(p, AccountLinkProvider.google);
+        assertCurrent();
+        return 'existing-proof';
+      },
+      reauthenticate: (proof) async => calls.add(proof),
+      linkCredential: (_) async => fail('Web Facebook uses the original user popup.'),
+      linkFacebookPopup: () async {
+        calls.add('popup');
+        providers.add('facebook.com');
+        return uid;
+      },
+      reload: () async => calls.add('reload'),
+    );
+    expect(outcome, DurableProviderLinkOutcome.linked);
+    expect(calls, ['existing-proof', 'popup', 'reload']);
+    expect(uid, 'original');
+  });
+
   for (final code in [
     'credential-already-in-use',
     'email-already-in-use',

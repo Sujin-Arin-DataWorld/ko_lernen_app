@@ -64,6 +64,55 @@ void main() {
     },
   );
 
+  test('course and workbook units count together, each id once', () {
+    HanokCompetenceProjection project(Iterable<String> workbook) =>
+        HanokCompetenceProjection.fromSnapshot(
+          snapshot: CourseMasterySnapshot(
+            completedUnitIds: const ['a1_01', 'a1_02'],
+            bypassedPrerequisiteUnitIds: const ['a1_02'],
+          ),
+          courseUnits: [_unit('a1_01', 'a1', 1), _unit('a1_02', 'a1', 2)],
+          workbookUnitIds: workbook,
+        );
+    final both = project(const [
+      'L00.U01',
+      'L00.U01',
+      'L01.U02',
+      'L01.G',
+      'a1_01',
+      'legacy-unit',
+    ]);
+    expect(both.workbookUnitIds, {'L00.U01', 'L01.U02'});
+    expect(both.completedUnitCount, 1);
+    expect(both.constructionUnitCount, 3);
+    expect(both.sarangchaeConstructionStage, 3);
+    expect(both.courseConstructionStage, 1);
+    expect(both.a1Ratio, project(const []).a1Ratio);
+    expect(both.b2ConstructionStage, 0);
+    expect(
+      project([
+        for (var i = 1; i <= 20; i++) 'L01.U${i.toString().padLeft(2, '0')}',
+      ]).sarangchaeConstructionStage,
+      16,
+    );
+  });
+
+  test('units beyond the Sarangchae raise the estate only when it is on', () {
+    int estate(int units, {bool on = true}) =>
+        HanokCompetenceProjection.fromSnapshot(
+          snapshot: CourseMasterySnapshot(
+            completedUnitIds: [for (var i = 1; i <= units; i++) 'a1_$i'],
+          ),
+          courseUnits: [for (var i = 1; i <= 40; i++) _unit('a1_$i', 'a1', i)],
+          buildsEstate: on,
+        ).estateConstructionStage;
+    expect(
+      [for (final units in const [0, 16, 17, 24, 25, 40]) estate(units)],
+      [0, 0, 1, 8, 9, 20],
+    );
+    expect(estate(40, on: false), 0);
+  });
+
   test('Sarangchae projection clamps at 16 and ignores replay or bypass', () {
     final units = [
       for (var index = 1; index <= 20; index++) _unit('a1_$index', 'a1', index),
@@ -82,6 +131,7 @@ void main() {
 
     expect(projection.completedUnitCount, 18);
     expect(projection.sarangchaeConstructionStage, 16);
+    expect(projection.estateConstructionStage, projection.buildsEstate ? 2 : 0);
     expect(
       const HanokCompetenceProjection.empty().sarangchaeConstructionStage,
       0,

@@ -1,10 +1,13 @@
+import '../../config/hanok_release.dart';
 import '../../models/ildu_construction_art.dart';
 import '../../models/sarangchae_construction.dart';
 import 'package:flutter/material.dart';
 import 'c_gallery/c_palette.dart';
 
 import '../../l10n/generated/app_localizations.dart';
+import '../../models/sori_stage_progression.dart';
 import '../../models/yeopjeon_wallet.dart';
+import '../../screens/app_shell.dart';
 import '../../services/yeopjeon_service.dart';
 import '../../services/sound_service.dart';
 import 'button.dart';
@@ -26,7 +29,13 @@ class YeopjeonWalletCard extends StatefulWidget {
     this.onBuilt,
     this.loader,
     this.builder,
+    this.buildsSarangchae = !showUnfinishedHanok,
   });
+
+  /// With the ruin experience the Sarangchae is built only in the Hanok tab,
+  /// after the gate, the book and the yard. The wallet then leads there and
+  /// shows no earlier artwork of finished buildings.
+  final bool buildsSarangchae;
   final bool compact;
   final VoidCallback? onBuilt;
   final Future<YeopjeonWallet> Function()? loader;
@@ -110,6 +119,11 @@ class _YeopjeonWalletCardState extends State<YeopjeonWalletCard> {
     }
   }
 
+  void _openHanok() {
+    Navigator.of(context).popUntil((route) => route.isFirst);
+    AppShell.openStageTab(SoriStageTab.hanok.index);
+  }
+
   @override
   Widget build(BuildContext context) {
     final t = AppL10n.of(context);
@@ -185,7 +199,11 @@ class _YeopjeonWalletCardState extends State<YeopjeonWalletCard> {
                   style: type.label,
                 ),
               ] else if (!widget.compact) ...[
-                for (final building in YeopjeonBuilding.values) ...[
+                // The estate line after the Sarangchae is built in the Hanok tab.
+                for (final building in const [
+                  YeopjeonBuilding.sarangchae,
+                  YeopjeonBuilding.b2,
+                ]) ...[
                   const SizedBox(height: Spacing.lg),
                   Text(
                     building == YeopjeonBuilding.sarangchae
@@ -193,8 +211,9 @@ class _YeopjeonWalletCardState extends State<YeopjeonWalletCard> {
                         : t.yeopjeonB2,
                     style: type.h3,
                   ),
-                  if (wallet.ownedStage(building) >
-                      (building == YeopjeonBuilding.sarangchae ? 1 : 0))
+                  if (widget.buildsSarangchae &&
+                      wallet.ownedStage(building) >
+                          (building == YeopjeonBuilding.sarangchae ? 1 : 0))
                     SizedBox(
                       height: 160,
                       child: building == YeopjeonBuilding.sarangchae
@@ -284,7 +303,14 @@ class _YeopjeonWalletCardState extends State<YeopjeonWalletCard> {
                     ),
                   ),
                   const SizedBox(height: Spacing.sm),
-                  if (wallet.ownedStage(building) <
+                  if (building == YeopjeonBuilding.sarangchae &&
+                      !widget.buildsSarangchae)
+                    SoriButton.filled(
+                      key: const ValueKey('yeopjeon-open-hanok'),
+                      label: t.soriStageOpenHanok,
+                      onTap: _openHanok,
+                    )
+                  else if (wallet.ownedStage(building) <
                       wallet.eligibleStage(building))
                     SoriButton.filled(
                       key: ValueKey('yeopjeon-build-${building.name}'),

@@ -16,6 +16,7 @@ class SatzSentence {
   final String promptDe;
   final String promptEn;
   final List<String> distractors;
+  final List<String> acceptedOrders;
 
   /// Headword, zu dem der Beispielsatz gehört → echtes SRS-Futter
   /// (nicht der ganze Satz → keine Geisterkarten).
@@ -28,6 +29,7 @@ class SatzSentence {
     required this.promptDe,
     required this.promptEn,
     required this.distractors,
+    this.acceptedOrders = const [],
     this.vocabKo = '',
   }) : _sourceId = id;
 
@@ -49,6 +51,9 @@ class SatzSentence {
         (j['distractors'] as List?)?.map((e) => e.toString()).toList() ??
         const [],
     vocabKo: j['vocabKo'] as String? ?? '',
+    acceptedOrders:
+        (j['acceptedOrders'] as List?)?.whereType<String>().toList() ??
+        const [],
   );
 
   /// Datenformat für [SatzBauenQuest]. audioKo = der Zielsatz (TTS).
@@ -58,6 +63,7 @@ class SatzSentence {
     'promptEn': promptEn,
     'audioKo': targetKo,
     'distractors': distractors,
+    if (acceptedOrders.isNotEmpty) 'acceptedOrders': acceptedOrders,
   };
 }
 

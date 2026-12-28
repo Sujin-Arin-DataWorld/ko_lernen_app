@@ -1,6 +1,9 @@
 import '../data/canonical_companion_art.dart';
+
 import 'package:flutter/material.dart';
+
 import '../features/scenarios/scenario_quest_stock.dart';
+import '../features/scenarios/course_conversation_links.dart';
 import '../features/personas/persona_people_screen.dart';
 import '../features/content_learning/listening_object_art.dart';
 
@@ -10,10 +13,15 @@ import '../models/scenario.dart';
 import '../data/chaekgado_shelf.dart';
 import '../motion/transitions.dart';
 import '../services/scenario_loader.dart';
+import '../services/catalog_history_lease.dart';
+import '../services/course_activity_scope.dart';
 import '../services/scene_asset_resolver.dart';
 import '../services/storage_service.dart';
 import '../widgets/app_loading.dart';
+import '../widgets/course_activity_detail.dart';
+import '../widgets/course_activity_unavailable.dart';
 import '../widgets/sori/badge.dart';
+import '../widgets/sori/button.dart';
 import '../widgets/sori/card.dart';
 import '../widgets/sori/empty_state.dart';
 import '../widgets/sori/persona_card_motion.dart';
@@ -43,19 +51,21 @@ class ScenariosListScreen extends StatefulWidget {
   /// narrows the catalog to one exact level + shelf and never changes learner
   /// progress.
   final ScenarioBrowseDestination? browseDestination;
+  final CourseActivityScope? courseScope;
 
   const ScenariosListScreen({
     super.key,
     this.loadScenarios,
     this.scenarioIds,
     this.browseDestination,
+    this.courseScope,
   });
 
-  /// Named-route boundary: only the typed guide destination is interpreted.
-  /// Legacy callers with no arguments (or unrelated arguments) keep the
-  /// generic catalog behavior.
+  /// Typed guide destinations keep their shelf, and the guided activity can
+  /// supply earned workbook units. Other callers open the full catalog.
   factory ScenariosListScreen.fromRouteArguments(Object? arguments) =>
       ScenariosListScreen(
+        courseScope: arguments is CourseActivityScope ? arguments : null,
         browseDestination: arguments is ScenarioBrowseDestination
             ? arguments
             : null,
@@ -68,6 +78,7 @@ class ScenariosListScreen extends StatefulWidget {
 class _ScenariosListScreenState extends State<ScenariosListScreen>
     with ScreenCoachMixin<ScenariosListScreen> {
   List<Scenario> _all = [];
+  Map<String, List<Scenario>> _courseScenes = const {};
   bool _loading = true;
   bool _loadFailed = false;
   ScenarioBrowseQueryStatus? _browseStatus;
@@ -83,6 +94,7 @@ class _ScenariosListScreenState extends State<ScenariosListScreen>
   @override
   bool get coachReady =>
       widget.browseDestination == null &&
+      widget.courseScope == null &&
       !_loading &&
       !_loadFailed &&
       _all.isNotEmpty;
@@ -137,6 +149,9 @@ class _ScenariosListScreenState extends State<ScenariosListScreen>
           );
     setState(() {
       _all = browseResult?.scenarios ?? assessable;
+      if (widget.courseScope case final scope?) {
+        _courseScenes = courseScenariosByUnit(scope.units, assessable);
+      }
       if (_all.isNotEmpty) {
         _selectedLevel = _all.any((sc) => sc.level.code == _selectedLevel)
             ? _selectedLevel
@@ -146,7 +161,10 @@ class _ScenariosListScreenState extends State<ScenariosListScreen>
       }
       _browseStatus = browseResult?.status;
       _loading = false;
-      _loadFailed = list.isEmpty && ScenarioLoader.lastError != null;
+      _loadFailed =
+          widget.courseScope == null &&
+          list.isEmpty &&
+          ScenarioLoader.lastError != null;
     });
   }
 
@@ -203,6 +221,66 @@ class _ScenariosListScreenState extends State<ScenariosListScreen>
               _load();
             },
             accent: SoriColors.accent,
+          ),
+        ],
+      );
+    }
+    if (widget.courseScope case final scope?) {
+      if (!scope.units.any((unit) => courseScenarioTask(unit) != null)) {
+        return const CourseActivityUnavailable(route: '/scenarios');
+      }
+      final lang = Localizations.localeOf(context).languageCode;
+      final stars = Storage.scenarioStars;
+      return _ScenarioCatalogPage(
+        title: ScenarioC.title(t),
+        children: [
+          for (final unit in scope.units)
+            if (courseScenarioTask(unit) case final task?) ...[
+              Semantics(
+                header: true,
+                child: Text(
+                  '${unit.id} · ${unit.title.pick(lang)}',
+                  style: ScenarioC.heading,
+                ),
+              ),
+              ListTile(
+                key: ValueKey('course-scenario-${unit.id}'),
+                leading: Icon(
+                  task.skill == 'writing'
+                      ? Icons.edit_outlined
+                      : Icons.mic_outlined,
+                ),
+                title: Text(t.courseStudyTransfer),
+                subtitle: Text(
+                  unit.items
+                      .firstWhere((item) => item.role == 'recall')
+                      .prompt
+                      .pick(lang),
+                ),
+                onTap: () => Navigator.pushNamed(
+                  context,
+                  '/course/scenario',
+                  arguments: unit.id,
+                ),
+              ),
+              for (final scene in _courseScenes[unit.id] ?? const <Scenario>[])
+                Padding(
+                  padding: const EdgeInsets.only(top: Spacing.sm),
+                  child: _OpenScenarioCard(
+                    scenario: scene,
+                    workbook: true,
+                    accent: _levelColor(scene.level),
+                    stars: stars[scene.id] ?? 0,
+                    lang: lang,
+                    onScenarioClosed: _refreshScenarioProgress,
+                  ),
+                ),
+              const SizedBox(height: Spacing.lg),
+            ],
+          SoriButton.ghost(
+            label: t.courseActivityFree,
+            onTap: () => Navigator.of(context)
+                .pushNamed('/scenarios', arguments: CourseActivityMode.free),
           ),
         ],
       );
@@ -565,6 +643,7 @@ class _LevelSectionState extends State<_LevelSection>
 // ─── Playable scenario card ───────────────────────────────────────────────────
 
 class _OpenScenarioCard extends StatelessWidget {
+  final bool workbook;
   final int motionIndex;
   final Scenario scenario;
   final Color accent;
@@ -574,6 +653,7 @@ class _OpenScenarioCard extends StatelessWidget {
 
   const _OpenScenarioCard({
     this.motionIndex = 0,
+    this.workbook = false,
     required this.scenario,
     required this.accent,
     required this.stars,
@@ -593,16 +673,25 @@ class _OpenScenarioCard extends StatelessWidget {
         accent: accent,
         stars: stars,
         lang: lang,
-        onTap: () => Navigator.of(context)
-            .push<void>(
-              SoriTransitions.page<void>(
-                (_) => ScenarioPlayerScreen(
-                  scenarioId: scenario.id,
-                  levelHint: scenario.level,
-                ),
-              ),
-            )
-            .then((_) => onScenarioClosed()),
+        onTap: () async {
+          final lease = workbook ? CatalogHistoryLease.capture() : null;
+          final player = ScenarioPlayerScreen(
+            scenarioId: scenario.id,
+            levelHint: scenario.level,
+          );
+          await Navigator.of(context).push<void>(
+            SoriTransitions.page<void>(
+              (_) => lease == null
+                  ? player
+                  : CourseActivityDetail(
+                      lease: lease,
+                      browseRoute: '/scenarios',
+                      child: player,
+                    ),
+            ),
+          );
+          onScenarioClosed();
+        },
       ),
     );
   }

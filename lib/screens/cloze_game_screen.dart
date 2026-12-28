@@ -1,8 +1,10 @@
 import '../data/canonical_companion_art.dart';
+
 import 'dart:async';
 
 import '../widgets/sori/game_result_recovery.dart';
 import '../widgets/sori/study_evidence_recovery.dart';
+
 import 'package:flutter/material.dart';
 
 import '../data/cloze_topic_groups.dart';
@@ -16,6 +18,7 @@ import '../models/curriculum.dart';
 import '../models/vocab.dart';
 import '../services/analytics_service.dart';
 import '../services/cloze_loader.dart';
+import '../widgets/course_game_result.dart';
 import '../services/course_activity_reporter.dart';
 import '../services/curriculum_catalog.dart';
 import '../services/data_loader.dart';
@@ -48,6 +51,10 @@ class ClozeGameScreen extends StatefulWidget {
   /// Optional test fixture; production loads the curated cloze asset.
   final List<ClozeItem>? items;
 
+  /// Workbook tiles may be inflected fragments, unsuitable as SRS headwords.
+  final bool courseSentencePractice;
+  final bool courseArcade;
+
   /// When opened from a course mission, only graph-linked items are drawn.
   /// Library entry keeps the existing all-level behavior.
   final String? courseUnitId;
@@ -56,6 +63,8 @@ class ClozeGameScreen extends StatefulWidget {
   const ClozeGameScreen({
     super.key,
     this.items,
+    this.courseSentencePractice = false,
+    this.courseArcade = false,
     this.courseUnitId,
     this.courseContext,
   });
@@ -98,6 +107,8 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
   final FeedbackCompletionSlot _feedbackCompletion = FeedbackCompletionSlot();
 
   bool get _acceptsInput => studyEvidenceAcceptsInput && gameResultAcceptsInput;
+
+  bool get _workbook => widget.courseSentencePractice || widget.courseArcade;
 
   Vocab? _vocabFor(ClozeItem item) =>
       item.resolveVocab(byId: _vocabById, byKorean: _vocabByKo);
@@ -240,7 +251,7 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
       _feedbackCompletion.reset();
       resetGameResult();
     });
-    if (_round.isNotEmpty) {
+    if (_round.isNotEmpty && !_workbook) {
       unawaited(SoriSpeech.speak(_round.first.fullKo));
     }
   }
@@ -401,7 +412,7 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
     // 되어 `n / 10 richtig` 카운터가 의미를 잃는다.
     final firstTry = !_retried;
     final judgment = ++_presentation;
-    if (firstTry) {
+    if (firstTry && !_workbook) {
       // SRS uses Korean headwords, so keep the existing word's review history.
       final srsAttempt = SrsReviewAttempt(
         id: _vocabFor(item)?.korean ?? item.answer,
@@ -441,13 +452,11 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
         _score++;
       }
     });
-    // 답 공개 직후(정/오답 무관) 완성 문장을 읽고, 재생이 끝난 뒤에만
-    // 다음 상태로 옮긴다. 문제를 표시하는 순간에도 같은 문장이 자동 재생돼
-    // 학습자가 먼저 듣고 고를 수 있다.
-    // 카드 좌상단 인디케이터(cloze_prompt.dart)·탭 재생은 같은
-    // item.fullKo 텍스트를 쓰므로 SoriSpeech 의 텍스트별 in-flight
-    // dedupe 로 인디케이터 탭=정지 계약이 그대로 성립한다.
-    final speech = SoriSpeech.speak(item.fullKo);
+    // A workbook retry still has to recall the tile. Reveal its target audio
+    // only after it has been solved. Free listening rounds keep their audio cue.
+    final speech = !_workbook || ok
+        ? SoriSpeech.speak(item.fullKo)
+        : Future.value(false);
 
     if (ok) {
       SoundService.correct();
@@ -466,7 +475,7 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
       });
       if (_idx >= _round.length) {
         _finish(_presentation);
-      } else {
+      } else if (!_workbook) {
         unawaited(SoriSpeech.speak(_round[_idx].fullKo));
       }
       return;
@@ -494,6 +503,9 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
     if (!_acceptsInput ||
         presentation != _presentation ||
         _idx < _round.length) {
+      return;
+    }
+    if (widget.courseSentencePractice) {
       return;
     }
     final pct = _round.isEmpty ? 0 : ((_score / _round.length) * 100).round();
@@ -613,15 +625,19 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
     final lang = Localizations.localeOf(context).languageCode;
     final item = _round[_idx];
     final options = item.options(_roundId * 100 + _idx);
+    final instruction = _workbook
+        ? t.courseClozeMeaningInstruction
+        : t.clozeInstruction;
     final revealed = _picked != null;
     final promptCard = ClozePromptCard(
       item: item,
       lang: lang,
       gloss: _vocabFor(item)?.translationFor(lang),
       picked: _picked,
+      allowAnswerAudio: !_workbook || item.accepts(_picked ?? ''),
       pickedWrong: _picked != null && !item.accepts(_picked!),
     );
-    final prompt = revealed
+    final prompt = revealed && (!_workbook || item.accepts(_picked!))
         ? SoriSpeakable(text: item.fullKo, child: promptCard)
         : promptCard;
     final choices = ClozeOptionsList(
@@ -646,61 +662,79 @@ class _ClozeGameScreenState extends State<ClozeGameScreen>
       eyebrow:
           '${_idx + 1} / ${_round.length} · ${t.quizScore(_score, _round.length)}',
       actions: const [TtsSpeedAction()],
-      child: SoriAdaptiveStudyBody(
-        minHeight: 520,
-        child: focusedTallWindow
-            ? Column(
+      child: _workbook
+          ? SingleChildScrollView(
+              child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  if (widget.items == null) _levelChrome(t, presentation),
-                  Expanded(
-                    child: Center(
-                      child: SingleChildScrollView(
-                        child: Column(
-                          key: const ValueKey('cloze-focus-group'),
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: [
-                            Text(
-                              t.clozeInstruction,
-                              style: SoriTextTheme.of(
-                                context,
-                              ).meta.copyWith(color: s.textMuted),
-                            ),
-                            const SizedBox(height: Spacing.md),
-                            prompt,
-                            const SizedBox(height: Spacing.xl),
-                            SizedBox(height: 256, child: choices),
-                          ],
-                        ),
-                      ),
-                    ),
-                  ),
-                ],
-              )
-            : Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  if (widget.items == null) _levelChrome(t, presentation),
                   Text(
-                    t.clozeInstruction,
-                    style: SoriTextTheme.of(
-                      context,
-                    ).meta.copyWith(color: s.textMuted),
+                    instruction,
+                    style: SoriTextTheme.of(context).meta
+                        .copyWith(color: s.textMuted),
                   ),
                   const SizedBox(height: Spacing.md),
-                  Flexible(
-                    flex: 3,
-                    child: SingleChildScrollView(child: prompt),
-                  ),
-                  const SizedBox(height: Spacing.xl),
-                  Expanded(flex: 4, child: choices),
+                  prompt,
+                  const SizedBox(height: Spacing.md),
+                  choices,
                 ],
               ),
-      ),
+            )
+          : SoriAdaptiveStudyBody(
+              minHeight: 520,
+              child: focusedTallWindow
+                  ? Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        if (widget.items == null) _levelChrome(t, presentation),
+                        Expanded(
+                          child: Center(
+                            child: SingleChildScrollView(
+                              child: Column(
+                                key: const ValueKey('cloze-focus-group'),
+                                crossAxisAlignment: CrossAxisAlignment.stretch,
+                                children: [
+                                  Text(
+                                    instruction,
+                                    style: SoriTextTheme.of(context).meta
+                                        .copyWith(color: s.textMuted),
+                                  ),
+                                  const SizedBox(height: Spacing.md),
+                                  prompt,
+                                  const SizedBox(height: Spacing.xl),
+                                  SizedBox(height: 256, child: choices),
+                                ],
+                              ),
+                            ),
+                          ),
+                        ),
+                      ],
+                    )
+                  : Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        if (widget.items == null) _levelChrome(t, presentation),
+                        Text(
+                          instruction,
+                          style: SoriTextTheme.of(context).meta
+                              .copyWith(color: s.textMuted),
+                        ),
+                        const SizedBox(height: Spacing.md),
+                        Flexible(
+                          flex: 3,
+                          child: SingleChildScrollView(child: prompt),
+                        ),
+                        const SizedBox(height: Spacing.xl),
+                        Expanded(flex: 4, child: choices),
+                      ],
+                    ),
+            ),
     );
   }
 
   Widget _buildDone(AppL10n t, int presentation) {
+    if (widget.courseSentencePractice) {
+      return CourseGameResult(score: t.quizScore(_score, _round.length));
+    }
     final pct = _round.isEmpty ? 0 : ((_score / _round.length) * 100).round();
     return SoriStudyFrame(
       onLeave: _retireStudy,
@@ -817,9 +851,8 @@ class _ClozeGroupChoice extends StatelessWidget {
                             const SizedBox(height: 2),
                             Text(
                               description,
-                              style: SoriTextTheme.of(
-                                context,
-                              ).meta.copyWith(color: s.textMuted),
+                              style: SoriTextTheme.of(context).meta
+                                  .copyWith(color: s.textMuted),
                             ),
                           ],
                         ],

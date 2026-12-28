@@ -1,5 +1,5 @@
 """KP29 rhetorical voices with checked dictionary-use contrasts; unsigned."""
-from phase_task_authoring import choice, free_text, grammar_task, loc, packet, task, write_source
+from phase_task_authoring import choice, free_text, grammar_task, loc, packet, register_recasts, task, write_source
 from author_phase_a1_production import production
 
 
@@ -17,19 +17,58 @@ def kp29():
       ('G5:-는 듯하다',loc('제한된 단서에 따른 해석을 제시합니다. 수사적 확신과 달리 보이는 근거와 유보를 유지해요.','Offer an interpretation based on limited cues, preserving evidence and reservation rather than rhetorical certainty.','Äußere eine Deutung aus begrenzten Hinweisen und erhalte Beleg und Vorbehalt statt rhetorischer Gewissheit.'),('이 대목은 앞선 판단을 유보하는 듯하다. 마지막 문장의 단서를 근거로 한 해석이다.','단서에 근거한 잠정 해석','화자의 모든 판단을 완전히 부정한 사실'),('이 표현은 결론을 열어 두는 듯하다. 다른 읽기도 가능하다.','열린 결론이라는 잠정 읽기','열린 결론의 유일 해석 확정')),
     ]
     tasks=[grammar_task('KP29',i,*r) for i,r in enumerate(rows,1)]
-    prod=[
-      ('G6:-으리라',('문학적 기대 / 언젠가 이 차이 이해 / 이해하리라','언젠가는 이 차이를 이해하리라.','이미 이 차이의 이해를 검증했다.'),('자기 보존 결의 / 나 끝까지 기록 지키다 / 지키리라','나는 끝까지 기록을 지키리라.','모든 동료는 내 기록을 지켜야 한다.')),
-      ('G6:-으리오',('쉽게 알 수 없다는 혼잣말 반문 / 그 마음 누가 쉽게 알다 / 알리오','그 마음을 누가 쉽게 알리오.','그 마음을 아는 사람 명단을 제출하세요.'),('자신도 안다는 혼잣말 반문 / 이 사정 어찌 모르다 / 모르리오','이 사정을 어찌 모르리오.','나는 이 사정을 전혀 모른다.')),
-      ('G6:-으련마는',('더 기다리면 소식 가능 / 그는 떠남 / 오련마는','조금만 더 기다리면 소식이 오련마는 그는 자리를 떴다.','소식이 실제로 온 뒤 그는 떠났다.'),('다시 읽으면 뜻 이해 가능 / 그는 책 덮음 / 보이련마는','다시 읽으면 뜻이 보이련마는 그는 책을 덮었다.','뜻을 완전히 이해하고 책을 덮었다.')),
-      ('G6:-으리라고',('그의 미래 믿음 / 언젠가 진실 드러남 / 드러나리라고 믿었다','그는 언젠가 진실이 드러나리라고 믿었다.','진실이 이미 드러났음을 서술자가 검증했다.'),('그의 예측 발언 / 기록 남음 / 남으리라고 말했다','그는 기록이 남으리라고 말했다.','기록이 모두 보존되었음이 확인되었다.')),
-      ('G6:-으리라는',('문제 저절로 풀릴 기대 / 근거 없음 / 풀리리라는','문제가 저절로 풀리리라는 기대에는 근거가 없다.','문제가 저절로 풀릴 것이 입증되었다.'),('모두 동의 가정 / 먼저 검토 필요 / 동의하리라는','모두가 동의하리라는 가정부터 검토해야 한다.','모두의 동의가 이미 확정되었다.')),
-      ('G6:-던가2',('혼잣말 자기 기억 / 내가 그 자료 어디 둠 / 두었던가','내가 그 자료를 어디에 두었던가?','당신은 자료 위치를 즉시 보고하세요.'),('혼잣말 자기 발언 기억 / 내가 그때 무슨 말 함 / 했던가','내가 그때 무슨 말을 했던가?','나는 그때 아무 말도 하지 않았다.')),
-      ('G6:-는가2',('근거 충분성 문제 제기 / 과연 그것만으로 충분 / 충분한가','과연 그것만으로 충분한가?','그것만으로 충분함이 검증되었다.'),('논점 제기 / 우리 무엇 근거로 판단 / 판단하는가','우리는 무엇을 근거로 판단하는가?','당신의 개인정보를 제출하라.')),
-      ('G6:-라2',('예스러운 평서 / 이는 모두 지나간 일 / 일이라','이는 모두 지나간 일이라.','이 일을 앞으로 실행하라.'),('예스러운 평서 / 그것 아직 정해진 바 아님 / 아니라','그것은 아직 정해진 바가 아니라.','그것을 지금 정하라.')),
-      ('G6:-으니4',('연극 속 반말 친구 질책 대사만 재현 / 어쩌면 그렇게 참을성 없다 / 없으니','어쩌면 그렇게 참을성이 없으니?','상대에게 참을성이 항상 충분함이 확인되었다.'),('연극 속 행동 질책 대사만 재현 / 확인 안 했는데 무슨 말 그렇게 많다 / 많으니','확인도 안 했는데 무슨 말이 그렇게 많으니?','앞으로 모든 발언을 영원히 금지한다.')),
-      ('G5:-는 듯하다',('마지막 문장 단서 근거 잠정 해석 / 이 대목 앞선 판단 유보 / 유보하는 듯하다','이 대목은 앞선 판단을 유보하는 듯하다.','이 대목은 모든 판단을 확정적으로 부정한다.'),('다른 읽기 남긴 잠정 해석 / 이 표현 결론 열어 둠 / 두는 듯하다','이 표현은 결론을 열어 두는 듯하다.','이 표현의 유일한 해석이 검증되었다.')),
+    recasts = [
+        ('G6:-으리라', '친구에게 앞으로의 기대나 자신의 결심을 반말로 들려주세요.',
+         ('언젠가는 이 차이를 이해하리라.',
+          ('언젠가는 이 차이를 이해할 수 있을 거야.', '언젠가는 이 차이를 알게 될 거야.'), '나는 이 차이를 이미 이해했어.'),
+         ('나는 끝까지 기록을 지키리라.',
+          ('이 기록은 내가 끝까지 지킬게.', '내가 끝까지 이 기록을 지킬 거야.'), '이 기록은 네가 끝까지 지켜야 해.')),
+        ('G6:-으리오', '독백을 읽고, 화자가 같은 생각을 오늘 친구에게 어떻게 말할지 반말로 쓰세요.',
+         ('그 마음을 누가 쉽게 알리오.',
+          ('그 마음을 누가 쉽게 알겠어?', '누가 그 마음을 쉽게 알겠어?'), '그 마음은 누구나 쉽게 알 수 있어.'),
+         ('이 사정을 어찌 모르리오.',
+          ('내가 이 사정을 왜 모르겠어?', '내가 이 사정을 모를 리가 없잖아.'), '나는 이 사정을 전혀 몰라.')),
+        ('G6:-으련마는', '가능했던 일과 실제로 한 행동을 구별해 오늘의 독자에게 해요체로 설명하세요.',
+         ('조금만 더 기다리면 소식이 오련마는 그는 자리를 떴다.',
+          ('조금만 더 기다리면 소식이 올 수도 있었는데 그 사람은 자리를 떴어요.', '조금 더 기다렸으면 소식을 들을 수도 있었는데 먼저 떠났어요.'), '그 사람은 소식을 듣고 나서 떠났어요.'),
+         ('다시 읽으면 뜻이 보이련마는 그는 책을 덮었다.',
+          ('다시 읽으면 뜻을 알 수도 있었는데 그 사람은 책을 덮었어요.', '한 번 더 읽으면 이해할 수도 있었는데 책을 덮었어요.'), '그 사람은 뜻을 다 이해하고 책을 덮었어요.')),
+        ('G6:-으리라고', '인물이 무엇을 믿거나 말했다는 것인지 동료에게 해요체로 전하세요.',
+         ('그는 언젠가 진실이 드러나리라고 믿었다.',
+          ('그 사람은 언젠가 진실이 드러날 거라고 믿었어요.', '언젠가 진실이 밝혀질 거라고 믿었대요.'), '진실이 이미 드러났어요.'),
+         ('그는 기록이 남으리라고 말했다.',
+          ('그 사람은 기록이 남을 거라고 말했어요.', '그 사람은 기록이 남을 거라고 했어요.'), '기록이 다 남아 있는 걸 확인했어요.')),
+        ('G6:-으리라는', '예측과 확인된 사실을 구분해서 동료에게 해요체로 설명하세요.',
+         ('문제가 저절로 풀리리라는 기대에는 근거가 없다.',
+          ('문제가 저절로 풀릴 거라고 기대할 근거는 없어요.', '문제가 저절로 해결될 거라는 기대에는 근거가 없어요.'), '문제가 저절로 풀릴 거라는 걸 확인했어요.'),
+         ('모두가 동의하리라는 가정부터 검토해야 한다.',
+          ('모두가 동의할 거라는 가정부터 살펴봐야 해요.', '모두 동의할 거라고 생각해도 될지 먼저 확인해야 해요.'), '모두가 이미 동의했어요.')),
+        ('G6:-던가2', '기억이 잘 나지 않아 혼잣말로 되짚는 장면이에요. 평소 혼자 말하듯 써 보세요.',
+         ('내가 그 자료를 어디에 두었던가?',
+          ('그 자료를 어디에 뒀더라?', '내가 그 자료를 어디에 뒀지?'), '그 자료가 어디 있는지 당장 알려 줘.'),
+         ('내가 그때 무슨 말을 했던가?',
+          ('내가 그때 뭐라고 했더라?', '그때 내가 뭐라고 했지?'), '그때 나는 아무 말도 안 했어.')),
+        ('G6:-는가2', '원문의 질문을 오늘 회의에서 동료에게 던지는 질문으로 바꾸세요. 해요체로 쓰세요.',
+         ('과연 그것만으로 충분한가?',
+          ('정말 그것만으로 충분할까요?', '그것만으로 충분할까요?'), '그것만으로 충분하다고 확인했어요.'),
+         ('우리는 무엇을 근거로 판단하는가?',
+          ('우리는 뭘 근거로 판단하나요?', '무엇을 근거로 판단하고 있나요?'), '우리 판단이 옳다는 건 이미 증명됐어요.')),
+        ('G6:-라2', '인물이 한 말의 뜻을 동료에게 해요체로 전하세요.',
+         ('이는 모두 지나간 일이라.',
+          ('이건 다 지나간 일이에요.', '다 지나간 일이에요.'), '앞으로 해야 할 일이에요.'),
+         ('그것은 아직 정해진 바가 아니라.',
+          ('그건 아직 정해지지 않았어요.', '그건 아직 결정된 게 아니에요.'), '그건 이미 결정됐어요.')),
+        ('G6:-으니4', '극중 인물이 친구에게 서운함을 드러내요. 지금 친구 사이에서 쓸 법한 반말로 바꾸세요.',
+         ('어쩌면 그렇게 참을성이 없으니?',
+          ('왜 그렇게 못 기다려?', '조금만 더 기다려 줄 수는 없었어?'), '오래 기다려 줘서 고마워.'),
+         ('확인도 안 했는데 무슨 말이 그렇게 많으니?',
+          ('확인도 안 해 보고 왜 그렇게 말이 많아?', '확인도 안 했는데 왜 그렇게 말을 많이 해?'), '직접 확인하고 얘기해 줘서 고마워.')),
     ]
-    tasks+=production('KP29',tasks,prod)
+    tasks += register_recasts('KP29', recasts)
+    prod=[
+      ('G5:-는 듯하다',('독백의 끝: “처음에는 그렇게 단정했지만, 지금은 판단을 잠시 미루고 싶다.” 이 대목이 앞선 판단을 어떻게 다루는지 ‘-는 듯하다’로 해석하세요.',('이 대목은 앞선 판단을 유보하는 듯하다.', '마지막 문장의 단서로 보아 이 대목은 앞선 판단을 유보하는 듯하다.'),'이 대목은 모든 판단을 확정적으로 부정한다.'),('비평의 끝: “여기에는 여전히 여러 갈래의 해석이 남는다.” 이 표현이 결론을 어떻게 다루는지 ‘-는 듯하다’로 해석하세요.',('이 표현은 결론을 열어 두는 듯하다.', '이 표현은 결론을 열어 두는 듯하다. 다른 해석도 가능하다.'),'이 표현의 유일한 해석이 검증되었다.')),
+    ]
+    tasks += production('KP29', tasks, prod, start_index=10, revision=2)
     h=loc('목소리의 주체와 질문의 수신자를 찾으세요. 예측·인용된 기대·자기 질문·문제 제기·질책을 뒤 발화와 장르로 구별합니다. 강한 문체가 실제 근거를 늘리지는 않아요.','Identify whose voice speaks and who is asked. Distinguish prediction, quoted expectation, self-question, problem-posing and reproach through genre and subsequent discourse. Strong style adds no factual evidence.','Bestimme sprechende Stimme und Frageadressat. Trenne Prognose, zitierte Erwartung, Selbstfrage, Problemstellung und Tadel anhand von Genre und Folgeäußerungen. Nachdrücklicher Stil schafft keine zusätzlichen Belege.')
     p=('가람기억실',12,3,9)
     a=('솔빛문헌실',16,4,12)
@@ -69,7 +108,7 @@ def kp29():
 해석 A는 마지막 미래 기대가 확신을 강화한다고 봅니다. 해석 B는 그 앞에 놓인 근거 부족과 미상 결과가 비평적 거리를 남긴다고 봅니다. 둘 다 텍스트 근거가 있으며, 어느 쪽이 모든 독자의 반응을 설명하는지는 조사하지 않았습니다. 이 표현은 결론을 열어 두는 듯하다는 잠정 해석은 무지나 전면 부정과 다릅니다.
 결론으로 문체를 현대적으로 풀 때 주장·출처·예측 강도와 남은 단서를 유지해야 합니다. 전문어를 줄이는 일은 의미를 줄이는 일과 다릅니다. 새로운 자료가 있으면 판단을 조정할 수 있지만 현재 수치만으로 유일한 해석이 검증되었다고 말할 수는 없습니다.'''
         if name == '솔빛문헌실':
-            text=text.replace('실제 소식 도착', '실제 뜻 이해').replace('떠났다는 말', '책을 덮었다는 말').replace('두었던가', '했던가')
+            text=text.replace('실제 소식 도착이', '실제 뜻 이해가').replace('실제 소식 도착', '실제 뜻 이해').replace('떠났다는 말', '책을 덮었다는 말').replace('두었던가', '했던가')
         return text
     def academic_listen(args):
         return packet(lecture(args),[
@@ -89,7 +128,7 @@ def kp29():
           choice('dictionary',loc('사전 참고와 어긋나는 일반화는?','Which generalisation contradicts the dictionary note?','Welche Verallgemeinerung widerspricht dem Wörterbuchhinweis?'),['으리오는 문학에만 쓰인다','이 독백에서 반문으로 쓰였다'],h),
           choice('function',loc('으니4의 기본 기능과 이번 장면 기능은?','What are 으니4’s basic and contextual functions?','Was sind Grund- und Kontextfunktion von 으니4?'),['질문 / 후속 대사로 확인되는 나무람','모든 문맥에서 인격 비난'],h),
           choice('modern',loc('이는 모두 지나간 일이라의 현대 평서는?','What modern statement preserves the archaic line?','Welche moderne Aussage erhält den altertümlichen Satz?'),['이것은 모두 지나간 일이다','이 일을 앞으로 실행하라'],h),
-          choice('position',loc('그의 믿음과 서술자의 위치는?','How do character belief and narrator position differ?','Wie unterscheiden sich Figurenüberzeugung und Erzählerposition?'),['기대를 옮김, 규명 결과는 보증하지 않음','인용하면 서술자가 사실을 자동 인증'],h),
+          choice('position',loc('그의 믿음과 서술자의 위치는?','How do character belief and narrator position differ?','Wie unterscheiden sich Figurenüberzeugung und Erzählerposition?'),['기대를 옮김, 규명 결과는 보증하지 않음' if args[0]=='가람기억실' else '기대를 옮김, 실제 기록 보존 여부는 보증하지 않음','인용하면 서술자가 사실을 자동 인증'],h),
           choice('distribution',loc('이번 용례가 보여 주지 못하는 것은?','What does this example not establish?','Was belegt dieses Beispiel nicht?'),['현대 한국어 전체의 용례 분포','이 장면의 말과 뒤 설명'],h),
         ])
     tasks.append(task('KP29','reading:01','reading',loc('사전 설명과 실제 문학 용례의 거리','Dictionary descriptions and literary examples','Wörterbuchbeschreibung und literarische Verwendung'),h,literary_read(p),literary_read(a)))
@@ -121,10 +160,15 @@ def kp29():
           free_text('public',loc('대중 비평과 문체 효과 설명','Public critique and explanation of style','Öffentliche Kritik mit Stilkommentar'),rubric),
         ],'form')
     tasks.append(task('KP29','writing:01','writing',loc('전문 글·수사 논설·대중 비평','Specialist prose, rhetorical essay and public critique','Fachtext, rhetorische Erörterung und öffentliche Kritik'),rubric,writing(p),writing(a)))
-    speech=loc('공적 청중에게 합쇼체로 두 전문 해석을 근거와 함께 소개하고 판단을 유보하는 이유를 설명하세요. 비전문 동료에게는 같은 내용을 해요체로 바꾸어 질문과 주장, 자기 질문과 실제 청중 응답 요청을 구별합니다. 청중 동의를 미리 가정하지 말고 해석 유보를 전면 부정으로 바꾸지 않아요. 같은 단락의 -으리오·-는가·-으니를 장르와 후속 발화에 맞춰 녹음·재생하고, 모든 질문을 같은 상승 억양이나 비난으로 처리한 부분을 수정합니다. 연극의 나무람은 일상 동료에게 권장하는 기본 말투가 아닙니다. 모어가 다른 동료에게 한국어로 예측 인용을 사실 보증으로, 자기 질문을 청자의 의무로 바꾼 오류를 설명하세요. 미상 결과와 원래 화행을 지켜 다시 말합니다. 의미·낭독 효과는 미채점입니다.',
-      'Formally present both specialist readings with evidence to a public audience and justify withholding judgement. Recast politely for a non-specialist peer, distinguishing questions from claims and self-questions from real audience requests. Do not presume agreement or turn reservation into total denial. Record and replay 으리오, 는가 and 으니 in the paragraph according to genre and follow-up; revise automatic rising intonation or blame assigned to every question. The play’s reproach is not the default recommended tone to colleagues. In Korean explain to a colleague with another first language errors upgrading quoted predictions to guarantees and self-questions to listener duties. Rephrase with unknown outcomes and original speech acts intact. Meaning and delivery effects remain unscored.',
-      'Stelle einem öffentlichen Publikum beide Fachdeutungen förmlich mit Belegen vor und begründe dein vorbehaltenes Urteil. Formuliere für eine fachfremde Person höflich um und trenne Fragen von Behauptungen sowie Selbstfragen von tatsächlichen Publikumsfragen. Setze Zustimmung nicht voraus und mache Vorbehalt nicht zur Totalverneinung. Nimm 으리오, 는가 und 으니 passend zu Genre und Folgeäußerung auf und höre sie an; verbessere pauschal steigende Intonation oder Vorwürfe bei jeder Frage. Der Tadel im Stück ist kein empfohlener Standardton unter Kollegen. Erkläre einer Person anderer Erstsprache auf Koreanisch Fehler, die zitierte Prognosen zu Garantien und Selbstfragen zu Hörerpflichten machen. Formuliere mit offenen Ergebnissen und erhaltenen Sprechakten erneut. Bedeutung und Vortragswirkung bleiben unbewertet.')
+    speech=loc('공적 청중에게 합쇼체로 두 전문 해석을 근거와 함께 소개하고 판단을 유보하는 이유를 설명하세요. 비전문 동료에게는 같은 내용을 해요체로 바꾸어 질문과 주장, 자기 질문과 실제 청중 응답 요청을 구별합니다. 청중 동의를 미리 가정하지 말고 해석 유보를 전면 부정으로 바꾸지 않아요. 작품 속 질문 하나를 골라 인물이 무엇을 묻거나 넌지시 말하는지 설명하세요. 그 뜻을 동료에게 오늘 쓰는 말로 전하고 녹음을 다시 들어 보세요. 모어가 다른 동료에게 한국어로 예측 인용을 사실 보증으로, 자기 질문을 청자의 의무로 바꾼 오류를 설명하세요. 미상 결과와 원래 화행을 지켜 다시 말합니다. 의미·낭독 효과는 미채점입니다.',
+      'Formally present both specialist readings with evidence to a public audience and justify withholding judgement. Recast politely for a non-specialist peer, distinguishing questions from claims and self-questions from real audience requests. Do not presume agreement or turn reservation into total denial. Choose a question from the work and explain what the character asks or implies. Convey that meaning to a colleague in present-day Korean, then listen to your recording. In Korean explain to a colleague with another first language errors upgrading quoted predictions to guarantees and self-questions to listener duties. Rephrase with unknown outcomes and original speech acts intact. Meaning and delivery effects remain unscored.',
+      'Stelle einem öffentlichen Publikum beide Fachdeutungen förmlich mit Belegen vor und begründe dein vorbehaltenes Urteil. Formuliere für eine fachfremde Person höflich um und trenne Fragen von Behauptungen sowie Selbstfragen von tatsächlichen Publikumsfragen. Setze Zustimmung nicht voraus und mache Vorbehalt nicht zur Totalverneinung. Wähle eine Frage aus dem Werk und erkläre, was die Figur fragt oder andeutet. Vermittle den Sinn einer Person aus dem Team auf heutigem Koreanisch und höre deine Aufnahme an. Erkläre einer Person anderer Erstsprache auf Koreanisch Fehler, die zitierte Prognosen zu Garantien und Selbstfragen zu Hörerpflichten machen. Formuliere mit offenen Ergebnissen und erhaltenen Sprechakten erneut. Bedeutung und Vortragswirkung bleiben unbewertet.')
     tasks.append(task('KP29','speaking:01','speaking',loc('판단 유보와 청중에 맞는 목소리','Withheld judgement and audience-sensitive voice','Vorbehaltenes Urteil und publikumsbezogene Stimme'),speech,packet(specialised(p)+'\n'+monologue(p),[]),packet(specialised(a)+'\n'+monologue(a),[])))
+    revisions = {'listening:02': 2, 'reading:01': 2, 'reading:02': 2, 'writing:01': 2, 'speaking:01': 3}
+    for item in tasks:
+        suffix = item['id'].split(':', 1)[1]
+        if suffix in revisions:
+            item['contentRevision'] = revisions[suffix]
     return tasks
 
 

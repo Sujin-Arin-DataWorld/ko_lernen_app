@@ -1,3 +1,5 @@
+import '../../config/hanok_release.dart';
+
 import 'package:flutter/material.dart';
 
 import '../../l10n/generated/app_localizations.dart';
@@ -20,11 +22,15 @@ class _IlDuR16EstateArtworkState extends State<IlDuR16EstateArtwork> {
 
   @override
   Widget build(BuildContext context) => Image.asset(
-    kIlDuR16EstateAsset,
+    showUnfinishedHanok ? kIlDuR16EstateAsset : hanokCourtyardTeaserAsset,
     key: ValueKey('r16-estate-image-$_generation'),
     fit: BoxFit.contain,
     cacheWidth: 960,
-    semanticLabel: widget.semanticLabel ?? AppL10n.of(context).ilduR16Reference,
+    semanticLabel:
+        widget.semanticLabel ??
+        (showUnfinishedHanok
+            ? AppL10n.of(context).ilduR16Reference
+            : AppL10n.of(context).hanokTeaserTitle),
     errorBuilder: (_, _, _) => Center(
       child: Column(
         mainAxisSize: MainAxisSize.min,
@@ -32,7 +38,11 @@ class _IlDuR16EstateArtworkState extends State<IlDuR16EstateArtwork> {
           Text(AppL10n.of(context).loadErrorTryAgain),
           SoriButton.ghost(
             onTap: () async {
-              await const AssetImage(kIlDuR16EstateAsset).evict();
+              await const AssetImage(
+                showUnfinishedHanok
+                    ? kIlDuR16EstateAsset
+                    : hanokCourtyardTeaserAsset,
+              ).evict();
               if (mounted) {
                 setState(() => _generation++);
               }
@@ -49,10 +59,13 @@ class IlDuR16EstateEntry extends StatelessWidget {
   const IlDuR16EstateEntry({super.key});
 
   @override
-  Widget build(BuildContext context) => SoriButton.outlined(
-    key: const ValueKey('ildu-r16-estate-entry'),
-    label: AppL10n.of(context).ilduR16Explore,
-    fullWidth: true,
-    onTap: () => Navigator.of(context).pushNamed('/hanok/estate'),
-  );
+  Widget build(BuildContext context) {
+    if (!showUnfinishedHanok) return const SizedBox.shrink();
+    return SoriButton.outlined(
+      key: const ValueKey('ildu-r16-estate-entry'),
+      label: AppL10n.of(context).ilduR16Explore,
+      fullWidth: true,
+      onTap: () => Navigator.of(context).pushNamed('/hanok/estate'),
+    );
+  }
 }

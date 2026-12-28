@@ -180,7 +180,9 @@ class AudioplayersPronunciationPlayback implements PronunciationPlayback {
           volume: AudioPolicy.instance.volumeFor(SoundChannel.speech),
         );
       });
-      await done.future.timeout(const Duration(seconds: 15));
+      await done.future.timeout(
+        Duration(seconds: 15 + (pcm16.length / 32000).ceil()),
+      );
     } finally {
       if (generation == _generation) {
         await stop();

@@ -1,0 +1,131 @@
+id,verdict,codes,example_korean_new,example_german_new,example_english_new,note
+vocab_b1_0290,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0291,RELEVEL+FIX_DE,L1;T1,,"Als ich sagte, dass ich keine Kündigung vorhabe, hellte sich seine Miene auf.",,6급: B2 권장. DE 표정 표현 수정
+vocab_b1_0292,FIX_DE,T1,,"Ich habe mein Gehalt nicht offengelegt, sondern nur eine Spanne genannt.",,DE 명사화 어색
+vocab_b1_0293,FIX_DE,T1;T4,,"Als sie nach dem Betriebsklima fragten, sagte ich, meine Kollegen seien nett.",,성별 이중형 제거
+vocab_b1_0294,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0295,RELEVEL,L1,,,,"5급: B2 권장. gloss geregelt는 부정확, stabil/dauerhaft 권장"
+vocab_a2_0329,FIX_DE+FIX_EN,T1;T6,,"Als wir gehen wollten, haben sie uns Beilagen eingepackt, und meine Tasche wurde schwer.","As we were leaving, they packed us some side dishes, and my bag got heavy.",가려는데·우리에게 누락 보완
+vocab_a2_0330,RELEVEL+FIX_DE,L1;T1,,Ich hatte drei Frischhaltedosen dabei und war im Bus vorsichtig.,,5급: B2 권장. DE 문장 깨짐
+vocab_a2_0331,FIX_DE+FIX_EN,T6;T1,,"Damit der Kimchi-Saft nicht ausläuft, habe ich die Tüte doppelt genommen.",I double-bagged it in case the kimchi juice leaked.,DE는 샐까 봐를 오역(Angst vor Saft)
+vocab_a2_0332,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0333,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0334,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0335,RELEVEL,L1,,,,5급: B2 권장
+vocab_a2_0336,FIX_DE+FIX_EN,T1,,Ich klebte einen Zettel mit der Aufschrift „Tiefkühllagerung“ auf den Deckel.,"I stuck a note reading ""freezer storage"" on the lid.",DE 문장 구조 부자연
+vocab_a2_0337,FIX_KO,N1,집까지 국물 냄새가 나서 현우가 창문을 열었어요.,"Bis nach Hause roch es nach Suppe, deshalb hat Hyunwoo das Fenster geöffnet.","The broth smell followed us all the way home, so Hyunwoo opened the window.",냄새를 들고 가다는 비문
+vocab_a2_0338,FIX_DE+FIX_EN,T6,,"Als ich sagte, die Tasche sei schwer, trug mein Vater sie bis zum Auto.","When I said the bag was heavy, my father carried it to the car.",관사·소유 보완
+vocab_a2_0339,FIX_KO,N6;N2,국물 새지 않게 뚜껑을 두 번 확인했어요.,"Damit keine Brühe ausläuft, habe ich den Deckel zweimal geprüft.",I checked the lid twice so the broth wouldn't leak.,표제어 형태 유지. gloss Saft auslaufen 부정확(Brühe)
+vocab_a2_0340,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0305,FIX_KO,N6,누가 내 발음을 놀리면 그냥 웃고 넘기면 돼요.,"Wenn mich jemand wegen meiner Aussprache aufzieht, kann ich einfach darüber lachen.","If someone teases me about my pronunciation, I can just laugh it off.",표제어 stem(놀리) 포함하도록 수정
+vocab_a2_0306,RELEVEL,L1,,,,6급: B2 이상 권장. 예문도 표제어 형태(편을 들다)와 분리됨
+vocab_a2_0307,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0308,RELEVEL,L1,,,,5급: B2 권장
+vocab_a2_0309,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0310,RELEVEL,L1,,,,6급: B2 권장
+vocab_a2_0311,RELEVEL,L1;N1,,,,5급 조어(비관용): B2 권장 또는 삭제 검토
+vocab_a2_0312,FIX_DE,T1,,"Wenn man zusammen lacht, sind Fehler bei der Höflichkeitsform bald vergessen.",,Höflichkeitsfehler는 조어
+vocab_a2_0313,FIX_DE+FIX_EN,T1,,"Wenn ich mich auf die Seite der Kleinen stelle, wirft Hyunwoo mir einen schiefen Blick zu.","If I take the younger one's side, Hyunwoo gives me the side-eye.",schielen 오역(눈을 흘기다). EN 문법 오류
+vocab_a2_0314,FIX_DE+FIX_EN,T6,,"Kaum war ich im Gruppenchat, regnete es Sticker.","As soon as I joined the group chat, stickers poured in.",KO에 가족 없음. gloss Familienchat 부정확(Gruppenchat)
+vocab_a2_0315,FIX_KO,L2,남은 반찬을 두 봉투에 나눠 담아서 들고 왔어요.,Ich habe die übrig gebliebenen Beilagen auf zwei Tüten verteilt und mitgebracht.,I split the leftover side dishes into two bags and brought them along.,양손(5급) 제거
+vocab_a2_0316,FIX_DE+FIX_EN,T1,,"Als mir versehentlich ein Du herausrutschte, freute sich das jüngere Geschwister noch mehr.","After I slipped into casual speech, the younger sibling was even happier about it.",좋아했어요의 대상은 나가 아니라 상황
+vocab_a1_0284,REWRITE_TO_LEVEL,L4,처남이 엘리베이터에서 먼저 손을 흔들어 줘서 마음이 편해졌어요.,"Mein Schwager hat mir im Aufzug zuerst zugewinkt, das hat mich beruhigt.","My wife's brother waved at me first in the elevator, which put me at ease.",기본 N이 V 틀을 -아서로 확장
+vocab_a1_0285,FIX_DE,T1;T4,,"Meine Schwägerin sagte ein Wort auf Deutsch, und die Stimmung lockerte sich.",,jüngere Schwägerin 어색
+vocab_a1_0286,RELEVEL,L1,,,,6급: B2 권장
+vocab_a1_0287,RELEVEL,L1,,,,6급: B2 권장
+vocab_a1_0288,RELEVEL,L1,,,,5급: B2 권장
+vocab_a1_0289,FIX_DE+FIX_EN,T1,,Meine Schwägerin deutete in der Küche mit einem Blick auf das Wasserglas.,My brother's wife motioned toward the water glass with her eyes in the kitchen.,눈짓 표현 자연화
+vocab_a1_0290,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a1_0291,RELEVEL,L1,,,,5급: B2 권장
+vocab_a1_0292,FIX_KO,N6;N5,저분은 남편의 동생이에요. 악수를 해도 될까요?,Das ist der jüngere Bruder meines Mannes. Darf ich ihm die Hand geben?,That is my husband's younger brother. Is it okay to shake his hand?,표제어(동생이에요) 미포함 수정. gloss의 oder 이중형 부적절
+vocab_a1_0293,FIX_KO,L2;N6,같이 게임을 하다 보니 금방 친해지게 됐어요.,Beim gemeinsamen Spielen haben wir uns schnell angefreundet.,We got close quickly from playing games together.,"표제어 stem 포함, 판(5급) 회피"
+vocab_a1_0294,FIX_EN,T1,,,"They imitated my pronunciation as a joke, and we laughed together.",EN이 따라 해서 누락
+vocab_a1_0295,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0320,FIX_KO,L2,방 배정이 따로라서 마음이 놓이면서도 서운했어요.,"Dass wir getrennte Zimmer bekamen, war eine Erleichterung und machte mich zugleich ein bisschen traurig.",Separate rooms were a relief and a little disappointing at the same time.,안도(고등급) 회피
+vocab_b1_0321,FIX_KO+FIX_DE+FIX_EN,L3;T4,이성 친구와 여행을 간다니까 친구가 숙소부터 물었어요.,"Als ich erzählte, dass ich mit einem Freund verreise, fragte meine Freundin sofort nach der Unterkunft.","When I said I was going on a trip with a friend of the opposite sex, my friend asked about where we would stay first.","9어절 초과 축소. DE는 이성 뉘앙스 불가, gloss 서술형 부적절(Jin 확인 권장)"
+vocab_b1_0322,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0323,FIX_KO,L3,밤에 통화 소리를 낮추는 것이 잠자리 예절이에요.,"Nachts beim Telefonieren leiser zu sprechen, gehört zum guten Ton bei der Nachtruhe.",Lowering your voice on phone calls at night is part of bedtime etiquette.,9어절 초과. gloss Schlafmanieren 부자연
+vocab_b1_0324,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0325,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0326,FIX_DE+FIX_EN,T1,,"Aus Sorge, die Familie zu wecken, bin ich ganz leise gegangen.","Afraid of waking the family, I walked as quietly as I could.",번역투 완화
+vocab_b1_0327,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0328,FIX_KO,N6,"다용도 공간이라서 낮에는 거실로, 밤에는 침실로 써요.","Weil es ein Mehrzweckraum ist, nutze ich ihn tagsüber als Wohnzimmer und nachts als Schlafzimmer.","Since it is a multi-purpose space, I use it as a living room by day and a bedroom at night.",표제어 미포함 수정
+vocab_b1_0329,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0330,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0331,FIX_KO,L3,같이 자면 불편할 것 같아서 방을 따로 잡았어요.,"Zusammen zu schlafen wäre uns unangenehm gewesen, deshalb haben wir getrennte Zimmer genommen.",We got separate rooms because sharing one seemed uncomfortable.,"9어절 초과 축소. 등급 공란, 표제어가 절 형태라 점검 필요"
+vocab_b1_0296,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0297,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0298,FIX_KO,N1;N6,농담을 그대로 옮기면 분위기가 깨질 수 있어요.,"Wenn man einen Witz wörtlich überträgt, kann die Stimmung kippen.","If you translate a joke word for word, the mood can fall flat.",-면 ~뻔했어요 시제 비문 수정
+vocab_b1_0299,RELEVEL,L1,,,,5급: B2 권장
+vocab_b1_0300,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0301,FIX_DE,T1,,"Als ich mich ins Gespräch einschaltete und selbst einen Satz sagte, klatschten sie.",,einmischen은 부정적 뉘앙스 과함(gloss도 동일)
+vocab_b1_0302,FIX_KO,L3;N6,천천히 말해 주세요 했더니 속도가 줄었어요.,"Als ich sagte: „Bitte sprechen Sie langsam“, wurde das Tempo ruhiger.","When I said, ""Please speak slowly,"" the pace slowed down.",9어절 초과·인용 불명확. 표제어 그대로 사용
+vocab_b1_0303,FIX_KO,N6,숫자와 날짜는 다시 확인하고 나서 전했어요.,"Zahlen und Daten prüfte ich noch einmal, bevor ich sie weitergab.",I double-checked numbers and dates before passing them on.,표제어 stem 포함
+vocab_b1_0304,FIX_EN,T1,,,"When I corrected the mistranslation, the father actually thanked me.",EN 관사
+vocab_b1_0305,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0306,FIX_KO,L2;N1,대충 하지 말라고 현우가 작은 소리로 말했어요.,"Hyunwoo sagte mir leise, ich solle es nicht so oberflächlich machen.",Hyunwoo told me quietly not to do it halfheartedly.,"귓속말로 했어요 비문, 귓속말 고등급"
+vocab_b1_0307,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0275,FIX_DE+FIX_EN,T1,,"Auch wenn man nicht fließend spricht, kommt man mit langsamem Sprechen weiter.","Even if you are not fluent, speaking slowly still gets your point across.",DE 직역투
+vocab_a2_0365,RELEVEL,L1,,,,6급: B2 권장
+vocab_a2_0366,REWRITE_TO_LEVEL,L4;N1,이번 달 데이터량을 다 써서 인터넷이 느려졌어요.,"Ich habe mein Datenvolumen für diesen Monat aufgebraucht, deshalb ist das Internet langsam geworden.","I used up this month's data allowance, so the internet got slow.","끝났어요는 부자연, 인과 문장으로"
+vocab_a2_0367,REWRITE_TO_LEVEL,L4,주말에는 데이터가 무제한이라서 걱정 없이 영상을 봐요.,"Am Wochenende ist das Datenvolumen unbegrenzt, also schaue ich ohne Sorge Videos.","Data is unlimited on weekends, so I watch videos without worrying.",A2 단문을 -아서로 확장
+vocab_a2_0368,REWRITE_TO_LEVEL,L4,약정이 십이월에 끝나면 다른 곳으로 바꿀까 해요.,"Wenn meine Vertragslaufzeit im Dezember endet, überlege ich, zu einem anderen Anbieter zu wechseln.","When my contract term ends in December, I am thinking of switching to another provider.","-(으)면, -(으)ㄹ까 하다"
+vocab_a2_0369,RELEVEL,L1,,,,6급: B2 권장
+vocab_a2_0370,KEEP,,,,,자연스럽고 레벨 적합
+vocab_a2_0371,RELEVEL,L1,,,,6급: B2 권장
+vocab_a2_0372,RELEVEL,L1,,,,5급: B2 권장
+vocab_a2_0373,RELEVEL,L1,,,,6급: B2 권장
+vocab_a2_0374,REWRITE_TO_LEVEL,L4,고객센터에 전화했더니 직원이 요금을 확인해 줬어요.,"Als ich beim Kundenservice anrief, hat ein Mitarbeiter die Gebühren für mich geprüft.","When I called customer service, a staff member checked the charges for me.",3어절 단문을 -았더니로 확장
+vocab_a2_0375,RELEVEL,L1,,,,5급: B2 권장
+vocab_a2_0376,RELEVEL,L1,,,,5급: B2 권장
+vocab_b1_0440,FIX_EN,T1,,,I took three photos of the faulty part.,EN 직역
+vocab_b1_0441,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0442,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0443,RELEVEL,L1,,,,5급: B2 권장
+vocab_b1_0444,RELEVEL,L1,,,,6급: B2 권장
+vocab_b1_0445,FIX_DE,T1,,"Weil das Teil fehlt, habe ich einen zweiten Termin vereinbart.",,Zweitbesuch 부자연
+vocab_b1_0446,RELEVEL,L1,,,,6급: B2 권장
+vocab_b1_0447,RELEVEL,L1,,,,5급: B2 권장. gloss Kostenvoranschlagsänderung 부자연
+vocab_b1_0448,RELEVEL,L1,,,,5급: B2 권장
+vocab_b1_0449,NEEDS_JIN,N8,,,,"표제어에 로마자(A/S) 포함: TTS·규칙 위반, 서비스센터 등 교체 여부 결정 필요"
+vocab_b1_0450,FIX_KO,L3,수리 완료증에 교체한 부품이 적혀 있는지 확인했어요.,"Ich habe geprüft, ob auf dem Reparaturbeleg das ausgetauschte Teil aufgeführt ist.",I checked whether the repair receipt listed the replaced part.,9어절 초과 축소. gloss Fertigstellungsbeleg 부자연
+vocab_b1_0451,FIX_KO,L3,재발 방지를 위해 확인하는 방법을 다시 배웠어요.,"Um zu verhindern, dass der Fehler wiederkommt, habe ich die Prüfmethode noch einmal gelernt.","To keep it from happening again, I learned how to check for it once more.",9어절 초과. gloss Rückfallschutz 오역
+vocab_b1_0380,RELEVEL,L1,,,,5급: B2 권장
+vocab_b1_0381,FIX_EN,T1,,,I am on cleaning duty this week.,EN 어색
+vocab_b1_0382,FIX_EN,T1,,,We settle the utility bills together on Sunday.,EN utility split 어색
+vocab_b1_0383,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0384,NEEDS_JIN,N1,,,,표제어 자체가 비관용 조어(Gästeankündigung도 부자연). 교체/삭제 검토
+vocab_b1_0385,FIX_DE+FIX_EN,T1,,Ich lege nur Medikamente in mein Fach im Kühlschrank.,I keep only medicine in my section of the fridge.,약=Medikamente. on the shelf 오류
+vocab_b1_0386,FIX_DE+FIX_EN,T1,,Die Reihenfolge fürs Wäschewaschen habe ich als Tabelle aufgehängt.,I put up a chart of the laundry order.,Waschreihenfolge 조어
+vocab_b1_0387,FIX_DE,T1,,"Wenn das gemeinsame Waschmittel leer ist, kaufen wir es zusammen.",,Gemeinschaftsreiniger 부자연. gloss도 Waschmittel 권장
+vocab_b1_0388,NEEDS_JIN,N1,,,,표제어가 안내방송식 명사형이라 자연스러운 문장 불가(문을 닫다로 교체 검토)
+vocab_b1_0389,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0390,FIX_DE,T1,,Wir haben das Toilettenpapier gemeinsam eingekauft und so günstiger bekommen.,,Sammelkauf 부자연
+vocab_b1_0391,FIX_DE+FIX_EN,T1,,"Wenn mich etwas gekränkt hat, sage ich es nicht sofort, sondern erst abends.","If something hurt my feelings, I don't bring it up right away, but in the evening.",Kränkung 과함. gloss도 완화 권장
+vocab_b1_0176,REWRITE_TO_LEVEL,L4,오늘 저녁에 모임이 있어서 일찍 퇴근해야 해요.,"Heute Abend habe ich ein Treffen, deshalb muss ich früher Feierabend machen.","I have a get-together this evening, so I need to leave work early.",4어절 단문 확장
+vocab_b1_0177,REWRITE_TO_LEVEL,L4;T4,친구를 집에 초대하려고 음식을 미리 준비했어요.,"Ich habe schon etwas zu essen vorbereitet, weil ich einen Freund zu mir einladen wollte.",I prepared food in advance because I wanted to invite a friend over.,"3어절 단문 확장, 우회 표현 제거"
+vocab_b1_0178,REWRITE_TO_LEVEL,L4,새집으로 이사해서 토요일에 집들이를 해요.,Wir sind umgezogen und machen am Samstag eine Einweihungsfeier.,"We moved, so we are having a housewarming party on Saturday.",3어절 단문 확장
+vocab_b1_0179,REWRITE_TO_LEVEL,L4,조카 돌잔치에 갔는데 사람이 정말 많았어요.,"Ich war auf dem ersten Geburtstagsfest meiner Nichte, da waren wirklich viele Leute.","I went to my niece's first birthday party, and there were a lot of people.","3어절 단문, -는데로 확장"
+vocab_b1_0180,REWRITE_TO_LEVEL,L4;T4,부장님 송별회가 금요일이라서 모두 선물을 준비했어요.,"Die Abschiedsfeier für unseren Abteilungsleiter ist am Freitag, deshalb haben alle ein Geschenk vorbereitet.","Since the department head's farewell party is on Friday, everyone prepared a gift.","3어절 단문, 우회 표현 제거"
+vocab_b1_0181,REWRITE_TO_LEVEL,L4,주말에 친구 결혼식에 가려고 새 옷을 샀어요.,"Ich habe mir etwas Neues zum Anziehen gekauft, weil ich am Wochenende zur Hochzeit eines Freundes gehe.",I bought new clothes because I am going to a friend's wedding this weekend.,3어절 단문 확장
+vocab_b1_0182,REWRITE_TO_LEVEL,L4,오늘이 부모님 결혼기념일이라서 케이크를 사 가요.,"Heute ist der Hochzeitstag meiner Eltern, deshalb bringe ich einen Kuchen mit.","Today is my parents' wedding anniversary, so I am bringing a cake.",A1형 틀 확장
+vocab_b1_0183,REWRITE_TO_LEVEL,L4,신혼여행은 제주도로 가는데 비행기 표를 벌써 샀어요.,Wir fahren in den Flitterwochen nach Jeju und haben die Flugtickets schon gekauft.,"We are going to Jeju for our honeymoon, and we have already bought the plane tickets.",3어절 단문 확장
+vocab_b1_0184,REWRITE_TO_LEVEL,L4,부모님께 꽃을 선물하니 정말 좋아하셨어요.,"Als ich meinen Eltern Blumen geschenkt habe, haben sie sich sehr gefreut.","When I gave my parents flowers, they were really happy.",3어절 단문. 표제어 stem 포함
+vocab_b1_0185,FIX_KO,N6,회의에는 꼭 참석하셔야 해요.,An der Sitzung müssen Sie unbedingt teilnehmen.,You must be sure to attend the meeting.,표제어 stem 미포함 수정(참석해 -> 참석하셔야)
+vocab_b1_0186,REWRITE_TO_LEVEL,L4,모임 회비는 만 원인데 현금으로 내야 해요.,"Der Beitrag für das Treffen beträgt 10.000 Won, und man muss bar zahlen.","The group fee is 10,000 won, and you have to pay in cash.",4어절 단문 확장. EN 천 단위 쉼표
+vocab_b1_0187,REWRITE_TO_LEVEL,L4,오늘은 가족과 외식하기로 해서 식당을 예약했어요.,"Heute gehen wir mit der Familie essen, deshalb habe ich ein Restaurant reserviert.","We decided to eat out with the family today, so I booked a restaurant.",4어절 단문 확장
+vocab_b1_0002,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0003,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0010,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0011,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0012,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0014,FIX_DE,T1,,Die Technologie entwickelt sich echt schnell.,,Technik -> Technologie
+vocab_b1_0058,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0059,RELEVEL,L1;N4,,,,5급: B2 권장. 답장 -> 답글 연어 점검
+vocab_b1_0060,FIX_KO+FIX_DE+FIX_EN,L2;N1,제 사진에 좋아요 좀 눌러 주세요.,Bitte klicken Sie bei meinem Foto auf „Gefällt mir“.,Please give my photo a like.,"게시물(5급) 회피, DE Like -> Gefällt mir(R1)"
+vocab_b1_0061,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0062,RELEVEL,L1,,,,5급: B2 권장
+vocab_b1_0063,FIX_KO,N6,여행 사진을 업로드하려는데 파일이 너무 커요.,"Ich will die Reisefotos hochladen, aber die Datei ist zu groß.","I am trying to upload my travel photos, but the file is too big.","표제어 stem 포함, -려는데"
+vocab_b1_0064,FIX_KO,N6,그건 인터넷에서 검색하면 바로 나와요.,"Das finden Sie sofort, wenn Sie im Internet danach suchen.",You will find that right away if you search for it online.,표제어 stem 포함
+vocab_b1_0065,KEEP,,,,,자연스럽고 레벨 적합
+vocab_b1_0066,FIX_KO,N6,이 링크 좀 공유하실 수 있어요?,Könnten Sie diesen Link mit mir teilen?,Could you share this link with me?,표제어 stem 포함

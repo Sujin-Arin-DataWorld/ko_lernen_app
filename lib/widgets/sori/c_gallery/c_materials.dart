@@ -1,3 +1,5 @@
+import '../../../config/hanok_release.dart';
+
 import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
@@ -100,7 +102,9 @@ class CReferenceArt extends StatelessWidget {
       CReferencePart.hangul => C5SceneAssets.hangul,
       CReferencePart.review => C5SceneAssets.review,
       CReferencePart.hanokHero =>
-        'assets/illustrations/ildu_r16_support/world/sarangchae.png',
+        showUnfinishedHanok
+            ? 'assets/illustrations/ildu_r16_support/world/sarangchae.png'
+            : hanokCourtyardTeaserAsset,
       _ => throw StateError('No independent artwork for $part'),
     };
     return Image.asset(

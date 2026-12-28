@@ -1,3 +1,4 @@
+import '../../config/hanok_release.dart';
 import '../../widgets/sori/top_chrome.dart';
 import '../../widgets/sori/yeopjeon_wallet_card.dart';
 
@@ -5,6 +6,8 @@ import 'dart:async' show unawaited;
 
 import '../../features/dancheong/dancheong_connections.dart';
 import '../../features/dancheong/dancheong_store.dart';
+import '../../features/hanok_building/hanok_building_line.dart';
+import '../../features/hanok_building/hanok_building_stage.dart';
 import '../../features/content_learning/content_learning_widgets.dart';
 import '../../widgets/sori/learning_focus.dart';
 
@@ -28,6 +31,7 @@ import '../../services/sori_stage_reward_receipt_service.dart';
 import '../../services/storage_service.dart';
 import '../../services/today_learning_snapshot.dart';
 import '../../services/today_learning_navigation.dart';
+import '../../services/vocab_pack_service.dart';
 import '../../widgets/app_loading.dart';
 import '../../widgets/sori/activity_illustration.dart';
 import '../../widgets/sori/button.dart';
@@ -80,6 +84,7 @@ class SoriStageTodayScreen extends StatefulWidget {
     this.active = true,
     this.forceStaticHero = false,
     this.onOpenGames,
+    this.shellBuilder,
   });
 
   final Future<SoriStageProgressionSnapshot> Function()? loadSnapshot;
@@ -96,9 +101,8 @@ class SoriStageTodayScreen extends StatefulWidget {
   /// golden fixtures remain read-only. Milestone ownership tests can opt in.
   final bool? enableMilestoneCelebrations;
 
-  /// The shell keeps Today mounted in an IndexedStack. Presentation side
-  /// effects (tour and milestone sheet) are admitted only while this tab is
-  /// visible.
+  /// The shell keeps the Today snapshot owner mounted across tab changes.
+  /// Tours and the milestone sheet are admitted while Today is visible.
   final bool active;
 
   /// Keeps the mascot frame deterministic in pixel tests.
@@ -106,6 +110,18 @@ class SoriStageTodayScreen extends StatefulWidget {
 
   /// Switches the existing shell tab without creating another game owner.
   final VoidCallback? onOpenGames;
+
+  /// The root artwork shares this screen's snapshot, first-visit tour and
+  /// milestone presenter. Standalone Today and its details retain their layout.
+  final Widget Function(
+    BuildContext context,
+    SoriStageProgressionSnapshot? snapshot,
+    GlobalKey missionKey,
+    VoidCallback? showDetails,
+    VoidCallback refresh,
+    VoidCallback onArtworkReady,
+  )?
+  shellBuilder;
 
   @override
   State<SoriStageTodayScreen> createState() => _SoriStageTodayScreenState();
@@ -145,7 +161,8 @@ class _SoriStageTodayScreenState extends State<SoriStageTodayScreen> {
     if (oldWidget.active != widget.active) {
       _presentationGeneration++;
     }
-    if (widget.active && (becameActive || loaderChanged)) {
+    if ((widget.active && becameActive) ||
+        (loaderChanged && (widget.active || widget.shellBuilder != null))) {
       // Re-entering Today is also its freshness boundary. This both avoids a
       // hidden-tab presentation and reflects rewards/progress earned elsewhere.
       _todayUnavailable = null;
@@ -593,6 +610,25 @@ class _SoriStageTodayScreenState extends State<SoriStageTodayScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final shellBuilder = widget.shellBuilder;
+    if (shellBuilder != null) {
+      return FutureBuilder<SoriStageProgressionSnapshot>(
+        future: _future,
+        builder: (context, result) {
+          final data = result.connectionState == ConnectionState.done
+              ? result.data
+              : null;
+          return shellBuilder(
+            context,
+            data,
+            _missionTourKey,
+            data == null ? null : () => _showDetails(data),
+            _reload,
+            () => _scheduleHomeTour(requireUnseen: true),
+          );
+        },
+      );
+    }
     final t = AppL10n.of(context);
     return Scaffold(
       body: CStageBackground(
@@ -808,8 +844,8 @@ class _TodayContent extends StatelessWidget {
             tight ? 190.0 : 220.0,
             440.0,
           );
-          Future<void> open(String route) async {
-            await Navigator.pushNamed(context, route);
+          Future<void> open(String route, [Object? arguments]) async {
+            await Navigator.pushNamed(context, route, arguments: arguments);
             if (context.mounted) onRefresh();
           }
 
@@ -865,6 +901,12 @@ class _TodayContent extends StatelessWidget {
                     ),
                   ),
                 if (!snapshot.today.isUnavailable &&
+                    snapshot.today.scenarioUnit != null)
+                  _TodayCourseScenario(
+                    today: snapshot.today,
+                    onReturn: onRefresh,
+                  ),
+                if (!snapshot.today.isUnavailable &&
                     (beginner || readyForA11)) ...[
                   const SizedBox(height: 8),
                   HangulStartTodayLinks(
@@ -877,20 +919,25 @@ class _TodayContent extends StatelessWidget {
                   ),
                 ] else if (!snapshot.today.isUnavailable) ...[
                   const SizedBox(height: 10),
-                  treasure(),
-                  const SizedBox(height: 10),
+                  if (showUnfinishedHanok ||
+                      snapshot.pendingBojagiCount > 0) ...[
+                    treasure(),
+                    const SizedBox(height: 10),
+                  ],
                   Row(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Expanded(
-                        child: _TodayHanokEntrance(
-                          owned: snapshot.ownedSarangchaeStage,
-                          unavailable: snapshot.walletUnavailable,
-                          height: discoveryHeight,
-                          onTap: () => open('/hanok'),
+                      if (showUnfinishedHanok) ...[
+                        Expanded(
+                          child: _TodayHanokEntrance(
+                            owned: snapshot.ownedSarangchaeStage,
+                            unavailable: snapshot.walletUnavailable,
+                            height: discoveryHeight,
+                            onTap: () => open('/hanok'),
+                          ),
                         ),
-                      ),
-                      const SizedBox(width: 8),
+                        const SizedBox(width: 8),
+                      ],
                       Expanded(
                         child: _TodayDiscovery(
                           key: const ValueKey('today-quick-play'),
@@ -903,11 +950,72 @@ class _TodayContent extends StatelessWidget {
                       ),
                     ],
                   ),
+                  if (snapshot.today.pick is WorkbookPick &&
+                      (snapshot.today.resumePackId != null ||
+                          snapshot.today.dueCount > 0))
+                    Wrap(
+                      spacing: Spacing.sm,
+                      children: [
+                        if (snapshot.today.resumePackId case final id?)
+                          SoriButton.ghost(
+                            key: const ValueKey('today-resume-existing-pack'),
+                            size: SoriButtonSize.sm,
+                            label: '${t.contentLearningResume} · ${VocabPackService.displayLabel(id, lang: Localizations.localeOf(context).languageCode)}',
+                            onTap: () => open('/vocab/pack', id),
+                          ),
+                        if (snapshot.today.dueCount > 0)
+                          SoriButton.ghost(
+                            key: const ValueKey('today-saved-review'),
+                            size: SoriButtonSize.sm,
+                            label: t.homeReviewDue(snapshot.today.dueCount),
+                            onTap: () => open('/review'),
+                          ),
+                      ],
+                    ),
                 ],
               ],
             ),
           );
         },
+      ),
+    );
+  }
+}
+
+class _TodayCourseScenario extends StatelessWidget {
+  const _TodayCourseScenario({required this.today, required this.onReturn});
+  final TodayLearningSnapshot today;
+  final VoidCallback onReturn;
+
+  @override
+  Widget build(BuildContext context) {
+    final unit = today.scenarioUnit!;
+    final t = AppL10n.of(context);
+    final lang = Localizations.localeOf(context).languageCode;
+    return Padding(
+      padding: const EdgeInsets.only(top: Spacing.sm),
+      child: SoriCard(
+        key: const ValueKey('today-course-scenario'),
+        cMaterial: true,
+        raised: true,
+        onTap: () async {
+          await TodayLearningNavigation.open(
+            today.scenarioDestination,
+            openRoute: (route, args) async {
+              await Navigator.pushNamed(context, route, arguments: args);
+            },
+          );
+          if (context.mounted) {
+            onReturn();
+          }
+        },
+        child: ListTile(
+          contentPadding: EdgeInsets.zero,
+          leading: const Icon(Icons.forum_outlined),
+          title: Text(t.courseScenarioToday),
+          subtitle: Text('${unit.id} · ${unit.title.pick(lang)}'),
+          trailing: const Icon(Icons.chevron_right),
+        ),
       ),
     );
   }
@@ -1249,6 +1357,17 @@ class _TodayDetailsContent extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = AppL10n.of(context);
     final todayUnavailable = snapshot.today.isUnavailable;
+    final hanokLine = todayUnavailable || snapshot.today.showHangulA11
+        ? null
+        : hanokBuildingLineText(
+            t,
+            hanokStageFromLesson(
+              pick: snapshot.today.pick,
+              competence: snapshot.hanokCompetence,
+              wallet: snapshot.wallet,
+              walletUnavailable: snapshot.walletUnavailable,
+            ),
+          );
     // §W-D D6: 미션·보자기·한옥·섹션 2개 — 실제로 그려지는 블록 순서대로
     // 40ms 씩 늘려 stagger 한다(최대 6블록, 이 화면은 그 안에 든다).
     // reduce-motion 은 SoriEntrance 자체가 처리한다(§ 재확인 필요 없음).
@@ -1322,12 +1441,24 @@ class _TodayDetailsContent extends StatelessWidget {
                             ],
                           ),
                   ),
+                  if (hanokLine != null) ...[
+                    const SizedBox(height: Spacing.sm),
+                    HanokBuildingLine(
+                      hanokLine,
+                      key: const ValueKey('today-details-hanok-line'),
+                    ),
+                  ],
                   const TodayGuideChecklistSection(topSpacing: Spacing.md),
                   const ContentDailyGoals(),
                   // A partial Today snapshot must not look like a complete daily
                   // dashboard. In particular, neither reward collection nor
                   // unrelated activity CTAs may accompany its safe retry path.
                   if (!todayUnavailable) ...[
+                    if (snapshot.today.scenarioUnit != null)
+                      _TodayCourseScenario(
+                        today: snapshot.today,
+                        onReturn: onRefresh,
+                      ),
                     if (snapshot.pendingBojagiCount > 0) ...[
                       const SizedBox(height: Spacing.md),
                       stagger(
@@ -1342,7 +1473,8 @@ class _TodayDetailsContent extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: Spacing.lg),
-                    stagger(_HanokProgress(snapshot: snapshot)),
+                    if (showUnfinishedHanok)
+                      stagger(_HanokProgress(snapshot: snapshot)),
                     const SizedBox(height: Spacing.md),
                     YeopjeonWalletCard(key: ObjectKey(snapshot), compact: true),
                     if (nearlyComplete.isNotEmpty) ...[
@@ -1416,11 +1548,16 @@ class _TodayMissionStage extends StatelessWidget {
     final entry = activityForRoute(destination?.route);
     // 3중 반복("Heutige Mission starten" ×2 + brand eyebrow) 해체 —
     // 제목은 오늘 활동의 로컬라이즈드 타이틀이 말한다.
-    final String title = destination == null
-        ? t.soriStageTodayEmpty
-        : (entry == null
-              ? t.soriStageMissionAction
-              : localCopy(context, entry.title));
+    final title = switch (snapshot.today.pick) {
+      WorkbookPick(:final title) => title.pick(
+        Localizations.localeOf(context).languageCode,
+      ),
+      _ when destination == null => t.soriStageTodayEmpty,
+      _ =>
+        entry == null
+            ? t.soriStageMissionAction
+            : localCopy(context, entry.title),
+    };
     final compact = MediaQuery.sizeOf(context).height < 750;
     // The standalone fallback has no shared learning-focus card to size its
     // artwork. Keep it legible on tablets instead of retaining a phone thumbnail.

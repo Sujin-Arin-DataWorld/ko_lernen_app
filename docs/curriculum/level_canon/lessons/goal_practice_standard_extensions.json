@@ -1,0 +1,641 @@
+{
+  "L01.U02": [
+    {
+      "id": "L01.U02.extension.found-objects",
+      "role": "objective",
+      "skill": "listening",
+      "kind": "choice",
+      "prompt": {
+        "ko": "분실물 담당자가 두 사람의 대화를 들어요. 물건을 어디에서 찾으면 되나요?\n\n낱말 도움 · 지갑은 돈을 넣는 물건, 열쇠는 문을 여는 물건이에요. 위치는 안(속), 위(↑), 아래(↓)예요.",
+        "de": "Du hilfst im Fundbüro. Hör den beiden zu. Wo findest du die beiden Sachen?\n\nWorthilfe: 지갑 = Geldbörse, 열쇠 = Schlüssel, 가방 = Tasche, 책상 = Schreibtisch. Orte: 안 = in, 위 = auf, 아래 = unter.",
+        "en": "You’re helping at the lost-property desk. Listen to both speakers. Where can you find each item?\n\nWord help: 지갑 = wallet, 열쇠 = key, 가방 = bag, 책상 = desk. Positions: 안 = in, 위 = on, 아래 = under."
+      },
+      "sourceKo": "",
+      "modelKo": "가방 안에 열쇠가 있어요. 책상 위에 지갑이 있어요.",
+      "feedback": {
+        "ko": "처음에는 지갑이 가방에 있는지 물어요. 대답을 들으면 지갑은 책상 위, 열쇠는 가방 안에 있어요.",
+        "de": "Die erste Person fragt nur, ob die Geldbörse in der Tasche ist. Die Antwort nennt den Tisch für die Geldbörse und die Tasche für den Schlüssel.",
+        "en": "The first speaker only asks whether the wallet is in the bag. The reply puts the wallet on the desk and the key in the bag."
+      },
+      "choices": [
+        "가방 안에 지갑이 있어요. 책상 위에 열쇠가 있어요.",
+        "가방 안에 열쇠가 있어요. 책상 위에 지갑이 있어요.",
+        "가방 안에 열쇠가 있어요. 책상 아래에 지갑이 있어요."
+      ],
+      "answerIndex": 1,
+      "audio": [
+        {
+          "textKo": "지갑이 가방 안에 있어요?",
+          "speaker": "소피",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "아니요. 지갑은 책상 위에 있어요. 열쇠가 가방 안에 있어요.",
+          "speaker": "아린",
+          "voice": "female",
+          "pauseMs": 500
+        }
+      ]
+    },
+    {
+      "id": "L01.U02.extension.read-connected-pairs",
+      "role": "objective",
+      "skill": "reading",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "낱말과 문장을 차례로 소리 내어 읽고 녹음하세요. 녹음을 들으며 집에와 옷이에서 둘째 음절이 어떻게 시작되는지 비교하세요.",
+        "de": "Lies jeweils das Wort und dann den Satz laut vor und nimm dich auf. Hör bei 집에 und 옷이 auf den Anfang der zweiten Silbe.",
+        "en": "Record yourself reading each word and then its sentence. Listen for the start of the second syllable in 집에 and 옷이."
+      },
+      "sourceKo": "집　/　집에 가요.\n옷　/　옷이 커요.",
+      "modelKo": "집. 집에 가요. 옷. 옷이 커요.",
+      "feedback": {
+        "ko": "집에[지베]에서는 ㅂ이, 옷이[오시]에서는 ㅅ이 둘째 음절의 첫소리로 들려요. 글에서는 각각 집과 옷의 받침 자리에 그대로 써요.",
+        "de": "In 집에 [지베] hörst du ㅂ am Anfang der zweiten Silbe, in 옷이 [오시] hörst du dort ㅅ. In der Schreibweise bleibt der Konsonant jeweils im ersten Block.",
+        "en": "In 집에 [지베], the second syllable starts with ㅂ. In 옷이 [오시], it starts with ㅅ. In writing, each consonant stays in the first block."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L01.U01": [
+    {
+      "id": "L01.U01.extension.club-badge",
+      "role": "objective",
+      "skill": "speaking",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "이 이름표의 사람이 되어 친구에게 이름과 직업을 말하고 녹음하세요. 녹음을 듣고 이름과 직업이 구별되는지 확인하세요.",
+        "de": "Stell dich mit dem Namen und dem Beruf auf dem Schild vor. Nimm dich auf und hör nach, ob beide Angaben zu verstehen sind.",
+        "en": "Introduce yourself using the name and occupation on the badge. Record it and listen for both details."
+      },
+      "sourceKo": "모임 이름표\n이름　유나\n직업　학생",
+      "modelKo": "안녕하세요. 저는 유나예요. 학생이에요.",
+      "feedback": {
+        "ko": "녹음에서 ‘유나’와 ‘학생’이 각각 들리나요? 두 말을 붙여 말해 알아듣기 어려우면 이름 뒤에서 잠깐 쉬어 보세요.",
+        "de": "Hörst du 유나 und 학생 getrennt? Wenn beides ineinanderläuft, mach nach dem Namen eine kurze Pause.",
+        "en": "Can you hear 유나 and 학생 as separate details? If they run together, pause briefly after the name."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L03.U06": [
+    {
+      "id": "L03.U06.extension.evening-walk",
+      "role": "objective",
+      "skill": "listening",
+      "kind": "choice",
+      "prompt": {
+        "ko": "저녁 산책을 준비해요. 대화를 듣고 날씨, 준비물, 기침이 시작된 때가 맞는 메모를 고르세요.",
+        "de": "Du bereitest einen Abendspaziergang vor. Welche Notiz gibt das Wetter, den mitgenommenen Gegenstand und den Beginn des Hustens richtig wieder?",
+        "en": "You’re planning an evening walk. Which note gets the weather, the item being taken and the start of the cough right?"
+      },
+      "sourceKo": "",
+      "modelKo": "저녁은 쌀쌀해요. 모자를 가져가요. 어제부터 기침이 나요.",
+      "feedback": {
+        "ko": "현우는 낮에는 따뜻하지만 저녁에는 쌀쌀할 거라고 해요. 소피는 모자를 챙겨요. 기침은 어제 시작됐어요. ‘목도리·오늘’은 준비물과 기침 시작일이 달라요. ‘따뜻한 저녁·오늘’은 날씨와 시작일이, ‘따뜻한 저녁·목도리’는 날씨와 준비물이 달라요.",
+        "de": "Laut Hyeonu ist der Tag warm, der Abend wird kühl. Sophie nimmt eine Mütze mit. Ihr Husten hat gestern angefangen. Bei „Schal und heute“ stimmen Gegenstand und Beginn des Hustens nicht. Bei „warmer Abend und heute“ sind es Wetter und Beginn des Hustens, bei „warmer Abend und Schal“ Wetter und Gegenstand.",
+        "en": "Hyeonu says the day is warm but the evening will be cool. Sophie will take a hat. Her cough started yesterday. The note with a scarf and a cough starting today gets the item and the start date wrong. A warm evening and a cough starting today change the weather and the start date. A warm evening and a scarf change the weather and the item."
+      },
+      "choices": [
+        "저녁은 쌀쌀해요. 모자를 가져가요. 어제부터 기침이 나요.",
+        "저녁은 쌀쌀해요. 목도리를 가져가요. 오늘부터 기침이 나요.",
+        "저녁은 따뜻해요. 모자를 가져가요. 오늘부터 기침이 나요.",
+        "저녁은 따뜻해요. 목도리를 가져가요. 어제부터 기침이 나요."
+      ],
+      "answerIndex": 0,
+      "audio": [
+        {
+          "textKo": "오늘 낮에는 따뜻해요. 저녁에는 쌀쌀할 거예요.",
+          "speaker": "현우",
+          "voice": "male",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "그래요? 그럼 모자를 가져가야겠어요. 어제부터 기침도 나요.",
+          "speaker": "소피",
+          "voice": "female",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ],
+  "L03.U03": [
+    {
+      "id": "L03.U03.extension.station-detour",
+      "role": "objective",
+      "skill": "speaking",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "역 앞에 있는 친구에게 길을 알려 주세요. 공원으로 못 가는 이유와 횡단보도 다음에 갈 방향을 녹음하세요. 방향을 알아듣기 쉬운지 다시 들어 보세요.",
+        "de": "Erklär einer Person vor dem Bahnhof den Weg. Nenne in deiner Aufnahme den Grund für den Umweg und die Richtung nach dem Zebrastreifen. Ist die Richtung gut zu hören?",
+        "en": "Record directions for a friend outside the station. Explain why they can’t go through the park and which way to turn after the crossing. Listen back for the direction."
+      },
+      "sourceKo": "도서관 가는 길\n오늘: 공원 문이 닫혀 있어요.\n길: 역 앞 → 횡단보도 → 왼쪽 → 도서관",
+      "modelKo": "오늘은 공원 문이 닫혀 있어요. 역 앞에서 횡단보도를 건너세요. 왼쪽으로 가면 도서관이 있어요.",
+      "feedback": {
+        "ko": "공원 문은 닫혔고 건넌 뒤에는 왼쪽이에요. 녹음에서 ‘건너세요’와 ‘왼쪽으로’가 차례대로 들리나요?",
+        "de": "Der Park ist geschlossen. Nach dem Überqueren geht es links weiter. Hörst du erst 건너세요 und dann die Richtung 왼쪽으로?",
+        "en": "The park is closed. After crossing, your friend needs to turn left. Can you hear the crossing instruction and then 왼쪽으로 in your recording?"
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L05.U05": [
+    {
+      "id": "L05.U05.extension.visit-fact-check",
+      "role": "objective",
+      "skill": "listening",
+      "kind": "choice",
+      "prompt": {
+        "ko": "여행 모임의 빵집 방문기를 편집해요. 직접 겪은 일과 앞으로 확인할 일을 나눈 문장을 고르세요.",
+        "de": "Du redigierst einen Reisebericht über die Bäckerei. Welcher Satz trennt die eigene Erfahrung von dem, was noch überprüft werden soll?",
+        "en": "You’re editing a travel group’s account of a bakery visit. Which note separates firsthand experience from what the speaker still plans to check?"
+      },
+      "sourceKo": "",
+      "modelKo": "토요일에 한 시간 기다렸고, 평일에도 그런지는 다시 가서 알아볼 계획이다.",
+      "feedback": {
+        "ko": "토요일의 대기 시간은 직접 겪었어요. 평일에는 아직 가 보지 않았어요. 첫 화자가 전해 들은 말은 평일 경험을 확인한 결과가 아니에요.",
+        "de": "Die Stunde Wartezeit am Samstag hat die Person selbst erlebt. Werktags war sie noch nicht dort. Die Frage vom Anfang bestätigt das Gerücht nicht.",
+        "en": "The speaker waited an hour on Saturday but hasn’t visited on a weekday. The opening question reports a rumor, not a confirmed weekday visit."
+      },
+      "choices": [
+        "평일에 한 시간 기다렸고, 토요일에도 그런지 보러 갈 계획이다.",
+        "토요일에 한 시간 기다렸고, 평일에도 늘 그렇다고 확인했다.",
+        "토요일에 한 시간 기다렸고, 평일에도 그런지는 다시 가서 알아볼 계획이다."
+      ],
+      "answerIndex": 2,
+      "audio": [
+        {
+          "textKo": "그 빵집은 평일에도 한 시간씩 기다린다면서요?",
+          "speaker": "지수",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "제가 갔던 토요일엔 한 시간 기다렸어요. 평일엔 가 본 적이 없어서 이번 주에 다시 가 보려고요.",
+          "speaker": "준호",
+          "voice": "male",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ],
+  "L06.U07": [
+    {
+      "id": "L06.U07.extension.advice-and-repair",
+      "role": "objective",
+      "skill": "speaking",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "민지에게 조언하고, 친구의 되물음에도 대답하세요. 도움을 거절하는지, 언제 고쳐 달라는 건지 드러나게 녹음하세요.",
+        "de": "Gib Minji einen Rat. Antworte danach auf die Rückfrage. Lass in deiner Aufnahme erkennen, ob du die Hilfe ablehnst oder nur den Zeitpunkt ändern möchtest.",
+        "en": "Give Minji advice, then answer the friend’s follow-up. Make it clear in your recording whether you’re rejecting help or asking to change its timing."
+      },
+      "sourceKo": "민지: 한국어 모임에서 친구가 내 말을 자주 고쳐 줘요. 중간에 자꾸 멈추게 돼요.\n친구: 그러면 아예 고쳐 주지 말라는 뜻이에요?",
+      "modelKo": "문장을 끝까지 말한 뒤에 고쳐 달라고 부탁해 보세요. 아니요, 아예 고치지 말라는 뜻은 아니에요. 말을 마칠 때까지 조금만 기다려 달라는 거예요.",
+      "feedback": {
+        "ko": "듣는 사람이 ‘도움은 좋아요’와 ‘끝난 뒤에 부탁해요’를 구별할 수 있나요? 되물음에 답하는 부분을 다시 들어 보세요.",
+        "de": "Ist in deiner Antwort auf die Rückfrage hörbar, dass Hilfe willkommen ist, aber erst nach dem Satz?",
+        "en": "Listen to your reply to the follow-up. Can someone tell that the help is welcome, but only after the speaker has finished?"
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L08.U06": [
+    {
+      "id": "L08.U06.extension.support-handoff",
+      "role": "objective",
+      "skill": "listening",
+      "kind": "choice",
+      "prompt": {
+        "ko": "다음 상담원에게 이 통화 내용을 전하려고 합니다. 대화와 일치하는 인계 메모를 고르세요.",
+        "de": "Du übergibst den Fall an einen Kollegen im Support. Welche Notiz gibt das Gespräch richtig wieder?",
+        "en": "You’re handing this case over to another support agent. Which note accurately summarizes the call?"
+      },
+      "sourceKo": "",
+      "modelKo": "재설치 후에도 멈춘다. 저장 여부는 모른다. 버전과 멈춘 시각을 받아 저장 요청을 확인한다.",
+      "feedback": {
+        "ko": "이용자는 앱을 다시 설치했지만 저장 버튼을 누르면 여전히 화면이 멈춥니다. 글이 저장됐는지는 모릅니다. 상담원은 앱 버전과 멈춘 시각을 받아 저장 요청이 들어왔는지 확인할 예정입니다.",
+        "de": "Auch nach der Neuinstallation friert die App beim Speichern ein. Ob der Text gespeichert wurde, ist offen. Der Support braucht die App-Version und den Zeitpunkt, zu dem der Bildschirm einfror, um den Eingang der Speicheranfrage zu prüfen.",
+        "en": "The app still freezes when the user tries to save after reinstalling it. The user doesn’t know whether the text was saved. Support will use the app version and the time of the freeze to check whether a save request came through."
+      },
+      "choices": [
+        "재시작 후에도 멈춘다. 전송 여부는 모른다. 파일 이름과 보낸 시각을 받아 전송 기록을 확인한다.",
+        "재설치 후에도 멈춘다. 저장 여부는 모른다. 버전과 멈춘 시각을 받아 저장 요청을 확인한다.",
+        "업데이트 후에도 멈춘다. 백업 여부는 모른다. 계정 이름과 작업 시각을 받아 백업 기록을 확인한다."
+      ],
+      "answerIndex": 1,
+      "audio": [
+        {
+          "textKo": "앱을 다시 설치하고도 저장 버튼을 누르면 화면이 멈춰요. 글이 저장됐는지는 모르겠어요.",
+          "speaker": "이용자",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "다시 설치는 하셨군요. 앱 버전과 화면이 멈춘 시각을 알려 주시면 저장 요청이 들어왔는지 확인해 볼게요.",
+          "speaker": "상담원",
+          "voice": "male",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ],
+  "L07.U01": [
+    {
+      "id": "L07.U01.extension.revise-impression",
+      "role": "objective",
+      "skill": "speaking",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "첫인상과 나중에 본 행동을 친구에게 들려주세요. 마지막 질문에도 답하세요. 녹음에서 어느 말 뒤에 쉬면 관찰과 해석이 구별되는지 확인하세요.",
+        "de": "Erzähl von deinem ersten Eindruck und der späteren Beobachtung. Antworte auf die Frage. Hör in deiner Aufnahme, an welcher Pause man Beobachtung und Deutung unterscheiden kann.",
+        "en": "Tell a friend your first impression and what you observed later. Answer the question, then listen for a pause that helps distinguish observation from interpretation."
+      },
+      "sourceKo": "동아리 메모\n처음: 지호는 모임에서 말을 거의 하지 않았다.\n나중: 발표가 막힌 친구에게 자기 자료를 조용히 건넸다.\n질문: 원래 낯을 가리는 사람이라고 할 수 있을까?",
+      "modelKo": "처음에는 지호가 낯을 가리는 줄 알았어요. 그런데 친구에게 자료를 건네는 모습을 보니 조용히 도와주는 사람이구나 싶었어요. 한 번 말이 없었다고 평소 성격까지 알 수는 없어요.",
+      "feedback": {
+        "ko": "‘그런데’ 뒤에 새 행동을 들려주고 ‘싶었어요’로 해석을 나타냈나요? 녹음을 들어 보고 두 부분이 붙어 들리면 쉬는 곳을 바꿔 보세요.",
+        "de": "Schilderst du nach 그런데 eine Handlung? Markierst du mit 싶었어요 deine Deutung? Wenn die Teile verschwimmen, probier die Pause an einer anderen Stelle.",
+        "en": "After 그런데, do you describe an action? Does 싶었어요 mark it as your interpretation? If the parts run together, try moving the pause."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L09.U07": [
+    {
+      "id": "L09.U07.extension.film-edit",
+      "role": "objective",
+      "skill": "listening",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "두 영화평을 듣고 컷 카드를 상영 순서대로 적으세요. 평론가마다 어떤 화면에서 무엇을 읽었나요? 같은 생략이 한 사람에게는 장점, 다른 사람에게는 아쉬움이 된 이유를 설명하세요.",
+        "de": "Hör die beiden Filmkritiken. Ordne die Einstellungskarten in der Reihenfolge des Films. An welchem Bild macht jede Person ihr Urteil fest? Erkläre, warum dieselbe Auslassung einmal überzeugt und einmal enttäuscht.",
+        "en": "Listen to both film reviews and put the shot cards in screening order. Which image does each critic use as evidence? Explain why the same omission worked for one critic and disappointed the other."
+      },
+      "sourceKo": "〈유리문〉 편집용 컷 카드 · 세 컷의 순서를 섞어 놓았습니다.\nㄱ　거리 쪽에서 종이를 든 손이 보인다. 종이에 쓴 글은 보이지 않는다.\nㄴ　닫힌 가게 안. 유리문을 두드리는 소리가 난다. 밖에 누가 있는지는 보이지 않는다.\nㄷ　문이 열리는 순간 화면이 검게 바뀐다.",
+      "modelKo": "ㄴ → ㄱ → ㄷ. 첫 평론가는 거리 쪽으로 옮겨도 종이 내용이 보이지 않아 인물의 사정을 단정하지 않게 됐다고 한다. 둘째는 문이 열리자마자 화면이 끊겨 선택의 결과까지 긴장이 이어지지 못했다고 본다.",
+      "feedback": {
+        "ko": "세 컷을 배열한 뒤 두 사람의 근거를 각각 확인하세요. 종이 내용을 끝내 보여 주지 않은 점은 첫 평론가가, 문이 열리며 바로 끊긴 점은 둘째가 짚었습니다.",
+        "de": "Prüfe nach der Reihenfolge auch die Begründungen. Die erste Stimme verweist auf die unlesbare Botschaft, die zweite auf den Schnitt genau beim Öffnen der Tür.",
+        "en": "After ordering the shots, check the two reasons. The first critic points to the hidden message. The second points to the cut just as the door opens."
+      },
+      "audio": [
+        {
+          "textKo": "처음에는 가게 안에서 문을 두드리는 소리만 들리죠. 카메라가 마지막에야 거리로 옮겨 가는데, 그때도 종이의 내용은 보이지 않아요. 저는 그 생략 덕에 인물의 사정을 함부로 짐작하지 않게 됐어요.",
+          "speaker": "평론가 가",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "전 같은 생략이 아쉬웠습니다. 문이 열리자마자 화면이 꺼지니 앞에서 쌓아 놓은 긴장이 선택의 결과까지 이어지지 못했어요.",
+          "speaker": "평론가 나",
+          "voice": "male",
+          "pauseMs": 500
+        }
+      ],
+      "sourceImage": "assets/data/course_visuals/glass_door_shots.png"
+    }
+  ],
+  "L09.U02": [
+    {
+      "id": "L09.U02.extension.hear-proposal",
+      "role": "objective",
+      "skill": "listening",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "회의를 듣고 메모에서 잘못 확정한 내용을 바로잡으세요. 마지막 발화에서 들린 말끝을 한 곳 인용하고, 제안이 어떻게 들렸는지 실제 들은 쉼·속도·높낮이 중 한 가지와 연결하세요.",
+        "de": "Korrigiere nach dem Hören den voreiligen Beschluss in der Notiz. Zitiere eine Endung aus dem letzten Beitrag und verbinde ihre Bedeutung mit einer Pause, dem Tempo oder dem Tonhöhenverlauf, wie du ihn tatsächlich gehört hast.",
+        "en": "Listen and correct the decision the note treats as final. Quote an ending from the last turn. Relate the proposal to a pause, change of pace or pitch that you actually heard."
+      },
+      "sourceKo": "인수인계 메모 · 교육 요일을 매주 바꾸기로 했다.",
+      "modelKo": "요일 변경은 장비를 처음 쓰는 주에만 나온 제안이고 합의한 날짜는 없다. ‘바꿀까요?’는 확정 통보보다 의견을 묻는 말이다. 예를 들어 ‘주만’ 뒤에 잠깐 쉰 것이 들렸다면 예외 범위를 짚어 주는 단서로 해석할 수 있다.",
+      "feedback": {
+        "ko": "‘주만’과 ‘-ㄹ까요?’가 변경의 범위와 제안의 지위를 각각 드러냅니다. 실제로 들은 소리와 단어에서 알 수 있는 뜻을 구분하세요. 특정한 높낮이나 쉼만 정답으로 삼지 않습니다.",
+        "de": "주만 grenzt den Zeitraum ein, -ㄹ까요? kennzeichnet einen Vorschlag. Trenne sprachliche Form und tatsächlich gehörten Klang. Es ist kein bestimmter Tonhöhenverlauf vorgeschrieben.",
+        "en": "주만 limits the scope and -ㄹ까요? marks a proposal. Distinguish what the words tell you from what you actually heard. There is no prescribed pause or pitch contour."
+      },
+      "audio": [
+        {
+          "textKo": "수요일에 다 같이 나오면 새로 온 분들이 질문하기 편하겠어요.",
+          "speaker": "소피",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "그날은 제가 현장에 나가요. 다들 사무실에 계셔도 장비 설명은 어려운데요.",
+          "speaker": "현우",
+          "voice": "male",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "아, 그럼 장비를 처음 쓰는 주만 요일을 바꿀까요?",
+          "speaker": "소피",
+          "voice": "female",
+          "pauseMs": 500
+        }
+      ]
+    },
+    {
+      "id": "L09.U02.extension.seminar-briefing",
+      "role": "objective",
+      "skill": "speaking",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "연구실 새 구성원에게 일정 안내를 녹음하세요. 확정 사항과 제안을 서로 다른 말끝으로 구분하고, 담당자에게 미정인 요일을 질문하세요. 녹음을 듣고 세 부분이 구분되는지 확인하세요.",
+        "de": "Nimm eine Terminansage für neue Mitglieder des Labors auf. Unterscheide Festes und Vorgeschlagenes durch die Satzenden und frag die zuständige Person nach dem offenen Termin. Prüfe, ob die drei Teile hörbar sind.",
+        "en": "Record a scheduling briefing for new lab members. Use different endings for a decision and a proposal, then ask the coordinator about the unresolved day. Listen for all three parts."
+      },
+      "sourceKo": "연구실 세미나 일정 메모\n확정: 목요일 오후 세 시 발표\n제안: 실험 장비를 처음 쓰는 주만 실습일 변경\n미정: 새 실습 요일",
+      "modelKo": "목요일 오후 세 시 발표는 예정대로 진행합니다. 장비를 처음 쓰는 주에는 실습 요일을 조정하면 어떨까요? 담당자님, 옮긴다면 어느 요일이 가능할까요?",
+      "feedback": {
+        "ko": "발표 일정은 진술이고 실습일 변경은 제안입니다. 마지막에는 담당자에게 묻습니다. 녹음에서 청자가 세 의도를 구별할 수 있도록 말끝과 쉼을 확인하세요.",
+        "de": "Die Präsentation steht fest. Der Wechsel ist ein Vorschlag. Am Schluss folgt eine Frage. Achte beim Abhören auf Endungen und Pausen zwischen den drei Absichten.",
+        "en": "The presentation is confirmed, the change is proposed and the last part is a question. Listen for endings and pauses that distinguish the three intentions."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L09.U09": [
+    {
+      "id": "L09.U09.extension.opinion-under-objection",
+      "role": "objective",
+      "skill": "speaking",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "운영안을 지지하거나 수정해 약 1분 동안 녹음하세요. 반론을 요약하고 자기 경험 하나로 답한 뒤, 어떤 조건이라면 입장을 바꿀지도 말하세요. 다시 들으며 말이 끊긴 부분을 짧게 바꿔 보세요.",
+        "de": "Sprich etwa eine Minute lang für oder gegen den Vorschlag. Fass den Einwand zusammen, antworte mit einer eigenen Erfahrung und nenne einen Grund, deine Haltung zu ändern. Hör nach, wo du ins Stocken gerätst.",
+        "en": "Record about a minute supporting or revising the proposal. Summarize the objection, respond with an experience and say what might change your view. Listen back for a place where you lost your flow."
+      },
+      "sourceKo": "동아리 자유 시간 운영안\n가: 한 시간 동안 아무 일정도 잡지 말자.\n나: 처음 온 사람은 무엇을 할지 몰라 혼자 있을 수도 있어.",
+      "modelKo": "저는 자유 시간을 두되 선택할 수 있는 산책 모임을 하나 열고 싶습니다. 새로 온 분이 혼자 남을 수 있다는 걱정은 이해합니다. 저도 처음 간 모임에서 누가 옆에 있다는 것만으로 편해졌습니다. 그래도 혼자 쉬고 싶은 분이 많다면 산책은 희망자끼리만 하면 좋겠습니다.",
+      "feedback": {
+        "ko": "입장, 상대의 걱정, 경험, 조건을 들을 수 있나요? 끊긴 곳에서 처음부터 반복하기보다 ‘제가 말하고 싶은 건’처럼 요지를 바꾸어 말해 보세요.",
+        "de": "Sind Position, Einwand, Erfahrung und Bedingung zu hören? Wenn du stockst, versuch den Gedanken neu zu formulieren, statt ganz von vorn zu beginnen.",
+        "en": "Can you hear your position, the objection, your experience and a condition? If you hesitate, try rephrasing the thought without restarting the whole response."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L11.U04": [
+    {
+      "id": "L11.U04.extension.compare-professional-claims",
+      "role": "objective",
+      "skill": "listening",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "두 업무 대화를 듣고 검토표를 채우세요. 각 분야에서 관찰과 아직 검증하지 않은 일반화를 구별하세요. 자신의 분야나 공부하는 분야에서 비슷한 자료가 필요할 질문도 하나 만드세요.",
+        "de": "Hör die Gespräche aus Produktentwicklung und Servicebetrieb. Halte für beide den Befund, die offene Frage und einen nächsten Prüfschritt fest. Formuliere dann für dein eigenes Fach eine vergleichbare Frage.",
+        "en": "Listen to the product-design and service-operations conversations. For each, identify a finding, an open question and a next check. Add a comparable evidence question from your own field of work or study."
+      },
+      "sourceKo": "업무 검토표\n제품 설계 / 서비스 운영\n각 분야에서 확인된 현상 · 아직 정할 수 없는 것 · 다음 확인 조치",
+      "modelKo": "설계에서는 날짜가 잘 보여도 병을 든 채 판을 돌리기 어렵다는 한 사람의 관찰이 있다. 모든 이용자에게 같은지 추가 시험이 필요하다. 운영팀은 복구 시각을 두 번 틀렸으며 원인도 조사 중이다. 네 시 점검 뒤 확인된 사실을 다시 알릴 수 있다. 교육 분야라면 한 학생의 불편이 학급 전체에서도 반복되는지 물을 수 있다.",
+      "feedback": {
+        "ko": "한 사용자의 조작 실패를 빈도 통계로 바꾸거나 네 시를 복구 약속으로 쓰지 않았나요? 자기 분야 질문에는 이미 아는 것과 더 수집할 자료를 함께 밝히세요.",
+        "de": "Eine Person meldet ein Bedienproblem. Vier Uhr ist eine Prüfung, kein zugesagter Wiederanlauf. Benenne für deine Fachfrage auch, welche Belege noch fehlen.",
+        "en": "One user reports an operating problem. Four o’clock is a check, not a recovery promise. For your own field, name the evidence you would still need."
+      },
+      "audio": [
+        {
+          "textKo": "처음 병을 연 날짜를 잊지 않도록 뚜껑에 돌리는 표시판을 붙였어요. 종이 메모는 냉장고 안에서 젖곤 했거든요.",
+          "speaker": "개발자",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "날짜는 잘 보여요. 그런데 병을 든 채로는 판을 못 돌리겠더라고요. 컵에 따르고 나면 날짜 맞추는 걸 깜빡하게 돼요.",
+          "speaker": "시험 사용자",
+          "voice": "male",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "복구 시간을 이미 두 번 틀렸어요. 원인도 조사 중이니 이번엔 시각을 빼는 게 좋겠습니다.",
+          "speaker": "운영팀",
+          "voice": "male",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "복구 시각은 못 박을 수 없겠죠. 하지만 다음 안내가 언제 나올지도 모르면 같은 문의가 계속 돌아옵니다.",
+          "speaker": "상담팀",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "다음 점검은 네 시입니다. 그 직후에 확인된 내용을 한 번 더 알리는 건 가능해요.",
+          "speaker": "운영팀",
+          "voice": "male",
+          "pauseMs": 500
+        }
+      ]
+    },
+    {
+      "id": "L11.U04.extension.field-transfer-brief",
+      "role": "objective",
+      "skill": "speaking",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "두 분야 중 하나를 골라 해당 분야의 담당자로서 녹음하세요. 자료로 답할 수 있는 질문과 답할 수 없는 질문을 나누어 설명하고, 자기 전공이나 직무에서 다른 소재 하나를 골라 같은 구분으로 후속 조사 방법을 제안하세요.",
+        "de": "Übernimm für einen Fall die fachliche Leitung. Erkläre in deiner Aufnahme, welche Frage die Daten beantworten und welche offenbleibt. Übertrage das auf ein anderes Thema aus deinem Fach und schlag eine Untersuchung vor.",
+        "en": "Choose one case and record a briefing as its specialist. Distinguish a question the figures answer from one they leave open. Apply that distinction to a different topic in your own field and propose a follow-up investigation."
+      },
+      "sourceKo": "전문가 회의용 자료\n배달 배정: 전체 대기 평균은 짧아졌다. 개인 기록은 제공되지 않았다.\n교육 지원: 전체 상담 대기는 줄었다. 야간반의 대기는 따로 집계하지 않았다.",
+      "modelKo": "교육 지원에서는 전체 상담 대기가 줄었다고 보고할 수 있습니다. 야간반도 빨라졌다고 하려면 반별 자료가 필요합니다. 제가 공부하는 통계에서도 전체 오차가 줄었다고 해서 작은 집단의 예측까지 개선됐다고 단정하지 않습니다. 집단별 표본 수와 오차를 함께 살펴보겠습니다.",
+      "feedback": {
+        "ko": "전체와 집단을 나누고 자기 분야의 두 번째 소재를 구체화했나요? 요청할 자료, 분석 단위와 그 이유가 녹음에 들려야 합니다.",
+        "de": "Unterscheide Gesamtwert und Teilgruppe. Benenne bei deinem eigenen Fachthema Daten, Untersuchungseinheit und Grund für die Prüfung.",
+        "en": "Separate the overall result from the subgroup. In the example from your field, identify the data, the unit of analysis and why it matters."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L12.U04": [
+    {
+      "id": "L12.U04.extension.formal-briefing-and-hearing",
+      "role": "objective",
+      "skill": "listening",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "서비스 중단 회의와 공청회 발언을 듣고 두 기록을 작성하세요. 첫 회의의 실제 안내 약속과 공청회의 첫 질문·후속 반론을 구분하고, 아직 결정하지 않은 사항을 각각 적으세요.",
+        "de": "Hör die Störungsbesprechung und die Fragen der Anhörung. Halte die mögliche Zusage im ersten Fall und die Frage samt Einwand im zweiten fest. Nenne in beiden Fällen eine offene Entscheidung.",
+        "en": "Listen to the outage meeting and the hearing questions. Record the communication commitment in the first and the opening question and objection in the second. Identify an unresolved issue in each."
+      },
+      "sourceKo": "회의 기록 분류표\n첫 회의: 합의할 수 있는 안내 / 아직 약속할 수 없는 결과\n둘째 회의: 위원이 제기한 쟁점 / 뒤따르는 반론",
+      "modelKo": "중단 회의에서는 네 시 점검 직후 확인한 내용을 알릴 수 있지만 복구 시각은 모른다. 공청회 위원은 업체가 순위 하락을 이해하도록 어디까지 공개할지 묻고, 규칙 악용을 어떻게 막을지 되묻는다. 공개 범위를 결정하거나 특정 계산식을 발표한 발언은 없다.",
+      "feedback": {
+        "ko": "서비스 팀은 점검 직후 경과를 알릴 수 있다고 했습니다. 위원은 공개 범위와 조작 위험을 물었습니다. 공청회의 질문을 이미 합의한 정책으로 적지 않았나요?",
+        "de": "Das erste Team kann nach der Prüfung berichten. Die Fragen der Anhörung betreffen Offenlegung und Manipulation. Aus diesen Fragen folgt noch keine beschlossene Richtlinie.",
+        "en": "The service team can give an update after the check. The hearing questions concern disclosure and manipulation. Those questions do not establish an adopted policy."
+      },
+      "audio": [
+        {
+          "textKo": "복구 시간을 이미 두 번 틀렸어요. 원인도 조사 중이니 이번엔 시각을 빼는 게 좋겠습니다.",
+          "speaker": "운영팀",
+          "voice": "male",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "복구 시각은 못 박을 수 없겠죠. 하지만 다음 안내가 언제 나올지도 모르면 같은 문의가 계속 돌아옵니다.",
+          "speaker": "상담팀",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "다음 점검은 네 시입니다. 그 직후에 확인된 내용을 한 번 더 알리는 건 가능해요.",
+          "speaker": "운영팀",
+          "voice": "male",
+          "pauseMs": 500
+        },
+        {
+          "speaker": "위원",
+          "voice": "female",
+          "textKo": "입점 업체가 순위가 내려간 이유를 알 수 있도록 어디까지 공개해야 한다고 보십니까?",
+          "pauseMs": 500
+        },
+        {
+          "speaker": "위원",
+          "voice": "female",
+          "textKo": "기준을 알면 규칙을 악용하는 업체도 나올 텐데, 그 문제는 어떻게 보완하시겠습니까?",
+          "pauseMs": 500
+        }
+      ]
+    },
+    {
+      "id": "L12.U04.extension.two-formal-audiences",
+      "role": "objective",
+      "skill": "speaking",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "같은 안건으로 운영회의 보고와 공개 설명회 발언을 이어서 녹음하세요. 내부 보고에는 추가로 볼 기록을, 공개 발언에는 자료에 정해진 다음 안내 시각을 제시하세요. 원인을 단정하지 말고 예상 질문 하나에도 답하세요.",
+        "de": "Nimm zuerst einen internen Bericht, dann eine öffentliche Auskunft zum selben Fall auf. Nenne intern die noch benötigten Protokolle und öffentlich den im Material festgelegten Zeitpunkt der nächsten Information. Beantworte eine mögliche Rückfrage, ohne eine Ursache vorwegzunehmen.",
+        "en": "Record an internal briefing followed by a public statement on the same case. Identify logs to investigate internally. In the public statement, give the time of the next update specified in the notes. Answer one likely question without claiming the cause is known."
+      },
+      "sourceKo": "공공도서관 전자자료 예약 시스템 시범 운영\n회의 자료: 신청 40건 중 8건이 지연됨. 지연 원인은 조사 중.\n다음 경과 안내: 오늘 오후 5시\n요구: 운영회의에는 조사 계획을, 공개 설명회에는 확인된 사실과 다음 안내 시점을 제시.",
+      "modelKo": "운영위원 여러분, 신청 마흔 건 중 여덟 건이 지연됐습니다. 접수와 승인 시각을 대조해 지연 구간을 확인하겠습니다. 이용자 여러분께도 확인된 상황을 알려 드립니다. 원인은 조사 중이며 오늘 오후 다섯 시에 조사 경과를 다시 안내하겠습니다. 언제 정상화되느냐고 물으실 수 있으나 현재는 복구 시각을 확정하기 어렵습니다.",
+      "feedback": {
+        "ko": "운영회의와 공개 설명회의 청중이 달라지면서 자료·격식·다음 행동도 달라졌나요? 안내할 시각을 정상화 시각으로 약속하지 않았는지 녹음을 확인하세요.",
+        "de": "Ändern sich Inhalt und Register mit dem Publikum? Prüfe, dass du den Zeitpunkt der nächsten Information nicht als Ende der Störung versprichst.",
+        "en": "Did your evidence, register and next step fit each audience? Check that the time of the next update did not become a promise that the problem would be fixed by then."
+      },
+      "responseMode": "recorded"
+    }
+  ],
+  "L11.U02": [
+    {
+      "id": "L11.U02.extension.lecture-argument-map",
+      "role": "objective",
+      "skill": "listening",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "강연에서 과거 사례, 현재의 반례, 다음 관찰을 연결하세요. 번호표를 반긴 사람의 말만으로 어떤 결론이 나오지 않는지 설명하고 관찰 결과에 따라 제안을 어떻게 바꿀지도 쓰세요.",
+        "de": "Rekonstruiere aus dem Vortrag die frühere Praxis, das Gegenbeispiel und den geplanten Test. Welcher Schluss folgt nicht aus der positiven Reaktion? Wie könnte der Test den Vorschlag verändern?",
+        "en": "Connect the past practice, the counterexample and the planned test in the lecture. What conclusion does the favorable reaction fail to establish? Explain how the test could change the proposal."
+      },
+      "sourceKo": "강연 논증 메모\n주장 → 반례 → 제안 → 아직 확인할 결과",
+      "modelKo": "옛 번호표가 반갑다는 반응은 모든 초행자가 공구를 찾는다는 증거가 아니다. 처음 온 사람은 선반을 몰라 기다렸다. 화자는 번호 옆에 그림을 붙인 뒤 설명 없이 찾는지 보려 한다. 여전히 찾지 못한다면 그림의 위치나 선반 표시를 고쳐 다시 관찰할 수 있다.",
+      "feedback": {
+        "ko": "긍정적 반응은 정서이고 초행자의 실패는 이용 관찰입니다. 강연의 계획과 자신이 덧붙인 조건부 대안을 구별했나요?",
+        "de": "Die positive Reaktion betrifft ein Gefühl, der erste Besuch eine beobachtete Schwierigkeit. Trenne den geplanten Test von deinem eigenen bedingten Vorschlag.",
+        "en": "The favorable reaction is an emotion, while the first visit supplies an observed difficulty. Separate the speaker’s planned test from your own conditional next step."
+      },
+      "audio": [
+        {
+          "textKo": "오래된 세탁소를 동네 공구 대여소로 바꾼 사례를 보겠습니다. 바뀐 간판 사진만 보면 세탁소가 사라지고 대여소가 들어선 셈이지요. 그런데 안에 들어가면 예전 번호표가 남아 있습니다. 주인은 손님이 맡긴 옷에 번호를 붙이고 같은 번호표를 건네곤 했습니다. 지금은 같은 방법으로 빌린 공구의 번호를 알려 줍니다. 이 번호표가 반갑다는 주민도 있습니다. 그렇다고 누구나 쉽게 쓸까요? 처음 온 사람은 번호표만 들고 어느 선반으로 가야 할지 몰라 입구에서 기다렸습니다. 제 요점은 낡은 것을 지키느냐 버리느냐 둘 중 하나를 고르자는 게 아닙니다. 남겨 둔 방식이 처음 온 사람에게도 읽히게 할 수 있는지 보자는 겁니다. 다음 방문 때 저는 번호 옆에 선반 그림을 붙인 뒤, 설명을 듣지 않은 사람이 혼자 공구를 찾는지 살펴볼 생각입니다.",
+          "speaker": "낭독",
+          "voice": "female",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ],
+  "L12.U11": [
+    {
+      "id": "L12.U11.extension.hear-critical-voices",
+      "role": "objective",
+      "skill": "listening",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "같은 영화를 평한 두 사람을 듣고 시점·생략·컷을 둘러싼 근거를 구별하세요. 각 화자의 한 구절을 골라 실제로 들린 쉼, 속도 또는 높낮이가 해석에 어떤 영향을 주었는지 비교하세요.",
+        "de": "Vergleiche, wie die beiden Kritiken Perspektive, Auslassung und Schnitt begründen. Wähle je eine kurze Passage. Beschreibe an tatsächlich gehörten Pausen, Tempo oder Tonhöhe, wie du die Haltung verstanden hast.",
+        "en": "Compare the critics’ evidence about perspective, omission and the cut. Choose a phrase from each. Explain how a pause, pace or pitch you actually heard affected your reading of their stances."
+      },
+      "sourceKo": "청취 노트\n평론가 가 / 평론가 나\n① 인용한 화면 ② 주장 ③ 실제 들은 말소리와 해석",
+      "modelKo": "첫 평론가는 ‘종이의 내용은 보이지 않아요’를 근거로 섣부른 판단을 늦춘 효과를 말한다. 가령 ‘보이지 않아요’ 앞에서 잠시 멈춘 것이 들렸다면 감춰진 내용에 주목하게 하는 쉼으로 읽을 수 있다. 둘째 평론가는 ‘문이 열리자마자 화면이 꺼지니’라는 컷에서 긴장이 이어지지 못했다고 본다. ‘열리자마자’가 두드러져 들렸다면 화면이 갑자기 끊긴 데 대한 아쉬움이 강조된 것으로 읽을 수 있다.",
+      "feedback": {
+        "ko": "두 사람의 주장을 바꿔 쓰지 않았나요? 전문 용어와 장면 근거를 적고 화자마다 실제 들은 특징을 한 곳씩 짚으세요. 초점이 다르다고 해서 각 화자의 평소 말투까지 알 수 있는 것은 아닙니다.",
+        "de": "Belege jede Position an der Szene und beschreibe bei jeder Stimme ein wirklich gehörtes Merkmal. Eine einzelne Äußerung belegt keinen dauerhaften persönlichen Sprechstil.",
+        "en": "Support each stance with a scene detail and identify one feature you really heard in each voice. A single utterance does not establish a habitual speaking style."
+      },
+      "audio": [
+        {
+          "textKo": "처음에는 가게 안에서 문을 두드리는 소리만 들리죠. 카메라가 마지막에야 거리로 옮겨 가는데, 그때도 종이의 내용은 보이지 않아요. 저는 그 생략 덕에 인물의 사정을 함부로 짐작하지 않게 됐어요.",
+          "speaker": "평론가 가",
+          "voice": "female",
+          "pauseMs": 500
+        },
+        {
+          "textKo": "전 같은 생략이 아쉬웠습니다. 문이 열리자마자 화면이 꺼지니 앞에서 쌓아 놓은 긴장이 선택의 결과까지 이어지지 못했어요.",
+          "speaker": "평론가 나",
+          "voice": "male",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ],
+  "L11.U09": [
+    {
+      "id": "L11.U09.extension.negotiate-credit",
+      "role": "objective",
+      "skill": "speaking",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "전시 담당자와 두 차례 의견을 교환하세요. 먼저 새 조건에 맞는 표기안을 내고 확인 질문을 하세요. 이어지는 반론을 자기 말로 짚고 처음 제안의 조건 하나를 수정하거나 근거를 들어 유지하세요. 동료와 함께라면 서로 다른 반론으로 역할을 바꾸어 보세요.",
+        "de": "Verhandle in zwei Gesprächsrunden mit der Ausstellungsleitung. Mach zunächst einen Vorschlag und stell eine Rückfrage. Fass dann den Einwand zusammen und ändere eine Bedingung oder begründe, warum sie bleiben soll. Mit einem Partner könnt ihr anschließend die Rollen und Einwände wechseln.",
+        "en": "Negotiate with the exhibition coordinator over two turns. Propose a credit and ask a clarifying question. Then paraphrase the objection and revise one condition or explain why you would keep it. With a partner, switch roles and try a different objection."
+      },
+      "sourceKo": "새 전시 조건\n작품 옆에는 한 줄만 쓸 수 있다. 종이 안내지에는 자세한 설명을 넣을 수 있다.\n작가 두 사람은 표기 방식을 아직 확인하지 않았다.",
+      "modelKo": "밑그림과 최종 선택·채색을 나누어 쓰자는 의견입니다. 두 분이 공개할 이름과 역할을 함께 확인했습니까?\n긴 설명은 읽기 어렵다는 걱정이시군요. 그러면 벽에는 이름과 역할만 한 줄로 쓰고 과정은 안내지에 싣겠습니다. 인쇄 전에는 두 분에게 이 방식으로 소개해도 될지 확인합시다.",
+      "feedback": {
+        "ko": "상대가 지적한 길이의 제약이 두 번째 제안에 실제로 반영됐나요? 마지막에 무엇을 합의할 수 있고 누구의 확인이 남았는지 들어 보세요.",
+        "de": "Hörst du, wie die Längenbegrenzung den zweiten Vorschlag verändert? Was könnt ihr vereinbaren und wessen Bestätigung fehlt noch?",
+        "en": "Can you hear how the length objection shapes your second proposal? What can you agree on, and whose approval is still needed?"
+      },
+      "responseMode": "recorded",
+      "partnerAudio": [
+        {
+          "speaker": "전시 담당자",
+          "voice": "female",
+          "textKo": "밑그림을 그린 사람과 그 그림으로 최종 작품을 만든 사람이 달라요. 전시장에는 두 사람을 어떻게 표시하면 좋을까요?",
+          "pauseMs": 500
+        },
+        {
+          "speaker": "전시 담당자",
+          "voice": "female",
+          "textKo": "벽에 붙이는 설명이 길면 관람객들이 읽기 어려워요. 표기를 줄여도 두 사람의 기여가 보이게 할 방법이 있을까요?",
+          "pauseMs": 500
+        }
+      ]
+    }
+  ],
+  "L12.U10": [
+    {
+      "id": "L12.U10.extension.register-prosody-transfer",
+      "role": "objective",
+      "skill": "speaking",
+      "kind": "selfCheck",
+      "prompt": {
+        "ko": "학술 세미나 발언을 녹음하세요. ‘컷’과 ‘시점’을 써서 관찰을 보고하고, 해석은 유보하며, 동료에게 열린 질문을 던지세요. 재생하며 어느 구절의 강조·속도를 바꾸면 세 의도가 더 분명해질지 정한 뒤 다시 말해 보세요.",
+        "de": "Nimm einen Seminarbeitrag mit den Begriffen 컷 und 시점 auf. Berichte einen Befund, kennzeichne eine vorläufige Deutung und stell eine offene Frage. Hör die Aufnahme an und sprich die Stelle mit veränderter Betonung oder verändertem Tempo erneut.",
+        "en": "Record a seminar comment using 컷 and 시점. State an observation, offer a tentative interpretation and ask an open question. Listen back and repeat a phrase with adjusted stress or pace to make the three intentions clearer."
+      },
+      "sourceKo": "학술 영화 세미나 발언 카드\n관찰: 마지막 컷은 문이 열릴 때 끝난다.\n해석: 관객이 인물의 선택을 아직 판단하기 어렵다.\n토론: 다른 해석을 묻는다.",
+      "modelKo": "마지막 컷은 문이 열리는 순간 끝납니다. 시점이 거리로 옮겨졌어도 인물의 선택을 판단하기에는 이른 듯합니다. 여러분은 이 장면의 끝을 어떻게 읽으십니까?",
+      "feedback": {
+        "ko": "단정하는 보고·유보하는 해석·의견을 여는 질문이 각기 들리나요? 첫 녹음에서 두 기능이 비슷하게 들린 구절을 골라 말의 세기나 속도를 조절해 보세요.",
+        "de": "Lassen sich Befund, vorsichtige Deutung und Einladung zur Diskussion hören? Nimm eine Stelle erneut auf und variiere Betonung oder Tempo gezielt.",
+        "en": "Can a listener distinguish the finding, the tentative reading and the invitation to discuss? Try one phrase again with a deliberate change in stress or pace."
+      },
+      "responseMode": "recorded"
+    }
+  ]
+}

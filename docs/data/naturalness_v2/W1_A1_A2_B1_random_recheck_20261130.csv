@@ -1,0 +1,31 @@
+commit,level,id,korean,verdict,codes,reason,changed_fields
+c77b2480856052d50c561326c7c69a89873717bc,A1,vocab_a1_0838,아,KEEP,,사과와 응답의 순서가 세 언어에서 일치한다. 빈칸 연습은 첫 발화를 맥락으로 쓴다.,{}
+c77b2480856052d50c561326c7c69a89873717bc,A1,vocab_a1_0648,유명,KEEP,,유명하다의 실제 활용과 가수 문맥이 일치한다. DE 문장의 성별은 원문만으로 확인할 수 없다.,{}
+c77b2480856052d50c561326c7c69a89873717bc,A1,vocab_a1_0694,아르바이트,KEEP,,편의점에서 하는 아르바이트와 세 언어의 고용 표현이 일치한다.,{}
+c77b2480856052d50c561326c7c69a89873717bc,A1,vocab_a1_0167,잘 자요,FIX_DE_EN,,수고했다는 격려를 성과에 대한 진술에서 노력에 대한 말로 수정한다.,"{""example_german"": ""Du hast dir heute viel Mühe gegeben. Schlaf gut."", ""example_english"": ""You worked hard today. Sleep well.""}"
+c77b2480856052d50c561326c7c69a89873717bc,A1,vocab_a1_0451,내리다,KEEP,,다음 역에서 하차하는 의미와 이동 문맥이 직접 일치한다.,{}
+c77b2480856052d50c561326c7c69a89873717bc,A1,vocab_a1_0466,케이크,KEEP,,오늘 먹을 케이크라는 시간·대상이 세 언어에서 일치한다.,{}
+c77b2480856052d50c561326c7c69a89873717bc,A1,vocab_a1_0635,불,KEEP,,불이 났다는 사건과 산이라는 장소가 일치한다.,{}
+c77b2480856052d50c561326c7c69a89873717bc,A1,vocab_a1_0658,준비,FIX_DE_EN,,내일 준비한다는 기존 읽기를 자연스러운 DE·EN 어순으로 표현한다.,"{""example_german"": ""Morgen bereite ich die Reise vor."", ""example_english"": ""Tomorrow I'll prepare for the trip.""}"
+c77b2480856052d50c561326c7c69a89873717bc,A1,vocab_a1_0721,들다,FIX_DE,,예문에서 가방을 드는 용법을 DE 표제어 뜻에도 포함한다.,"{""german"": ""halten, tragen""}"
+c77b2480856052d50c561326c7c69a89873717bc,A1,vocab_a1_0544,프랑스,KEEP,,거주 의향과 장소가 자연스럽게 일치한다.,{}
+c77b2480856052d50c561326c7c69a89873717bc,A2,vocab_a2_0543,입학,KEEP,,초등학교 입학을 독일어 einschulen과 미국 영어 start elementary school로 맞췄다.,{}
+c77b2480856052d50c561326c7c69a89873717bc,A2,vocab_a2_0624,청소년,KEEP,,도서관의 인기가 있는 대상과 강도가 일치한다.,{}
+c77b2480856052d50c561326c7c69a89873717bc,A2,vocab_a2_0625,교사,FIX_DE,,친구의 성별을 특정할 근거가 없어 원문에 주어진 직업과 친분만 남긴다.,"{""example_german"": ""Hyuna, eine befreundete Lehrkraft unterrichtet an einer Grundschule.""}"
+c77b2480856052d50c561326c7c69a89873717bc,A2,vocab_a1_0373,승차,KEEP,,문이 열리는 조건과 정중한 탑승 지시를 보존한다.,{}
+c77b2480856052d50c561326c7c69a89873717bc,A2,vocab_a2_0717,잘못하다,FIX_EN,,"계산 실수와 1,000원 초과 지불을 더 자연스럽게 연결한다.","{""example_english"": ""I miscalculated and paid a thousand won too much.""}"
+c77b2480856052d50c561326c7c69a89873717bc,A2,vocab_a2_0246,교과서,KEEP,,펼칠 책·쪽수·교실 지시가 일치한다.,{}
+c77b2480856052d50c561326c7c69a89873717bc,A2,vocab_a2_0503,두껍다,KEEP,,두꺼운 코트와 따뜻함이 일치한다.,{}
+c77b2480856052d50c561326c7c69a89873717bc,A2,vocab_a1_0276,성묘,FIX_EN,,성묘의 행위를 영어에서 자연스럽게 표현한다.,"{""example_english"": ""I wore comfortable shoes to pay my respects at the grave.""}"
+c77b2480856052d50c561326c7c69a89873717bc,A2,vocab_a2_0207,화분,KEEP,,창가에 놓인 화분 세 개가 일치한다.,{}
+c77b2480856052d50c561326c7c69a89873717bc,A2,vocab_a2_0400,유산소,FIX_KO_DE_EN,,호흡이 다시 편해지는 뜻을 자연스러운 한국어로 표현했다. 빈칸 정답 유산소를 유지한다.,"{""example_korean"": ""유산소 운동 뒤에는 숨이 다시 편해져요."", ""example_german"": ""Nach dem Ausdauertraining fällt mir das Atmen wieder leichter."", ""example_english"": ""After cardio, it's easier to breathe again.""}"
+c77b2480856052d50c561326c7c69a89873717bc,B1,vocab_b1_0445,재방문,FIX_KO_DE_EN,,방문을 잡다 대신 재방문 날짜를 잡는다고 표현한다. 부품 부재의 과거 시점을 맞췄다.,"{""example_korean"": ""부품이 없어서 재방문 날짜를 잡았어요."", ""example_german"": ""Das Teil war nicht verfügbar, also habe ich einen weiteren Besuch vereinbart."", ""example_english"": ""The part wasn't available, so I scheduled a return visit.""}"
+c77b2480856052d50c561326c7c69a89873717bc,B1,vocab_b1_0292,연봉 공개,FIX_DE_EN,,범위만 말한 연봉(연간 기준)을 두 번역에 명시한다.,"{""example_german"": ""Ich habe mein Jahresgehalt nicht offengelegt, sondern nur eine Spanne genannt."", ""example_english"": ""I gave a range for my annual salary without disclosing the exact amount.""}"
+c77b2480856052d50c561326c7c69a89873717bc,B1,vocab_b1_0416,봉사 시간,FIX_DE_EN,,표에 적는 행위를 enter in a table과 in die Tabelle eintragen으로 맞춘다.,"{""example_german"": ""Ich trage die Ehrenamtsstunden für diesen Monat in die Tabelle ein."", ""example_english"": ""I enter this month's volunteer hours in the table.""}"
+c77b2480856052d50c561326c7c69a89873717bc,B1,vocab_b1_0324,이불 개다,FIX_DE_EN,,이불 개기와 집을 나서는 순서를 번역에서 보존한다.,"{""example_german"": ""Morgens habe ich vor dem Rausgehen die Decke gefaltet und dafür ein Kompliment bekommen."", ""example_english"": ""I folded the bedding before I left that morning and got a compliment.""}"
+c77b2480856052d50c561326c7c69a89873717bc,B1,vocab_b1_0237,순간,KEEP,,순간을 잊을 수 없다는 불가능 양태가 일치한다.,{}
+c77b2480856052d50c561326c7c69a89873717bc,B1,vocab_a1_0232,백화점 상품권,FIX_DE,,보일 수 있다는 가능성 표현을 kann으로 보존한다.,"{""example_german"": ""Ein Kaufhausgutschein ist praktisch, kann aber unpersönlich wirken.""}"
+c77b2480856052d50c561326c7c69a89873717bc,B1,vocab_b1_0187,외식,FIX_DE_EN,,외식하기로 한 결정과 식당에 자리를 예약한 결과를 보존한다.,"{""example_german"": ""Wir essen heute mit der Familie auswärts, also habe ich einen Tisch reserviert."", ""example_english"": ""We decided to eat out with the family today, so I booked a table.""}"
+c77b2480856052d50c561326c7c69a89873717bc,B1,vocab_a1_0294,장난,FIX_DE,,발음을 따라 한 사람의 수를 원문에서 특정할 수 없다. zusammen 웃었다는 결과를 보존한다.,"{""example_german"": ""Jemand hat zum Spaß meine Aussprache nachgemacht, und wir haben zusammen gelacht.""}"
+c77b2480856052d50c561326c7c69a89873717bc,B1,vocab_a1_0229,받아 주세요,FIX_DE_EN,,제안을 받아 달라는 말투를 두 언어에서 자연스럽게 맞춘다.,"{""example_german"": ""Es ist nur eine Kleinigkeit. Bitte nehmen Sie das an."", ""example_english"": ""It's just a little something, but please accept it.""}"
+c77b2480856052d50c561326c7c69a89873717bc,B1,vocab_b1_0545,응급실,FIX_EN,,원문에 있던 밤이라는 시간대를 영어에 복원한다.,"{""example_english"": ""My stomach hurt so badly during the night that I went to the ER.""}"

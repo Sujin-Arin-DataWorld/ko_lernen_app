@@ -1,3 +1,4 @@
+import '../models/learner_level.dart';
 import '../models/curriculum.dart';
 import '../models/pack_progress.dart';
 import '../models/scenario.dart';
@@ -21,6 +22,29 @@ final class HangulIntroPick extends MissionPick {
   const HangulIntroPick({this.start});
 
   final HangulStartHome? start;
+}
+
+/// The current textbook lesson or checkpoint, resolved by workbook progress.
+final class WorkbookPick extends MissionPick {
+  const WorkbookPick({
+    required this.id,
+    required this.title,
+    required this.checkpoint,
+    required this.started,
+  });
+  final String id;
+  final CurriculumText title;
+  final bool checkpoint;
+  final bool started;
+  String get stageId => id.split('.').first;
+  int? get unitNumber => checkpoint ? null : int.tryParse(id.split('.U').last);
+
+  String? get sublevel {
+    if (!stageId.startsWith('L')) return null;
+    final n = int.tryParse(stageId.substring(1));
+    if (n == null || n < 1 || n > 12) return null;
+    return '${LearnerLevel.values[(n - 1) ~/ 2].display}.${n.isOdd ? 1 : 2}';
+  }
 }
 
 final class CoursePick extends MissionPick {
@@ -70,6 +94,7 @@ MissionPick? recommendMission({
   required int dueCount,
   required ({String id, LearnerLevel level})? scenario,
   required bool scenarioCompleted,
+  bool scenarioFromStudiedUnit = false,
   required LearnerLevel userLevel,
   int reviewThreshold = 10,
 }) {
@@ -142,7 +167,9 @@ MissionPick? recommendMission({
   }
   // ④ 시나리오 — R-REC 레벨 가드(H-6).
   final sc = scenario;
-  if (sc != null && !scenarioCompleted && sc.level.index <= userLevel.index) {
+  if (sc != null &&
+      !scenarioCompleted &&
+      (scenarioFromStudiedUnit || sc.level.index <= userLevel.index)) {
     return ScenarioPick(scenarioId: sc.id, level: sc.level);
   }
   return null;

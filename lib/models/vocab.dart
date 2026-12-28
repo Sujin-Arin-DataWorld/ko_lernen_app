@@ -4,6 +4,8 @@ class Vocab {
   /// Immutable source ID from the final `id` CSV column.
   final String _sourceId;
   final String korean;
+  final String voice;
+  final String courseUnitId;
   final String romanization;
   final String german;
   final String level;
@@ -33,6 +35,8 @@ class Vocab {
   const Vocab({
     String id = '',
     required this.korean,
+    this.voice = 'auto',
+    this.courseUnitId = '',
     required this.romanization,
     required this.german,
     required this.level,

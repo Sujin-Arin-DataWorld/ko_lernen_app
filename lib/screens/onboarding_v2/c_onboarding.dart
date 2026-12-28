@@ -13,6 +13,8 @@ import '../../widgets/sori/tokens.dart' show SoriBreakpoints, Spacing;
 import '../../widgets/sori/type_scale.dart';
 import '../../widgets/sori/window_class.dart';
 import 'c_intro_art.dart';
+import 'intro_action.dart';
+export 'intro_action.dart';
 import 'c_intro_reference_setup.dart';
 import 'c_intro_reference_companion.dart';
 import 'c_intro_reference_story.dart';
@@ -63,6 +65,16 @@ class COnboardingFrame extends StatelessWidget {
   /// The Einleitung no longer shows a visible "Zurück" action (Figma
   /// 2026-11-25); [onBack] stays reachable through the system back gesture.
   VoidCallback? get _visibleBack => null;
+
+  Widget get _continueAction => IntroActionWidth(
+    child: IntroAction(
+      key: continueKey,
+      label: continueLabel,
+      onTap: onContinue,
+      preserveImageAspect: true,
+      stableLabelCandidates: continueLabelCandidates,
+    ),
+  );
 
   @override
   Widget build(BuildContext context) => PopScope(
@@ -283,12 +295,7 @@ class COnboardingFrame extends StatelessWidget {
                           child: Column(
                             mainAxisSize: MainAxisSize.min,
                             children: [
-                              IntroAction(
-                                key: continueKey,
-                                label: continueLabel,
-                                onTap: onContinue,
-                                stableLabelCandidates: continueLabelCandidates,
-                              ),
+                              _continueAction,
                               if (_visibleBack != null) ...[
                                 SizedBox(height: backGap),
                                 SoriTextAction(
@@ -343,7 +350,11 @@ class COnboardingFrame extends StatelessWidget {
         : step == 7
         ? _IntroHero.naturalCompanionHeight(context, contentWidth)
         : 0.0;
-    final paperTop = step == 1 || step == 7 ? heroHeight : contentHeight;
+    // Let the footer paper overlap the opaque caption above it. Plaques of
+    // different natural heights must not expose the jade behind that join.
+    final paperTop = step == 1 || step == 7
+        ? heroHeight
+        : math.max(0.0, contentHeight - 16);
     final header = Padding(
       padding: const EdgeInsets.symmetric(horizontal: 12),
       child: _IntroHeader(
@@ -368,13 +379,7 @@ class COnboardingFrame extends StatelessWidget {
         ],
       ),
     );
-    final action = IntroAction(
-      key: continueKey,
-      label: continueLabel,
-      onTap: onContinue,
-      arrow: !compactFooter,
-      stableLabelCandidates: continueLabelCandidates,
-    );
+    final action = _continueAction;
 
     return Stack(
       children: [
@@ -486,7 +491,7 @@ class COnboardingFrame extends StatelessWidget {
                   ),
                 ),
                 Padding(
-                  padding: const EdgeInsets.fromLTRB(12, 6, 12, 6),
+                  padding: const EdgeInsets.fromLTRB(12, 6, 12, 16),
                   child: compactFooter
                       ? Row(
                           children: [
@@ -629,194 +634,6 @@ class CIntroText extends StatelessWidget {
   );
 }
 
-/// Whole generated button art behind an accessible, resizable native label.
-class IntroAction extends StatelessWidget {
-  const IntroAction({
-    super.key,
-    required this.label,
-    required this.onTap,
-    this.selected = false,
-    this.gold = true,
-    this.arrow = true,
-    this.stableLabelCandidates = const [],
-    this.compactGold = false,
-  });
-  final String label;
-  final VoidCallback? onTap;
-  final bool selected;
-  final bool gold;
-  final bool arrow;
-  final List<String> stableLabelCandidates;
-  final bool compactGold;
-
-  @override
-  Widget build(BuildContext context) => MergeSemantics(
-    child: Semantics(
-      button: true,
-      enabled: onTap != null,
-      selected: selected,
-      label: label,
-      onTap: onTap,
-      child: IntroPressable(
-        onTap: onTap,
-        pressScale: .995,
-        surfaceDepth: 0,
-        child: ExcludeSemantics(
-          child: Opacity(
-            opacity: onTap == null ? .48 : 1,
-            child: LayoutBuilder(
-              builder: (context, bounds) {
-                final large = !IntroLayout.usesReferenceText(context);
-                final fontSize = gold
-                    ? (arrow || compactGold ? 23.0 : 20.0)
-                    : 16.0;
-                final textStyle = IntroTypography.localized(
-                  context,
-                  IntroTypography.primaryAction(fontSize, gold),
-                );
-                var stableHeight = 0.0;
-                if (large && stableLabelCandidates.isNotEmpty) {
-                  for (final candidate in stableLabelCandidates) {
-                    final painter = TextPainter(
-                      text: TextSpan(text: candidate, style: textStyle),
-                      textDirection: Directionality.of(context),
-                      textScaler: MediaQuery.textScalerOf(context),
-                    )..layout(maxWidth: math.max(1, bounds.maxWidth - 48));
-                    stableHeight = math.max(stableHeight, painter.height);
-                    painter.dispose();
-                  }
-                }
-                final labelWidget = Text(
-                  label,
-                  textAlign: TextAlign.center,
-                  style: IntroTypography.localized(
-                    context,
-                    IntroTypography.primaryAction(fontSize, gold),
-                  ),
-                );
-                final content = large
-                    ? Padding(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 24,
-                          vertical: 12,
-                        ),
-                        child: ConstrainedBox(
-                          constraints: BoxConstraints(minHeight: stableHeight),
-                          child: Center(child: labelWidget),
-                        ),
-                      )
-                    : SizedBox(
-                        height: gold ? 58 : 48,
-                        child: Stack(
-                          alignment: Alignment.center,
-                          children: [
-                            Positioned(
-                              left: gold ? 16 : 8,
-                              right: gold ? 16 : 25,
-                              top: gold ? (arrow ? 10 : 8) : 13,
-                              child: labelWidget,
-                            ),
-                            // Gold primary actions carry no chevron since the
-                            // 2026-11-25 Figma pass; `arrow` keeps its type size.
-                            if (arrow && !gold)
-                              Positioned(
-                                right: gold ? 24 : 13,
-                                top: gold ? 16.5 : 19,
-                                child: gold
-                                    ? const IntroChevron()
-                                    : const Icon(
-                                        Icons.keyboard_arrow_down,
-                                        size: 16,
-                                        color: IntroPalette.brass,
-                                      ),
-                              ),
-                          ],
-                        ),
-                      );
-                return Stack(
-                  alignment: Alignment.center,
-                  clipBehavior: Clip.none,
-                  children: [
-                    if (gold && !large && !compactGold)
-                      IntroAssetBody(
-                        name: 'gold-button',
-                        canvas: const Size(2170, 725),
-                        body: const Rect.fromLTRB(73, 205, 2102, 491),
-                        visibleWidth: bounds.maxWidth,
-                      )
-                    else
-                      Positioned.fill(
-                        child: DecoratedBox(
-                          decoration: BoxDecoration(
-                            borderRadius: BorderRadius.circular(
-                              gold
-                                  ? (compactGold
-                                        ? IntroGeometry.compactAction
-                                        : IntroGeometry.action)
-                                  : IntroGeometry.levelAction,
-                            ),
-                            gradient: LinearGradient(
-                              begin: compactGold
-                                  ? Alignment.topCenter
-                                  : Alignment.topLeft,
-                              end: compactGold
-                                  ? Alignment.bottomCenter
-                                  : Alignment.bottomRight,
-                              stops: compactGold ? const [0, .46, 1] : null,
-                              colors: compactGold
-                                  ? const [
-                                      Color(0xffffc95e),
-                                      Color(0xffedab47),
-                                      Color(0xffad691f),
-                                    ]
-                                  : gold
-                                  ? const [
-                                      Color(0xffffdf95),
-                                      Color(0xffe8b456),
-                                      Color(0xffbd812d),
-                                    ]
-                                  : const [
-                                      Color(0xff0b6553),
-                                      Color(0xff034a3d),
-                                    ],
-                            ),
-                            border: Border.all(
-                              color: compactGold
-                                  ? const Color(0xff8f5217)
-                                  : IntroPalette.brass,
-                              width: compactGold ? 1.2 : 1.5,
-                            ),
-                            boxShadow: const [
-                              BoxShadow(
-                                color: Color(0x402f1c0a),
-                                offset: Offset(0, 2),
-                                blurRadius: 2,
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                    if (compactGold)
-                      const Positioned.fill(
-                        child: IgnorePointer(
-                          child: CustomPaint(painter: IntroCompactGoldBevel()),
-                        ),
-                      ),
-                    ConstrainedBox(
-                      constraints: const BoxConstraints(minHeight: 48),
-                      child: content,
-                    ),
-                  ],
-                );
-              },
-            ),
-          ),
-        ),
-      ),
-    ),
-  );
-}
-
 class _IntroHeader extends StatelessWidget {
   const _IntroHeader({
     required this.step,
@@ -855,12 +672,12 @@ class _IntroHeader extends StatelessWidget {
         Positioned(
           right: 0,
           top: compact ? 7 : 15,
-          width: 66,
           child: Semantics(
             label: progress,
             excludeSemantics: true,
             child: Text(
               '${step.toString().padLeft(2, '0')}/07',
+              softWrap: false,
               textAlign: TextAlign.right,
               textScaler: compact ? null : TextScaler.noScaling,
               style: IntroTypography.localized(
@@ -1530,13 +1347,15 @@ class COnboardingSetup extends StatelessWidget {
                       beginner = isBeginner;
                     }),
                     onClose: () => Navigator.of(sheet).pop(),
-                    apply: IntroAction(
-                      key: const ValueKey('intro-level-apply'),
-                      label: t.introApplyLevel,
-                      arrow: false,
-                      onTap: draft == null
-                          ? null
-                          : () => Navigator.of(sheet).pop((draft!, beginner)),
+                    apply: IntroActionWidth(
+                      child: IntroAction(
+                        key: const ValueKey('intro-level-apply'),
+                        label: t.introApplyLevel,
+                        preserveImageAspect: true,
+                        onTap: draft == null
+                            ? null
+                            : () => Navigator.of(sheet).pop((draft!, beginner)),
+                      ),
                     ),
                   );
                 }
@@ -1564,9 +1383,12 @@ class COnboardingSetup extends StatelessWidget {
                                   ),
                                 ),
                               ),
-                              SoriTextAction(
+                              CloseButton(
                                 key: const ValueKey('c-onboarding-sheet-close'),
-                                label: t.btnClose,
+                                color: IntroPalette.ink,
+                                style: IconButton.styleFrom(
+                                  minimumSize: const Size.square(48),
+                                ),
                                 onPressed: () => Navigator.of(sheet).pop(),
                               ),
                             ],
@@ -1711,13 +1533,8 @@ class _LevelOption extends StatelessWidget {
 }
 
 class COnboardingSoundScene extends StatefulWidget {
-  const COnboardingSoundScene({
-    super.key,
-    this.reference = false,
-    this.originalArtwork = false,
-  });
+  const COnboardingSoundScene({super.key, this.reference = false});
   final bool reference;
-  final bool originalArtwork;
   @override
   State<COnboardingSoundScene> createState() => _COnboardingSoundSceneState();
 }
@@ -1736,84 +1553,10 @@ class _COnboardingSoundSceneState
     final label = demoPlaying
         ? AppL10n.of(context).onboardingDemoStop
         : AppL10n.of(context).onboardingJourneyListen;
-    if (widget.originalArtwork) {
-      Widget hitTarget({required Key key, bool speaker = false}) => TextButton(
-        key: key,
-        onPressed: _listen,
-        style: ButtonStyle(
-          padding: const WidgetStatePropertyAll(EdgeInsets.zero),
-          minimumSize: const WidgetStatePropertyAll(Size(48, 48)),
-          overlayColor: const WidgetStatePropertyAll(Colors.transparent),
-          backgroundColor: WidgetStatePropertyAll(
-            demoPlaying && !speaker
-                ? const Color(0xffeeb74f)
-                : Colors.transparent,
-          ),
-          side: WidgetStateProperty.resolveWith(
-            (states) =>
-                states.contains(WidgetState.focused) ||
-                    states.contains(WidgetState.hovered)
-                ? const BorderSide(color: IntroPalette.jade, width: 2)
-                : BorderSide.none,
-          ),
-          shape: WidgetStatePropertyAll(
-            RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(speaker ? 32 : 16),
-            ),
-          ),
-        ),
-        child: Semantics(
-          selected: demoPlaying,
-          label: label,
-          excludeSemantics: true,
-          child: demoPlaying && !speaker
-              ? Center(
-                  child: Text(
-                    label,
-                    style: IntroTypography.localized(
-                      context,
-                      IntroTypography.primaryAction(20, true),
-                    ),
-                  ),
-                )
-              : const SizedBox.expand(),
-        ),
-      );
-      return LayoutBuilder(
-        builder: (context, bounds) {
-          final s = bounds.maxWidth / 402;
-          return Stack(
-            children: [
-              Positioned(
-                left: 30.217 * s,
-                top: 0,
-                width: 140.295 * s,
-                height: 124.107 * s,
-                child: hitTarget(
-                  key: const ValueKey('c-onboarding-original-speaker'),
-                  speaker: true,
-                ),
-              ),
-              Positioned(
-                left: 180.2255 * s,
-                top: 42.087 * s,
-                width: 192.097 * s,
-                height: 63.672 * s,
-                child: hitTarget(
-                  key: const ValueKey('c-onboarding-original-listen'),
-                ),
-              ),
-            ],
-          );
-        },
-      );
-    }
     final action = IntroAction(
       key: const ValueKey('c-onboarding-original-listen'),
       label: label,
       selected: demoPlaying,
-      compactGold: widget.reference,
-      arrow: false,
       onTap: _listen,
     );
     if (widget.reference) {
@@ -2333,10 +2076,15 @@ Future<void> showCOnboardingSheet(
                     horizontal: Spacing.lg,
                     vertical: verticalInset,
                   ),
-                  child: IntroAction(
-                    key: const ValueKey('c-onboarding-sheet-close'),
-                    label: AppL10n.of(sheet).btnClose,
-                    onTap: () => Navigator.of(sheet).pop(),
+                  child: IntroActionWidth(
+                    secondary: true,
+                    child: IntroAction(
+                      key: const ValueKey('c-onboarding-sheet-close'),
+                      label: AppL10n.of(sheet).btnClose,
+                      compact: true,
+                      preserveImageAspect: true,
+                      onTap: () => Navigator.of(sheet).pop(),
+                    ),
                   ),
                 ),
               ),

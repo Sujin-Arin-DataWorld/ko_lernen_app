@@ -1,0 +1,803 @@
+stage	owner	id	field	before	after
+L00	L00.U07	L00.U07	lesson.ko	밥을 보세요. ㅂ과 ㅏ 아래에 ㅂ을 한 번 더 쓰면 마지막 입술 소리가 생겨요. 끝자리에서는 여러 철자가 일곱 소리로 모여요. 꽃의 끝은 홀로 읽으면 [ㄷ] 소리예요.	밥을 보세요. ㅂ과 ㅏ 아래에 받침 ㅂ을 써요. 밥을 읽을 때는 마지막에 입술을 다물어요. 끝자리에서는 여러 철자가 일곱 소리로 모여요. 꽃의 끝은 홀로 읽으면 [ㄷ] 소리예요.
+L00	L00.U09	L00.U09	lesson.ko	역 안에서 표지를 읽고 어느 쪽으로 갈지 정해요. 출구는 밖으로 나가는 곳이고 화장실은 손을 씻거나 용변을 보는 곳이에요. 처음 보는 긴 표지는 한 칸씩 짚은 뒤 낱말 전체를 읽어요.	역 안에서 표지를 읽고 어느 쪽으로 갈지 정해요. 출구는 밖으로 나가는 곳이고 화장실은 손을 씻거나 볼일을 보는 곳이에요. 처음 보는 긴 표지는 한 칸씩 짚은 뒤 낱말 전체를 읽어요.
+L01	L01.U02	L01.U02	usageNote.ko	이게는 가까이 있는 물건을 가리켜요. 우산이 아니에요로 잘못 짚은 물건을 바로잡고 모자예요로 실제 물건을 알려 줘요.	가까이 있는 물건을 가리키며 “이게 뭐예요?”라고 물어요. 누가 우산으로 잘못 보면 “우산이 아니에요. 모자예요.”라고 바로잡을 수 있어요.
+L01	L01.U02	L01.U02	lesson.ko	"이게는 가까이 있는 물건을 가리켜요. 우산이 아니에요로 잘못 짚은 물건을 바로잡고 모자예요로 실제 물건을 알려 줘요.
+
+이게 뭐예요?"	가까이 있는 물건을 가리키며 “이게 뭐예요?”라고 물어요. 누가 우산으로 잘못 보면 “우산이 아니에요. 모자예요.”라고 바로잡을 수 있어요.
+L01	L01.U04	L01.U04	usageNote.ko	학교에 가요에서 에는 가는 곳을 표시해요. 어디에 가요?에 답할 때 학교 대신 목적지를 넣어 보세요.	“학교에 가요”에서 ‘에’는 어디로 가는지 알려 줘요. “어디에 가요?”라는 질문에 ‘학교’ 대신 내가 가는 곳을 넣어 답해 보세요.
+L01	L01.U04	L01.U04	lesson.ko	학교에 가요에서 에는 가는 곳을 표시해요. 어디에 가요?에 답할 때 학교 대신 목적지를 넣어 보세요.	“학교에 가요”에서 ‘에’는 어디로 가는지 알려 줘요. “어디에 가요?”라는 질문에 ‘학교’ 대신 내가 가는 곳을 넣어 답해 보세요.
+L01	L01.U06	L01.U06	usageNote.ko	층 앞의 한자어 수는 층수를 알려 줘요. 삼 층은 3층이에요. 가격에는 수 뒤에 원을 붙여요.	층수를 말할 때는 ‘삼 층’처럼 층 앞에 한자어 수를 써요. 가격은 ‘삼천 원’처럼 수 뒤에 ‘원’을 붙여요.
+L01	L01.U06	L01.U06	lesson.ko	층 앞의 한자어 수는 층수를 알려 줘요. 삼 층은 3층이에요. 가격에는 수 뒤에 원을 붙여요.	층수를 말할 때는 ‘삼 층’처럼 층 앞에 한자어 수를 써요. 가격은 ‘삼천 원’처럼 수 뒤에 ‘원’을 붙여요.
+L01	L01.U07	L01.U07	usageNote.de	잔 zählt Tassen oder Gläser. Vor 잔 werden 하나, 둘 und 셋 zu 한, 두 und 세. Sag zuerst das Getränk, dann die Menge.	Mit 잔 zählst du Tassen oder Gläser, mit 병 Flaschen. Vor diesen Zähleinheiten werden 하나, 둘, 셋 und 넷 zu 한, 두, 세 und 네. Bei 커피 두 잔 bestellst du zwei Tassen Kaffee, bei 물 네 병 vier Flaschen Wasser.
+L01	L01.U07	L01.U07	usageNote.en	잔 counts cups or glasses. Before 잔, 하나, 둘 and 셋 become 한, 두 and 세. Name the drink and then the quantity.	Use 잔 to count cups or glasses and 병 to count bottles. Before these counters, 하나, 둘, 셋 and 넷 become 한, 두, 세 and 네. 커피 두 잔 is two cups of coffee, and 물 네 병 is four bottles of water.
+L01	L01.U07	L01.U07	usageNote.ko	음료를 주문할 때 잔으로 잔 수를 세요. 하나, 둘, 셋은 잔 앞에서 한 잔, 두 잔, 세 잔이 돼요.	컵이나 잔에 담긴 음료는 ‘잔’, 병에 든 음료는 ‘병’으로 세요. ‘하나, 둘, 셋, 넷’은 단위 앞에서 ‘한, 두, 세, 네’가 돼요. “커피 두 잔 주세요”, “물 네 병 주세요”처럼요.
+L01	L01.U07	L01.U07	wordExamples.둘.de	Vor 잔 werden 하나, 둘 und 셋 zu 한, 두 und 세.	Vor diesen Zähleinheiten werden 하나, 둘, 셋 und 넷 zu 한, 두, 세 und 네.
+L01	L01.U07	L01.U07	wordExamples.둘.en	Before 잔, 하나, 둘 and 셋 become 한, 두 and 세.	Before these counters, 하나, 둘, 셋 and 넷 become 한, 두, 세 and 네.
+L01	L01.U07	L01.U07	wordExamples.셋.de	Vor 잔 werden 하나, 둘 und 셋 zu 한, 두 und 세.	Vor diesen Zähleinheiten werden 하나, 둘, 셋 und 넷 zu 한, 두, 세 und 네.
+L01	L01.U07	L01.U07	wordExamples.셋.en	Before 잔, 하나, 둘 and 셋 become 한, 두 and 세.	Before these counters, 하나, 둘, 셋 and 넷 become 한, 두, 세 and 네.
+L01	L01.U07	L01.U07	wordExamples.하나.de	Vor 잔 werden 하나, 둘 und 셋 zu 한, 두 und 세.	Vor diesen Zähleinheiten werden 하나, 둘, 셋 und 넷 zu 한, 두, 세 und 네.
+L01	L01.U07	L01.U07	wordExamples.하나.en	Before 잔, 하나, 둘 and 셋 become 한, 두 and 세.	Before these counters, 하나, 둘, 셋 and 넷 become 한, 두, 세 and 네.
+L01	L01.U07	L01.U07	lesson.ko	음료를 주문할 때 잔으로 잔 수를 세요. 하나, 둘, 셋은 잔 앞에서 한 잔, 두 잔, 세 잔이 돼요.	컵이나 잔에 담긴 음료는 ‘잔’, 병에 든 음료는 ‘병’으로 세요. ‘하나, 둘, 셋, 넷’은 단위 앞에서 ‘한, 두, 세, 네’가 돼요. “커피 두 잔 주세요”, “물 네 병 주세요”처럼요.
+L01	L01.U07	L01.U07	lesson.de	잔 zählt Tassen oder Gläser. Vor 잔 werden 하나, 둘 und 셋 zu 한, 두 und 세. Sag zuerst das Getränk, dann die Menge.	Mit 잔 zählst du Tassen oder Gläser, mit 병 Flaschen. Vor diesen Zähleinheiten werden 하나, 둘, 셋 und 넷 zu 한, 두, 세 und 네. Bei 커피 두 잔 bestellst du zwei Tassen Kaffee, bei 물 네 병 vier Flaschen Wasser.
+L01	L01.U07	L01.U07	lesson.en	잔 counts cups or glasses. Before 잔, 하나, 둘 and 셋 become 한, 두 and 세. Name the drink and then the quantity.	Use 잔 to count cups or glasses and 병 to count bottles. Before these counters, 하나, 둘, 셋 and 넷 become 한, 두, 세 and 네. 커피 두 잔 is two cups of coffee, and 물 네 병 is four bottles of water.
+L01	L01.U08	L01.U08	usageNote.ko	고기를 안 먹어요는 고기를 먹지 않는다는 말이에요. 안을 먹어요 바로 앞에 놓아요. 좋아해요 앞에는 좋아하는 음식을 놓아요.	“고기를 안 먹어요”는 고기를 먹지 않는다는 말이에요. 여기서 ‘안’은 ‘먹어요’ 바로 앞에 와요. “과일을 좋아해요”처럼 좋아하는 음식도 말해 보세요.
+L01	L01.U08	L01.U08	lesson.ko	고기를 안 먹어요는 고기를 먹지 않는다는 말이에요. 안을 먹어요 바로 앞에 놓아요. 좋아해요 앞에는 좋아하는 음식을 놓아요.	“고기를 안 먹어요”는 고기를 먹지 않는다는 말이에요. 여기서 ‘안’은 ‘먹어요’ 바로 앞에 와요. “과일을 좋아해요”처럼 좋아하는 음식도 말해 보세요.
+L01	L01.U09	L01.U09	usageNote.ko	부터는 시작, 까지는 끝을 나타내요. 아홉 시부터 열두 시까지는 아홉 시에 시작해서 열두 시에 끝나는 시간이에요.	‘부터’는 시작, ‘까지’는 끝을 나타내요. “아홉 시부터 열두 시까지”라고 하면 아홉 시에 시작해서 열두 시에 끝나요.
+L01	L01.U09	L01.U09	lesson.ko	부터는 시작, 까지는 끝을 나타내요. 아홉 시부터 열두 시까지는 아홉 시에 시작해서 열두 시에 끝나는 시간이에요.	‘부터’는 시작, ‘까지’는 끝을 나타내요. “아홉 시부터 열두 시까지”라고 하면 아홉 시에 시작해서 열두 시에 끝나요.
+L01	L01.U10	L01.U10	usageNote.ko	도서관에서 공부해요에서 에서는 공부하는 곳을 표시해요. 장소를 못 들었으면 다시 한번 말해 주세요라고 부탁할 수 있어요.	“도서관에서 공부해요”에서 ‘에서’는 공부하는 곳을 알려 줘요. 장소를 못 들었으면 “다시 한번 말해 주세요”라고 부탁할 수 있어요.
+L01	L01.U10	L01.U10	lesson.ko	도서관에서 공부해요에서 에서는 공부하는 곳을 표시해요. 장소를 못 들었으면 다시 한번 말해 주세요라고 부탁할 수 있어요.	“도서관에서 공부해요”에서 ‘에서’는 공부하는 곳을 알려 줘요. 장소를 못 들었으면 “다시 한번 말해 주세요”라고 부탁할 수 있어요.
+L02	L02.U01	L02.U01	usageNote.ko	영화를 봐요는 지금이나 평소의 행동이고 영화를 봤어요는 지난 일이에요. 랑 앞에 함께한 사람을 놓아요.	“영화를 봐요”는 지금이나 평소에 하는 일을 말하고, “영화를 봤어요”는 지난 일을 말해요. “친구랑 영화를 봤어요”에서 ‘친구랑’은 누구와 함께 봤는지 알려 줘요.
+L02	L02.U01	L02.U01	lesson.ko	영화를 봐요는 지금이나 평소의 행동이고 영화를 봤어요는 지난 일이에요. 랑 앞에 함께한 사람을 놓아요.	“영화를 봐요”는 지금이나 평소에 하는 일을 말하고, “영화를 봤어요”는 지난 일을 말해요. “친구랑 영화를 봤어요”에서 ‘친구랑’은 누구와 함께 봤는지 알려 줘요.
+L02	L02.U01	L02.U01	lesson.de	"어제 친구랑 시장에서 쇼핑했어요.
+Gestern war ich mit jemandem aus meinem Freundeskreis auf dem Markt einkaufen."	"어제 친구랑 시장에서 쇼핑했어요.
+Gestern war ich mit einem Freund oder einer Freundin auf dem Markt einkaufen."
+L02	L02.U02	L02.U02	usageNote.ko	배우고 있어요는 요즘 배우는 중이라는 말이에요. 앞으로 할 일은 할 거예요처럼 말해요.	‘배우고 있어요’는 요즘 배우는 중이라는 말이에요. 앞으로 할 일은 ‘할 거예요’처럼 말해요.
+L02	L02.U02	L02.U02	lesson.ko	배우고 있어요는 요즘 배우는 중이라는 말이에요. 앞으로 할 일은 할 거예요처럼 말해요.	‘배우고 있어요’는 요즘 배우는 중이라는 말이에요. 앞으로 할 일은 ‘할 거예요’처럼 말해요.
+L02	L02.U02	L02.U02	lesson.de	"요즘 친구랑 테니스를 배우고 있어요.
+Zurzeit lerne ich mit jemandem aus meinem Freundeskreis Tennis spielen."	"요즘 친구랑 테니스를 배우고 있어요.
+Zurzeit lerne ich zusammen mit einem Freund oder einer Freundin Tennis spielen."
+L02	L02.U04	L02.U04	usageNote.de	Mit 같이 영화 볼까요? schlägst du einen gemeinsamen Kinobesuch vor. 몇 시에 fragt nach der Uhrzeit, 어디에서 nach dem Treffpunkt.	Mit 같이 영화 볼까요? schlägst du vor, zusammen einen Film zu schauen. 몇 시에 fragt nach der Uhrzeit, 어디에서 nach dem Treffpunkt.
+L02	L02.U04	L02.U04	usageNote.ko	같이 영화 볼까요?는 함께하자는 제안이에요. 만날 시간과 장소를 물을 때는 몇 시에, 어디에서를 써요.	‘같이 영화 볼까요?’는 함께하자는 제안이에요. 만날 시간과 장소를 물을 때는 ‘몇 시에’, ‘어디에서’를 써요.
+L02	L02.U04	L02.U04	lesson.ko	같이 영화 볼까요?는 함께하자는 제안이에요. 만날 시간과 장소를 물을 때는 몇 시에, 어디에서를 써요.	‘같이 영화 볼까요?’는 함께하자는 제안이에요. 만날 시간과 장소를 물을 때는 ‘몇 시에’, ‘어디에서’를 써요.
+L02	L02.U04	L02.U04	lesson.de	Mit 같이 영화 볼까요? schlägst du einen gemeinsamen Kinobesuch vor. 몇 시에 fragt nach der Uhrzeit, 어디에서 nach dem Treffpunkt.	Mit 같이 영화 볼까요? schlägst du vor, zusammen einen Film zu schauen. 몇 시에 fragt nach der Uhrzeit, 어디에서 nach dem Treffpunkt.
+L02	L02.U05	L02.U05	usageNote.ko	비가 오겠어요는 비가 올 거라는 예상이에요. 눈앞의 날씨는 비가 와요처럼 말해요.	‘비가 오겠어요’는 비가 올 거라는 예상이에요. 눈앞의 날씨는 ‘비가 와요’처럼 말해요.
+L02	L02.U05	L02.U05	lesson.ko	비가 오겠어요는 비가 올 거라는 예상이에요. 눈앞의 날씨는 비가 와요처럼 말해요.	‘비가 오겠어요’는 비가 올 거라는 예상이에요. 눈앞의 날씨는 ‘비가 와요’처럼 말해요.
+L02	L02.U06	L02.U06	usageNote.ko	저 바지보다 이 바지가 더 커요에서 보다 앞에는 비교 기준이 와요. 더 뒤에는 무엇이 얼마나 다른지 나타내는 말이 와요.	“저 바지보다 이 바지가 더 커요”에서는 저 바지가 비교 기준이에요. ‘더 커요’는 이 바지 쪽이 크다는 뜻이에요.
+L02	L02.U06	L02.U06	lesson.ko	저 바지보다 이 바지가 더 커요에서 보다 앞에는 비교 기준이 와요. 더 뒤에는 무엇이 얼마나 다른지 나타내는 말이 와요.	“저 바지보다 이 바지가 더 커요”에서는 저 바지가 비교 기준이에요. ‘더 커요’는 이 바지 쪽이 크다는 뜻이에요.
+L02	L02.U07	L02.U07	usageNote.ko	감기에 걸려서 학교에 못 갔어요에서는 감기가 이유예요. 못 갔어요는 가고 싶지 않았다는 말과 달라요.	‘감기에 걸려서 학교에 못 갔어요’에서는 감기가 이유예요. ‘못 갔어요’는 가고 싶지 않았다는 말과 달라요.
+L02	L02.U07	L02.U07	lesson.ko	감기에 걸려서 학교에 못 갔어요에서는 감기가 이유예요. 못 갔어요는 가고 싶지 않았다는 말과 달라요.	‘감기에 걸려서 학교에 못 갔어요’에서는 감기가 이유예요. ‘못 갔어요’는 가고 싶지 않았다는 말과 달라요.
+L02	L02.U08	L02.U08	usageNote.ko	공식 안내에서는 -습니다로 알리고 -습니까로 물어요. 질문이 있습니까?는 청중에게 질문이 있는지 묻는 말이에요.	공식 안내에서는 ‘-습니다’로 알리고 ‘-습니까’로 물어요. ‘질문이 있습니까?’는 청중에게 질문이 있는지 묻는 말이에요.
+L02	L02.U08	L02.U08	lesson.ko	공식 안내에서는 -습니다로 알리고 -습니까로 물어요. 질문이 있습니까?는 청중에게 질문이 있는지 묻는 말이에요.	공식 안내에서는 ‘-습니다’로 알리고 ‘-습니까’로 물어요. ‘질문이 있습니까?’는 청중에게 질문이 있는지 묻는 말이에요.
+L03	L03.U02	L03.U02	title.de	Wie geht es dir inzwischen?	Ein Wiedersehen nach langer Zeit
+L03	L03.U02	L03.U02	usageNote.de	오랜만이에요 passt, wenn das letzte Treffen lange her ist. Mit 한테서 hinter einem Namen sagst du, von wem du Neuigkeiten hast.	Frag jemanden aus deinem Freundeskreis mit 잘 지냈어요? („Wie ist es dir ergangen?“), eine Lehrkraft mit 잘 지내셨어요? („Wie ist es Ihnen ergangen?“). In 친구한테서 들었어요 zeigt 한테서, von wem du die Neuigkeit hast.
+L03	L03.U02	L03.U02	usageNote.en	오랜만이에요 is for meeting someone after a long time. 한테서 after a name tells who gave you the news.	When you meet a friend again, you can ask 잘 지냈어요? (“How have you been?”). With a teacher, 잘 지내셨어요? shows respect for the person you’re asking about. In 친구한테서 들었어요, 한테서 marks the person you heard the news from.
+L03	L03.U02	L03.U02	usageNote.ko	오랜만이에요는 오래간만에 만났을 때 써요. 한테서는 소식을 들려준 사람을 나타내요.	오랜만에 만난 친구에게는 “잘 지냈어요?”, 선생님에게는 “잘 지내셨어요?”라고 안부를 물을 수 있어요. ‘친구한테서 들었어요’에서 ‘한테서’는 소식을 전한 사람을 알려 줘요.
+L03	L03.U02	L03.U02	lesson.ko	오랜만이에요는 오래간만에 만났을 때 써요. 한테서는 소식을 들려준 사람을 나타내요.	오랜만에 만난 친구에게는 “잘 지냈어요?”, 선생님에게는 “잘 지내셨어요?”라고 안부를 물을 수 있어요. ‘친구한테서 들었어요’에서 ‘한테서’는 소식을 전한 사람을 알려 줘요.
+L03	L03.U02	L03.U02	lesson.de	오랜만이에요 passt, wenn das letzte Treffen lange her ist. Mit 한테서 hinter einem Namen sagst du, von wem du Neuigkeiten hast.	Frag jemanden aus deinem Freundeskreis mit 잘 지냈어요? („Wie ist es dir ergangen?“), eine Lehrkraft mit 잘 지내셨어요? („Wie ist es Ihnen ergangen?“). In 친구한테서 들었어요 zeigt 한테서, von wem du die Neuigkeit hast.
+L03	L03.U02	L03.U02	lesson.en	오랜만이에요 is for meeting someone after a long time. 한테서 after a name tells who gave you the news.	When you meet a friend again, you can ask 잘 지냈어요? (“How have you been?”). With a teacher, 잘 지내셨어요? shows respect for the person you’re asking about. In 친구한테서 들었어요, 한테서 marks the person you heard the news from.
+L03	L03.U03	L03.U03	usageNote.ko	타다는 교통수단에 오르는 것, 내리다는 내려오는 것이에요. 시청역에서 내리세요는 시청역이 내릴 곳이라는 말이에요.	‘타다’는 버스나 기차 같은 교통수단에 오르는 것, ‘내리다’는 거기서 밖으로 나오는 것이에요. “시청역에서 내리세요”라고 하면 시청역이 내릴 곳이에요.
+L03	L03.U03	L03.U03	lesson.ko	타다는 교통수단에 오르는 것, 내리다는 내려오는 것이에요. 시청역에서 내리세요는 시청역이 내릴 곳이라는 말이에요.	‘타다’는 버스나 기차 같은 교통수단에 오르는 것, ‘내리다’는 거기서 밖으로 나오는 것이에요. “시청역에서 내리세요”라고 하면 시청역이 내릴 곳이에요.
+L03	L03.U04	L03.U04	usageNote.en	맵지 않게 해 주세요 asks for the dish to be made mild. 덜 맵게 asks for less heat.	맵지 않게 해 주세요 asks for the dish to be prepared so it isn’t spicy. 덜 맵게 asks for less heat.
+L03	L03.U04	L03.U04	usageNote.ko	맵지 않게 해 주세요는 맵지 않도록 조리해 달라는 부탁이에요. 덜 맵게는 매운맛을 조금 줄여 달라는 뜻이에요.	‘맵지 않게 해 주세요’는 맵지 않도록 조리해 달라는 부탁이에요. ‘덜 맵게’는 매운맛을 조금 줄여 달라는 뜻이에요.
+L03	L03.U04	L03.U04	lesson.ko	맵지 않게 해 주세요는 맵지 않도록 조리해 달라는 부탁이에요. 덜 맵게는 매운맛을 조금 줄여 달라는 뜻이에요.	‘맵지 않게 해 주세요’는 맵지 않도록 조리해 달라는 부탁이에요. ‘덜 맵게’는 매운맛을 조금 줄여 달라는 뜻이에요.
+L03	L03.U04	L03.U04	lesson.en	맵지 않게 해 주세요 asks for the dish to be made mild. 덜 맵게 asks for less heat.	맵지 않게 해 주세요 asks for the dish to be prepared so it isn’t spicy. 덜 맵게 asks for less heat.
+L03	L03.U05	L03.U05	usageNote.ko	들으면서 공부해요는 두 행동을 같이 한다는 뜻이에요. 먹은 후에는 먹는 일이 먼저 끝나요.	‘들으면서 공부해요’는 두 행동을 같이 한다는 뜻이에요. ‘먹은 후에’는 먹는 일이 먼저 끝나요.
+L03	L03.U05	L03.U05	lesson.ko	들으면서 공부해요는 두 행동을 같이 한다는 뜻이에요. 먹은 후에는 먹는 일이 먼저 끝나요.	‘들으면서 공부해요’는 두 행동을 같이 한다는 뜻이에요. ‘먹은 후에’는 먹는 일이 먼저 끝나요.
+L03	L03.U05	L03.U05	lesson.de	"운동복을 사물함에 넣어 둬요.
+Ich lege die Sportkleidung in den Spind."	"운동복을 사물함에 넣어 둬요.
+Ich lege die Sportsachen in den Spind und lasse sie dort."
+L03	L03.U05	L03.U05	lesson.en	"운동복을 사물함에 넣어 둬요.
+I put my workout clothes in the locker."	"운동복을 사물함에 넣어 둬요.
+I put my workout clothes in the locker and leave them there."
+L03	L03.U06	L03.U06	usageNote.ko	감기 때문에에서 때문에 앞에 원인이 되는 명사를 놓아요. 감기 때문에 학교에 못 갔어요는 감기가 결석의 이유라는 말이에요.	‘감기 때문에’에서 ‘때문에’ 앞에 원인이 되는 명사를 놓아요. ‘감기 때문에 학교에 못 갔어요’는 감기가 결석의 이유라는 말이에요.
+L03	L03.U06	L03.U06	lesson.ko	감기 때문에에서 때문에 앞에 원인이 되는 명사를 놓아요. 감기 때문에 학교에 못 갔어요는 감기가 결석의 이유라는 말이에요.	‘감기 때문에’에서 ‘때문에’ 앞에 원인이 되는 명사를 놓아요. ‘감기 때문에 학교에 못 갔어요’는 감기가 결석의 이유라는 말이에요.
+L03	L03.U06	L03.U06	lesson.ko	봄에는 일교차가 커서 겉옷이 필요해요.	오늘은 일교차가 커서 아침에는 추워요.
+L03	L03.U06	L03.U06	lesson.de	"봄에는 일교차가 커서 겉옷이 필요해요.
+Im Frühling ist der Temperaturunterschied zwischen Tag und Nacht groß, deshalb brauche ich eine Jacke."	"오늘은 일교차가 커서 아침에는 추워요.
+Heute ist der Temperaturunterschied zwischen Tag und Nacht groß, deshalb ist es morgens kalt."
+L03	L03.U06	L03.U06	lesson.en	"봄에는 일교차가 커서 겉옷이 필요해요.
+In spring the difference between daytime and nighttime temperatures is large, so I need a jacket."	"오늘은 일교차가 커서 아침에는 추워요.
+There’s a big difference between daytime and nighttime temperatures today, so it’s cold in the morning."
+L04	L04.U01	L04.U01	usageNote.ko	가 본 적이 있어요는 전에 가 본 경험이 있다는 말이에요. 가려고 해요는 앞으로 갈 생각이라는 말이에요.	‘가 본 적이 있어요’는 전에 가 본 경험이 있다는 말이에요. ‘가려고 해요’는 앞으로 갈 생각이라는 말이에요.
+L04	L04.U01	L04.U01	lesson.ko	가 본 적이 있어요는 전에 가 본 경험이 있다는 말이에요. 가려고 해요는 앞으로 갈 생각이라는 말이에요.	‘가 본 적이 있어요’는 전에 가 본 경험이 있다는 말이에요. ‘가려고 해요’는 앞으로 갈 생각이라는 말이에요.
+L04	L04.U01	L04.U01	lesson.ko	역에서 내려 가족에게 도착했다고 연락했어요.	역에 내려서 가족에게 도착 연락을 했어요.
+L04	L04.U01	L04.U01	lesson.de	"역에서 내려 가족에게 도착했다고 연락했어요.
+Am Bahnhof bin ich ausgestiegen und habe meiner Familie Bescheid gegeben, dass ich angekommen bin."	"역에 내려서 가족에게 도착 연락을 했어요.
+Ich bin am Bahnhof ausgestiegen und habe meiner Familie Bescheid gegeben, dass ich angekommen bin."
+L04	L04.U01	L04.U01	lesson.en	"역에서 내려 가족에게 도착했다고 연락했어요.
+I got off at the station and let my family know I’d arrived."	"역에 내려서 가족에게 도착 연락을 했어요.
+I got off at the station and let my family know I’d arrived."
+L04	L04.U02	L04.U02	usageNote.ko	제가 음식을 가져갈게요에서 -ㄹ게요는 상대에게 내가 할 일을 약속하는 말끝이에요.	‘제가 음식을 가져갈게요’에서 ‘-ㄹ게요’는 상대에게 내가 할 일을 약속하는 말끝이에요.
+L04	L04.U02	L04.U02	lesson.ko	제가 음식을 가져갈게요에서 -ㄹ게요는 상대에게 내가 할 일을 약속하는 말끝이에요.	‘제가 음식을 가져갈게요’에서 ‘-ㄹ게요’는 상대에게 내가 할 일을 약속하는 말끝이에요.
+L04	L04.U03	L04.U03	usageNote.ko	깨끗한 걸 좋아하는 사람에서 좋아하는은 어떤 사람인지 앞에서 설명해요. 사람 앞의 말을 바꾸면 원하는 생활 습관도 달라져요.	‘깨끗한 걸 좋아하는 사람’에서는 ‘깨끗한 걸 좋아하는’이 어떤 사람을 찾는지 설명해요. ‘사람’ 앞의 말을 바꿔 다른 생활 습관도 말해 보세요.
+L04	L04.U03	L04.U03	lesson.ko	깨끗한 걸 좋아하는 사람에서 좋아하는은 어떤 사람인지 앞에서 설명해요. 사람 앞의 말을 바꾸면 원하는 생활 습관도 달라져요.	‘깨끗한 걸 좋아하는 사람’에서는 ‘깨끗한 걸 좋아하는’이 어떤 사람을 찾는지 설명해요. ‘사람’ 앞의 말을 바꿔 다른 생활 습관도 말해 보세요.
+L04	L04.U04	L04.U04	usageNote.de	Mit -지 마세요 bittest du jemanden, etwas zu unterlassen. 통화하지 마세요 heißt „Bitte nicht telefonieren“.	Mit -지 마세요 bittest du jemanden, etwas zu unterlassen. 큰 소리로 통화하지 마세요 heißt „Bitte telefonieren Sie leise“. Bei 통화하지 마세요 soll die Person gar nicht telefonieren.
+L04	L04.U04	L04.U04	usageNote.en	-지 마세요 asks or tells someone to refrain from an action. 통화하지 마세요 means “Please don’t make phone calls.”	Use -지 마세요 to ask or tell someone to refrain from an action. 큰 소리로 통화하지 마세요 asks people to keep their voices down on the phone. 통화하지 마세요 asks them not to make calls at all.
+L04	L04.U04	L04.U04	usageNote.ko	-지 마세요는 상대에게 어떤 행동을 하지 말라는 부탁이나 지시예요. 통화하지 마세요는 전화를 삼가 달라는 말이에요.	‘-지 마세요’는 어떤 행동을 하지 말라는 부탁이나 지시예요. “큰 소리로 통화하지 마세요”는 목소리를 낮춰 달라는 말이고, “통화하지 마세요”는 통화 자체를 삼가 달라는 말이에요.
+L04	L04.U04	L04.U04	lesson.ko	-지 마세요는 상대에게 어떤 행동을 하지 말라는 부탁이나 지시예요. 통화하지 마세요는 전화를 삼가 달라는 말이에요.	‘-지 마세요’는 어떤 행동을 하지 말라는 부탁이나 지시예요. “큰 소리로 통화하지 마세요”는 목소리를 낮춰 달라는 말이고, “통화하지 마세요”는 통화 자체를 삼가 달라는 말이에요.
+L04	L04.U04	L04.U04	lesson.de	Mit -지 마세요 bittest du jemanden, etwas zu unterlassen. 통화하지 마세요 heißt „Bitte nicht telefonieren“.	Mit -지 마세요 bittest du jemanden, etwas zu unterlassen. 큰 소리로 통화하지 마세요 heißt „Bitte telefonieren Sie leise“. Bei 통화하지 마세요 soll die Person gar nicht telefonieren.
+L04	L04.U04	L04.U04	lesson.en	-지 마세요 asks or tells someone to refrain from an action. 통화하지 마세요 means “Please don’t make phone calls.”	Use -지 마세요 to ask or tell someone to refrain from an action. 큰 소리로 통화하지 마세요 asks people to keep their voices down on the phone. 통화하지 마세요 asks them not to make calls at all.
+L04	L04.U05	L04.U05	usageNote.ko	이사 온 지 두 달 됐어요는 이사한 때부터 지금까지 두 달이 지났다는 뜻이에요.	‘이사 온 지 두 달 됐어요’는 이사한 때부터 지금까지 두 달이 지났다는 뜻이에요.
+L04	L04.U05	L04.U05	lesson.ko	이사 온 지 두 달 됐어요는 이사한 때부터 지금까지 두 달이 지났다는 뜻이에요.	‘이사 온 지 두 달 됐어요’는 이사한 때부터 지금까지 두 달이 지났다는 뜻이에요.
+L04	L04.U06	L04.U06	usageNote.de	Mit 잃어버렸는데 schilderst du zuerst den Verlust. 도와줄 수 있어요? bittet um Hilfe. Farbe oder Form helfen beim Wiedererkennen.	Mit 지갑을 잃어버렸는데 beschreibst du zuerst den Verlust. Nenne Farbe oder Form des Portemonnaies. Am Fundschalter kannst du mit 좀 도와주실 수 있어요? höflich fragen: „Können Sie mir helfen?“
+L04	L04.U06	L04.U06	usageNote.en	Start with 잃어버렸는데 to explain the loss, then ask for help with 도와줄 수 있어요? Colour or shape can help identify the item.	Start with 지갑을 잃어버렸는데 to explain what happened. Give the wallet’s colour or shape. At the lost-property desk, 좀 도와주실 수 있어요? is a polite way to ask a staff member for help.
+L04	L04.U06	L04.U06	usageNote.ko	‘지갑을 잃어버렸는데’로 먼저 상황을 알려 주고 ‘도와줄 수 있어요?’라고 부탁해요. 물건의 모양을 덧붙이면 찾기가 쉬워져요.	‘지갑을 잃어버렸는데’로 무슨 일이 있었는지 먼저 말해요. 지갑의 색이나 모양을 덧붙이고, 분실물 창구 직원에게는 “좀 도와주실 수 있어요?”라고 부탁할 수 있어요.
+L04	L04.U06	L04.U06	lesson.ko	‘지갑을 잃어버렸는데’로 먼저 상황을 알려 주고 ‘도와줄 수 있어요?’라고 부탁해요. 물건의 모양을 덧붙이면 찾기가 쉬워져요.	‘지갑을 잃어버렸는데’로 무슨 일이 있었는지 먼저 말해요. 지갑의 색이나 모양을 덧붙이고, 분실물 창구 직원에게는 “좀 도와주실 수 있어요?”라고 부탁할 수 있어요.
+L04	L04.U06	L04.U06	lesson.de	Mit 잃어버렸는데 schilderst du zuerst den Verlust. 도와줄 수 있어요? bittet um Hilfe. Farbe oder Form helfen beim Wiedererkennen.	Mit 지갑을 잃어버렸는데 beschreibst du zuerst den Verlust. Nenne Farbe oder Form des Portemonnaies. Am Fundschalter kannst du mit 좀 도와주실 수 있어요? höflich fragen: „Können Sie mir helfen?“
+L04	L04.U06	L04.U06	lesson.en	Start with 잃어버렸는데 to explain the loss, then ask for help with 도와줄 수 있어요? Colour or shape can help identify the item.	Start with 지갑을 잃어버렸는데 to explain what happened. Give the wallet’s colour or shape. At the lost-property desk, 좀 도와주실 수 있어요? is a polite way to ask a staff member for help.
+L04	L04.U07	L04.U07	usageNote.de	벌써 und -네요 drücken hier Überraschung darüber aus, wie viel Zeit vergangen ist. Beschreibe an einem Zeitraum oder einer Punktzahl, was dir auffällt.	Beim Blick auf deine eigene Lernzeit kannst du sagen: 벌써 백 일 동안 공부했네요! Hörst du, dass sich die Aussprache einer Freundin oder eines Freundes verbessert hat, passt 한국어 발음이 많이 좋아졌네요! Mit -네요 reagierst du auf das, was dir gerade auffällt.
+L04	L04.U07	L04.U07	usageNote.en	벌써 and -네요 express surprise at how much time has passed. Use a time span or score to say what change you’ve noticed.	Looking at your own study record, you might say 벌써 백 일 동안 공부했네요! When you hear a friend speak again and notice their progress, you can say 한국어 발음이 많이 좋아졌네요! In both cases, -네요 expresses a new observation.
+L04	L04.U07	L04.U07	usageNote.ko	벌써와 -네요를 함께 쓰면 새삼 발견한 일에 대한 놀라움을 전할 수 있어요. 기간이나 점수를 보면 무엇이 달라졌는지 말해 보세요.	공부한 기간을 확인하고 “벌써 백 일 동안 공부했네요!”라고 놀라움을 나타낼 수 있어요. 친구의 발음을 다시 듣고 달라진 점을 발견하면 “한국어 발음이 많이 좋아졌네요!”라고 말할 수 있어요.
+L04	L04.U07	L04.U07	lesson.ko	"벌써와 -네요를 함께 쓰면 새삼 발견한 일에 대한 놀라움을 전할 수 있어요. 기간이나 점수를 보면 무엇이 달라졌는지 말해 보세요.
+
+한국어 발음이 많이 좋아졌네요!"	"공부한 기간을 확인하고 “벌써 백 일 동안 공부했네요!”라고 놀라움을 나타낼 수 있어요. 친구의 발음을 다시 듣고 달라진 점을 발견하면 “한국어 발음이 많이 좋아졌네요!”라고 말할 수 있어요.
+
+민지 씨, 한국어 발음이 많이 좋아졌네요!"
+L04	L04.U07	L04.U07	lesson.de	"벌써 und -네요 drücken hier Überraschung darüber aus, wie viel Zeit vergangen ist. Beschreibe an einem Zeitraum oder einer Punktzahl, was dir auffällt.
+
+한국어 발음이 많이 좋아졌네요!
+Oh, deine koreanische Aussprache ist viel besser geworden!"	"Beim Blick auf deine eigene Lernzeit kannst du sagen: 벌써 백 일 동안 공부했네요! Hörst du, dass sich die Aussprache einer Freundin oder eines Freundes verbessert hat, passt 한국어 발음이 많이 좋아졌네요! Mit -네요 reagierst du auf das, was dir gerade auffällt.
+
+민지 씨, 한국어 발음이 많이 좋아졌네요!
+Minji, deine koreanische Aussprache ist ja viel besser geworden!"
+L04	L04.U07	L04.U07	lesson.en	"벌써 and -네요 express surprise at how much time has passed. Use a time span or score to say what change you’ve noticed.
+
+한국어 발음이 많이 좋아졌네요!
+Oh, your Korean pronunciation has improved a lot!"	"Looking at your own study record, you might say 벌써 백 일 동안 공부했네요! When you hear a friend speak again and notice their progress, you can say 한국어 발음이 많이 좋아졌네요! In both cases, -네요 expresses a new observation.
+
+민지 씨, 한국어 발음이 많이 좋아졌네요!
+Minji, your Korean pronunciation has really improved!"
+L05	L05.U01	L05.U01	usageNote.ko	-을까 해요는 아직 생각 중인 계획을 말해요. 이미 하고 있는 일에는 -고 있어요를 써요.	‘-을까 해요’는 아직 생각 중인 계획을 말해요. 이미 하고 있는 일에는 ‘-고 있어요’를 써요.
+L05	L05.U01	L05.U01	lesson.ko	-을까 해요는 아직 생각 중인 계획을 말해요. 이미 하고 있는 일에는 -고 있어요를 써요.	‘-을까 해요’는 아직 생각 중인 계획을 말해요. 이미 하고 있는 일에는 ‘-고 있어요’를 써요.
+L05	L05.U04	L05.U04	usageNote.ko	해 놓을게는 미리 해 두겠다는 약속이에요. 널어 줄래?는 상대에게 빨래를 널어 달라는 부탁이에요.	‘해 놓을게’는 미리 해 두겠다는 약속이에요. ‘널어 줄래?’는 상대에게 빨래를 널어 달라는 부탁이에요.
+L05	L05.U04	L05.U04	lesson.ko	해 놓을게는 미리 해 두겠다는 약속이에요. 널어 줄래?는 상대에게 빨래를 널어 달라는 부탁이에요.	‘해 놓을게’는 미리 해 두겠다는 약속이에요. ‘널어 줄래?’는 상대에게 빨래를 널어 달라는 부탁이에요.
+L05	L05.U05	L05.U05	usageNote.ko	일찍 갔더니 뒤에는 직접 알게 된 결과가 와요. 이유를 추측할 때는 -아서 그런지를 써요.	‘일찍 갔더니’ 뒤에는 직접 알게 된 결과가 와요. 이유를 추측할 때는 ‘-아서 그런지’를 써요.
+L05	L05.U05	L05.U05	lesson.ko	일찍 갔더니 뒤에는 직접 알게 된 결과가 와요. 이유를 추측할 때는 -아서 그런지를 써요.	‘일찍 갔더니’ 뒤에는 직접 알게 된 결과가 와요. 이유를 추측할 때는 ‘-아서 그런지’를 써요.
+L05	L05.U06	L05.U06	usageNote.ko	버렸어도는 이미 버린 경우에도 조건이 달라지는지 묻는 말에 쓸 수 있어요. 반품은 돌려보내기, 교환은 다른 물건으로 바꾸기예요. 환불은 낸 돈을 돌려받는 일이에요.	‘버렸어도’는 이미 버린 경우에도 조건이 달라지는지 묻는 말에 쓸 수 있어요. 반품은 돌려보내기, 교환은 다른 물건으로 바꾸기예요. 환불은 낸 돈을 돌려받는 일이에요.
+L05	L05.U06	L05.U06	lesson.ko	버렸어도는 이미 버린 경우에도 조건이 달라지는지 묻는 말에 쓸 수 있어요. 반품은 돌려보내기, 교환은 다른 물건으로 바꾸기예요. 환불은 낸 돈을 돌려받는 일이에요.	‘버렸어도’는 이미 버린 경우에도 조건이 달라지는지 묻는 말에 쓸 수 있어요. 반품은 돌려보내기, 교환은 다른 물건으로 바꾸기예요. 환불은 낸 돈을 돌려받는 일이에요.
+L05	L05.U07	L05.U07	usageNote.ko	힘들기는 했지만으로 어려움을 인정한 뒤 긍정적인 소감을 말해요. 다음 바람에는 -으면 좋겠어요를 써요.	‘힘들기는 했지만’으로 어려움을 인정한 뒤 긍정적인 소감을 말해요. 다음 바람에는 ‘-으면 좋겠어요’를 써요.
+L05	L05.U07	L05.U07	lesson.ko	힘들기는 했지만으로 어려움을 인정한 뒤 긍정적인 소감을 말해요. 다음 바람에는 -으면 좋겠어요를 써요.	‘힘들기는 했지만’으로 어려움을 인정한 뒤 긍정적인 소감을 말해요. 다음 바람에는 ‘-으면 좋겠어요’를 써요.
+L06	L06.U01	L06.U01	usageNote.ko	-는 게 어때?는 친한 사람에게 선택할 수 있는 방법을 제안해요. 친구가 전에 해 본 일에서 작은 첫걸음을 찾아보세요.	‘-는 게 어때?’는 친한 사람에게 선택할 수 있는 방법을 제안해요. 친구가 전에 해 본 일에서 작은 첫걸음을 찾아보세요.
+L06	L06.U01	L06.U01	lesson.ko	-는 게 어때?는 친한 사람에게 선택할 수 있는 방법을 제안해요. 친구가 전에 해 본 일에서 작은 첫걸음을 찾아보세요.	‘-는 게 어때?’는 친한 사람에게 선택할 수 있는 방법을 제안해요. 친구가 전에 해 본 일에서 작은 첫걸음을 찾아보세요.
+L06	L06.U02	L06.U02	usageNote.de	타지 않도록 bedeutet „damit es nicht anbrennt“. -고 나서 ordnet die Schritte, -도록 nennt hier den Zweck.	타지 않도록 nennt den Zweck („damit es nicht anbrennt“), -고 나서 die Reihenfolge. Zu einem engen Freund kannst du 소스를 넣어 sagen. Beim Erklären vor einer Gruppe passt das höfliche 우유를 조금씩 넣어요.
+L06	L06.U02	L06.U02	usageNote.en	타지 않도록 means “so it doesn’t burn.” Use -고 나서 for the order of steps and -도록 for the purpose here.	타지 않도록 gives the purpose (“so it doesn’t burn”), and -고 나서 puts steps in order. With a close friend, you might say 소스를 넣어. When explaining the recipe to a group, you can use the polite 우유를 조금씩 넣어요.
+L06	L06.U02	L06.U02	usageNote.ko	타지 않도록은 불을 약하게 하는 목적을 알려 줘요. 순서는 -고 나서로, 주의할 점은 -도록으로 말해요.	‘타지 않도록’은 불을 약하게 하는 목적을, ‘-고 나서’는 조리 순서를 알려 줘요. 친구에게는 “소스를 넣어”, 여러 사람에게 설명할 때는 “우유를 조금씩 넣어요”처럼 말할 수 있어요.
+L06	L06.U02	L06.U02	lesson.ko	타지 않도록은 불을 약하게 하는 목적을 알려 줘요. 순서는 -고 나서로, 주의할 점은 -도록으로 말해요.	‘타지 않도록’은 불을 약하게 하는 목적을, ‘-고 나서’는 조리 순서를 알려 줘요. 친구에게는 “소스를 넣어”, 여러 사람에게 설명할 때는 “우유를 조금씩 넣어요”처럼 말할 수 있어요.
+L06	L06.U02	L06.U02	lesson.de	타지 않도록 bedeutet „damit es nicht anbrennt“. -고 나서 ordnet die Schritte, -도록 nennt hier den Zweck.	타지 않도록 nennt den Zweck („damit es nicht anbrennt“), -고 나서 die Reihenfolge. Zu einem engen Freund kannst du 소스를 넣어 sagen. Beim Erklären vor einer Gruppe passt das höfliche 우유를 조금씩 넣어요.
+L06	L06.U02	L06.U02	lesson.en	타지 않도록 means “so it doesn’t burn.” Use -고 나서 for the order of steps and -도록 for the purpose here.	타지 않도록 gives the purpose (“so it doesn’t burn”), and -고 나서 puts steps in order. With a close friend, you might say 소스를 넣어. When explaining the recipe to a group, you can use the polite 우유를 조금씩 넣어요.
+L06	L06.U03	L06.U03	usageNote.ko	-나 봐요는 눈앞의 단서에서 짐작한 해석이에요. 한 모임에서 본 일은 그 모임을 중심으로 설명해요.	‘-나 봐요’는 눈앞의 단서에서 짐작한 해석이에요. 한 모임에서 본 일은 그 모임을 중심으로 설명해요.
+L06	L06.U03	L06.U03	lesson.ko	-나 봐요는 눈앞의 단서에서 짐작한 해석이에요. 한 모임에서 본 일은 그 모임을 중심으로 설명해요.	‘-나 봐요’는 눈앞의 단서에서 짐작한 해석이에요. 한 모임에서 본 일은 그 모임을 중심으로 설명해요.
+L06	L06.U04	L06.U04	usageNote.ko	-다고 해요로 들은 소식을 전하고, -자고 했어요로 함께하자는 제안을 전해요. 누가 무엇을 제안했는지 밝혀 주세요.	‘-다고 해요’로 들은 소식을 전하고, ‘-자고 했어요’로 함께하자는 제안을 전해요. 누가 무엇을 제안했는지 밝혀 주세요.
+L06	L06.U04	L06.U04	lesson.ko	-다고 해요로 들은 소식을 전하고, -자고 했어요로 함께하자는 제안을 전해요. 누가 무엇을 제안했는지 밝혀 주세요.	‘-다고 해요’로 들은 소식을 전하고, ‘-자고 했어요’로 함께하자는 제안을 전해요. 누가 무엇을 제안했는지 밝혀 주세요.
+L06	L06.U06	L06.U06	usageNote.de	-는 반면 stellt zwei Seiten einer Sache gegenüber. Achte beim Haushaltsbuch getrennt auf gespartes Geld und zusätzlichen Zeitaufwand.	편리한 반면 leitet den Gegensatz zu einem Vorteil ein: Etwas ist praktisch, hat aber auch einen Nachteil. Vergleiche beim Haushaltsbuch das gesparte Geld mit der zusätzlich benötigten Zeit.
+L06	L06.U06	L06.U06	usageNote.en	-는 반면 places two aspects side by side. With a spending log, track the money saved and the time spent separately.	편리한 반면 introduces a contrast: something is convenient but has a drawback. In the spending log, compare the money saved with the extra time spent.
+L06	L06.U06	L06.U06	usageNote.ko	-는 반면은 같은 방법의 서로 다른 두 면을 나란히 보여 줘요. 기록을 읽을 때 절약한 돈과 들인 시간을 따로 보세요.	“편리한 반면 시간이 더 걸려요”는 한 방법의 장점과 단점을 함께 말해요. 기록을 읽을 때는 절약한 돈과 들인 시간을 따로 보세요.
+L06	L06.U06	L06.U06	lesson.ko	-는 반면은 같은 방법의 서로 다른 두 면을 나란히 보여 줘요. 기록을 읽을 때 절약한 돈과 들인 시간을 따로 보세요.	“편리한 반면 시간이 더 걸려요”는 한 방법의 장점과 단점을 함께 말해요. 기록을 읽을 때는 절약한 돈과 들인 시간을 따로 보세요.
+L06	L06.U06	L06.U06	lesson.de	-는 반면 stellt zwei Seiten einer Sache gegenüber. Achte beim Haushaltsbuch getrennt auf gespartes Geld und zusätzlichen Zeitaufwand.	편리한 반면 leitet den Gegensatz zu einem Vorteil ein: Etwas ist praktisch, hat aber auch einen Nachteil. Vergleiche beim Haushaltsbuch das gesparte Geld mit der zusätzlich benötigten Zeit.
+L06	L06.U06	L06.U06	lesson.en	-는 반면 places two aspects side by side. With a spending log, track the money saved and the time spent separately.	편리한 반면 introduces a contrast: something is convenient but has a drawback. In the spending log, compare the money saved with the extra time spent.
+L06	L06.U07	L06.U07	usageNote.ko	-지 마세요는 어떤 행동을 하지 않기를 권할 때도 써요. 조언하기 전에 상대가 무엇을 힘들어하는지 짚어 주세요.	‘-지 마세요’는 어떤 행동을 하지 않기를 권할 때도 써요. 조언하기 전에 상대가 무엇을 힘들어하는지 짚어 주세요.
+L06	L06.U07	L06.U07	lesson.ko	-지 마세요는 어떤 행동을 하지 않기를 권할 때도 써요. 조언하기 전에 상대가 무엇을 힘들어하는지 짚어 주세요.	‘-지 마세요’는 어떤 행동을 하지 않기를 권할 때도 써요. 조언하기 전에 상대가 무엇을 힘들어하는지 짚어 주세요.
+L06	L06.U07	L06.U07	lesson.de	"룸메이트가 밤마다 시끄러우면 문자로 조용히 해 달라고 부탁해 보지 그래요?
+Wenn die Person, mit der du zusammenwohnst, jede Nacht laut ist, könntest du ihr doch eine SMS schreiben und sie bitten, leiser zu sein."	"룸메이트가 밤마다 시끄러우면 문자로 조용히 해 달라고 부탁해 보지 그래요?
+Wenn es in deiner WG jede Nacht wegen derselben Person laut ist, könntest du sie doch per SMS um etwas Ruhe bitten."
+L07	L07.U01	L07.U01	usageNote.ko	-는 걸 보고는 판단의 근거가 된 행동을 소개해요. 행동과 거기서 짐작한 성격을 구별해 보세요.	‘-는 걸 보고’는 판단의 근거가 된 행동을 소개해요. 행동과 거기서 짐작한 성격을 구별해 보세요.
+L07	L07.U01	L07.U01	lesson.ko	-는 걸 보고는 판단의 근거가 된 행동을 소개해요. 행동과 거기서 짐작한 성격을 구별해 보세요.	‘-는 걸 보고’는 판단의 근거가 된 행동을 소개해요. 행동과 거기서 짐작한 성격을 구별해 보세요.
+L07	L07.U02	L07.U02	usageNote.ko	-을까 봐는 걱정해서 무엇을 하거나 하지 않은 이유를 말해요. 사진을 올릴 때도 누가 어떤 점을 걱정하는지 먼저 들어요.	‘-을까 봐’는 걱정해서 무엇을 하거나 하지 않은 이유를 말해요. 사진을 올릴 때도 누가 어떤 점을 걱정하는지 먼저 들어요.
+L07	L07.U02	L07.U02	lesson.ko	-을까 봐는 걱정해서 무엇을 하거나 하지 않은 이유를 말해요. 사진을 올릴 때도 누가 어떤 점을 걱정하는지 먼저 들어요.	‘-을까 봐’는 걱정해서 무엇을 하거나 하지 않은 이유를 말해요. 사진을 올릴 때도 누가 어떤 점을 걱정하는지 먼저 들어요.
+L07	L07.U03	L07.U03	usageNote.ko	연습할수록은 연습이 쌓일 때 자신감도 함께 변한다는 뜻이에요. 변화 전후의 행동을 들어 감정을 보여 주세요. 여기서 감정은 긴장이나 안도감 같은 느낌이에요.	‘연습할수록’은 연습이 쌓일 때 자신감도 함께 변한다는 뜻이에요. 변화 전후의 행동을 들어 감정을 보여 주세요. 여기서 감정은 긴장이나 안도감 같은 느낌이에요.
+L07	L07.U03	L07.U03	lesson.ko	연습할수록은 연습이 쌓일 때 자신감도 함께 변한다는 뜻이에요. 변화 전후의 행동을 들어 감정을 보여 주세요. 여기서 감정은 긴장이나 안도감 같은 느낌이에요.	‘연습할수록’은 연습이 쌓일 때 자신감도 함께 변한다는 뜻이에요. 변화 전후의 행동을 들어 감정을 보여 주세요. 여기서 감정은 긴장이나 안도감 같은 느낌이에요.
+L07	L07.U04	L07.U04	usageNote.ko	-더군요는 직접 보며 새삼 알게 된 점을 떠올려 말할 때 써요. 남에게 들은 것은 -대요처럼 출처가 드러나게 전해요.	‘-더군요’는 직접 겪거나 살펴보며 새삼 알게 된 점을 떠올려 말할 때 써요. 남에게 들은 것은 ‘-대요’처럼 출처가 드러나게 전해요.
+L07	L07.U04	L07.U04	lesson.ko	-더군요는 직접 보며 새삼 알게 된 점을 떠올려 말할 때 써요. 남에게 들은 것은 -대요처럼 출처가 드러나게 전해요.	‘-더군요’는 직접 겪거나 살펴보며 새삼 알게 된 점을 떠올려 말할 때 써요. 남에게 들은 것은 ‘-대요’처럼 출처가 드러나게 전해요.
+L07	L07.U04	L07.U04	lesson.de	"소방관이 남긴 구조 기록을 읽어 보니 위험한 상황에서도 동료부터 살피는 분이더군요.
+Beim Lesen der Einsatzprotokolle der Feuerwehr fiel mir auf, dass die Person, die sie verfasst hat, selbst in gefährlichen Situationen zuerst nach den anderen im Team gesehen hat."	"소방관이 남긴 구조 기록을 읽어 보니 위험한 상황에서도 동료부터 살피는 분이더군요.
+Beim Lesen des Einsatzberichts einer Feuerwehrkraft fiel mir auf: Selbst in gefährlichen Situationen kümmerte sie sich zuerst um die anderen im Team."
+L07	L07.U05	L07.U05	usageNote.de	-는 바람에 führt eine unerwartete Folge ein. -을 뻔했어요 bezeichnet etwas, das beinahe geschah. Achte darauf, was wirklich passiert ist.	Das Schild fiel tatsächlich um. Die Person daneben wurde beinahe getroffen. Mit -는 바람에 nennst du den Auslöser einer unerwarteten Folge. Mit -(으)ㄹ 뻔했어요 sagst du, was fast passiert wäre.
+L07	L07.U05	L07.U05	usageNote.en	-는 바람에 introduces an unexpected consequence. -을 뻔했어요 reports a near miss. Keep what actually happened distinct.	The sign actually fell over. It nearly hit the person standing next to it. Use -는 바람에 for what led to an unexpected result and -(으)ㄹ 뻔했어요 for something that almost happened.
+L07	L07.U05	L07.U05	usageNote.ko	-는 바람에 뒤에는 뜻밖의 결과가, -을 뻔했어요 앞에는 거의 일어날 뻔한 일이 와요. 실제 사고와 아슬아슬했던 순간을 구별해요.	안내판은 실제로 넘어졌지만 옆에 있던 사람에게 닿지는 않았어요. ‘-는 바람에’는 뜻밖의 결과로 이어진 일을, ‘-(으)ㄹ 뻔했어요’는 일어날 것 같았지만 실제로 일어나지 않은 일을 나타내요.
+L07	L07.U05	L07.U05	lesson.ko	"안내판이 넘어지는 바람에 옆에 서 있던 사람이 안내판에 부딪칠 뻔했어요.
+
+-는 바람에 뒤에는 뜻밖의 결과가, -을 뻔했어요 앞에는 거의 일어날 뻔한 일이 와요. 실제 사고와 아슬아슬했던 순간을 구별해요."	"안내판이 넘어지는 바람에 옆에 서 있던 사람이 안내판에 맞을 뻔했어요.
+
+안내판은 실제로 넘어졌지만 옆에 있던 사람에게 닿지는 않았어요. ‘-는 바람에’는 뜻밖의 결과로 이어진 일을, ‘-(으)ㄹ 뻔했어요’는 일어날 것 같았지만 실제로 일어나지 않은 일을 나타내요."
+L07	L07.U05	L07.U05	lesson.de	"안내판이 넘어지는 바람에 옆에 서 있던 사람이 안내판에 부딪칠 뻔했어요.
+
+-는 바람에 führt eine unerwartete Folge ein. -을 뻔했어요 bezeichnet etwas, das beinahe geschah. Achte darauf, was wirklich passiert ist."	"안내판이 넘어지는 바람에 옆에 서 있던 사람이 안내판에 맞을 뻔했어요.
+
+Das Schild fiel tatsächlich um. Die Person daneben wurde beinahe getroffen. Mit -는 바람에 nennst du den Auslöser einer unerwarteten Folge. Mit -(으)ㄹ 뻔했어요 sagst du, was fast passiert wäre."
+L07	L07.U05	L07.U05	lesson.en	"안내판이 넘어지는 바람에 옆에 서 있던 사람이 안내판에 부딪칠 뻔했어요.
+
+-는 바람에 introduces an unexpected consequence. -을 뻔했어요 reports a near miss. Keep what actually happened distinct."	"안내판이 넘어지는 바람에 옆에 서 있던 사람이 안내판에 맞을 뻔했어요.
+
+The sign actually fell over. It nearly hit the person standing next to it. Use -는 바람에 for what led to an unexpected result and -(으)ㄹ 뻔했어요 for something that almost happened."
+L07	L07.U06	L07.U06	usageNote.ko	-는 김에는 한 일을 하는 기회에 다른 일도 한다는 뜻이에요. 걷는 김에 바로 개요는 빨래를 걷을 때 바로 갠다는 말이에요.	‘빨래를 걷다’는 말린 빨래를 거두는 일이에요. “걷는 김에 바로 개요”는 빨래를 거두면서 그 자리에서 갠다는 말이에요. 이처럼 ‘-는 김에’는 한 일을 하는 기회에 다른 일도 한다는 뜻이에요.
+L07	L07.U06	L07.U06	wordExamples.습관.de	이제는 걷는 김에 바로 개는 게 습관이 돼 버렸어.	요즘은 빨래를 걷는 김에 바로 개는 게 습관이 됐어.
+L07	L07.U06	L07.U06	wordExamples.습관.en	이제는 걷는 김에 바로 개는 게 습관이 돼 버렸어.	요즘은 빨래를 걷는 김에 바로 개는 게 습관이 됐어.
+L07	L07.U06	L07.U06	lesson.ko	"이제는 걷는 김에 바로 개는 게 습관이 돼 버렸어.
+
+-는 김에는 한 일을 하는 기회에 다른 일도 한다는 뜻이에요. 걷는 김에 바로 개요는 빨래를 걷을 때 바로 갠다는 말이에요."	"요즘은 빨래를 걷는 김에 바로 개는 게 습관이 됐어.
+
+‘빨래를 걷다’는 말린 빨래를 거두는 일이에요. “걷는 김에 바로 개요”는 빨래를 거두면서 그 자리에서 갠다는 말이에요. 이처럼 ‘-는 김에’는 한 일을 하는 기회에 다른 일도 한다는 뜻이에요."
+L07	L07.U06	L07.U06	lesson.de	이제는 걷는 김에 바로 개는 게 습관이 돼 버렸어.	요즘은 빨래를 걷는 김에 바로 개는 게 습관이 됐어.
+L07	L07.U06	L07.U06	lesson.en	이제는 걷는 김에 바로 개는 게 습관이 돼 버렸어.	요즘은 빨래를 걷는 김에 바로 개는 게 습관이 됐어.
+L07	L07.U07	L07.U07	usageNote.ko	-다면서요?는 들은 말이 맞는지 상대에게 확인하는 질문이에요. 언제 누구에게서 들었는지 덧붙이면 범위가 분명해져요.	‘-다면서요?’는 들은 말이 맞는지 상대에게 확인하는 질문이에요. 언제 누구에게서 들었는지 덧붙이면 범위가 분명해져요.
+L07	L07.U07	L07.U07	lesson.ko	-다면서요?는 들은 말이 맞는지 상대에게 확인하는 질문이에요. 언제 누구에게서 들었는지 덧붙이면 범위가 분명해져요.	‘-다면서요?’는 들은 말이 맞는지 상대에게 확인하는 질문이에요. 언제 누구에게서 들었는지 덧붙이면 범위가 분명해져요.
+L08	L08.U01	L08.U01	usageNote.de	-든지 stellt Möglichkeiten nebeneinander. Das folgende -으면 benennt hier die Bedingung, die für beide zählt.	-든지 zählt Möglichkeiten auf. Mit 가족과 저녁을 먹을 수 있으면 좋겠어요 äußert die Person einen Wunsch fürs Familienleben. Im Beispiel mit 뵐 수 있어야 kommt ein Umzug nur infrage, wenn häufige Besuche bei den Eltern möglich sind.
+L08	L08.U01	L08.U01	usageNote.en	-든지 lists alternatives. The following -으면 states a condition that matters whichever option is chosen.	-든지 lists alternatives. 가족과 저녁을 먹을 수 있으면 좋겠어요 expresses a wish to have dinner with the family whichever option is chosen. In the example with 뵐 수 있어야, being able to see the parents often is a condition for moving.
+L08	L08.U01	L08.U01	usageNote.ko	-든지로 가능한 선택을 나란히 놓아요. 이어지는 -으면이 두 선택에 공통으로 필요한 조건을 밝혀요.	‘-든지’는 선택지를 나열해요. “가족과 저녁을 먹을 수 있으면 좋겠어요”는 어느 쪽을 택하든 바라는 점이에요. “부모님을 자주 뵐 수 있어야 이사할 생각이에요”에서는 자주 뵐 수 있는 것이 이사의 조건이에요.
+L08	L08.U01	L08.U01	lesson.ko	-든지로 가능한 선택을 나란히 놓아요. 이어지는 -으면이 두 선택에 공통으로 필요한 조건을 밝혀요.	‘-든지’는 선택지를 나열해요. “가족과 저녁을 먹을 수 있으면 좋겠어요”는 어느 쪽을 택하든 바라는 점이에요. “부모님을 자주 뵐 수 있어야 이사할 생각이에요”에서는 자주 뵐 수 있는 것이 이사의 조건이에요.
+L08	L08.U01	L08.U01	lesson.de	-든지 stellt Möglichkeiten nebeneinander. Das folgende -으면 benennt hier die Bedingung, die für beide zählt.	-든지 zählt Möglichkeiten auf. Mit 가족과 저녁을 먹을 수 있으면 좋겠어요 äußert die Person einen Wunsch fürs Familienleben. Im Beispiel mit 뵐 수 있어야 kommt ein Umzug nur infrage, wenn häufige Besuche bei den Eltern möglich sind.
+L08	L08.U01	L08.U01	lesson.en	-든지 lists alternatives. The following -으면 states a condition that matters whichever option is chosen.	-든지 lists alternatives. 가족과 저녁을 먹을 수 있으면 좋겠어요 expresses a wish to have dinner with the family whichever option is chosen. In the example with 뵐 수 있어야, being able to see the parents often is a condition for moving.
+L08	L08.U03	L08.U03	usageNote.de	-으므로 leitet in einer Mitteilung eine Begründung ein. Suche die gesperrte Stelle und den weiterhin nutzbaren Weg getrennt heraus. Im Spiel liest du ein Beispiel für eine Taifunwarnung. Der Auftrag behandelt eine Warnung vor Starkregen.	-으므로 nennt in einer Mitteilung den Grund für eine Maßnahme. Finde bei der Taifun- oder Waldbrandwarnung zuerst heraus, welcher Weg gesperrt ist. Achte bei der Starkregenwarnung auch auf die Ausweichroute.
+L08	L08.U03	L08.U03	usageNote.en	-으므로 introduces the reason for an action in a notice. Identify the closed area and the route still available. The game uses a typhoon alert as an example. The mission uses a heavy rain alert.	-으므로 gives the reason for an action in a notice. In the typhoon and wildfire alerts, first identify the closed route. In the heavy rain alert, also check which route you can take instead.
+L08	L08.U03	L08.U03	usageNote.ko	-으므로는 안내문에서 조치의 이유를 알려 줘요. 닫은 장소와 대신 갈 수 있는 길을 따로 찾아요. 게임은 태풍 경보의 예문이에요. 미션에서는 집중호우 경보를 읽어요.	‘-으므로’는 안내문에서 조치의 이유를 알려 줘요. 태풍이나 산불 경보를 읽을 때는 어느 길을 막았는지 먼저 찾아요. 집중호우 경보에서는 대신 어느 길로 갈 수 있는지도 확인해요.
+L08	L08.U03	L08.U03	lesson.ko	-으므로는 안내문에서 조치의 이유를 알려 줘요. 닫은 장소와 대신 갈 수 있는 길을 따로 찾아요. 게임은 태풍 경보의 예문이에요. 미션에서는 집중호우 경보를 읽어요.	‘-으므로’는 안내문에서 조치의 이유를 알려 줘요. 태풍이나 산불 경보를 읽을 때는 어느 길을 막았는지 먼저 찾아요. 집중호우 경보에서는 대신 어느 길로 갈 수 있는지도 확인해요.
+L08	L08.U03	L08.U03	lesson.de	-으므로 leitet in einer Mitteilung eine Begründung ein. Suche die gesperrte Stelle und den weiterhin nutzbaren Weg getrennt heraus. Im Spiel liest du ein Beispiel für eine Taifunwarnung. Der Auftrag behandelt eine Warnung vor Starkregen.	-으므로 nennt in einer Mitteilung den Grund für eine Maßnahme. Finde bei der Taifun- oder Waldbrandwarnung zuerst heraus, welcher Weg gesperrt ist. Achte bei der Starkregenwarnung auch auf die Ausweichroute.
+L08	L08.U03	L08.U03	lesson.en	-으므로 introduces the reason for an action in a notice. Identify the closed area and the route still available. The game uses a typhoon alert as an example. The mission uses a heavy rain alert.	-으므로 gives the reason for an action in a notice. In the typhoon and wildfire alerts, first identify the closed route. In the heavy rain alert, also check which route you can take instead.
+L08	L08.U04	L08.U04	usageNote.ko	질문 수에 따라는 질문이 몇 개인지에 맞춰 결과가 달라진다는 뜻이에요. 합의된 일정과 조건이 달라질 때의 일정을 나눠 말해요.	‘질문 수에 따라’는 질문이 몇 개인지에 맞춰 결과가 달라진다는 뜻이에요. 합의된 일정과 조건이 달라질 때의 일정을 나눠 말해요.
+L08	L08.U04	L08.U04	lesson.ko	질문 수에 따라는 질문이 몇 개인지에 맞춰 결과가 달라진다는 뜻이에요. 합의된 일정과 조건이 달라질 때의 일정을 나눠 말해요.	‘질문 수에 따라’는 질문이 몇 개인지에 맞춰 결과가 달라진다는 뜻이에요. 합의된 일정과 조건이 달라질 때의 일정을 나눠 말해요.
+L08	L08.U05	L08.U05	usageNote.de	-고도 zeigt hier, dass ein Problem trotz eines Versuchs fortbesteht. 다시 설치하고도 안 돼요 berichtet von einer bereits erfolgten Neuinstallation. Im Spiel geht es um die Anmeldung nach der Neuinstallation, im Auftrag um das Speichern nach dem erneuten Öffnen der App.	Mit -고도 sagst du, dass ein Problem nach einem Lösungsversuch weiterbesteht. Die Anmeldung klappt trotz Neuinstallation nicht oder die Waage geht trotz neuer Batterie nicht an. Erkläre zuerst, was du schon versucht hast.
+L08	L08.U05	L08.U05	usageNote.en	-고도 shows that a problem persists despite an action. 다시 설치하고도 안 돼요 reports a reinstall that has already been tried. The game covers a login problem after reinstalling. The mission covers a saving problem after reopening the app.	Use -고도 when a problem persists after you’ve tried to fix it. You still can’t log in after reinstalling the app, or the scale won’t switch on after a battery change. Start by saying what you’ve already tried.
+L08	L08.U05	L08.U05	usageNote.ko	-고도는 어떤 조치를 취한 뒤에도 문제가 남았음을 보여 줘요. 다시 설치하고도 안 돼요는 재설치를 이미 시도했다는 뜻이에요. 게임은 재설치 뒤의 로그인 문제, 미션은 앱을 다시 연 뒤의 저장 문제를 다뤄요.	‘-고도’는 조치를 취했지만 문제가 여전하다는 뜻이에요. 앱을 다시 설치하고도 로그인이 안 되거나 배터리를 바꾸고도 저울이 안 켜지는 경우처럼요. 어떤 조치를 이미 해 봤는지 먼저 말해 보세요.
+L08	L08.U05	L08.U05	lesson.ko	-고도는 어떤 조치를 취한 뒤에도 문제가 남았음을 보여 줘요. 다시 설치하고도 안 돼요는 재설치를 이미 시도했다는 뜻이에요. 게임은 재설치 뒤의 로그인 문제, 미션은 앱을 다시 연 뒤의 저장 문제를 다뤄요.	‘-고도’는 조치를 취했지만 문제가 여전하다는 뜻이에요. 앱을 다시 설치하고도 로그인이 안 되거나 배터리를 바꾸고도 저울이 안 켜지는 경우처럼요. 어떤 조치를 이미 해 봤는지 먼저 말해 보세요.
+L08	L08.U05	L08.U05	lesson.de	-고도 zeigt hier, dass ein Problem trotz eines Versuchs fortbesteht. 다시 설치하고도 안 돼요 berichtet von einer bereits erfolgten Neuinstallation. Im Spiel geht es um die Anmeldung nach der Neuinstallation, im Auftrag um das Speichern nach dem erneuten Öffnen der App.	Mit -고도 sagst du, dass ein Problem nach einem Lösungsversuch weiterbesteht. Die Anmeldung klappt trotz Neuinstallation nicht oder die Waage geht trotz neuer Batterie nicht an. Erkläre zuerst, was du schon versucht hast.
+L08	L08.U05	L08.U05	lesson.en	-고도 shows that a problem persists despite an action. 다시 설치하고도 안 돼요 reports a reinstall that has already been tried. The game covers a login problem after reinstalling. The mission covers a saving problem after reopening the app.	Use -고도 when a problem persists after you’ve tried to fix it. You still can’t log in after reinstalling the app, or the scale won’t switch on after a battery change. Start by saying what you’ve already tried.
+L08	L08.U06	L08.U06	usageNote.de	-는 듯합니다 formuliert eine vorsichtige Deutung. Nenne in A와 B를 비교해 보니 C를 알 수 있었다 beide verglichenen Quellen und deinen Befund.	잘못 적은 듯합니다 ist eine vorsichtige Vermutung über einen früheren Eintrag. 지금 적는 듯합니다 bezieht sich auf etwas, das jemand wohl gerade aufschreibt. Nenne die Unterlagen, auf die sich deine Deutung stützt.
+L08	L08.U06	L08.U06	usageNote.en	-는 듯합니다 expresses a tentative interpretation. In A와 B를 비교해 보니 C를 알 수 있었다, name both sources you compared and the conclusion you reached.	잘못 적은 듯합니다 suggests there may have been a mistake in an earlier entry. 지금 적는 듯합니다 suggests someone is writing something down now. Name the records you compared to reach your conclusion.
+L08	L08.U06	L08.U06	usageNote.ko	‘-는 듯합니다’는 단서를 바탕으로 조심스럽게 판단하는 말이에요. ‘A와 B를 비교해 보니 C를 알 수 있었다’처럼 어떤 자료를 비교했고 무엇을 확인했는지 밝혀요.	“잘못 적은 듯합니다”는 이미 적은 내용을 보고 실수가 있었을 것으로 짐작하는 말이에요. “지금 적는 듯합니다”는 지금 하는 행동에 대한 짐작이에요. 어떤 기록을 비교해 판단했는지 밝혀 보세요.
+L08	L08.U06	L08.U06	lesson.ko	‘-는 듯합니다’는 단서를 바탕으로 조심스럽게 판단하는 말이에요. ‘A와 B를 비교해 보니 C를 알 수 있었다’처럼 어떤 자료를 비교했고 무엇을 확인했는지 밝혀요.	“잘못 적은 듯합니다”는 이미 적은 내용을 보고 실수가 있었을 것으로 짐작하는 말이에요. “지금 적는 듯합니다”는 지금 하는 행동에 대한 짐작이에요. 어떤 기록을 비교해 판단했는지 밝혀 보세요.
+L08	L08.U06	L08.U06	lesson.de	-는 듯합니다 formuliert eine vorsichtige Deutung. Nenne in A와 B를 비교해 보니 C를 알 수 있었다 beide verglichenen Quellen und deinen Befund.	잘못 적은 듯합니다 ist eine vorsichtige Vermutung über einen früheren Eintrag. 지금 적는 듯합니다 bezieht sich auf etwas, das jemand wohl gerade aufschreibt. Nenne die Unterlagen, auf die sich deine Deutung stützt.
+L08	L08.U06	L08.U06	lesson.en	-는 듯합니다 expresses a tentative interpretation. In A와 B를 비교해 보니 C를 알 수 있었다, name both sources you compared and the conclusion you reached.	잘못 적은 듯합니다 suggests there may have been a mistake in an earlier entry. 지금 적는 듯합니다 suggests someone is writing something down now. Name the records you compared to reach your conclusion.
+L08	L08.U07	L08.U07	usageNote.ko	-을 따름입니다는 말하고자 하는 범위를 한정해요. 지원할 때는 실제로 한 노력과 앞으로의 계획을 각각 말해요.	‘-을 따름입니다’는 말하고자 하는 범위를 한정해요. 지원할 때는 실제로 한 노력과 앞으로의 계획을 각각 말해요.
+L08	L08.U07	L08.U07	lesson.ko	-을 따름입니다는 말하고자 하는 범위를 한정해요. 지원할 때는 실제로 한 노력과 앞으로의 계획을 각각 말해요.	‘-을 따름입니다’는 말하고자 하는 범위를 한정해요. 지원할 때는 실제로 한 노력과 앞으로의 계획을 각각 말해요.
+L09	L09.U01	L09.U01	usageNote.ko	-는 동시에로 한 사람이 병행하는 두 일을 연결해요. 자신의 선택을 설명할 때 개인 사례와 설문 결과의 범위를 구별해요.	‘-는 동시에’로 한 사람이 병행하는 두 일을 연결해요. 자신의 선택을 설명할 때 개인 사례와 설문 결과의 범위를 구별해요.
+L09	L09.U01	L09.U01	lesson.ko	-는 동시에로 한 사람이 병행하는 두 일을 연결해요. 자신의 선택을 설명할 때 개인 사례와 설문 결과의 범위를 구별해요.	‘-는 동시에’로 한 사람이 병행하는 두 일을 연결해요. 자신의 선택을 설명할 때 개인 사례와 설문 결과의 범위를 구별해요.
+L09	L09.U02	L09.U02	usageNote.ko	팀 나름이라는 말은 같은 제안도 팀 사정에 따라 달라진다는 뜻이에요. 회의에서는 목적에 동의해도 실행 조건을 다시 물을 수 있어요.	‘팀 나름’이라는 말은 같은 제안도 팀 사정에 따라 달라진다는 뜻이에요. 회의에서는 목적에 동의해도 실행 조건을 다시 물을 수 있어요.
+L09	L09.U02	L09.U02	lesson.ko	팀 나름이라는 말은 같은 제안도 팀 사정에 따라 달라진다는 뜻이에요. 회의에서는 목적에 동의해도 실행 조건을 다시 물을 수 있어요.	‘팀 나름’이라는 말은 같은 제안도 팀 사정에 따라 달라진다는 뜻이에요. 회의에서는 목적에 동의해도 실행 조건을 다시 물을 수 있어요.
+L09	L09.U02	L09.U02	lesson.de	"화상 회의만으로는 새 팀원이 질문할 기회를 놓치기 쉬우니 첫 주에는 화요일에 함께 출근하면 어떨까요?
+Wenn wir uns nur per Video besprechen, kommen neue Teammitglieder leicht nicht dazu, ihre Fragen zu stellen. Wie wäre es, wenn wir am Dienstag in der ersten Woche gemeinsam ins Büro kommen?"	"화상 회의만으로는 새 팀원이 질문할 기회를 놓치기 쉬우니 첫 주에는 화요일에 함께 출근하면 어떨까요?
+Wenn wir uns nur per Video treffen, verpassen neue Teammitglieder leicht die Gelegenheit, Fragen zu stellen. Wie wäre es, wenn wir in der ersten Woche am Dienstag gemeinsam ins Büro kommen?"
+L09	L09.U03	L09.U03	usageNote.ko	조차는 당연히 할 수 있을 것으로 기대한 일까지 뜻밖에 어렵다는 점을 드러내요. 고친 문장과 그 이유를 설명하는 능력을 구분해요.	‘조차’는 당연히 할 수 있으리라고 기대한 일도 하지 못했음을 보여 줘요. 이 수업에서는 고친 문장을 보여 주는 일과 어디를 왜 고쳤는지 자기 말로 설명하는 일을 구분해요.
+L09	L09.U03	L09.U03	lesson.ko	"마리아는 자기가 고친 문장조차 설명하지 못했다.
+
+조차는 당연히 할 수 있을 것으로 기대한 일까지 뜻밖에 어렵다는 점을 드러내요. 고친 문장과 그 이유를 설명하는 능력을 구분해요."	"마리아는 자기가 그 문장을 왜 고쳤는지조차 설명하지 못했다.
+
+‘조차’는 당연히 할 수 있으리라고 기대한 일도 하지 못했음을 보여 줘요. 이 수업에서는 고친 문장을 보여 주는 일과 어디를 왜 고쳤는지 자기 말로 설명하는 일을 구분해요."
+L09	L09.U03	L09.U03	lesson.de	마리아는 자기가 고친 문장조차 설명하지 못했다.	마리아는 자기가 그 문장을 왜 고쳤는지조차 설명하지 못했다.
+L09	L09.U03	L09.U03	lesson.en	마리아는 자기가 고친 문장조차 설명하지 못했다.	마리아는 자기가 그 문장을 왜 고쳤는지조차 설명하지 못했다.
+L09	L09.U04	L09.U04	usageNote.ko	-는 이상은 그대로인 조건에서 어떤 결과가 따르는지 보여 줘요. 계약의 만료일과 변경 조건이 적용되는 날짜를 각각 살펴요.	‘-는 이상’은 그대로인 조건에서 어떤 결과가 따르는지 보여 줘요. 계약의 만료일과 변경 조건이 적용되는 날짜를 각각 살펴요.
+L09	L09.U04	L09.U04	lesson.ko	-는 이상은 그대로인 조건에서 어떤 결과가 따르는지 보여 줘요. 계약의 만료일과 변경 조건이 적용되는 날짜를 각각 살펴요.	‘-는 이상’은 그대로인 조건에서 어떤 결과가 따르는지 보여 줘요. 계약의 만료일과 변경 조건이 적용되는 날짜를 각각 살펴요.
+L09	L09.U05	L09.U05	usageNote.ko	-을 법하다는 그럴 가능성이 있다는 추측이에요. 후기에 나온 변화와 광고가 암시한 원인을 따로 적어 보세요.	‘-을 법하다’는 그럴 가능성이 있다는 추측이에요. 후기에 나온 변화와 광고가 암시한 원인을 따로 적어 보세요.
+L09	L09.U05	L09.U05	lesson.ko	-을 법하다는 그럴 가능성이 있다는 추측이에요. 후기에 나온 변화와 광고가 암시한 원인을 따로 적어 보세요.	‘-을 법하다’는 그럴 가능성이 있다는 추측이에요. 후기에 나온 변화와 광고가 암시한 원인을 따로 적어 보세요.
+L09	L09.U06	L09.U06	usageNote.ko	-은 채로는 한 상태가 계속된 채 다른 일이 일어남을 나타내요. 누가 요구한 일인지, 스스로 느끼는 부담인지 구별해요.	‘-은 채로’는 한 상태가 계속된 채 다른 일이 일어남을 나타내요. 누가 요구한 일인지, 스스로 느끼는 부담인지 구별해요.
+L09	L09.U06	L09.U06	lesson.ko	-은 채로는 한 상태가 계속된 채 다른 일이 일어남을 나타내요. 누가 요구한 일인지, 스스로 느끼는 부담인지 구별해요.	‘-은 채로’는 한 상태가 계속된 채 다른 일이 일어남을 나타내요. 누가 요구한 일인지, 스스로 느끼는 부담인지 구별해요.
+L09	L09.U07	L09.U07	usageNote.ko	-는 듯하다는 노래에서 내가 읽은 의미를 조심스럽게 전해요. 작곡자가 실제로 한 말에는 출처를 붙여요.	‘-는 듯하다’는 노래에서 내가 읽은 의미를 조심스럽게 전해요. 작곡자가 실제로 한 말에는 출처를 붙여요.
+L09	L09.U07	L09.U07	lesson.ko	-는 듯하다는 노래에서 내가 읽은 의미를 조심스럽게 전해요. 작곡자가 실제로 한 말에는 출처를 붙여요.	‘-는 듯하다’는 노래에서 내가 읽은 의미를 조심스럽게 전해요. 작곡자가 실제로 한 말에는 출처를 붙여요.
+L09	L09.U07	L09.U07	lesson.de	"작곡자는 수상 소감에서 누군가를 기다리던 밤을 떠올렸다고 했다.
+In der Dankesrede erinnerte sich die Person, die das Stück komponiert hat, an eine Nacht, in der sie auf jemanden gewartet hatte.
+
+가수는 수상 소감에서 고향을 떠나던 날을 떠올렸다고 했지만, 저는 가사에서 새 출발을 앞둔 설렘이 느껴졌어요.
+In der Dankesrede sprach die Person, die das Lied gesungen hat, davon, wie ihr der Tag in den Sinn kam, an dem sie ihre Heimat verlassen hatte. Im Liedtext spürte ich dagegen die Vorfreude auf einen Neuanfang."	"작곡자는 수상 소감에서 누군가를 기다리던 밤을 떠올렸다고 했다.
+In der Dankesrede erzählte die Person, die das Stück komponiert hat, sie habe sich an eine Nacht erinnert, in der sie auf jemanden gewartet hatte.
+
+가수는 수상 소감에서 고향을 떠나던 날을 떠올렸다고 했지만, 저는 가사에서 새 출발을 앞둔 설렘이 느껴졌어요.
+Wer das Lied gesungen hat, erzählte in der Dankesrede von der Erinnerung an den Tag des Abschieds aus der Heimat. Im Liedtext spürte ich dagegen die Vorfreude auf einen Neuanfang."
+L09	L09.U08	L09.U08	usageNote.ko	-길래 앞에는 행동을 하게 된 계기가 와요. 전시평에서는 무엇을 보고 어떤 행동이나 반응이 나왔는지 연결해요.	‘-길래’ 앞에는 행동을 하게 된 계기가 와요. 전시평에서는 무엇을 보고 어떤 행동이나 반응이 나왔는지 연결해요.
+L09	L09.U08	L09.U08	lesson.ko	-길래 앞에는 행동을 하게 된 계기가 와요. 전시평에서는 무엇을 보고 어떤 행동이나 반응이 나왔는지 연결해요.	‘-길래’ 앞에는 행동을 하게 된 계기가 와요. 전시평에서는 무엇을 보고 어떤 행동이나 반응이 나왔는지 연결해요.
+L09	L09.U09	L09.U09	usageNote.ko	-는 법이다는 경험을 일반적인 경향처럼 말해요. 다른 사람의 경험을 들을 때 그 경향이 적용되는 조건을 다시 살펴보세요.	‘-는 법이다’는 경험을 일반적인 경향처럼 말해요. 다른 사람의 경험을 들을 때 그 경향이 적용되는 조건을 다시 살펴보세요.
+L09	L09.U09	L09.U09	lesson.ko	"같은 빈 오후도 어떻게 보내느냐에 따라 다르게 느껴지는 법이다.
+
+-는 법이다는 경험을 일반적인 경향처럼 말해요. 다른 사람의 경험을 들을 때 그 경향이 적용되는 조건을 다시 살펴보세요.
+
+남의 생활과 자꾸 비교하다 보면 내 일상의 작은 즐거움은 놓치기 마련이다."	"한가한 오후도 어떻게 보내느냐에 따라 다르게 느껴지는 법이다.
+
+‘-는 법이다’는 경험을 일반적인 경향처럼 말해요. 다른 사람의 경험을 들을 때 그 경향이 적용되는 조건을 다시 살펴보세요.
+
+남의 생활과 자꾸 비교하다 보면 내 일상의 작은 즐거움을 놓치기 마련이다."
+L09	L09.U09	L09.U09	lesson.de	같은 빈 오후도 어떻게 보내느냐에 따라 다르게 느껴지는 법이다.	한가한 오후도 어떻게 보내느냐에 따라 다르게 느껴지는 법이다.
+L09	L09.U09	L09.U09	lesson.de	"남의 생활과 자꾸 비교하다 보면 내 일상의 작은 즐거움은 놓치기 마련이다.
+Wer sein Leben ständig mit dem anderer vergleicht, übersieht unweigerlich die kleinen Freuden im eigenen Alltag."	"남의 생활과 자꾸 비교하다 보면 내 일상의 작은 즐거움을 놓치기 마련이다.
+Wer sein Leben ständig mit dem anderer vergleicht, übersieht dabei leicht die kleinen Freuden im eigenen Alltag."
+L09	L09.U09	L09.U09	lesson.en	같은 빈 오후도 어떻게 보내느냐에 따라 다르게 느껴지는 법이다.	한가한 오후도 어떻게 보내느냐에 따라 다르게 느껴지는 법이다.
+L09	L09.U09	L09.U09	lesson.en	"남의 생활과 자꾸 비교하다 보면 내 일상의 작은 즐거움은 놓치기 마련이다.
+When you keep comparing your life with other people’s, you’re bound to miss the small joys in your own everyday life."	"남의 생활과 자꾸 비교하다 보면 내 일상의 작은 즐거움을 놓치기 마련이다.
+When you keep comparing your life with other people’s, you tend to miss the small joys in your own everyday life."
+L10	L10.U01	L10.U01	usageNote.ko	-다기에 뒤에는 전해 들은 말이 계기가 되어 한 행동이 와요. 한 사람의 습관을 설명할 때는 언제 달라졌고 언제 예외인지 밝혀요.	‘-다기에’ 뒤에는 전해 들은 말이 계기가 되어 한 행동이 와요. 한 사람의 습관을 설명할 때는 언제 달라졌고 언제 예외인지 밝혀요.
+L10	L10.U01	L10.U01	lesson.ko	-다기에 뒤에는 전해 들은 말이 계기가 되어 한 행동이 와요. 한 사람의 습관을 설명할 때는 언제 달라졌고 언제 예외인지 밝혀요.	‘-다기에’ 뒤에는 전해 들은 말이 계기가 되어 한 행동이 와요. 한 사람의 습관을 설명할 때는 언제 달라졌고 언제 예외인지 밝혀요.
+L10	L10.U01	L10.U01	lesson.de	"저는 퇴근하고 나면 짧은 영상 보기라든가 친구와 달리기 같은 걸 해요.
+Nach Feierabend schaue ich mir zum Beispiel kurze Videos an oder gehe mit einem Freund oder einer Freundin laufen."	"저는 퇴근하고 나면 짧은 영상 보기라든가 친구와 달리기 같은 걸 해요.
+Nach Feierabend schaue ich mir zum Beispiel kurze Videos an oder gehe mit einem Freund oder einer Freundin joggen."
+L10	L10.U02	L10.U02	usageNote.de	-에도 불구하고 hebt ein unerwartetes Ergebnis hervor. Prüfe in einer Tabelle die Zahl der Haushalte und ihren Anteil an allen Haushalten getrennt.	에도 불구하고 hebt ein unerwartetes Ergebnis hervor. Prüfe in einer Tabelle die Zahl der Haushalte und ihren Anteil an allen Haushalten getrennt.
+L10	L10.U02	L10.U02	usageNote.en	-에도 불구하고 highlights an unexpected result. In a table distinguish an increase in household numbers from an increase in their share.	에도 불구하고 highlights an unexpected result. In a table distinguish an increase in household numbers from an increase in their share.
+L10	L10.U02	L10.U02	usageNote.ko	-에도 불구하고는 예상과 다른 결과를 강조해요. 표를 읽을 때 가구 수가 늘었는지와 전체에서 차지하는 비율이 늘었는지를 따로 확인해요.	‘에도 불구하고’는 예상과 다른 결과를 강조해요. 표를 읽을 때 가구 수가 늘었는지와 전체에서 차지하는 비율이 늘었는지를 따로 확인해요.
+L10	L10.U02	L10.U02	lesson.ko	-에도 불구하고는 예상과 다른 결과를 강조해요. 표를 읽을 때 가구 수가 늘었는지와 전체에서 차지하는 비율이 늘었는지를 따로 확인해요.	‘에도 불구하고’는 예상과 다른 결과를 강조해요. 표를 읽을 때 가구 수가 늘었는지와 전체에서 차지하는 비율이 늘었는지를 따로 확인해요.
+L10	L10.U02	L10.U02	lesson.de	-에도 불구하고 hebt ein unerwartetes Ergebnis hervor. Prüfe in einer Tabelle die Zahl der Haushalte und ihren Anteil an allen Haushalten getrennt.	에도 불구하고 hebt ein unerwartetes Ergebnis hervor. Prüfe in einer Tabelle die Zahl der Haushalte und ihren Anteil an allen Haushalten getrennt.
+L10	L10.U02	L10.U02	lesson.en	-에도 불구하고 highlights an unexpected result. In a table distinguish an increase in household numbers from an increase in their share.	에도 불구하고 highlights an unexpected result. In a table distinguish an increase in household numbers from an increase in their share.
+L10	L10.U03	L10.U03	title.de	Wo passt eine Wohnung zu mir?	Wo möchte ich wohnen?
+L10	L10.U03	L10.U03	usageNote.en	-을 테지만 concedes an expected disadvantage before introducing a benefit. The importance of the last bus depends on working hours.	Use -을 테지만 to acknowledge an expected drawback before giving an advantage. How much the last bus or train matters depends on your working hours.
+L10	L10.U03	L10.U03	lesson.ko	수도권 밖에 살면 대중교통은 불편할 테지만, 재택근무를 하는 제게는 집 주변이 조용하다는 점이 더 중요해요.	제가 알아본 수도권 밖 동네는 대중교통이 불편할 테지만, 재택근무를 하는 제게는 집 주변이 조용하다는 점이 더 중요해요.
+L10	L10.U03	L10.U03	lesson.de	"두 집 가운데 지방에 있는 집은 수도권에 있는 집에 비하여 월세가 싸다.
+Von den beiden Wohnungen kostet die außerhalb der Hauptstadtregion weniger Monatsmiete als die in der Hauptstadtregion.
+
+수도권 밖에 살면 대중교통은 불편할 테지만, 재택근무를 하는 제게는 집 주변이 조용하다는 점이 더 중요해요.
+Wenn man außerhalb der Hauptstadtregion um Seoul lebt, ist der öffentliche Nahverkehr vermutlich weniger praktisch. Da ich von zu Hause arbeite, ist mir eine ruhige Wohnumgebung aber wichtiger."	"두 집 가운데 지방에 있는 집은 수도권에 있는 집에 비하여 월세가 싸다.
+Von den beiden Wohnungen hat die außerhalb der Hauptstadtregion die niedrigere Monatsmiete.
+
+제가 알아본 수도권 밖 동네는 대중교통이 불편할 테지만, 재택근무를 하는 제게는 집 주변이 조용하다는 점이 더 중요해요.
+In dem Viertel außerhalb der Hauptstadtregion, das ich mir angesehen habe, ist der Nahverkehr wohl weniger praktisch. Da ich von zu Hause arbeite, ist mir eine ruhige Wohnumgebung aber wichtiger."
+L10	L10.U03	L10.U03	lesson.en	-을 테지만 concedes an expected disadvantage before introducing a benefit. The importance of the last bus depends on working hours.	Use -을 테지만 to acknowledge an expected drawback before giving an advantage. How much the last bus or train matters depends on your working hours.
+L10	L10.U03	L10.U03	lesson.en	"수도권 밖에 살면 대중교통은 불편할 테지만, 재택근무를 하는 제게는 집 주변이 조용하다는 점이 더 중요해요.
+Public transit will probably be less convenient if I live outside the Seoul Capital Area, but since I work from home, a quiet neighborhood matters more to me."	"제가 알아본 수도권 밖 동네는 대중교통이 불편할 테지만, 재택근무를 하는 제게는 집 주변이 조용하다는 점이 더 중요해요.
+Public transit probably won’t be as convenient in the neighborhood I looked at outside the Seoul Capital Area. Since I work from home, though, a quiet neighborhood matters more to me."
+L10	L10.U04	L10.U04	usageNote.ko	-는 가운데는 변화가 진행되는 동안의 배경을 그려요. 건물에서 남겨 둔 부분 하나가 누구에게 어떤 경험을 주는지 살펴요.	‘-는 가운데’는 변화가 진행되는 동안의 배경을 그려요. 건물에서 남겨 둔 부분 하나가 누구에게 어떤 경험을 주는지 살펴요.
+L10	L10.U04	L10.U04	lesson.ko	-는 가운데는 변화가 진행되는 동안의 배경을 그려요. 건물에서 남겨 둔 부분 하나가 누구에게 어떤 경험을 주는지 살펴요.	‘-는 가운데’는 변화가 진행되는 동안의 배경을 그려요. 건물에서 남겨 둔 부분 하나가 누구에게 어떤 경험을 주는지 살펴요.
+L10	L10.U05	L10.U05	usageNote.ko	마음이 중요하지 형식이 중요한 것은 아니다에서 -지는 두 기준을 대비해요. 의례에서 바뀐 형식과 여전히 중요한 순서를 따로 보세요.	‘마음이 중요하지 형식이 중요한 것은 아니다’에서 ‘-지’는 두 기준을 대비해요. 의례에서 바뀐 형식과 여전히 중요한 순서를 따로 보세요.
+L10	L10.U05	L10.U05	lesson.ko	마음이 중요하지 형식이 중요한 것은 아니다에서 -지는 두 기준을 대비해요. 의례에서 바뀐 형식과 여전히 중요한 순서를 따로 보세요.	‘마음이 중요하지 형식이 중요한 것은 아니다’에서 ‘-지’는 두 기준을 대비해요. 의례에서 바뀐 형식과 여전히 중요한 순서를 따로 보세요.
+L10	L10.U06	L10.U06	usageNote.de	-는데도 verbindet die Lage mit einem unerwarteten Verhalten. -는 척했다 beschreibt den Anschein, den jemand nach außen gewahrt hat.	일이 많은데도 아무렇지 않은 척했다 bedeutet, dass die Person viel zu tun hatte, sich aber nach außen nichts anmerken ließ. -는데도 verbindet die Lage mit dem unerwarteten Verhalten.
+L10	L10.U06	L10.U06	usageNote.en	-는데도 contrasts circumstances with someone’s behaviour. -는 척했다 describes what the person pretended outwardly.	일이 많은데도 아무렇지 않은 척했다 means that the person had a lot of work but acted as though everything was fine. -는데도 links the situation with an unexpected response.
+L10	L10.U06	L10.U06	usageNote.ko	-는데도는 실제 사정과 반대되는 행동을 연결해요. -는 척했다는 겉으로만 그렇게 행동했다는 뜻이에요.	“일이 많은데도 아무렇지 않은 척했다”는 일이 많았지만 겉으로는 괜찮은 것처럼 행동했다는 뜻이에요. ‘-는데도’는 실제 사정과 예상 밖의 행동을 이어요.
+L10	L10.U06	L10.U06	lesson.ko	-는데도는 실제 사정과 반대되는 행동을 연결해요. -는 척했다는 겉으로만 그렇게 행동했다는 뜻이에요.	“일이 많은데도 아무렇지 않은 척했다”는 일이 많았지만 겉으로는 괜찮은 것처럼 행동했다는 뜻이에요. ‘-는데도’는 실제 사정과 예상 밖의 행동을 이어요.
+L10	L10.U06	L10.U06	lesson.de	-는데도 verbindet die Lage mit einem unerwarteten Verhalten. -는 척했다 beschreibt den Anschein, den jemand nach außen gewahrt hat.	일이 많은데도 아무렇지 않은 척했다 bedeutet, dass die Person viel zu tun hatte, sich aber nach außen nichts anmerken ließ. -는데도 verbindet die Lage mit dem unerwarteten Verhalten.
+L10	L10.U06	L10.U06	lesson.en	-는데도 contrasts circumstances with someone’s behaviour. -는 척했다 describes what the person pretended outwardly.	일이 많은데도 아무렇지 않은 척했다 means that the person had a lot of work but acted as though everything was fine. -는데도 links the situation with an unexpected response.
+L10	L10.U08	L10.U08	usageNote.ko	-느니 차라리는 두 선택 중 뒤의 것을 더 낫다고 여긴다는 뜻이에요. 낯선 줄임말과 불분명한 참여 조건은 각각 풀어 주세요.	‘-느니 차라리’는 두 선택 중 뒤의 것을 더 낫다고 여긴다는 뜻이에요. 낯선 줄임말과 불분명한 참여 조건은 각각 풀어 주세요.
+L10	L10.U08	L10.U08	lesson.ko	-느니 차라리는 두 선택 중 뒤의 것을 더 낫다고 여긴다는 뜻이에요. 낯선 줄임말과 불분명한 참여 조건은 각각 풀어 주세요.	‘-느니 차라리’는 두 선택 중 뒤의 것을 더 낫다고 여긴다는 뜻이에요. 낯선 줄임말과 불분명한 참여 조건은 각각 풀어 주세요.
+L10	L10.U09	L10.U09	usageNote.ko	-려고는 발명의 목적을 말해요. 무엇을 편하게 하려는지와 시험에서 실제로 관찰한 행동을 연결해 보세요.	‘-려고’는 발명의 목적을 말해요. 무엇을 편하게 하려는지와 시험에서 실제로 관찰한 행동을 연결해 보세요.
+L10	L10.U09	L10.U09	lesson.ko	-려고는 발명의 목적을 말해요. 무엇을 편하게 하려는지와 시험에서 실제로 관찰한 행동을 연결해 보세요.	‘-려고’는 발명의 목적을 말해요. 무엇을 편하게 하려는지와 시험에서 실제로 관찰한 행동을 연결해 보세요.
+L10	L10.U10	L10.U10	usageNote.ko	-다가는 반복되는 행동이 나쁜 결과로 이어질 수 있음을 경고해요. 실험에서는 실제 잰 값과 가능한 설명을 구분해요.	‘-다가는’ 반복되는 행동이 나쁜 결과로 이어질 수 있음을 경고해요. 실험에서는 실제 잰 값과 가능한 설명을 구분해요.
+L10	L10.U10	L10.U10	lesson.ko	-다가는 반복되는 행동이 나쁜 결과로 이어질 수 있음을 경고해요. 실험에서는 실제 잰 값과 가능한 설명을 구분해요.	‘-다가는’ 반복되는 행동이 나쁜 결과로 이어질 수 있음을 경고해요. 실험에서는 실제 잰 값과 가능한 설명을 구분해요.
+L10	L10.U10	L10.U10	lesson.de	"온도 차이라면 몰라도 증발한 물의 양은 이번 측정값으로 알기 어렵다.
+Den Temperaturunterschied kann man aus diesen Messwerten ablesen, die Menge des verdunsteten Wassers aber kaum."	"온도 차이라면 몰라도 증발한 물의 양은 이번 측정값으로 알기 어렵다.
+Den Temperaturunterschied kann man aus diesen Messwerten vielleicht noch ablesen, die Menge des verdunsteten Wassers aber kaum."
+L10	L10.U10	L10.U10	lesson.en	"온도 차이라면 몰라도 증발한 물의 양은 이번 측정값으로 알기 어렵다.
+These measurements tell us the temperature difference, but not how much water evaporated."	"온도 차이라면 몰라도 증발한 물의 양은 이번 측정값으로 알기 어렵다.
+These measurements might tell us the temperature difference, but they tell us little about how much water evaporated."
+L11	L11.U01	L11.U01	usageNote.ko	-다고 해서 … 것은 아니다는 앞의 사실에서 뒤의 결론을 곧바로 끌어낼 수 없다는 표현이에요. 판단을 뒷받침할 행동 사례를 요구할 때 써 보세요.	‘-다고 해서 … 것은 아니다’는 앞의 사실에서 뒤의 결론을 곧바로 끌어낼 수 없다는 표현이에요. 판단을 뒷받침할 행동 사례를 요구할 때 써 보세요.
+L11	L11.U01	L11.U01	lesson.ko	-다고 해서 … 것은 아니다는 앞의 사실에서 뒤의 결론을 곧바로 끌어낼 수 없다는 표현이에요. 판단을 뒷받침할 행동 사례를 요구할 때 써 보세요.	‘-다고 해서 … 것은 아니다’는 앞의 사실에서 뒤의 결론을 곧바로 끌어낼 수 없다는 표현이에요. 판단을 뒷받침할 행동 사례를 요구할 때 써 보세요.
+L11	L11.U02	L11.U02	usageNote.ko	-을라치면은 어떤 일을 막 하려는 순간 되풀이되는 상황을 그려요. 미루기 직전에 무엇을 하며 거기서 어떤 보상을 얻는지 보세요.	‘-을라치면’은 어떤 일을 막 하려는 순간 되풀이되는 상황을 그려요. 미루기 직전에 무엇을 하며 거기서 어떤 보상을 얻는지 보세요.
+L11	L11.U02	L11.U02	lesson.ko	-을라치면은 어떤 일을 막 하려는 순간 되풀이되는 상황을 그려요. 미루기 직전에 무엇을 하며 거기서 어떤 보상을 얻는지 보세요.	‘-을라치면’은 어떤 일을 막 하려는 순간 되풀이되는 상황을 그려요. 미루기 직전에 무엇을 하며 거기서 어떤 보상을 얻는지 보세요.
+L11	L11.U03	L11.U03	title.de	Unternehmerisches Vertrauen	Kundenvertrauen in der Krise bewahren
+L11	L11.U03	L11.U03	usageNote.ko	-는 한이 있어도는 감수할 대가를 들면서 지킬 원칙을 강조해요. 고객 공지에는 지킬 수 있는 다음 행동을 구체적으로 밝혀요.	‘-는 한이 있어도’는 감수할 대가를 들면서 지킬 원칙을 강조해요. 고객 공지에는 지킬 수 있는 다음 행동을 구체적으로 밝혀요.
+L11	L11.U03	L11.U03	lesson.ko	-는 한이 있어도는 감수할 대가를 들면서 지킬 원칙을 강조해요. 고객 공지에는 지킬 수 있는 다음 행동을 구체적으로 밝혀요.	‘-는 한이 있어도’는 감수할 대가를 들면서 지킬 원칙을 강조해요. 고객 공지에는 지킬 수 있는 다음 행동을 구체적으로 밝혀요.
+L11	L11.U05	L11.U05	usageNote.ko	-기로서니는 어떤 사실을 인정해도 뒤의 결론까지는 나오지 않는다고 반박해요. 쉼터의 온도와 실제 접근 가능성은 각각 확인해야 해요.	‘-기로서니’는 어떤 사실을 인정해도 뒤의 결론까지는 나오지 않는다고 반박해요. 쉼터의 온도와 실제 접근 가능성은 각각 확인해야 해요.
+L11	L11.U05	L11.U05	lesson.ko	-기로서니는 어떤 사실을 인정해도 뒤의 결론까지는 나오지 않는다고 반박해요. 쉼터의 온도와 실제 접근 가능성은 각각 확인해야 해요.	‘-기로서니’는 어떤 사실을 인정해도 뒤의 결론까지는 나오지 않는다고 반박해요. 쉼터의 온도와 실제 접근 가능성은 각각 확인해야 해요.
+L11	L11.U06	L11.U06	usageNote.ko	-으려도는 하려는 마음이 있어도 장애물이 있음을 보여 줘요. 공동 설비에서 개인이 직접 바꿀 수 있는 범위를 살펴요.	‘-으려도’는 하려는 마음이 있어도 장애물이 있음을 보여 줘요. 공동 설비에서 개인이 직접 바꿀 수 있는 범위를 살펴요.
+L11	L11.U06	L11.U06	lesson.ko	-으려도는 하려는 마음이 있어도 장애물이 있음을 보여 줘요. 공동 설비에서 개인이 직접 바꿀 수 있는 범위를 살펴요.	‘-으려도’는 하려는 마음이 있어도 장애물이 있음을 보여 줘요. 공동 설비에서 개인이 직접 바꿀 수 있는 범위를 살펴요.
+L11	L11.U06	L11.U06	lesson.ko	직장인이 승용차 이용을 줄이려도 막차 시간이 이르면 어려우니, 지자체가 야간 대중교통부터 늘려야 한다.	직장인이 승용차 이용을 줄이려도 막차가 이르면 집에 갈 방법이 마땅치 않으니, 지자체가 야간 대중교통부터 늘려야 한다.
+L11	L11.U06	L11.U06	lesson.de	"직장인이 승용차 이용을 줄이려도 막차 시간이 이르면 어려우니, 지자체가 야간 대중교통부터 늘려야 한다.
+Wer berufstätig ist, kann nur schwer seltener Auto fahren, wenn die letzten Verbindungen zu früh fahren. Deshalb muss die Kommune zuerst den nächtlichen Nahverkehr ausbauen."	"직장인이 승용차 이용을 줄이려도 막차가 이르면 집에 갈 방법이 마땅치 않으니, 지자체가 야간 대중교통부터 늘려야 한다.
+Wenn die letzte Verbindung früh fährt, haben Berufstätige kaum eine andere Möglichkeit, nach Hause zu kommen, selbst wenn sie seltener Auto fahren möchten. Deshalb sollte die Kommune zuerst den nächtlichen Nahverkehr ausbauen."
+L11	L11.U06	L11.U06	lesson.en	"직장인이 승용차 이용을 줄이려도 막차 시간이 이르면 어려우니, 지자체가 야간 대중교통부터 늘려야 한다.
+It’s hard for workers to drive less if the last bus or train leaves early, so the local government needs to expand nighttime public transit first."	"직장인이 승용차 이용을 줄이려도 막차가 이르면 집에 갈 방법이 마땅치 않으니, 지자체가 야간 대중교통부터 늘려야 한다.
+When the last bus or train leaves early, workers have few other ways to get home even if they want to drive less. That’s why the local government needs to expand nighttime public transit first."
+L11	L11.U07	L11.U07	usageNote.ko	-건만은 기대와 어긋난 결과를 부각해요. 당시 기록과 나중의 회고가 서로 다른 시점을 기준으로 삼았는지 확인해요.	‘-건만’은 기대와 어긋난 결과를 부각해요. 당시 기록과 나중의 회고가 서로 다른 시점을 기준으로 삼았는지 확인해요.
+L11	L11.U07	L11.U07	lesson.ko	-건만은 기대와 어긋난 결과를 부각해요. 당시 기록과 나중의 회고가 서로 다른 시점을 기준으로 삼았는지 확인해요.	‘-건만’은 기대와 어긋난 결과를 부각해요. 당시 기록과 나중의 회고가 서로 다른 시점을 기준으로 삼았는지 확인해요.
+L11	L11.U07	L11.U07	lesson.de	"시청 기록에는 이주가 순조로웠다고 적혀 있건만, 주민들의 증언에 따르면 갈 곳도 정하지 못한 채 떠난 가족이 있었다.
+In den Unterlagen der Stadtverwaltung steht, die Umsiedlung sei reibungslos verlaufen. Den Aussagen von Bewohnern zufolge sind jedoch einige Familien fortgegangen, ohne ein Ziel festgelegt zu haben."	"시청 기록에는 이주가 순조로웠다고 적혀 있건만, 주민들의 증언에 따르면 갈 곳도 정하지 못한 채 떠난 가족이 있었다.
+In den Unterlagen der Stadtverwaltung steht, die Umsiedlung sei reibungslos verlaufen. Bewohner berichten jedoch von Familien, die fortgingen, ohne vorher klären zu können, wohin sie gehen sollten."
+L11	L11.U07	L11.U07	lesson.en	"시청 기록에는 이주가 순조로웠다고 적혀 있건만, 주민들의 증언에 따르면 갈 곳도 정하지 못한 채 떠난 가족이 있었다.
+City records say the relocation went smoothly, yet according to residents’ accounts, some families left before they’d worked out where to go."	"시청 기록에는 이주가 순조로웠다고 적혀 있건만, 주민들의 증언에 따르면 갈 곳도 정하지 못한 채 떠난 가족이 있었다.
+City records say the relocation went smoothly, yet residents recall that some families left without having been able to work out where to go."
+L11	L11.U08	L11.U08	usageNote.ko	국적을 막론하고는 국적에 관계없다는 뜻이에요. 이 모임에서 관찰한 과정과 다른 지역에도 해당할 것이라는 추론을 나눠 말해요.	‘국적을 막론하고’는 국적에 관계없다는 뜻이에요. 이 모임에서 관찰한 과정과 다른 지역에도 해당할 것이라는 추론을 나눠 말해요.
+L11	L11.U08	L11.U08	lesson.ko	국적을 막론하고는 국적에 관계없다는 뜻이에요. 이 모임에서 관찰한 과정과 다른 지역에도 해당할 것이라는 추론을 나눠 말해요.	‘국적을 막론하고’는 국적에 관계없다는 뜻이에요. 이 모임에서 관찰한 과정과 다른 지역에도 해당할 것이라는 추론을 나눠 말해요.
+L11	L11.U09	L11.U09	usageNote.ko	-이라는 주장에는 근거가 필요하다는 말은 정의나 판단의 근거를 묻는 방식이에요. 창작 과정을 나눠 각 단계의 기여를 밝혀요.	‘-이라는 주장에는 근거가 필요하다’는 말은 정의나 판단의 근거를 묻는 방식이에요. 창작 과정을 나눠 각 단계의 기여를 밝혀요.
+L11	L11.U09	L11.U09	lesson.ko	-이라는 주장에는 근거가 필요하다는 말은 정의나 판단의 근거를 묻는 방식이에요. 창작 과정을 나눠 각 단계의 기여를 밝혀요.	‘-이라는 주장에는 근거가 필요하다’는 말은 정의나 판단의 근거를 묻는 방식이에요. 창작 과정을 나눠 각 단계의 기여를 밝혀요.
+L11	L11.U10	L11.U10	usageNote.de	말하자면 formuliert einen Sachverhalt neu. Beschreibe bei einer Einwilligung die gewünschte Funktion und den Umfang der verwendeten Daten getrennt.	말하자면 leitet eine Umschreibung ein. Mit 맞춤 길 안내를 제공하자면 geht es dagegen darum, was für die personalisierte Routenführung nötig ist. Welche Standortdaten braucht der Dienst, und wie lange braucht er sie?
+L11	L11.U10	L11.U10	usageNote.en	말하자면 restates a situation in different words. When discussing consent, separate the desired feature from the scope of data collection.	말하자면 introduces a restatement. 맞춤 길 안내를 제공하자면 asks what it would take to offer personalised directions. Which location data does that service need, and for how long?
+L11	L11.U10	L11.U10	usageNote.ko	앞의 상황을 다른 말로 정리할 때 ‘말하자면’을 써요. 동의를 논할 때 원하는 기능과 그 기능에 쓰이는 데이터의 범위를 따로 설명해요.	앞의 상황을 다른 말로 정리할 때 ‘말하자면’을 써요. ‘맞춤 길 안내를 제공하자면’은 그 기능을 제공하려면 무엇이 필요한지 따지는 말이에요. 어떤 위치 정보가 얼마나 오래 필요한지 구별해 보세요.
+L11	L11.U10	L11.U10	lesson.ko	앞의 상황을 다른 말로 정리할 때 ‘말하자면’을 써요. 동의를 논할 때 원하는 기능과 그 기능에 쓰이는 데이터의 범위를 따로 설명해요.	앞의 상황을 다른 말로 정리할 때 ‘말하자면’을 써요. ‘맞춤 길 안내를 제공하자면’은 그 기능을 제공하려면 무엇이 필요한지 따지는 말이에요. 어떤 위치 정보가 얼마나 오래 필요한지 구별해 보세요.
+L11	L11.U10	L11.U10	lesson.de	말하자면 formuliert einen Sachverhalt neu. Beschreibe bei einer Einwilligung die gewünschte Funktion und den Umfang der verwendeten Daten getrennt.	말하자면 leitet eine Umschreibung ein. Mit 맞춤 길 안내를 제공하자면 geht es dagegen darum, was für die personalisierte Routenführung nötig ist. Welche Standortdaten braucht der Dienst, und wie lange braucht er sie?
+L11	L11.U10	L11.U10	lesson.en	말하자면 restates a situation in different words. When discussing consent, separate the desired feature from the scope of data collection.	말하자면 introduces a restatement. 맞춤 길 안내를 제공하자면 asks what it would take to offer personalised directions. Which location data does that service need, and for how long?
+L12	L12.U01	L12.U01	usageNote.ko	-라는 뜻으로 받아들이다는 상대의 말을 어떻게 해석했는지 밝혀요. 같은 발화가 정보 전달과 일정 변경 요청으로 다르게 들릴 수 있어요.	‘-라는 뜻으로 받아들이다’는 상대의 말을 어떻게 해석했는지 밝혀요. 같은 발화가 정보 전달과 일정 변경 요청으로 다르게 들릴 수 있어요.
+L12	L12.U01	L12.U01	lesson.ko	"-라는 뜻으로 받아들이다는 상대의 말을 어떻게 해석했는지 밝혀요. 같은 발화가 정보 전달과 일정 변경 요청으로 다르게 들릴 수 있어요.
+
+간접 요청이란 원하는 행동을 바로 말하지 않고 상대가 상황에서 알아듣도록 하는 말이다.
+
+‘다음에 같이 해요’는 분위기를 해치지 않으려는 완곡한 거절일 수 있지만, 맥락을 놓치면 함께하자는 제안을 실제로 받아들인 것으로 해석할 수도 있다."	"‘-라는 뜻으로 받아들이다’는 상대의 말을 어떻게 해석했는지 밝혀요. 같은 발화가 정보 전달과 일정 변경 요청으로 다르게 들릴 수 있어요.
+
+간접 요청이란 원하는 행동을 직접 말하지 않고 상대가 맥락을 통해 알아차리도록 하는 표현이다.
+
+“다음에 같이 해요”는 분위기를 해치지 않으려고 지금의 초대를 사양하는 말일 수 있지만, 상황에 따라 정말로 다음번에 함께하자는 제안일 수도 있다."
+L12	L12.U01	L12.U01	lesson.de	"간접 요청이란 원하는 행동을 바로 말하지 않고 상대가 상황에서 알아듣도록 하는 말이다.
+Bei einer indirekten Bitte wird die gewünschte Handlung nicht ausdrücklich genannt. Das Gegenüber soll sie aus der Situation erschließen.
+
+‘다음에 같이 해요’는 분위기를 해치지 않으려는 완곡한 거절일 수 있지만, 맥락을 놓치면 함께하자는 제안을 실제로 받아들인 것으로 해석할 수도 있다.
+„Machen wir das ein andermal zusammen“ kann eine höfliche Absage sein, mit der man die Stimmung wahren will. Ohne den Kontext kann man es als echte Zusage verstehen, es ein andermal gemeinsam zu machen."	"간접 요청이란 원하는 행동을 직접 말하지 않고 상대가 맥락을 통해 알아차리도록 하는 표현이다.
+Bei einer indirekten Bitte wird die gewünschte Handlung nicht ausdrücklich genannt. Das Gegenüber soll sie aus der Situation erschließen.
+
+“다음에 같이 해요”는 분위기를 해치지 않으려고 지금의 초대를 사양하는 말일 수 있지만, 상황에 따라 정말로 다음번에 함께하자는 제안일 수도 있다.
+„Machen wir das ein andermal zusammen“ kann eine höfliche Absage auf die jetzige Einladung sein, um die Stimmung zu wahren. Je nach Situation kann es aber auch ein ernst gemeinter Vorschlag für ein anderes Mal sein."
+L12	L12.U01	L12.U01	lesson.en	"간접 요청이란 원하는 행동을 바로 말하지 않고 상대가 상황에서 알아듣도록 하는 말이다.
+An indirect request leaves the desired action unstated so the listener can infer it from the situation.
+
+‘다음에 같이 해요’는 분위기를 해치지 않으려는 완곡한 거절일 수 있지만, 맥락을 놓치면 함께하자는 제안을 실제로 받아들인 것으로 해석할 수도 있다.
+“Let’s do it together another time” can be a tactful way of declining to preserve the mood. If you miss the context, you might take it as a genuine agreement to do it together later."	"간접 요청이란 원하는 행동을 직접 말하지 않고 상대가 맥락을 통해 알아차리도록 하는 표현이다.
+An indirect request leaves the desired action unstated so the listener can infer it from the situation.
+
+“다음에 같이 해요”는 분위기를 해치지 않으려고 지금의 초대를 사양하는 말일 수 있지만, 상황에 따라 정말로 다음번에 함께하자는 제안일 수도 있다.
+“Let’s do it together another time” can be a tactful way of declining the current invitation to preserve the mood. Depending on the situation, it can also be a genuine proposal to do it together another time."
+L12	L12.U02	L12.U02	usageNote.ko	-라고 다 … 것은 아니다는 집단 전체에 대한 결론을 제한해요. 상대를 부르는 말과 실제 결정을 내리는 권한은 서로 다른 근거로 살펴요. 주체 높임은 주어가 가리키는 사람을 높여 말하는 방식이에요. ‘선생님께서 오셨어요’에서 높이는 사람은 선생님이에요.	‘-라고 다 … 것은 아니다’는 집단 전체에 대한 결론을 제한해요. 상대를 부르는 말과 실제 결정을 내리는 권한은 서로 다른 근거로 살펴요. 주체 높임은 주어가 가리키는 사람을 높여 말하는 방식이에요. ‘선생님께서 오셨어요’에서 높이는 사람은 선생님이에요.
+L12	L12.U02	L12.U02	lesson.ko	-라고 다 … 것은 아니다는 집단 전체에 대한 결론을 제한해요. 상대를 부르는 말과 실제 결정을 내리는 권한은 서로 다른 근거로 살펴요. 주체 높임은 주어가 가리키는 사람을 높여 말하는 방식이에요. ‘선생님께서 오셨어요’에서 높이는 사람은 선생님이에요.	‘-라고 다 … 것은 아니다’는 집단 전체에 대한 결론을 제한해요. 상대를 부르는 말과 실제 결정을 내리는 권한은 서로 다른 근거로 살펴요. 주체 높임은 주어가 가리키는 사람을 높여 말하는 방식이에요. ‘선생님께서 오셨어요’에서 높이는 사람은 선생님이에요.
+L12	L12.U03	L12.U03	usageNote.ko	-을망정은 한 가지 불리한 점을 감수해도 뒤의 선택을 하겠다는 뜻이에요. 분쟁을 중재할 때는 관찰한 표시와 판매자의 설명에 각각 출처를 붙여요.	‘-을망정’은 한 가지 불리한 점을 감수해도 뒤의 선택을 하겠다는 뜻이에요. 분쟁을 중재할 때는 관찰한 표시와 판매자의 설명에 각각 출처를 붙여요.
+L12	L12.U03	L12.U03	lesson.ko	-을망정은 한 가지 불리한 점을 감수해도 뒤의 선택을 하겠다는 뜻이에요. 분쟁을 중재할 때는 관찰한 표시와 판매자의 설명에 각각 출처를 붙여요.	‘-을망정’은 한 가지 불리한 점을 감수해도 뒤의 선택을 하겠다는 뜻이에요. 분쟁을 중재할 때는 관찰한 표시와 판매자의 설명에 각각 출처를 붙여요.
+L12	L12.U05	L12.U05	usageNote.de	-라는 점에서 nennt die Grundlage für ein Urteil. Prüfe, wessen Erfahrungen in einer Befragung fehlen und welche Schlüsse der Befund trägt.	Mit 도서관 방문자만 조사했다는 점에서 nennst du die Grundlage deines Urteils: Befragt wurden nur Menschen, die die Bibliothek besucht haben. Prüfe, welche Schlüsse über die übrigen Bewohner die Ergebnisse zulassen.
+L12	L12.U05	L12.U05	usageNote.en	-라는 점에서 names the basis for a judgement. Examine whose experiences a survey leaves out and what conclusions its evidence supports.	도서관 방문자만 조사했다는 점에서 gives the reason for a judgement: only library visitors were surveyed. Consider what the results can tell us about the residents who weren’t included.
+L12	L12.U05	L12.U05	usageNote.ko	-라는 점에서 뒤에는 그 근거에서 끌어낸 판단이 와요. 조사에서 빠진 사람들의 경험까지 표본으로 설명할 수 있는지 따져요.	‘도서관 방문자만 조사했다는 점에서’는 누구를 조사했는지를 판단의 근거로 삼는 표현이에요. 조사에서 빠진 사람들의 경험까지 이 결과로 설명할 수 있는지 따져 보세요.
+L12	L12.U05	L12.U05	wordExamples.야간.de	다음에는 야간 근무자와 이동이 어려운 주민의 경험도 들어볼 필요가 있다.	예를 들어 야간 근무자에게는 모임 시간에 맞출 수 있는지도 묻겠습니다.
+L12	L12.U05	L12.U05	wordExamples.야간.en	다음에는 야간 근무자와 이동이 어려운 주민의 경험도 들어볼 필요가 있다.	예를 들어 야간 근무자에게는 모임 시간에 맞출 수 있는지도 묻겠습니다.
+L12	L12.U05	L12.U05	lesson.ko	-라는 점에서 뒤에는 그 근거에서 끌어낸 판단이 와요. 조사에서 빠진 사람들의 경험까지 표본으로 설명할 수 있는지 따져요.	‘도서관 방문자만 조사했다는 점에서’는 누구를 조사했는지를 판단의 근거로 삼는 표현이에요. 조사에서 빠진 사람들의 경험까지 이 결과로 설명할 수 있는지 따져 보세요.
+L12	L12.U05	L12.U05	lesson.de	-라는 점에서 nennt die Grundlage für ein Urteil. Prüfe, wessen Erfahrungen in einer Befragung fehlen und welche Schlüsse der Befund trägt.	Mit 도서관 방문자만 조사했다는 점에서 nennst du die Grundlage deines Urteils: Befragt wurden nur Menschen, die die Bibliothek besucht haben. Prüfe, welche Schlüsse über die übrigen Bewohner die Ergebnisse zulassen.
+L12	L12.U05	L12.U05	lesson.en	"-라는 점에서 names the basis for a judgement. Examine whose experiences a survey leaves out and what conclusions its evidence supports.
+
+상담을 신청한 사람만 조사했다는 점에서, 이 결과로는 비용이 주민의 상담 신청을 막았는지 알기 어렵다.
+Since the survey covered only people who signed up for counseling, it cannot establish whether the cost kept other residents from signing up."	"도서관 방문자만 조사했다는 점에서 gives the reason for a judgement: only library visitors were surveyed. Consider what the results can tell us about the residents who weren’t included.
+
+상담을 신청한 사람만 조사했다는 점에서, 이 결과로는 비용이 주민의 상담 신청을 막았는지 알기 어렵다.
+Since the survey covered only people who signed up for counseling, it’s hard to tell from these results whether the cost kept other residents from signing up."
+L12	L12.U06	L12.U06	usageNote.ko	-는 데 목적이 있다는 사업의 의도를 밝히는 표현이에요. 실제 변화가 나타났더라도 동시에 바뀐 다른 조건이 있었는지 확인해요.	‘-는 데 목적이 있다’는 사업의 의도를 밝히는 표현이에요. 실제 변화가 나타났더라도 동시에 바뀐 다른 조건이 있었는지 확인해요.
+L12	L12.U06	L12.U06	lesson.ko	"-는 데 목적이 있다는 사업의 의도를 밝히는 표현이에요. 실제 변화가 나타났더라도 동시에 바뀐 다른 조건이 있었는지 확인해요.
+
+첫 배식량은 적을망정, 더 먹고 싶은 사람에게만 추가로 주면 음식물 쓰레기를 줄일 수 있다."	"‘-는 데 목적이 있다’는 사업의 의도를 밝히는 표현이에요. 실제 변화가 나타났더라도 동시에 바뀐 다른 조건이 있었는지 확인해요.
+
+배식에 시간이 조금 더 걸릴망정, 처음엔 적게 주고 원하는 사람에게만 더 주는 편이 낫다. 그러면 버리는 음식도 줄일 수 있다."
+L12	L12.U06	L12.U06	lesson.de	"첫 배식량은 적을망정, 더 먹고 싶은 사람에게만 추가로 주면 음식물 쓰레기를 줄일 수 있다.
+Auch wenn die erste Portion klein ist, lassen sich Lebensmittelabfälle verringern, wenn nur diejenigen einen Nachschlag bekommen, die noch mehr essen möchten."	"배식에 시간이 조금 더 걸릴망정, 처음엔 적게 주고 원하는 사람에게만 더 주는 편이 낫다. 그러면 버리는 음식도 줄일 수 있다.
+Auch wenn die Essensausgabe dadurch etwas länger dauert, ist es besser, zunächst kleine Portionen auszugeben und nur auf Wunsch nachzulegen. So ließe sich auch die Menge an weggeworfenem Essen verringern."
+L12	L12.U06	L12.U06	lesson.en	"첫 배식량은 적을망정, 더 먹고 싶은 사람에게만 추가로 주면 음식물 쓰레기를 줄일 수 있다.
+Even if the first portion is small, food waste can go down if only people who want more get seconds."	"배식에 시간이 조금 더 걸릴망정, 처음엔 적게 주고 원하는 사람에게만 더 주는 편이 낫다. 그러면 버리는 음식도 줄일 수 있다.
+Even if serving the meal takes a little longer, it’s better to start with small portions and give seconds only to people who want them. That could also reduce food waste."
+L12	L12.U07	L12.U07	usageNote.ko	-란 … 것을 말한다는 개념을 정의하는 방식이에요. 표본이 누구인지 정한 뒤 기사 제목이 가리키는 사람들과 대조해요.	‘-란 … 것을 말한다’는 개념을 정의하는 방식이에요. 표본이 누구인지 정한 뒤 기사 제목이 가리키는 사람들과 대조해요.
+L12	L12.U07	L12.U07	lesson.ko	-란 … 것을 말한다는 개념을 정의하는 방식이에요. 표본이 누구인지 정한 뒤 기사 제목이 가리키는 사람들과 대조해요.	‘-란 … 것을 말한다’는 개념을 정의하는 방식이에요. 표본이 누구인지 정한 뒤 기사 제목이 가리키는 사람들과 대조해요.
+L12	L12.U08	L12.U08	usageNote.de	-을 계기로 bezeichnet den Anstoß zu einer Veränderung. Ordne den ersten Vorschlag und spätere Beiträge anhand ihrer jeweiligen Quellen zu.	을 계기로 bezeichnet den Anstoß zu einer Veränderung. Ordne den ersten Vorschlag und spätere Beiträge anhand ihrer jeweiligen Quellen zu.
+L12	L12.U08	L12.U08	usageNote.en	-을 계기로 identifies a turning point. Use the relevant source to attribute the initial proposal and later contributions separately.	을 계기로 identifies a turning point. Use the relevant source to attribute the initial proposal and later contributions separately.
+L12	L12.U08	L12.U08	usageNote.ko	-을 계기로는 변화의 계기가 된 일을 나타내요. 처음 제안한 사람과 이후 다른 변화를 만든 참여자의 역할을 출처별로 나눠요.	‘을 계기로’는 변화의 계기가 된 일을 나타내요. 처음 제안한 사람과 이후 다른 변화를 만든 참여자의 역할을 출처별로 나눠요.
+L12	L12.U08	L12.U08	wordExamples.계기.en	-을 계기로 identifies a turning point.	그는 한 사건을 계기로 사회 운동에 뛰어들게 되었다.
+L12	L12.U08	L12.U08	lesson.ko	-을 계기로는 변화의 계기가 된 일을 나타내요. 처음 제안한 사람과 이후 다른 변화를 만든 참여자의 역할을 출처별로 나눠요.	‘을 계기로’는 변화의 계기가 된 일을 나타내요. 처음 제안한 사람과 이후 다른 변화를 만든 참여자의 역할을 출처별로 나눠요.
+L12	L12.U08	L12.U08	lesson.de	-을 계기로 bezeichnet den Anstoß zu einer Veränderung. Ordne den ersten Vorschlag und spätere Beiträge anhand ihrer jeweiligen Quellen zu.	을 계기로 bezeichnet den Anstoß zu einer Veränderung. Ordne den ersten Vorschlag und spätere Beiträge anhand ihrer jeweiligen Quellen zu.
+L12	L12.U08	L12.U08	lesson.en	"-을 계기로 identifies a turning point. Use the relevant source to attribute the initial proposal and later contributions separately.
+
+그는 휠체어를 탄 이웃이 버스에 오르지 못하는 모습을 본 것을 계기로 저상버스 도입 운동을 시작했다.
+He saw that a neighbor who used a wheelchair couldn’t get on the bus. That prompted him to start campaigning for low-floor buses."	"을 계기로 identifies a turning point. Use the relevant source to attribute the initial proposal and later contributions separately.
+
+그는 휠체어를 탄 이웃이 버스에 오르지 못하는 모습을 본 것을 계기로 저상버스 도입 운동을 시작했다.
+He saw that a neighbor who used a wheelchair couldn’t get on the bus. That prompted him to start a campaign to introduce low-floor buses."
+L12	L12.U09	L12.U09	usageNote.de	-을 통해 verbindet ein Motiv mit dem dargestellten Thema. Stütze eine symbolische Lesart auch auf Handlungen und das Schlussbild.	을 통해 verbindet ein Motiv mit dem dargestellten Thema. Stütze eine symbolische Lesart auch auf Handlungen und das Schlussbild.
+L12	L12.U09	L12.U09	usageNote.en	-을 통해 connects a motif with the theme it conveys. Support a symbolic reading with actions and the final image as well as a character’s words.	을 통해 connects a motif with the theme it conveys. Support a symbolic reading with actions and the final image as well as a character’s words.
+L12	L12.U09	L12.U09	usageNote.ko	-을 통해는 작품이 어떤 대상을 매개로 주제를 보여 주는지 연결해요. 상징에 대한 해석은 인물의 말뿐 아니라 행동과 마지막 장면으로도 뒷받침해요.	‘을 통해’는 작품이 어떤 대상을 매개로 주제를 보여 주는지 연결해요. 상징에 대한 해석은 인물의 말뿐 아니라 행동과 마지막 장면으로도 뒷받침해요.
+L12	L12.U09	L12.U09	lesson.ko	-을 통해는 작품이 어떤 대상을 매개로 주제를 보여 주는지 연결해요. 상징에 대한 해석은 인물의 말뿐 아니라 행동과 마지막 장면으로도 뒷받침해요.	‘을 통해’는 작품이 어떤 대상을 매개로 주제를 보여 주는지 연결해요. 상징에 대한 해석은 인물의 말뿐 아니라 행동과 마지막 장면으로도 뒷받침해요.
+L12	L12.U09	L12.U09	lesson.de	-을 통해 verbindet ein Motiv mit dem dargestellten Thema. Stütze eine symbolische Lesart auch auf Handlungen und das Schlussbild.	을 통해 verbindet ein Motiv mit dem dargestellten Thema. Stütze eine symbolische Lesart auch auf Handlungen und das Schlussbild.
+L12	L12.U09	L12.U09	lesson.de	"소설의 빈 의자는 떠난 사람을 기다린다는 뜻으로도 읽히지만, 의자에 먼지가 쌓였다는 묘사를 보면 기다림을 포기한 것으로도 볼 수 있다.
+Der leere Stuhl im Roman kann bedeuten, dass jemand auf die Person wartet, die gegangen ist. Wie der Staub auf dem Stuhl beschrieben wird, lässt sich aber auch als Zeichen dafür lesen, dass das Warten aufgegeben wurde."	"소설의 빈 의자는 떠난 사람을 기다린다는 뜻으로도 읽히지만, 의자에 먼지가 쌓였다는 묘사를 보면 기다림을 포기한 것으로도 볼 수 있다.
+Der leere Stuhl in der Erzählung kann bedeuten, dass jemand auf die Person wartet, die gegangen ist. Der Staub auf dem Stuhl lässt sich aber auch als Zeichen dafür lesen, dass das Warten aufgegeben wurde."
+L12	L12.U09	L12.U09	lesson.en	-을 통해 connects a motif with the theme it conveys. Support a symbolic reading with actions and the final image as well as a character’s words.	을 통해 connects a motif with the theme it conveys. Support a symbolic reading with actions and the final image as well as a character’s words.
+L12	L12.U09	L12.U09	lesson.en	"소설의 빈 의자는 떠난 사람을 기다린다는 뜻으로도 읽히지만, 의자에 먼지가 쌓였다는 묘사를 보면 기다림을 포기한 것으로도 볼 수 있다.
+The empty chair in the novel could suggest that someone is waiting for the person who left. But the description of dust collecting on it could also suggest that they’ve given up waiting."	"소설의 빈 의자는 떠난 사람을 기다린다는 뜻으로도 읽히지만, 의자에 먼지가 쌓였다는 묘사를 보면 기다림을 포기한 것으로도 볼 수 있다.
+The empty chair in the story could suggest that someone is waiting for the person who left. But the description of dust collecting on it could also suggest that they’ve given up waiting."
+L12	L12.U11	L12.U11	usageNote.de	Im historischen Drama fragt der Lehrer, ob sein Schüler die Last selbst hergetragen hat. Heute kannst du im Büro höflich nach den mitgebrachten Unterlagen fragen, ohne dein Gegenüber ausdrücklich anzureden.	Mit 거기 앉게 fordert der Lehrer seinen Schüler im historischen Drama auf, sich zu setzen. Heute kann 거기 좀 앉으세요 je nach Beziehung und Tonfall eine höfliche Anweisung oder Bitte sein. Mit 그 자료, 직접 가져오셨어요? fragst du im Büro nach den mitgebrachten Unterlagen, ohne dein Gegenüber ausdrücklich anzureden.
+L12	L12.U11	L12.U11	usageNote.en	In the historical drama, the teacher asks whether his pupil carried the load himself. In an office today, you can politely ask a colleague about the documents they brought without addressing them by name or title.	In the historical drama, the teacher tells the pupil to sit down with 거기 앉게. In modern Korean, 거기 좀 앉으세요 can be a polite instruction or request, depending on the relationship and tone. In the office, 그 자료, 직접 가져오셨어요? asks whether a colleague brought the documents themselves, without using a name or title.
+L12	L12.U11	L12.U11	usageNote.ko	사극 속 스승은 제자에게 짐을 직접 가져왔는지 물어요. 오늘날 직장에서 동료에게 자료를 직접 가져왔는지 물을 때는 이름이나 호칭을 생략하고 존댓말로 물을 수 있어요.	사극 속 스승이 제자에게 한 “거기 앉게”는 앉으라는 지시예요. 오늘날에는 “거기 좀 앉으세요”처럼 상대와 억양에 따라 공손한 지시나 부탁으로 옮길 수 있어요. “그 자료, 직접 가져오셨어요?”는 호칭 없이 동료에게 묻는 말이에요.
+L12	L12.U11	L12.U11	lesson.ko	"사극 속 스승은 제자에게 짐을 직접 가져왔는지 물어요. 오늘날 직장에서 동료에게 자료를 직접 가져왔는지 물을 때는 이름이나 호칭을 생략하고 존댓말로 물을 수 있어요.
+
+그 자료, 직접 가져오셨어요?"	사극 속 스승이 제자에게 한 “거기 앉게”는 앉으라는 지시예요. 오늘날에는 “거기 좀 앉으세요”처럼 상대와 억양에 따라 공손한 지시나 부탁으로 옮길 수 있어요. “그 자료, 직접 가져오셨어요?”는 호칭 없이 동료에게 묻는 말이에요.
+L12	L12.U11	L12.U11	lesson.de	"Im historischen Drama fragt der Lehrer, ob sein Schüler die Last selbst hergetragen hat. Heute kannst du im Büro höflich nach den mitgebrachten Unterlagen fragen, ohne dein Gegenüber ausdrücklich anzureden.
+
+그 자료, 직접 가져오셨어요?
+Haben Sie die Unterlagen selbst mitgebracht?"	Mit 거기 앉게 fordert der Lehrer seinen Schüler im historischen Drama auf, sich zu setzen. Heute kann 거기 좀 앉으세요 je nach Beziehung und Tonfall eine höfliche Anweisung oder Bitte sein. Mit 그 자료, 직접 가져오셨어요? fragst du im Büro nach den mitgebrachten Unterlagen, ohne dein Gegenüber ausdrücklich anzureden.
+L12	L12.U11	L12.U11	lesson.en	"In the historical drama, the teacher asks whether his pupil carried the load himself. In an office today, you can politely ask a colleague about the documents they brought without addressing them by name or title.
+
+그 자료, 직접 가져오셨어요?
+Did you bring those documents yourself?"	In the historical drama, the teacher tells the pupil to sit down with 거기 앉게. In modern Korean, 거기 좀 앉으세요 can be a polite instruction or request, depending on the relationship and tone. In the office, 그 자료, 직접 가져오셨어요? asks whether a colleague brought the documents themselves, without using a name or title.
+L00	L00.U04	L00.U04.4	prompt.de	Schreib ㅇ, rechts daneben einen langen senkrechten Strich. Setz oben und dann unten je einen kurzen Querstrich an.	Schreib ㅇ und rechts daneben einen langen senkrechten Strich. Setz rechts am langen Strich zwei kurze Querstriche an, den oberen zuerst.
+L00	L00.U04	L00.U04.4	prompt.en	Write ㅇ, then a long vertical stroke to its right. Add the upper short horizontal stroke, then the lower one.	Write ㅇ, then a long vertical stroke to its right. Add two short horizontal strokes extending to the right of the long stroke, upper one first.
+L00	L00.U04	L00.U04.4	prompt.ko	ㅇ을 쓰고 오른쪽에 긴 세로획을 그으세요. 짧은 가로획을 위, 아래 순서로 붙이세요.	ㅇ을 쓰고 오른쪽에 긴 세로획을 그으세요. 긴 획의 오른쪽에 짧은 가로획을 두 개 붙이세요. 위쪽 획을 먼저 쓰세요.
+L00	L00.U06	L00.U06.4	feedback.de	Die beiden ㄱ und ein einziges ㅏ bilden zusammen den Silbenblock 까.	Die beiden ㄱ und ein einziges ㅏ rechts davon bilden den Silbenblock 까.
+L00	L00.U06	L00.U06.4	feedback.en	One vowel beside ㄲ completes the single block 까.	One ㅏ to the right of ㄲ makes 까, a single syllable block.
+L00	L00.U06	L00.U06.4	feedback.ko	ㄲ 옆에 모음 하나가 오면 까 한 칸이 돼요.	ㄲ 오른쪽에 ㅏ 하나를 쓰면 한 칸에 까가 돼요.
+L00	L00.U06	L00.U06.objective2	prompt.de	Setz in Gedanken ㅏ hinter jeden Konsonanten. Lies die Silben von links nach rechts laut. Am Silbenanfang bleibt ㅇ stumm.	Setz in Gedanken ㅏ hinter jeden Konsonanten. Lies die Silben von links nach rechts laut.
+L00	L00.U06	L00.U06.objective2	prompt.en	Imagine pairing each consonant with ㅏ. Say the resulting syllables from left to right. Initial ㅇ is silent.	Imagine pairing each consonant with ㅏ. Say the resulting syllables from left to right.
+L00	L00.U06	L00.U06.objective2	prompt.ko	각 자음에 ㅏ를 붙인다고 생각하고 왼쪽부터 한 음절씩 소리 내세요. 첫소리 ㅇ은 소리가 없어요.	각 자음에 ㅏ를 붙인다고 생각하고 왼쪽부터 한 음절씩 소리 내세요.
+L01	L01.U02	L01.U02.standard.read-link	feedback.de	Finde die Belege im Text und vergleiche sie mit dem Beispiel. Du kannst dieselben Belege in eigenen Worten erklären.	Lies erst 책 und dann 책이에요 laut. Hörst du bei 책이에요 das ㄱ am Anfang der zweiten Silbe?
+L01	L01.U02	L01.U02.standard.read-link	feedback.en	Locate your evidence in the text and compare it with the example. You can explain the same evidence in your own words.	Read 책 and then 책이에요 aloud. In 책이에요, can you hear ㄱ at the start of the second syllable?
+L01	L01.U02	L01.U02.standard.read-link	feedback.ko	원문에서 판단의 근거가 된 표현을 찾아 예시와 대조하세요. 같은 근거를 자기 말로 설명해도 돼요.	책과 책이에요를 차례로 읽어 보세요. 책이에요에서는 둘째 음절 첫소리로 ㄱ이 들리나요?
+L01	L01.U02	L01.U02.standard.build-word	feedback.de	Lies deinen Text noch einmal. Markiere die geforderten Inhalte und ihre Verknüpfungen. Auch andere Perspektiven und Formulierungen sind möglich.	Ergeben die vier Gruppen der Reihe nach 책, 이, 에 und 요? Schreib sie als einen Satz zusammen: 책이에요.
+L01	L01.U02	L01.U02.standard.build-word	feedback.en	Reread your text. Identify the requested points and the words connecting them. Other perspectives and wording are possible.	Do the four groups give you 책, 이, 에 and 요 in that order? Write them together as a sentence: 책이에요.
+L01	L01.U02	L01.U02.standard.build-word	feedback.ko	글을 다시 읽으며 지시에서 요구한 내용과 연결 표현을 짚어 보세요. 예시와 다른 관점이나 표현도 가능해요.	네 묶음이 차례로 책·이·에·요가 됐나요? 네 글자를 붙여 “책이에요.”라고 써요.
+L02	L02.U01	L02.U01.satz.context_2	acceptedOrders	"[""친구랑 어제 시장에서 쇼핑했어요."",""어제 시장에서 친구랑 쇼핑했어요.""]"	"[""친구랑 어제 시장에서 쇼핑했어요."",""어제 시장에서 친구랑 쇼핑했어요."",""시장에서 어제 친구랑 쇼핑했어요."",""친구랑 시장에서 어제 쇼핑했어요."",""시장에서 친구랑 어제 쇼핑했어요.""]"
+L02	L02.U01	L02.U01.satz.context_2	promptDe	Gestern war ich mit jemandem aus meinem Freundeskreis auf dem Markt einkaufen.	Gestern war ich mit einem Freund oder einer Freundin auf dem Markt einkaufen.
+L02	L02.U01	L02.U01.cloze.context_2	de	Gestern war ich mit jemandem aus meinem Freundeskreis auf dem Markt einkaufen.	Gestern war ich mit einem Freund oder einer Freundin auf dem Markt einkaufen.
+L02	L02.U02	L02.U02.satz.context_2	acceptedOrders	"[""친구랑 요즘 테니스를 배우고 있어요.""]"	"[""친구랑 요즘 테니스를 배우고 있어요."",""요즘 테니스를 친구랑 배우고 있어요.""]"
+L02	L02.U02	L02.U02.satz.context_2	promptDe	Zurzeit lerne ich mit jemandem aus meinem Freundeskreis Tennis spielen.	Zurzeit lerne ich zusammen mit einem Freund oder einer Freundin Tennis spielen.
+L02	L02.U02	L02.U02.cloze.context_2	de	Zurzeit lerne ich mit jemandem aus meinem Freundeskreis Tennis spielen.	Zurzeit lerne ich zusammen mit einem Freund oder einer Freundin Tennis spielen.
+L02	L02.U03	L02.U03.transfer	modelKo	할아버지는 지금 집에 계세요. 어머니는 운동하러 가세요.	할아버지는 지금 집에 계세요. 어머니는 운동하러 가고 계세요.
+L02	L02.U04	L02.U04.satz.expression	acceptedOrders	null	"[""토요일에 영화 같이 볼까요?""]"
+L02	L02.U05	L02.U05.objective1	sourceKo	"계절   겨울
+오늘   춥고 바람이 붊
+내일   눈이 올 가능성이 큼"	"계절   겨울
+오늘   춥고 바람이 붊
+내일 예보   눈"
+L02	L02.U05	L02.U05.satz.context_2	acceptedOrders	null	"[""바람이 내일은 많이 불겠어요.""]"
+L02	L02.U06	L02.U06.objective1	modelKo	흰 코트는 따뜻해요. 흰색이 예쁘지만 조금만 더러워져도 보여요. 파란 점퍼는 가볍지만 얇아요. 오늘은 추워서 코트를 입을래요.	흰 코트는 따뜻해요. 흰색은 예쁘지만 때가 잘 보여요. 파란 점퍼는 가볍지만 얇아요. 오늘은 추워서 코트를 입어요.
+L02	L02.U06	L02.U06.objective1	sourceKo	"흰 코트   따뜻해요 / 흰색이 예뻐요 / 조금만 더러워져도 보여요.
+파란 점퍼   가벼워요 / 얇아요."	"흰 코트   따뜻해요 / 흰색이 예뻐요 / 때가 잘 보여요.
+파란 점퍼   가벼워요 / 얇아요."
+L02	L02.U07	L02.U07.transfer	sourceKo	"어제의 약속　현우와 산책
+못 간 이유　다리 통증"	"어제의 약속　현우와 산책
+못 간 이유　다리가 아팠어요"
+L03	L03.U01	L03.U01.listening.phase2	prompt.de	Welches Geschenk wählen die beiden für den Geburtstag?	Was wollen die beiden Minji zum Geburtstag kaufen?
+L03	L03.U01	L03.U01.listening.phase2	prompt.en	What do they decide to give their friend for the birthday?	What do they decide to buy Minji for her birthday?
+L03	L03.U01	L03.U01.standard.gift-note	feedback.de	Lies deinen Text noch einmal. Markiere die geforderten Inhalte und ihre Verknüpfungen. Auch andere Perspektiven und Formulierungen sind möglich.	Schreib im ersten Satz, dass Arin Blumen mag. Im zweiten sagst du, welches Geschenk du aussuchst.
+L03	L03.U01	L03.U01.standard.gift-note	feedback.en	Reread your text. Identify the requested points and the words connecting them. Other perspectives and wording are possible.	In the first sentence, say that Arin likes flowers. In the next, say which present you choose.
+L03	L03.U01	L03.U01.standard.gift-note	feedback.ko	글을 다시 읽으며 지시에서 요구한 내용과 연결 표현을 짚어 보세요. 예시와 다른 관점이나 표현도 가능해요.	첫 문장에는 아린이 꽃을 좋아한다는 사실을 써요. 다음 문장에는 내가 고른 선물을 써요.
+L03	L03.U01	L03.U01.satz.context_2	acceptedOrders	null	"[""카드나 인형은 생일 선물로 어때요?""]"
+L03	L03.U02	L03.U02.objective1	prompt.de	Bei einer Schulveranstaltung triffst du deine Lehrkraft vom letzten Semester wieder. Spiel beide Rollen. Begrüße die Lehrkraft als Schüler oder Schülerin im formellen Stil. Frag, wie es ihr seit dem letzten Semester ergangen ist, und beantworte ihre Gegenfrage.	Bei einer Schulveranstaltung triffst du deine Lehrkraft vom letzten Semester wieder. Spiel beide Rollen. Begrüße die Lehrkraft als Schüler oder Schülerin im formellen Stil (합니다체). Frag, wie es ihr seit dem letzten Semester ergangen ist, und beantworte ihre Gegenfrage.
+L03	L03.U02	L03.U02.objective1	prompt.ko	학교 행사에서 지난 학기 선생님을 만났어요. 학생과 선생님 역할을 번갈아 안부를 주고받으세요. 학생은 합니다체로 인사하고 선생님의 질문에도 답하세요.	학교 행사에서 지난 학기 선생님을 만났어요. 학생과 선생님 역할을 번갈아 안부를 주고받으세요. 학생은 합니다체로 인사하고 먼저 안부를 물으세요. 선생님이 되물으면 자기 안부도 전하세요.
+L03	L03.U02	L03.U02.listening.phase2	prompt.de	Von wem kam die Nachricht vom Umzug, und was liegt in der Nähe der neuen Wohnung?	Von wem hat Jisu vom Umzug erfahren, und was liegt in der Nähe von Junhos neuer Wohnung?
+L03	L03.U02	L03.U02.listening.phase2	prompt.en	Who told the speaker about the move, and what is the new home close to?	Who told Jisu about the move, and what is Junho’s new home close to?
+L03	L03.U02	L03.U02.listening.phase2	prompt.ko	이사 소식을 누구에게서 들었고, 새집은 어디와 가까워요?	지수는 누구에게서 이사 소식을 들었어요? 준호의 새집은 어디와 가까워요?
+L03	L03.U05	L03.U05.transfer	prompt.de	Du teilst die Küche mit jemandem, der neu eingezogen ist. Schreib kurz, wann du gewöhnlich frühstückst und was du davor und danach machst.	Du teilst die Küche mit jemandem, der neu eingezogen ist. Schreib kurz, wann du gewöhnlich frühstückst und was du davor und danach machst. Du kannst Marias Notiz oder deinen eigenen Tagesablauf verwenden.
+L03	L03.U05	L03.U05.transfer	prompt.en	You share the kitchen with a new housemate. Leave a note saying when you usually eat breakfast and what you do before and after it.	You share the kitchen with a new housemate. Leave a note saying when you usually eat breakfast and what you do before and after it. Use Maria’s note or your own routine.
+L03	L03.U05	L03.U05.transfer	prompt.ko	새 룸메이트와 아침에 부엌을 같이 써요. 아침을 보통 언제 먹는지, 먹기 전과 먹은 후에 뭘 하는지 짧은 메모를 쓰세요.	새 룸메이트와 아침에 부엌을 같이 써요. 아침을 보통 언제 먹는지, 먹기 전과 먹은 후에 뭘 하는지 짧은 메모를 쓰세요. 마리아의 메모나 내 일과를 써도 돼요.
+L03	L03.U05	L03.U05.listening.phase2	prompt.de	Was macht die Person nach dem Abendessen?	Was macht die Person direkt nach dem Abendessen?
+L03	L03.U05	L03.U05.listening.phase2	prompt.en	What does the speaker do after dinner?	What does the speaker do right after dinner?
+L03	L03.U05	L03.U05.listening.phase2	prompt.ko	저녁을 먹은 후에 뭘 해요?	저녁을 먹고 제일 먼저 뭘 해요?
+L03	L03.U05	L03.U05.satz.vocab_a2_0390	promptDe	Ich lege die Sportkleidung in den Spind.	Ich lege die Sportsachen in den Spind und lasse sie dort.
+L03	L03.U05	L03.U05.satz.vocab_a2_0390	promptEn	I put my workout clothes in the locker.	I put my workout clothes in the locker and leave them there.
+L03	L03.U06	L03.U06.satz.vocab_a1_0386	promptDe	Im Frühling ist der Temperaturunterschied zwischen Tag und Nacht groß, deshalb brauche ich eine Jacke.	Heute ist der Temperaturunterschied zwischen Tag und Nacht groß, deshalb ist es morgens kalt.
+L03	L03.U06	L03.U06.satz.vocab_a1_0386	promptEn	In spring the difference between daytime and nighttime temperatures is large, so I need a jacket.	There’s a big difference between daytime and nighttime temperatures today, so it’s cold in the morning.
+L03	L03.U06	L03.U06.satz.vocab_a1_0386	targetKo	봄에는 일교차가 커서 겉옷이 필요해요.	오늘은 일교차가 커서 아침에는 추워요.
+L03	L03.U07	L03.U07.transfer	modelKo	오늘 저녁 여섯 시로 예약해 주세요. 두 명도 앉을 수 있지요?	오늘 여섯 시에 두 명 예약해도 돼요?
+L04	L04.U01	L04.U01.satz.vocab_a2_0346	acceptedOrders	"[""역에서 내려 도착했다고 가족에게 연락했어요.""]"	"[""역에 내려서 도착 연락을 가족에게 했어요."",""가족에게 역에 내려서 도착 연락을 했어요.""]"
+L04	L04.U01	L04.U01.satz.vocab_a2_0346	promptDe	Am Bahnhof bin ich ausgestiegen und habe meiner Familie Bescheid gegeben, dass ich angekommen bin.	Ich bin am Bahnhof ausgestiegen und habe meiner Familie Bescheid gegeben, dass ich angekommen bin.
+L04	L04.U01	L04.U01.satz.vocab_a2_0346	targetKo	역에서 내려 가족에게 도착했다고 연락했어요.	역에 내려서 가족에게 도착 연락을 했어요.
+L04	L04.U02	L04.U02.depth.invite-two-turns	feedback.de	Fragst du zuerst nach der Uhrzeit und bietest du danach an, etwas mitzubringen, das noch fehlt?	Sagst du zuerst zu und fragst nach der Uhrzeit? Bietest du danach an, etwas mitzubringen, das noch fehlt?
+L04	L04.U02	L04.U02.depth.invite-two-turns	feedback.en	Did you ask what time first, then offer to bring one of the things your friend still needs?	Did you accept the invitation and ask what time to arrive? Did you then offer to bring something that was still missing?
+L04	L04.U02	L04.U02.depth.invite-two-turns	feedback.ko	첫 답에서 시간을 물었나요? 두 번째 답에서 친구가 아직 준비하지 못한 것 하나를 가져가겠다고 했나요?	첫 답에서 초대를 받아들이고 몇 시에 가면 되는지 물었나요? 두 번째 답에서 아직 필요한 것 하나를 가져가겠다고 했나요?
+L04	L04.U03	L04.U03.transfer	modelKo	학교하고 가까운 집을 찾고 있어요. 요리한 후에 바로 설거지하는 사람과 같이 살고 싶어요.	학교하고 가까운 집을 찾고 있어요. 설거지를 바로 하는 사람과 같이 살고 싶어요.
+L04	L04.U04	L04.U04.satz.expression	promptDe	Bitte telefonieren Sie in der U-Bahn leise.	Bitte telefonieren Sie in der U-Bahn nicht so laut.
+L04	L04.U04	L04.U04.cloze.expression	de	Bitte telefonieren Sie in der U-Bahn leise.	Bitte telefonieren Sie in der U-Bahn nicht so laut.
+L04	L04.U06	L04.U06.depth.lost-bag-two-turns	prompt.de	Sag einer Person vom Personal, dass du deine Tasche verloren hast, und bitte um Hilfe. Nenn dann die Farbe der Tasche und den Ort, an dem du sie zuletzt abgelegt hast.	Sag der Person vom Personal, dass du deine Tasche verloren hast, und bitte um Hilfe. Hör dann zu, was sie von dir wissen möchte, und antworte.
+L04	L04.U06	L04.U06.depth.lost-bag-two-turns	prompt.en	Tell the staff member you’ve lost your bag and ask for help. In your second reply, say what color it is and where you last left it.	Tell the staff member you’ve lost your bag and ask for help. Then listen to their follow-up question and answer it.
+L04	L04.U06	L04.U06.depth.lost-bag-two-turns	prompt.ko	직원에게 가방을 잃어버렸다고 말하고 도와 달라고 하세요. 다음에는 가방의 색과 마지막으로 어디에 두었는지 말하세요.	직원에게 가방을 잃어버렸다고 말하고 도와 달라고 하세요. 다음에는 직원의 질문을 듣고 답하세요.
+L04	L04.U07	L04.U07.satz.context_2	promptDe	Oh, deine koreanische Aussprache ist viel besser geworden!	Minji, deine koreanische Aussprache ist ja viel besser geworden!
+L04	L04.U07	L04.U07.satz.context_2	promptEn	Oh, your Korean pronunciation has improved a lot!	Minji, your Korean pronunciation has really improved!
+L04	L04.U07	L04.U07.satz.context_2	targetKo	한국어 발음이 많이 좋아졌네요!	민지 씨, 한국어 발음이 많이 좋아졌네요!
+L04	L04.U07	L04.U07.cloze.context_2	de	Oh, deine koreanische Aussprache ist viel besser geworden!	Minji, deine koreanische Aussprache ist ja viel besser geworden!
+L04	L04.U07	L04.U07.cloze.context_2	en	Oh, your Korean pronunciation has improved a lot!	Minji, your Korean pronunciation has really improved!
+L04	L04.U07	L04.U07.cloze.context_2	fullKo	한국어 발음이 많이 좋아졌네요!	민지 씨, 한국어 발음이 많이 좋아졌네요!
+L04	L04.U07	L04.U07.cloze.context_2	sentenceKo	한국어 ＿＿＿ 많이 좋아졌네요!	민지 씨, 한국어 ＿＿＿ 많이 좋아졌네요!
+L05	L05.U01	L05.U01.satz.context_2	acceptedOrders	null	"[""요즘 요리를 할머니한테 배우고 있는데 다음 달에는 동네 장터에서 반찬을 팔아 볼까 해요."",""요즘 할머니한테 요리를 배우고 있는데 다음 달에는 반찬을 동네 장터에서 팔아 볼까 해요."",""요즘 요리를 할머니한테 배우고 있는데 다음 달에는 반찬을 동네 장터에서 팔아 볼까 해요.""]"
+L05	L05.U03	L05.U03.satz.context_2	acceptedOrders	null	"[""비가 오늘 오니까 공원 말고 영화관 앞에서 만나자.""]"
+L05	L05.U04	L05.U04.satz.context_2	acceptedOrders	null	"[""나는 거실을 치워 놓을게. 너는 좀 분리수거 해 줄래?""]"
+L05	L05.U05	L05.U05.standard.travel-log	modelKo	첫날에는 시장에 들어가려고 한참 기다렸다. 다음 날 아침 일찍 갔더니 줄이 없어서 바로 들어갈 수 있었다. 날씨가 흐려서 그런지 사람도 별로 없었다.	첫날에는 시장에 들어가려고 한참 기다렸다. 다음 날 아침 일찍 갔더니 바로 들어갈 수 있었다. 날씨가 흐려서 그런지 줄이 없었다.
+L05	L05.U05	L05.U05.satz.context_2	acceptedOrders	null	"[""제주도에 갔을 때 돌고래를 배에서 본 적이 있어요.""]"
+L06	L06.U02	L06.U02.satz.expression	acceptedOrders	null	"[""살짝 면을 볶고 나서 소스를 넣어.""]"
+L06	L06.U02	L06.U02.satz.context_2	acceptedOrders	null	"[""감자를 삶고 나서 으깬 뒤 조금씩 우유를 넣어요.""]"
+L06	L06.U03	L06.U03.listening.phase2	feedback.de	Der Platz war für die Großmutter reserviert. Neben der Tür konnte sie sich gleich nach dem Hereinkommen setzen.	Sie hielten den Platz neben der Tür für die Großmutter frei, damit sie sich bei ihrer Ankunft gleich setzen konnte.
+L06	L06.U03	L06.U03.listening.phase2	feedback.en	They saved the seat for the grandmother. By the door, she could sit down as soon as she came in.	They kept the seat by the door free so the grandmother would have an easy place to sit when she arrived.
+L06	L06.U03	L06.U03.satz.expression	acceptedOrders	"[""여기서는 문 옆 자리를 어르신을 위해 비워 두나 봐요.""]"	"[""여기서는 문 옆 자리를 어르신을 위해 비워 두나 봐요."",""어르신을 위해 여기서는 문 옆 자리를 비워 두나 봐요.""]"
+L06	L06.U04	L06.U04.satz.expression	acceptedOrders	"[""다음 달에 그 가수가 서울에서 공연한다고 해요."",""그 가수가 서울에서 다음 달에 공연한다고 해요.""]"	"[""다음 달에 그 가수가 서울에서 공연한다고 해요."",""그 가수가 서울에서 다음 달에 공연한다고 해요."",""서울에서 그 가수가 다음 달에 공연한다고 해요."",""다음 달에 서울에서 그 가수가 공연한다고 해요."",""서울에서 다음 달에 그 가수가 공연한다고 해요.""]"
+L06	L06.U07	L06.U07.satz.context_2	acceptedOrders	null	"[""밤마다 룸메이트가 시끄러우면 문자로 조용히 해 달라고 부탁해 보지 그래요?""]"
+L06	L06.U07	L06.U07.satz.context_2	promptDe	Wenn die Person, mit der du zusammenwohnst, jede Nacht laut ist, könntest du ihr doch eine SMS schreiben und sie bitten, leiser zu sein.	Wenn es in deiner WG jede Nacht wegen derselben Person laut ist, könntest du sie doch per SMS um etwas Ruhe bitten.
+L06	L06.U07	L06.U07.cloze.context_2	de	Wenn die Person, mit der du zusammenwohnst, jede Nacht laut ist, könntest du ihr doch eine SMS schreiben und sie bitten, leiser zu sein.	Wenn es in deiner WG jede Nacht wegen derselben Person laut ist, könntest du sie doch per SMS um etwas Ruhe bitten.
+L07	L07.U01	L07.U01.standard.first-impression	feedback.de	Hör deine Aufnahme an. Kann jemand beim Zuhören die geforderten Punkte erkennen? Das Beispiel zeigt eine Möglichkeit.	Hör deine Aufnahme an. Hört man vor 그런데, wo dein erster Eindruck endet? Nenn die Übergabe der Notiz und was du daraus geschlossen hast.
+L07	L07.U01	L07.U01.standard.first-impression	feedback.en	Play back your recording. Could a listener pick out the requested points? The example is one possible response.	Listen to your recording. Can you hear where your first impression ends before 그런데? Mention the person handing over the note and what you inferred from it.
+L07	L07.U01	L07.U01.standard.first-impression	feedback.ko	녹음을 다시 듣고 지시에서 요구한 내용을 청자가 알아들을 수 있는지 확인하세요. 예시는 가능한 답 하나예요.	녹음을 들어 보세요. ‘그런데’ 앞에서 첫인상과 다음 이야기가 구분되나요? 메모를 건넨 행동과 그걸 보고 든 생각이 모두 들리나요?
+L07	L07.U01	L07.U01.satz.context_2	acceptedOrders	null	"[""처음엔 새 팀장님이 엄격해 보였는데 실수한 동료를 따로 불러 조용히 도와주는 걸 보니 생각이 달라졌어요.""]"
+L07	L07.U03	L07.U03.satz.context_2	acceptedOrders	null	"[""물레로 빚던 그릇이 처음엔 자꾸 무너져 속상했지만 연습할수록 자신감이 생겼어요.""]"
+L07	L07.U04	L07.U04.satz.context_2	promptDe	Beim Lesen der Einsatzprotokolle der Feuerwehr fiel mir auf, dass die Person, die sie verfasst hat, selbst in gefährlichen Situationen zuerst nach den anderen im Team gesehen hat.	Beim Lesen des Einsatzberichts einer Feuerwehrkraft fiel mir auf: Selbst in gefährlichen Situationen kümmerte sie sich zuerst um die anderen im Team.
+L07	L07.U04	L07.U04.cloze.context_2	de	Beim Lesen der Einsatzprotokolle der Feuerwehr fiel mir auf, dass die Person, die sie verfasst hat, selbst in gefährlichen Situationen zuerst nach den anderen im Team gesehen hat.	Beim Lesen des Einsatzberichts einer Feuerwehrkraft fiel mir auf: Selbst in gefährlichen Situationen kümmerte sie sich zuerst um die anderen im Team.
+L07	L07.U05	L07.U05.listening.phase2	feedback.de	Klar ist, dass die Namensschilder neu geschrieben wurden. Wie sie herunterfielen, bleibt offen.	Weil die nassen Namensschilder neu beschriftet werden mussten, verzögerte sich die Anmeldung. Wie sie herunterfielen, bleibt offen.
+L07	L07.U05	L07.U05.satz.context_2	acceptedOrders	null	"[""공연장에서 정전이 나는 바람에 관객들이 한동안 어두운 객석에서 기다려야 했어요."",""공연장에서 정전이 나는 바람에 어두운 객석에서 관객들이 한동안 기다려야 했어요."",""공연장에서 정전이 나는 바람에 한동안 관객들이 어두운 객석에서 기다려야 했어요.""]"
+L07	L07.U07	L07.U07.listening.phase2	feedback.de	Junho hat am Samstag selbst eine Stunde gewartet. An einem Werktag war er noch nicht dort.	Junho hat am Samstag selbst eine Stunde gewartet. Von Montag bis Freitag war er noch nie dort.
+L08	L08.U01	L08.U01.satz.context_2	acceptedOrders	null	"[""수입이 조금 줄더라도 자주 부모님을 뵐 수 있어야 이사할 생각이에요.""]"
+L08	L08.U02	L08.U02.satz.context_2	acceptedOrders	null	"[""여러 회사에 지원하려면 경력을 정리해 놓고 이력서를 공고에 따라 조금씩 바꿔 보세요."",""여러 회사에 지원하려면 경력을 정리해 놓고 공고에 따라 조금씩 이력서를 바꿔 보세요.""]"
+L08	L08.U04	L08.U04.standard.project-update	modelKo	팀장님, 질문 세 개를 목요일까지 드리기로 했습니다. 두 개가 추가돼서 금요일 오전까지 다섯 개를 드려도 되겠습니까? / 응, 질문이 두 개 늘었어. 금요일 아침까지 준비해도 될까? / 그래, 그때 같이 보자.	팀장님, 질문 세 개를 목요일까지 드리기로 했습니다. 두 개가 추가돼서 금요일 오전까지 다섯 개를 드려도 되겠습니까? / 응, 질문이 두 개 늘었어. 금요일 오전까지 준비해도 될까? / 그래, 그때 같이 보자.
+L08	L08.U04	L08.U04.satz.expression	acceptedOrders	"[""제가 설문을 맡은 사람으로서 질문을 준비하겠습니다.""]"	"[""제가 설문을 맡은 사람으로서 질문을 준비하겠습니다."",""설문을 맡은 사람으로서 질문을 제가 준비하겠습니다.""]"
+L08	L08.U04	L08.U04.satz.context_2	acceptedOrders	null	"[""제가 번역은 맡겠지만 안내문이 세 쪽을 넘으면 검토는 다른 동료에게 부탁해야 합니다.""]"
+L08	L08.U04	L08.U04.cloze.context_2	answer	세	검토는
+L08	L08.U04	L08.U04.cloze.context_2	distractors	"[""두"",""네""]"	"[""인쇄는"",""배포는""]"
+L08	L08.U04	L08.U04.cloze.context_2	sentenceKo	번역은 제가 맡겠지만 안내문이 ＿＿＿ 쪽을 넘으면 검토는 다른 동료에게 부탁해야 합니다.	번역은 제가 맡겠지만 안내문이 세 쪽을 넘으면 ＿＿＿ 다른 동료에게 부탁해야 합니다.
+L08	L08.U06	L08.U06.standard.workflow-comparison	feedback.de	Lies deinen Text noch einmal. Markiere die geforderten Inhalte und ihre Verknüpfungen. Auch andere Perspektiven und Formulierungen sind möglich.	Wird klar, dass die Zustimmung vor dem KI-Entwurf kommt? Nenn den Zeitunterschied und erklär, warum die Namen mit der Aufnahme abgeglichen werden.
+L08	L08.U06	L08.U06.standard.workflow-comparison	feedback.en	Reread your text. Identify the requested points and the words connecting them. Other perspectives and wording are possible.	Does the writer get consent before making the AI draft? Give the time difference and explain why the names are checked against the recording.
+L08	L08.U06	L08.U06.standard.workflow-comparison	feedback.ko	글을 다시 읽으며 지시에서 요구한 내용과 연결 표현을 짚어 보세요. 예시와 다른 관점이나 표현도 가능해요.	동의를 얻은 뒤 초안을 만드는 순서가 드러나나요? 시간 차이와 이름을 원래 녹음과 대조하는 이유도 적었나요?
+L08	L08.U06	L08.U06.satz.context_2	acceptedOrders	"[""스마트 전등을 달고 나서 전기를 전보다 덜 쓰지만 인터넷이 끊기면 불을 직접 꺼야 해요.""]"	"[""스마트 전등을 달고 나서 전기를 전보다 덜 쓰지만 인터넷이 끊기면 불을 직접 꺼야 해요."",""스마트 전등을 달고 나서 전보다 전기를 덜 쓰지만 인터넷이 끊기면 불을 직접 꺼야 해요."",""스마트 전등을 달고 나서 전기를 전보다 덜 쓰지만 인터넷이 끊기면 직접 불을 꺼야 해요.""]"
+L09	L09.U01	L09.U01.satz.context_2	acceptedOrders	null	"[""신입 때 직접 고객을 만나는 동시에 제품 기획에도 참여하면서 제 적성이 어디에 있는지 알게 됐습니다.""]"
+L09	L09.U01	L09.U01.cloze.expression	answer	열두	우선했다
+L09	L09.U01	L09.U01.cloze.expression	distractors	"[""여덟"",""여섯""]"	"[""뒤로했다"",""포기했다""]"
+L09	L09.U01	L09.U01.cloze.expression	sentenceKo	설명회 설문에 따르면 응답자 스무 명 중 ＿＿＿ 명이 연봉보다 배울 기회를 우선했다.	설명회 설문에 따르면 응답자 스무 명 중 열두 명이 연봉보다 배울 기회를 ＿＿＿.
+L09	L09.U02	L09.U02.standard.meeting-intent	feedback.de	Hör noch einmal hin. Welche Stelle stützt jeweils deine Antwort? Du kannst sie anders formulieren.	Hör dir 요일을 바꿀까요? noch einmal an. Auf welche Woche bezieht sich 만? Kündigt die Sprecherin mit -ㄹ까요? eine Entscheidung an oder fragt sie nach der Meinung der anderen?
+L09	L09.U02	L09.U02.standard.meeting-intent	feedback.en	Listen again and identify the words supporting each part of your answer. Your wording can differ.	Listen again to 요일을 바꿀까요? Which week does 만 refer to? With -ㄹ까요?, is the speaker announcing a decision or asking what the others think?
+L09	L09.U02	L09.U02.standard.meeting-intent	feedback.ko	다시 듣고 답의 각 부분을 뒷받침하는 말을 찾아보세요. 표현이 달라도 근거가 일치하면 돼요.	마지막의 “요일을 바꿀까요?”를 다시 들어 보세요. ‘만’이 어느 주를 가리키나요? ‘-ㄹ까요?’는 결정한 일을 알리는 말인가요, 의견을 묻는 말인가요?
+L09	L09.U02	L09.U02.standard.meeting-brief	feedback.de	Hör deine Aufnahme an. Kann jemand beim Zuhören die geforderten Punkte erkennen? Das Beispiel zeigt eine Möglichkeit.	Auch der gemeinsame Mittwoch ist ein Vorschlag. Wird hörbar, dass nur für die erste Woche mit dem Gerät ein anderer Tag erwogen wird?
+L09	L09.U02	L09.U02.standard.meeting-brief	feedback.en	Play back your recording. Could a listener pick out the requested points? The example is one possible response.	Meeting on Wednesdays is itself a proposal. Can the listener tell that a different day is being considered only for the first week using the equipment?
+L09	L09.U02	L09.U02.standard.meeting-brief	feedback.ko	녹음을 다시 듣고 지시에서 요구한 내용을 청자가 알아들을 수 있는지 확인하세요. 예시는 가능한 답 하나예요.	평소 수요일 출근도 제안이에요. 장비를 처음 쓰는 주에만 다른 요일을 검토한다는 뜻이 들리나요?
+L09	L09.U02	L09.U02.standard.meeting-brief	modelKo	신규 직원의 장비 교육은 담당자의 현장 일정과 맞춰야 합니다. 평소에는 수요일 출근을 유지하되, 처음 사용하는 주에는 기종과 담당자의 일정을 확인해 교육일을 조정하겠습니다.	신입 직원들이 질문하기 쉽도록 평소에는 수요일에 함께 출근하자는 제안이 나왔습니다. 현우 씨가 수요일에는 현장에 나가므로, 장비를 처음 쓰는 주에만 요일을 바꿔 보자는 의견입니다. 새 요일은 아직 정하지 않았습니다.
+L09	L09.U02	L09.U02.standard.meeting-minutes	feedback.de	Lies deinen Text noch einmal. Markiere die geforderten Inhalte und ihre Verknüpfungen. Auch andere Perspektiven und Formulierungen sind möglich.	Der Außentermin am Mittwoch steht fest. Für die Schulung wurde ein anderer Wochentag vorgeschlagen. Lässt dein Protokoll den Termin noch offen?
+L09	L09.U02	L09.U02.standard.meeting-minutes	feedback.en	Reread your text. Identify the requested points and the words connecting them. Other perspectives and wording are possible.	Wednesday’s field assignment is a scheduling constraint. Moving the training is a proposal. Do your minutes leave the new date open?
+L09	L09.U02	L09.U02.standard.meeting-minutes	feedback.ko	글을 다시 읽으며 지시에서 요구한 내용과 연결 표현을 짚어 보세요. 예시와 다른 관점이나 표현도 가능해요.	수요일 외근은 일정상의 제약이에요. 교육 요일 변경은 제안이에요. 이미 날짜를 정한 것처럼 쓰지는 않았나요?
+L09	L09.U02	L09.U02.satz.context_2	acceptedOrders	null	"[""새 팀원이 화상 회의만으로는 질문할 기회를 놓치기 쉬우니 첫 주에는 화요일에 함께 출근하면 어떨까요?""]"
+L09	L09.U02	L09.U02.satz.context_2	promptDe	Wenn wir uns nur per Video besprechen, kommen neue Teammitglieder leicht nicht dazu, ihre Fragen zu stellen. Wie wäre es, wenn wir am Dienstag in der ersten Woche gemeinsam ins Büro kommen?	Wenn wir uns nur per Video treffen, verpassen neue Teammitglieder leicht die Gelegenheit, Fragen zu stellen. Wie wäre es, wenn wir in der ersten Woche am Dienstag gemeinsam ins Büro kommen?
+L09	L09.U02	L09.U02.cloze.context_2	de	Wenn wir uns nur per Video besprechen, kommen neue Teammitglieder leicht nicht dazu, ihre Fragen zu stellen. Wie wäre es, wenn wir am Dienstag in der ersten Woche gemeinsam ins Büro kommen?	Wenn wir uns nur per Video treffen, verpassen neue Teammitglieder leicht die Gelegenheit, Fragen zu stellen. Wie wäre es, wenn wir in der ersten Woche am Dienstag gemeinsam ins Büro kommen?
+L09	L09.U03	L09.U03.satz.context_2	acceptedOrders	null	"[""강의 내용을 AI로 요약했더니 나중에는 핵심 개념조차 제 말로 설명하지 못했어요."",""AI로 강의 내용을 요약했더니 나중에는 제 말로 핵심 개념조차 설명하지 못했어요."",""강의 내용을 AI로 요약했더니 나중에는 제 말로 핵심 개념조차 설명하지 못했어요.""]"
+L09	L09.U04	L09.U04.satz.expression	promptDe	Solange die Kündigungsbedingungen des neuen Vertrags unbekannt sind, lässt sich die Höhe einer möglichen Gebühr nicht angeben.	Ohne die Kündigungsbedingungen des neuen Vertrags zu kennen, lässt sich schwer sagen, wie hoch die Gebühr für eine vorzeitige Kündigung wäre.
+L09	L09.U04	L09.U04.satz.context_2	acceptedOrders	null	"[""인터넷 서비스를 이사할 집으로 이전할 수 없는 이상 약정 기간을 줄여 주실 수 있을까요?""]"
+L09	L09.U04	L09.U04.cloze.expression	de	Solange die Kündigungsbedingungen des neuen Vertrags unbekannt sind, lässt sich die Höhe einer möglichen Gebühr nicht angeben.	Ohne die Kündigungsbedingungen des neuen Vertrags zu kennen, lässt sich schwer sagen, wie hoch die Gebühr für eine vorzeitige Kündigung wäre.
+L09	L09.U05	L09.U05.listening.phase2	choices	"[""판매 페이지가 전체 구매자의 변화를 집계해 대부분 덜 피곤해졌다고 밝혔다."",""인용된 구매 후기에는 피로가 줄었다는 경험이 있지만 그 이유까지 알 수는 없다."",""후기 두 편에서 야근이 줄어 차의 효과가 확인됐다고 밝혔다.""]"	"[""인용된 후기 두 편 모두 야근도 그만뒀다고 한다. 차 때문에 피로가 줄었는지는 알 수 없다."",""인용된 후기 두 편 중 한 편은 야근도 그만뒀다고 한다. 차 때문에 피로가 줄었는지는 알 수 없다."",""인용된 후기 두 편 모두 야근 시간에는 변화가 없었다고 한다. 차 때문에 피로가 줄었는지는 알 수 없다.""]"
+L09	L09.U05	L09.U05.listening.phase2	modelKo	인용된 구매 후기에는 피로가 줄었다는 경험이 있지만 그 이유까지 알 수는 없다.	인용된 후기 두 편 중 한 편은 야근도 그만뒀다고 한다. 차 때문에 피로가 줄었는지는 알 수 없다.
+L09	L09.U05	L09.U05.standard.evidence-paragraph	modelKo	첫 문장은 후기를 정의하고, 둘째는 구매자의 말을 인용한다. 셋째는 시간 순서를 풀어 설명한다. 마지막은 야근의 변화라는 다른 원인을 분석하여 인용으로 뒷받침할 수 있는 범위를 제한한다.	첫 문장은 후기를 정의하고, 둘째는 구매자의 말을 인용한다. 셋째는 시간 순서를 풀어 설명한다. 마지막 문장은 야근을 그만둔 일도 영향을 주었을 가능성을 든다. 인용한 후기만으로는 피로가 줄어든 원인이 차였다고 단정할 수 없다.
+L09	L09.U06	L09.U06.satz.context_2	acceptedOrders	null	"[""퇴근 후에도 계속 팀 채팅을 확인한 나머지 쉬는 날에도 긴장이 풀리지 않았다.""]"
+L09	L09.U07	L09.U07.objective1	modelKo	작곡자는 누군가를 기다리던 밤을 떠올렸다고 했죠. 제게는 두 번째 절의 ‘내 발밑에’가 오래 남았어요. 문 앞의 불은 돌아올 사람에게 길을 보여 주는데, 발밑의 불은 기다리는 사람도 걸어갈 수 있게 비춰 주잖아요. 기다림을 포기했다기보다 자신도 돌보기 시작한 것 같았어요.	작곡자는 누군가를 기다리던 밤을 떠올렸다고 했죠. 제게는 두 번째 절의 ‘내 발밑에 불 하나 켜 둘게’가 오래 남았어요. 문 앞의 불은 돌아올 사람에게 길을 보여 주는데, 발밑의 불은 기다리는 사람도 걸어갈 수 있게 비춰 주잖아요. 기다림을 포기했다기보다 자신도 돌보기 시작한 것 같았어요.
+L09	L09.U07	L09.U07.standard.documentary-structure	modelKo	바뀐 간판과 남은 번호표를 대비한 뒤 익숙한 주민과 처음 온 사람의 경험을 대조한다. 끝에서는 선반 그림을 붙여 새 방문자가 혼자 공구를 찾는지 관찰하자고 한다.	바뀐 간판을 보여 준 다음, 예전에 맡긴 옷을 찾을 때 쓰던 번호표로 지금은 빌린 공구의 번호를 알려 준다고 설명한다. 번호표가 반가운 주민도 있지만, 처음 온 사람은 번호표를 보고도 선반을 찾지 못했다. 그래서 번호 옆에 선반 그림을 붙인 뒤 처음 온 사람이 혼자 공구를 찾는지 살펴보자는 제안으로 끝난다.
+L09	L09.U07	L09.U07.satz.expression	promptDe	In der Dankesrede erinnerte sich die Person, die das Stück komponiert hat, an eine Nacht, in der sie auf jemanden gewartet hatte.	In der Dankesrede erzählte die Person, die das Stück komponiert hat, sie habe sich an eine Nacht erinnert, in der sie auf jemanden gewartet hatte.
+L09	L09.U07	L09.U07.satz.context_2	acceptedOrders	null	"[""수상 소감에서 가수는 고향을 떠나던 날을 떠올렸다고 했지만, 저는 가사에서 새 출발을 앞둔 설렘이 느껴졌어요.""]"
+L09	L09.U07	L09.U07.satz.context_2	promptDe	In der Dankesrede sprach die Person, die das Lied gesungen hat, davon, wie ihr der Tag in den Sinn kam, an dem sie ihre Heimat verlassen hatte. Im Liedtext spürte ich dagegen die Vorfreude auf einen Neuanfang.	Wer das Lied gesungen hat, erzählte in der Dankesrede von der Erinnerung an den Tag des Abschieds aus der Heimat. Im Liedtext spürte ich dagegen die Vorfreude auf einen Neuanfang.
+L09	L09.U07	L09.U07.cloze.expression	de	In der Dankesrede erinnerte sich die Person, die das Stück komponiert hat, an eine Nacht, in der sie auf jemanden gewartet hatte.	In der Dankesrede erzählte die Person, die das Stück komponiert hat, sie habe sich an eine Nacht erinnert, in der sie auf jemanden gewartet hatte.
+L09	L09.U07	L09.U07.cloze.context_2	de	In der Dankesrede sprach die Person, die das Lied gesungen hat, davon, wie ihr der Tag in den Sinn kam, an dem sie ihre Heimat verlassen hatte. Im Liedtext spürte ich dagegen die Vorfreude auf einen Neuanfang.	Wer das Lied gesungen hat, erzählte in der Dankesrede von der Erinnerung an den Tag des Abschieds aus der Heimat. Im Liedtext spürte ich dagegen die Vorfreude auf einen Neuanfang.
+L09	L09.U08	L09.U08.satz.expression	acceptedOrders	"[""버려진 재료로 작가는 새로운 형태를 만들어 냈다."",""작가는 새로운 형태를 버려진 재료로 만들어 냈다.""]"	"[""버려진 재료로 작가는 새로운 형태를 만들어 냈다."",""작가는 새로운 형태를 버려진 재료로 만들어 냈다."",""새로운 형태를 작가는 버려진 재료로 만들어 냈다.""]"
+L09	L09.U09	L09.U09.satz.expression	acceptedOrders	"[""어떻게 보내느냐에 따라 같은 빈 오후도 다르게 느껴지는 법이다.""]"	"[""어떻게 보내느냐에 따라 한가한 오후도 다르게 느껴지는 법이다.""]"
+L09	L09.U09	L09.U09.satz.expression	targetKo	같은 빈 오후도 어떻게 보내느냐에 따라 다르게 느껴지는 법이다.	한가한 오후도 어떻게 보내느냐에 따라 다르게 느껴지는 법이다.
+L09	L09.U09	L09.U09.satz.context_2	acceptedOrders	null	"[""자꾸 남의 생활과 비교하다 보면 내 일상의 작은 즐거움을 놓치기 마련이다.""]"
+L09	L09.U09	L09.U09.satz.context_2	promptDe	Wer sein Leben ständig mit dem anderer vergleicht, übersieht unweigerlich die kleinen Freuden im eigenen Alltag.	Wer sein Leben ständig mit dem anderer vergleicht, übersieht dabei leicht die kleinen Freuden im eigenen Alltag.
+L09	L09.U09	L09.U09.satz.context_2	promptEn	When you keep comparing your life with other people’s, you’re bound to miss the small joys in your own everyday life.	When you keep comparing your life with other people’s, you tend to miss the small joys in your own everyday life.
+L09	L09.U09	L09.U09.satz.context_2	targetKo	남의 생활과 자꾸 비교하다 보면 내 일상의 작은 즐거움은 놓치기 마련이다.	남의 생활과 자꾸 비교하다 보면 내 일상의 작은 즐거움을 놓치기 마련이다.
+L09	L09.U09	L09.U09.cloze.expression	fullKo	같은 빈 오후도 어떻게 보내느냐에 따라 다르게 느껴지는 법이다.	한가한 오후도 어떻게 보내느냐에 따라 다르게 느껴지는 법이다.
+L09	L09.U09	L09.U09.cloze.expression	sentenceKo	같은 빈 오후도 어떻게 보내느냐에 따라 ＿＿＿ 느껴지는 법이다.	한가한 오후도 어떻게 보내느냐에 따라 ＿＿＿ 느껴지는 법이다.
+L09	L09.U09	L09.U09.cloze.context_2	answer	즐거움은	즐거움을
+L09	L09.U09	L09.U09.cloze.context_2	de	Wer sein Leben ständig mit dem anderer vergleicht, übersieht unweigerlich die kleinen Freuden im eigenen Alltag.	Wer sein Leben ständig mit dem anderer vergleicht, übersieht dabei leicht die kleinen Freuden im eigenen Alltag.
+L09	L09.U09	L09.U09.cloze.context_2	distractors	"[""불편은"",""문제는""]"	"[""불편을"",""문제를""]"
+L09	L09.U09	L09.U09.cloze.context_2	en	When you keep comparing your life with other people’s, you’re bound to miss the small joys in your own everyday life.	When you keep comparing your life with other people’s, you tend to miss the small joys in your own everyday life.
+L09	L09.U09	L09.U09.cloze.context_2	fullKo	남의 생활과 자꾸 비교하다 보면 내 일상의 작은 즐거움은 놓치기 마련이다.	남의 생활과 자꾸 비교하다 보면 내 일상의 작은 즐거움을 놓치기 마련이다.
+L09	L09.U10	L09.U10.standard.advice-memo	modelKo	"연간 결제의 표시 가격과 실제 비용
+표시 절감액이란 서비스를 열두 달 모두 쓸 때 월별 결제보다 적게 내는 금액이다. 현우 씨는 지난 열두 달 중 넉 달만 이용했다. 따라서 사용한 달에만 결제하는 경우와 연간 결제액을 비교해야 한다. 다음 결제 전에는 필요한 달 수부터 적어 보자."	"연간 결제의 표시 가격과 실제 비용
+광고의 절감액은 월 요금을 열두 번 냈을 때와 연간권을 샀을 때의 차액인 두 달치 요금이다. 현우 씨는 지난 열두 달 중 넉 달만 이용했다. 따라서 사용한 달에만 결제하는 경우와 연간 결제액을 비교해야 한다. 다음 결제 전에는 필요한 달 수부터 적어 보자."
+L09	L09.U10	L09.U10.satz.context_2	acceptedOrders	"[""카드 내역을 주별로 정리해 보니 외식비보다 배달비가 더 많이 들더라고.""]"	"[""카드 내역을 주별로 정리해 보니 외식비보다 배달비가 더 많이 들더라고."",""주별로 카드 내역을 정리해 보니 배달비가 외식비보다 더 많이 들더라고."",""주별로 카드 내역을 정리해 보니 외식비보다 배달비가 더 많이 들더라고.""]"
+L09	L09.gate	L09.G03	modelKo	"저는 사전 영상을 다음 달에도 만들어 보자는 데 찬성합니다. 다만 모든 전시를 영상에 맞춰 진행하자는 데에는 유보할 점이 있습니다. 먼저 이 방법이 누구에게 어떻게 도움이 됐는지 보겠습니다. 소피 씨는 모르는 재료 이름이 나오면 영상을 멈추고 다시 들을 수 있었습니다. 그 덕분에 현장에서는 이름을 외우는 데 시간을 쓰지 않고 작품을 볼 수 있었습니다. 설명을 한 번 놓치면 그다음까지 놓치기 쉬운 분에게는 이 차이가 클 겁니다.
+반면 아린 씨는 영상을 보고 왔는데도 질문을 접었습니다. 영상에 안 나온 작품에서 오히려 궁금한 점이 생겼지만, 진행자가 정한 순서에 그 질문이 들어갈 자리가 없었습니다. 이 사례는 준비를 열심히 하라는 말만으로 해결되지 않습니다. 저녁 근무 뒤에 온 크리스티안 씨처럼 보고 싶어도 볼 시간이 없는 분은 어떨까요? 그분이 설명을 따라오지 못한다면 참여 의지가 부족해서라고 판단해도 될까요? 저는 그렇게 볼 근거가 없다고 생각합니다.
+그래서 우선 한 전시에서 두 가지를 함께 시험해 보기를 제안합니다. 영상은 미리 보내되 현장에서 처음 보는 분에게도 꼭 필요한 재료와 용어는 짧게 소개합시다. 또 안내 중간에 작품 하나를 관객이 고르는 시간을 둡시다. 그 자리에서는 영상에 나온 순서를 따르지 않아도 좋겠습니다. 그러면 예습할 시간을 낸 분은 자기 질문을 깊게 다룰 수 있고, 사전 자료를 못 본 분도 눈앞의 작품부터 이야기를 시작할 수 있습니다.
+다음 달에 크리스티안 씨가 일을 마치고 바로 전시장에 왔다고 생각해 봅시다. 영상을 안 봤어도 눈에 들어온 작품을 고르고 그 자리에서 재료 이야기를 들을 수 있다면 토론에 끼실 수 있겠지요. 소피 씨는 미리 궁금해진 점을 그때 물으실 수 있고요. 두 분이 그렇게 한 작품 앞에서 이야기를 나눌 수 있는 전시부터 시작하자는 것이 제 의견입니다."	"저는 사전 영상을 다음 달에도 만들어 보자는 데 찬성합니다. 다만 모든 전시를 영상에 맞춰 진행하자는 데에는 유보할 점이 있습니다. 먼저 이 방법이 누구에게 어떻게 도움이 됐는지 보겠습니다. 소피 씨는 모르는 재료 이름이 나오면 영상을 멈추고 다시 들을 수 있었습니다. 그 덕분에 현장에서는 이름을 외우는 데 시간을 쓰지 않고 작품을 볼 수 있었습니다. 설명을 한 번 놓치면 그다음까지 놓치기 쉬운 분에게는 이 차이가 클 겁니다.
+반면 아린 씨는 영상에 없던 작품 앞에서 질문을 접었습니다. 영상에 안 나온 작품에서 오히려 궁금한 점이 생겼지만, 진행자가 정한 순서에 그 질문이 들어갈 자리가 없었습니다. 이 사례는 준비를 열심히 하라는 말만으로 해결되지 않습니다. 저녁 근무 뒤에 온 크리스티안 씨처럼 보고 싶어도 볼 시간이 없는 분은 어떨까요? 그분이 설명을 따라오지 못한다면 참여 의지가 부족해서라고 판단해도 될까요? 저는 그렇게 볼 근거가 없다고 생각합니다.
+그래서 우선 한 전시에서 두 가지를 함께 시험해 보기를 제안합니다. 영상은 미리 보내되 현장에서 처음 보는 분에게도 꼭 필요한 재료와 용어는 짧게 소개합시다. 또 안내 중간에 작품 하나를 관객이 고르는 시간을 둡시다. 그 자리에서는 영상에 나온 순서를 따르지 않아도 좋겠습니다. 그러면 예습할 시간을 낸 분은 자기 질문을 깊게 다룰 수 있고, 사전 자료를 못 본 분도 눈앞의 작품부터 이야기를 시작할 수 있습니다.
+다음 달에 크리스티안 씨가 일을 마치고 바로 전시장에 왔다고 생각해 봅시다. 영상을 안 봤어도 눈에 들어온 작품을 고르고 그 자리에서 재료 이야기를 들을 수 있다면 토론에 끼실 수 있겠지요. 소피 씨는 미리 궁금해진 점을 그때 물으실 수 있고요. 두 분이 그렇게 한 작품 앞에서 이야기를 나눌 수 있는 전시부터 시작하자는 것이 제 의견입니다."
+L10	L10.U01	L10.U01.listening.phase2	choices	"[""달리기를 시작한 뒤에는 퇴근 후 짧은 영상을 완전히 끊었다."",""화요일에도 계속 영상만 보다가 비 오는 날에만 달리러 나간다."",""화요일엔 달리러 나가고 비가 오면 예전처럼 짧은 영상을 본다.""]"	"[""화요일엔 달리러 나가지만, 비 때문에 못 뛰는 날에도 짧은 영상은 보지 않는다."",""비 때문에 못 뛰는 날엔 짧은 영상을 보고, 맑은 날에는 요일에 관계없이 매일 달린다."",""화요일엔 달리러 나가고, 비 때문에 못 뛰는 날엔 예전처럼 짧은 영상을 본다.""]"
+L10	L10.U01	L10.U01.listening.phase2	feedback.de	Dienstags geht sie jetzt laufen. Fällt das Laufen wegen Regen aus, schaut sie weiterhin kurze Videos.	Dienstags geht sie jetzt joggen. Fällt das Laufen wegen Regen aus, schaut sie weiterhin kurze Videos.
+L10	L10.U01	L10.U01.listening.phase2	feedback.ko	화요일에 달린다는 새 습관이 생겼지만, 비 오는 날에는 영상 보는 습관이 남아 있어요.	화요일에 달리기 시작했어요. 비 때문에 달리지 못하는 날에는 여전히 영상을 봐요. 맑은 날마다 달린다는 말은 없어요.
+L10	L10.U01	L10.U01.listening.phase2	modelKo	화요일엔 달리러 나가고 비가 오면 예전처럼 짧은 영상을 본다.	화요일엔 달리러 나가고, 비 때문에 못 뛰는 날엔 예전처럼 짧은 영상을 본다.
+L10	L10.U01	L10.U01.satz.expression	promptDe	Nach Feierabend schaue ich mir zum Beispiel kurze Videos an oder gehe mit einem Freund oder einer Freundin laufen.	Nach Feierabend schaue ich mir zum Beispiel kurze Videos an oder gehe mit einem Freund oder einer Freundin joggen.
+L10	L10.U01	L10.U01.satz.context_2	acceptedOrders	null	"[""요즘은 온라인으로 책을 같이 읽는 모임도 있다기에 가입했는데, 주말마다 짧은 영상만 보던 때와는 달리 책을 끝까지 읽는 습관이 생겼다.""]"
+L10	L10.U01	L10.U01.cloze.expression	de	Nach Feierabend schaue ich mir zum Beispiel kurze Videos an oder gehe mit einem Freund oder einer Freundin laufen.	Nach Feierabend schaue ich mir zum Beispiel kurze Videos an oder gehe mit einem Freund oder einer Freundin joggen.
+L10	L10.U02	L10.U02.listening.phase2	choices	"[""1인 가구 비율은 두 시점 모두 4분의 1이지만, 가구 수가 늘어난 이유가 청년층 이주였다는 점은 확인된다."",""1인 가구 수는 늘었고 비율도 4분의 1보다 높아졌으며, 청년이 독립한 결과로 볼 수 있다."",""1인 가구 수는 늘었지만 비율은 두 시점 모두 4분의 1이다. 혼자 사는 청년이 늘었는지는 이 자료로 알 수 없다.""]"	"[""1인 가구 수는 늘었고 비율도 4분의 1에서 3분의 1로 올랐다. 혼자 사는 청년이 늘었는지는 이 자료로 알 수 없다."",""1인 가구 수는 늘었지만 비율은 3분의 1에서 4분의 1로 내렸다. 혼자 사는 청년이 늘었는지는 이 자료로 알 수 없다."",""1인 가구 수는 늘었지만 비율은 두 시점 모두 4분의 1이다. 혼자 사는 청년이 늘었는지는 이 자료로 알 수 없다.""]"
+L10	L10.U03	L10.U03.satz.expression	promptDe	Von den beiden Wohnungen kostet die außerhalb der Hauptstadtregion weniger Monatsmiete als die in der Hauptstadtregion.	Von den beiden Wohnungen hat die außerhalb der Hauptstadtregion die niedrigere Monatsmiete.
+L10	L10.U03	L10.U03.satz.context_2	promptDe	Wenn man außerhalb der Hauptstadtregion um Seoul lebt, ist der öffentliche Nahverkehr vermutlich weniger praktisch. Da ich von zu Hause arbeite, ist mir eine ruhige Wohnumgebung aber wichtiger.	In dem Viertel außerhalb der Hauptstadtregion, das ich mir angesehen habe, ist der Nahverkehr wohl weniger praktisch. Da ich von zu Hause arbeite, ist mir eine ruhige Wohnumgebung aber wichtiger.
+L10	L10.U03	L10.U03.satz.context_2	promptEn	Public transit will probably be less convenient if I live outside the Seoul Capital Area, but since I work from home, a quiet neighborhood matters more to me.	Public transit probably won’t be as convenient in the neighborhood I looked at outside the Seoul Capital Area. Since I work from home, though, a quiet neighborhood matters more to me.
+L10	L10.U03	L10.U03.satz.context_2	targetKo	수도권 밖에 살면 대중교통은 불편할 테지만, 재택근무를 하는 제게는 집 주변이 조용하다는 점이 더 중요해요.	제가 알아본 수도권 밖 동네는 대중교통이 불편할 테지만, 재택근무를 하는 제게는 집 주변이 조용하다는 점이 더 중요해요.
+L10	L10.U03	L10.U03.cloze.expression	de	Von den beiden Wohnungen kostet die außerhalb der Hauptstadtregion weniger Monatsmiete als die in der Hauptstadtregion.	Von den beiden Wohnungen hat die außerhalb der Hauptstadtregion die niedrigere Monatsmiete.
+L10	L10.U03	L10.U03.cloze.context_2	de	Wenn man außerhalb der Hauptstadtregion um Seoul lebt, ist der öffentliche Nahverkehr vermutlich weniger praktisch. Da ich von zu Hause arbeite, ist mir eine ruhige Wohnumgebung aber wichtiger.	In dem Viertel außerhalb der Hauptstadtregion, das ich mir angesehen habe, ist der Nahverkehr wohl weniger praktisch. Da ich von zu Hause arbeite, ist mir eine ruhige Wohnumgebung aber wichtiger.
+L10	L10.U03	L10.U03.cloze.context_2	en	Public transit will probably be less convenient if I live outside the Seoul Capital Area, but since I work from home, a quiet neighborhood matters more to me.	Public transit probably won’t be as convenient in the neighborhood I looked at outside the Seoul Capital Area. Since I work from home, though, a quiet neighborhood matters more to me.
+L10	L10.U03	L10.U03.cloze.context_2	fullKo	수도권 밖에 살면 대중교통은 불편할 테지만, 재택근무를 하는 제게는 집 주변이 조용하다는 점이 더 중요해요.	제가 알아본 수도권 밖 동네는 대중교통이 불편할 테지만, 재택근무를 하는 제게는 집 주변이 조용하다는 점이 더 중요해요.
+L10	L10.U03	L10.U03.cloze.context_2	sentenceKo	수도권 밖에 살면 대중교통은 불편할 테지만, 재택근무를 하는 제게는 집 주변이 ＿＿＿ 점이 더 중요해요.	제가 알아본 수도권 밖 동네는 대중교통이 불편할 테지만, 재택근무를 하는 제게는 집 주변이 ＿＿＿ 점이 더 중요해요.
+L10	L10.U05	L10.U05.transfer	modelKo	아린 씨 댁에서는 잔치 장소는 말할 것도 없고 멀리 사는 친척께 인사하는 방법도 달라졌습니다. 그래도 식사 전 아이를 소개하는 순서는 남겼다고 해요. 저는 그 순서에 아이를 함께 맞아 주자는 뜻이 담겼다고 느꼈습니다.	아린 씨 댁에서는 돌잔치 때 식당을 빌리는 대신 집에서 국수를 먹고 먼 친척께는 영상으로 인사드렸다고 해요. 그래도 식사 전 어른들께 아이를 소개하는 순서는 남겼대요. 저는 그 순서에 아이를 함께 맞아 주자는 뜻이 담겼다고 느꼈습니다.
+L10	L10.U05	L10.U05.satz.context_2	acceptedOrders	null	"[""우리 집에서는 요즘 차례 때 고인을 기억하는 게 중요하지 음식을 많이 차리는 게 중요한 건 아니라고 봐요.""]"
+L10	L10.U06	L10.U06.transfer	modelKo	저는 야간 강좌를 한 학기 쉬기로 한 건 잘했다고 봐요. 너무 지쳤는데도 수업 시간에는 괜찮은 척했거든요. 다만 주말 반이 있는지 먼저 물어볼걸 싶어요. 다음에는 그만두기 전에 시간표부터 의논해 볼 거예요.	저는 야간 강좌를 한 학기 쉬기로 한 건 잘했다고 봐요. 너무 지쳤는데도 수업 시간에는 괜찮은 척했거든요. 다만 주말 반이 있는지 먼저 물어볼걸 그랬어요. 다음에는 그만두기 전에 시간표부터 의논해 볼 거예요.
+L10	L10.U07	L10.U07.cloze.context_2	answer	빵	섰더니
+L10	L10.U07	L10.U07.cloze.context_2	distractors	"[""쿠키"",""와플""]"	"[""서느라고"",""서든지""]"
+L10	L10.U07	L10.U07.cloze.context_2	sentenceKo	늘 지나치던 골목에 잠시 멈춰 섰더니 새소리도 들리고 갓 구운 ＿＿＿ 냄새도 나네.	늘 지나치던 골목에 잠시 멈춰 ＿＿＿ 새소리도 들리고 갓 구운 빵 냄새도 나네.
+L10	L10.U10	L10.U10.satz.expression	acceptedOrders	null	"[""온도 차이라면 몰라도 이번 측정값으로 증발한 물의 양은 알기 어렵다.""]"
+L10	L10.U10	L10.U10.satz.expression	promptDe	Den Temperaturunterschied kann man aus diesen Messwerten ablesen, die Menge des verdunsteten Wassers aber kaum.	Den Temperaturunterschied kann man aus diesen Messwerten vielleicht noch ablesen, die Menge des verdunsteten Wassers aber kaum.
+L10	L10.U10	L10.U10.satz.expression	promptEn	These measurements tell us the temperature difference, but not how much water evaporated.	These measurements might tell us the temperature difference, but they tell us little about how much water evaporated.
+L10	L10.U10	L10.U10.satz.context_2	acceptedOrders	null	"[""얼음이 녹는 데 걸린 시간이라면 몰라도 이번 실험만으로 바람의 세기는 알기 어렵다.""]"
+L10	L10.U10	L10.U10.cloze.expression	de	Den Temperaturunterschied kann man aus diesen Messwerten ablesen, die Menge des verdunsteten Wassers aber kaum.	Den Temperaturunterschied kann man aus diesen Messwerten vielleicht noch ablesen, die Menge des verdunsteten Wassers aber kaum.
+L10	L10.U10	L10.U10.cloze.expression	en	These measurements tell us the temperature difference, but not how much water evaporated.	These measurements might tell us the temperature difference, but they tell us little about how much water evaporated.
+L10	L10.gate	L10.G02	criteria.de	"[""Erkläre, wozu die Nummernmarken früher dienten und wozu sie heute dienen."",""Beziehe die Erfahrungen vertrauter und neuer Nutzer auf die Aussage des Vortrags."",""Beschreibe die Wirkung der Regalbilder als offene Frage für die geplante Beobachtung.""]"	"[""Erkläre, wozu die Nummernmarken früher dienten und wozu sie heute dienen."",""Beziehe die Erfahrungen der Anwohner, die sich über die alten Nummernmarken freuten, und einer Person beim ersten Besuch auf die Aussage des Vortrags."",""Beschreibe die Wirkung der Regalbilder als offene Frage für die geplante Beobachtung.""]"
+L10	L10.gate	L10.G02	criteria.en	"[""Distinguish what the numbered tags were used for before from how they’re used now."",""Connect the experiences of longtime residents and first-time users to the speaker’s point."",""Describe the effect of the shelf pictures as something the speaker plans to check. It hasn’t been established yet.""]"	"[""Distinguish what the numbered tags were used for before from how they’re used now."",""Connect the experiences of residents who welcomed the old numbered tags and of a first-time visitor to the speaker’s point."",""Describe the effect of the shelf pictures as something the speaker plans to check. It hasn’t been established yet.""]"
+L11	L11.U01	L11.U01.transfer	feedback.de	Halte Wunsch und Leistungsbeleg auseinander und formuliere ein anwendbares Auswahlkriterium.	Trenn Hyeonus eigene Schilderung von einer Beurteilung einer tatsächlichen Präsentation. Nenn auch eine Grundlage für die Rollenvergabe.
+L11	L11.U01	L11.U01.transfer	feedback.en	Separate preference from evidence of performance and give a workable selection criterion.	Distinguish Hyeonu’s account of his experience from an assessment of an actual presentation. Say what evidence you would use to assign the role.
+L11	L11.U01	L11.U01.transfer	feedback.ko	당사자 의사와 능력의 근거를 따로 적고, 실제 적용할 배정 기준을 제시하세요.	현우가 말한 경험과 실제 발표를 평가한 결과를 구별했나요? 역할을 정할 때 확인할 근거도 적으세요.
+L11	L11.U01	L11.U01.transfer	modelKo	성격 유형만으로 발표자를 배제하는 것은 근거가 약하다. 현우가 준비한 발표를 즐긴다는 의사는 기록하되 역량 평가와 섞지 말자. 희망자에게 같은 준비 시간을 주고 짧은 시연을 본 뒤 역할을 정하는 편이 타당하다.	성격 유형만으로 발표자를 배제하는 것은 근거가 약하다. 현우가 준비한 발표는 즐긴다고 한 말은 기록하되, 실제 발표 역량을 평가한 결과와 구분하자. 희망자에게 같은 준비 시간을 주고 짧은 시연을 본 뒤 역할을 정하는 편이 타당하다.
+L11	L11.U01	L11.U01.satz.context_2	acceptedOrders	null	"[""한 번의 검사에서 외향형이 나왔다고 금방 낯선 사람과도 친해질 거라고 단정하는 건 성급하기 짝이 없다.""]"
+L11	L11.U02	L11.U02.satz.expression	acceptedOrders	null	"[""억지로 할 바에야 차라리 다시 계획을 세우는 게 낫다.""]"
+L11	L11.U02	L11.U02.satz.context_2	acceptedOrders	null	"[""퇴근길에 피곤하면 할인 알림을 보고 충동구매를 하기 일쑤라서, 쇼핑 앱 알림을 아예 꺼 뒀어요.""]"
+L11	L11.U04	L11.U04.satz.context_2	acceptedOrders	null	"[""배달 경로는 자동으로 배정하되, 배달원이 위험하다고 판단한 경로는 불이익 없이 거절할 수 있어야 한다.""]"
+L11	L11.U05	L11.U05.standard.facility-inference	modelKo	번호표를 아는 주민에게는 예전 방식이 편하지만 첫 방문자는 선반을 찾지 못했다. 화자는 표를 없애자고 하지 않고 선반 그림을 붙인 뒤 설명 없이 찾는지 관찰하자고 한다. 이는 표시의 이해 가능성을 시험하지만 모든 주민의 접근성을 입증하지는 않는다.	일부 주민은 예전 번호표가 반가웠지만, 처음 온 사람은 번호표를 보고도 어느 선반으로 가야 할지 몰랐다. 화자는 표를 없애자고 하지 않고 선반 그림을 붙인 뒤 설명 없이 찾는지 관찰하자고 한다. 이는 표시의 이해 가능성을 시험하지만 모든 주민의 접근성을 입증하지는 않는다.
+L11	L11.U06	L11.U06.satz.context_2	promptDe	Wer berufstätig ist, kann nur schwer seltener Auto fahren, wenn die letzten Verbindungen zu früh fahren. Deshalb muss die Kommune zuerst den nächtlichen Nahverkehr ausbauen.	Wenn die letzte Verbindung früh fährt, haben Berufstätige kaum eine andere Möglichkeit, nach Hause zu kommen, selbst wenn sie seltener Auto fahren möchten. Deshalb sollte die Kommune zuerst den nächtlichen Nahverkehr ausbauen.
+L11	L11.U06	L11.U06.satz.context_2	promptEn	It’s hard for workers to drive less if the last bus or train leaves early, so the local government needs to expand nighttime public transit first.	When the last bus or train leaves early, workers have few other ways to get home even if they want to drive less. That’s why the local government needs to expand nighttime public transit first.
+L11	L11.U06	L11.U06.satz.context_2	targetKo	직장인이 승용차 이용을 줄이려도 막차 시간이 이르면 어려우니, 지자체가 야간 대중교통부터 늘려야 한다.	직장인이 승용차 이용을 줄이려도 막차가 이르면 집에 갈 방법이 마땅치 않으니, 지자체가 야간 대중교통부터 늘려야 한다.
+L11	L11.U06	L11.U06.cloze.context_2	de	Wer berufstätig ist, kann nur schwer seltener Auto fahren, wenn die letzten Verbindungen zu früh fahren. Deshalb muss die Kommune zuerst den nächtlichen Nahverkehr ausbauen.	Wenn die letzte Verbindung früh fährt, haben Berufstätige kaum eine andere Möglichkeit, nach Hause zu kommen, selbst wenn sie seltener Auto fahren möchten. Deshalb sollte die Kommune zuerst den nächtlichen Nahverkehr ausbauen.
+L11	L11.U06	L11.U06.cloze.context_2	en	It’s hard for workers to drive less if the last bus or train leaves early, so the local government needs to expand nighttime public transit first.	When the last bus or train leaves early, workers have few other ways to get home even if they want to drive less. That’s why the local government needs to expand nighttime public transit first.
+L11	L11.U06	L11.U06.cloze.context_2	fullKo	직장인이 승용차 이용을 줄이려도 막차 시간이 이르면 어려우니, 지자체가 야간 대중교통부터 늘려야 한다.	직장인이 승용차 이용을 줄이려도 막차가 이르면 집에 갈 방법이 마땅치 않으니, 지자체가 야간 대중교통부터 늘려야 한다.
+L11	L11.U06	L11.U06.cloze.context_2	sentenceKo	직장인이 승용차 이용을 줄이려도 막차 시간이 ＿＿＿ 어려우니, 지자체가 야간 대중교통부터 늘려야 한다.	직장인이 승용차 이용을 줄이려도 막차가 ＿＿＿ 집에 갈 방법이 마땅치 않으니, 지자체가 야간 대중교통부터 늘려야 한다.
+L11	L11.U07	L11.U07.listening.phase2	prompt.en	Listen to a conversation between a local historian and a vendor who worked at the market at the time. Which statement distinguishes what the newsletter confirms from what the vendor remembers?	Listen to the person documenting the market’s move and a vendor who worked there at the time. Which statement distinguishes what the newsletter confirms from what the vendor remembers?
+L11	L11.U07	L11.U07.satz.expression	acceptedOrders	null	"[""개장 소식지가 남아 있기에 예정대로 새 시장이 문을 열었다는 기록을 확인할 수 있다.""]"
+L11	L11.U07	L11.U07.satz.context_2	promptDe	In den Unterlagen der Stadtverwaltung steht, die Umsiedlung sei reibungslos verlaufen. Den Aussagen von Bewohnern zufolge sind jedoch einige Familien fortgegangen, ohne ein Ziel festgelegt zu haben.	In den Unterlagen der Stadtverwaltung steht, die Umsiedlung sei reibungslos verlaufen. Bewohner berichten jedoch von Familien, die fortgingen, ohne vorher klären zu können, wohin sie gehen sollten.
+L11	L11.U07	L11.U07.satz.context_2	promptEn	City records say the relocation went smoothly, yet according to residents’ accounts, some families left before they’d worked out where to go.	City records say the relocation went smoothly, yet residents recall that some families left without having been able to work out where to go.
+L11	L11.U07	L11.U07.cloze.context_2	de	In den Unterlagen der Stadtverwaltung steht, die Umsiedlung sei reibungslos verlaufen. Den Aussagen von Bewohnern zufolge sind jedoch einige Familien fortgegangen, ohne ein Ziel festgelegt zu haben.	In den Unterlagen der Stadtverwaltung steht, die Umsiedlung sei reibungslos verlaufen. Bewohner berichten jedoch von Familien, die fortgingen, ohne vorher klären zu können, wohin sie gehen sollten.
+L11	L11.U07	L11.U07.cloze.context_2	en	City records say the relocation went smoothly, yet according to residents’ accounts, some families left before they’d worked out where to go.	City records say the relocation went smoothly, yet residents recall that some families left without having been able to work out where to go.
+L11	L11.U08	L11.U08.satz.expression	promptEn	How about inviting everyone at the next gathering, regardless of nationality, to bring vegetables they know and roll gimbap together?	At the next gathering, how about everyone bringing vegetables they know, regardless of nationality, and making gimbap together?
+L11	L11.U08	L11.U08.satz.context_2	acceptedOrders	null	"[""한 도시에서 매운 떡볶이가 잘 팔렸다고 해서, 손님들이 지역을 막론하고 매운맛을 선호한다고 볼 수는 없다.""]"
+L11	L11.U08	L11.U08.cloze.expression	en	How about inviting everyone at the next gathering, regardless of nationality, to bring vegetables they know and roll gimbap together?	At the next gathering, how about everyone bringing vegetables they know, regardless of nationality, and making gimbap together?
+L11	L11.U09	L11.U09.standard.creative-debate	modelKo	가: 저는 밑그림과 최종 선택을 누가 맡았는지 작품 옆에 쓰자는 입장입니다. / 나: 저는 두 사람의 이름만 쓰고 싶어요. 설명이 길면 관람객이 그냥 지나가지 않을까요? / 가: 기여를 밝히는 것보다 설명의 길이가 걱정이시라는 말씀이죠? / 나: 네. 자세한 과정은 궁금한 사람이 따로 볼 수 있으면 좋겠어요. / 가: 그러면 작품 옆에는 두 이름과 맡은 일을 한 줄만 쓰고, 작업 과정은 별도 안내에 실읍시다. / 나: 좋아요. 이름만 쓰자는 제 안도 그렇게 바꾸겠습니다. 그 한 줄은 전시 전에 두 사람이 함께 확인하면 어떨까요?	가: 저는 밑그림과 최종 선택을 누가 맡았는지 작품 옆에 쓰자는 입장입니다. / 나: 저는 두 사람의 이름만 쓰고 싶어요. 설명이 길면 관람객이 그냥 지나가지 않을까요? / 가: 기여를 밝히는 것보다 설명의 길이가 걱정이시라는 말씀이죠? / 나: 네. 자세한 과정은 궁금한 사람이 따로 볼 수 있으면 좋겠어요. / 가: 그러면 작품 옆에는 두 이름과 맡은 일을 한 줄만 쓰고, 작업 과정은 별도 안내에 실읍시다. / 나: 이름만 쓰면 누가 밑그림을 그리고 누가 골라 채색했는지 알기 어렵다는 말씀이죠? / 가: 네. 그 차이를 짧게라도 밝히자는 거예요. / 나: 그렇다면 이름만 쓰자는 제 안을 바꿔 맡은 일도 한 줄에 적겠습니다. 그 한 줄은 전시 전에 두 사람이 함께 확인하면 어떨까요?
+L11	L11.U09	L11.U09.satz.context_2	acceptedOrders	null	"[""AI에 지시를 내렸다는 이유만으로 결과물의 저작권을 사용자에게 인정해야 한다는 주장에는 동의하기 어렵다.""]"
+L11	L11.U10	L11.U10.satz.expression	acceptedOrders	"[""우리는 말하자면 편리함과 정보를 맞바꾸고 있는 셈이다."",""말하자면 우리는 정보를 편리함과 맞바꾸고 있는 셈이다.""]"	"[""우리는 말하자면 편리함과 정보를 맞바꾸고 있는 셈이다."",""말하자면 우리는 정보를 편리함과 맞바꾸고 있는 셈이다."",""우리는 말하자면 정보를 편리함과 맞바꾸고 있는 셈이다.""]"
+L11	L11.gate	L11.G03	modelKo	"입론 — 저는 목소리에 담긴 정보를 전시할 가치가 있다고 봅니다. 웃기 전 망설이는 소리는 글 한 줄로 옮기기 어려우니까요. 다만 글을 발췌해도 좋다는 답이 자기 목소리를 그대로 틀어도 좋다는 답은 아닙니다. 저는 당사자가 들려주기로 고른 부분부터 공개하자는 입장입니다.
+질문 — 목소리를 살리고 싶다는 말씀에 공감해요. 지금 예산으로 당사자가 들을 대목을 직접 확인하고 결정할 시간은 낼 수 있을까요? [다음 녹음을 듣는다.] 재확인은 가능하지만 편집 시간은 많지 않다는 말씀이군요. 그렇다면 긴 인터뷰를 우리가 먼저 잘게 편집하기보다 공개 후보를 한 곳씩만 골라 본인에게 들려주면 어떨까요? 앞뒤를 잘라 뜻이 달라지지는 않았는지도 그때 함께 확인하면 좋겠습니다.
+첫 반론에 대한 답 — 말씀하신 것처럼 아무것도 볼 수 없다면 방문객에게도 손해겠지요. 하지만 세 분 모두 글 발췌에는 동의했습니다. 지금 허락받은 글은 먼저 전시할 수 있습니다. ‘이 대목에서 한참 뒤에 대답했다’는 설명도 기록에 실제로 있고 당사자가 그 설명을 확인한다면 글 옆에 붙일 수 있겠지요. 없는 웃음이나 마음을 대신 지어내지는 말아야 합니다. 목소리를 공개하지 말라고 한 분께 다시 허락을 요구하는 방식으로 일정을 앞당기는 것은 어떨까요? 저는 그 방법에는 동의하기 어렵습니다. 이미 밝힌 뜻을 존중하고, 나머지 두 분에게만 선택지를 안내하는 편이 낫겠습니다.
+재질문에 대한 답 — 전시 중에도 마음이 바뀔 수 있다는 지적은 중요합니다. 허락받는 순간에 이야기가 끝나는 건 아니니까요. 공개할 대목, 공개 장소와 기간, 중간에 내리고 싶을 때 연락할 곳을 미리 알려 드립시다. 운영자가 연락을 받으면 우선 해당 대목의 재생을 멈추고, 글 발췌까지 내리기를 원하는지 따로 확인하면 됩니다. 음성을 내리면 글도 당연히 내리는 것이라고 우리가 결정해서는 안 됩니다.
+정리 — 정리하면, 들을 수 있는 전시의 가치에는 두 사람 다 동의합니다. 글은 허락받은 범위에서 먼저 공개하고, 음성은 선택한 사람의 확인을 받은 대목부터 재생하자는 데까지는 합의할 수 있겠습니까? 남은 문제는 담당자가 제한된 시간 안에 어느 대목부터 검토하느냐입니다. 그 순서와 중단 요청을 받을 연락처를 다음 회의에서 정하면 좋겠습니다."	"입론 — 저는 목소리에 담긴 정보를 전시할 가치가 있다고 봅니다. 웃기 전 망설이는 소리는 글 한 줄로 옮기기 어려우니까요. 다만 글을 발췌해도 좋다는 답이 자기 목소리를 그대로 틀어도 좋다는 답은 아닙니다. 저는 당사자가 들려주기로 고른 부분부터 공개하자는 입장입니다.
+질문 — 목소리를 살리고 싶다는 말씀에 공감해요. 지금 예산으로 당사자가 들을 대목을 직접 확인하고 결정할 시간은 낼 수 있을까요? [다음 녹음을 듣는다.] 재확인은 가능하지만 편집 시간은 많지 않다는 말씀이군요. 그렇다면 긴 인터뷰를 우리가 먼저 잘게 편집하기보다 공개 후보를 한 곳씩만 골라 본인에게 들려주면 어떨까요? 앞뒤를 잘라 뜻이 달라지지는 않았는지도 그때 함께 확인하면 좋겠습니다.
+첫 반론에 대한 답 — 말씀하신 것처럼 아무것도 볼 수 없다면 방문객에게도 손해겠지요. 하지만 세 분 모두 글 발췌에는 동의했습니다. 지금 허락받은 글은 먼저 전시할 수 있습니다. ‘이 대목에서 한참 뒤에 대답했다’는 설명도 기록에 실제로 있고 당사자가 그 설명을 확인한다면 글 옆에 붙일 수 있겠지요. 없는 웃음이나 마음을 대신 지어내지는 말아야 합니다. 음성 공개를 거절한 분의 목소리는 전시에서 빼겠습니다. 아직 뜻을 밝히지 않은 두 분께만 공개 여부를 직접 고를 수 있다고 안내합시다. 답이 오기 전에는 두 분의 음성도 공개하지 않겠습니다.
+재질문에 대한 답 — 전시 중에도 마음이 바뀔 수 있다는 지적은 중요합니다. 허락받는 순간에 이야기가 끝나는 건 아니니까요. 공개할 대목, 공개 장소와 기간, 중간에 내리고 싶을 때 연락할 곳을 미리 알려 드립시다. 운영자가 연락을 받으면 우선 해당 대목의 재생을 멈추고, 글 발췌까지 내리기를 원하는지 따로 확인하면 됩니다. 음성을 내리면 글도 당연히 내리는 것이라고 우리가 결정해서는 안 됩니다.
+정리 — 정리하면, 들을 수 있는 전시의 가치에는 두 사람 다 동의합니다. 글은 허락받은 범위에서 먼저 공개하고, 음성은 선택한 사람의 확인을 받은 대목부터 재생하자는 데까지는 합의할 수 있겠습니까? 남은 문제는 담당자가 제한된 시간 안에 어느 대목부터 검토하느냐입니다. 그 순서와 중단 요청을 받을 연락처를 다음 회의에서 정하면 좋겠습니다."
+L12	L12.U01	L12.U01.transfer	modelKo	간접 요청이란 원하는 행동을 바로 말하지 않고 상대가 상황에서 알아듣도록 하는 말이다. 현우는 그날 참석하기 어렵다고 말하면 날짜를 바꿔 달라는 뜻이 전해지리라 생각했다. 아린에게는 그가 자기 사정만 알린 것으로 들렸다. 다음에는 “날짜를 바꾸면 참석할 수 있다는 말씀이세요?” 하고 물어보면 두 가능성을 모두 열어 둘 수 있다.	간접 요청이란 원하는 행동을 직접 말하지 않고 상대가 맥락을 통해 알아차리도록 하는 표현이다. 현우는 그날 참석하기 어렵다고 말하면 날짜를 바꿔 달라는 뜻이 전해지리라 생각했다. 아린에게는 그가 자기 사정만 알린 것으로 들렸다. 다음에는 “날짜를 바꾸면 참석할 수 있다는 말씀이세요?” 하고 물어보면 두 가능성을 모두 열어 둘 수 있다.
+L12	L12.U01	L12.U01.depth.indirect-request	choices	"[""회의를 마치자는 뜻이었고, 참가자가 나갈 준비를 했다."",""목소리가 잘 들리게 해 달라는 뜻이었고, 마이크를 옮기자 참가자가 고마워했다."",""내용을 다시 설명해 달라는 뜻이었고, 진행자가 처음부터 다시 읽었다.""]"	"[""놓친 내용을 다시 말해 달라는 뜻이었고, 감사 인사는 그 내용을 다시 들었다는 단서다."",""목소리가 잘 들리게 해 달라는 뜻이었고, 마이크를 옮기자 참가자가 고마워했다."",""다른 참석자도 잘 듣는지 확인해 달라는 뜻이었고, 감사 인사는 다른 사람들의 반응도 확인했다는 단서다.""]"
+L12	L12.U01	L12.U01.satz.expression	targetKo	간접 요청이란 원하는 행동을 바로 말하지 않고 상대가 상황에서 알아듣도록 하는 말이다.	간접 요청이란 원하는 행동을 직접 말하지 않고 상대가 맥락을 통해 알아차리도록 하는 표현이다.
+L12	L12.U01	L12.U01.satz.context_2	promptDe	„Machen wir das ein andermal zusammen“ kann eine höfliche Absage sein, mit der man die Stimmung wahren will. Ohne den Kontext kann man es als echte Zusage verstehen, es ein andermal gemeinsam zu machen.	„Machen wir das ein andermal zusammen“ kann eine höfliche Absage auf die jetzige Einladung sein, um die Stimmung zu wahren. Je nach Situation kann es aber auch ein ernst gemeinter Vorschlag für ein anderes Mal sein.
+L12	L12.U01	L12.U01.satz.context_2	promptEn	“Let’s do it together another time” can be a tactful way of declining to preserve the mood. If you miss the context, you might take it as a genuine agreement to do it together later.	“Let’s do it together another time” can be a tactful way of declining the current invitation to preserve the mood. Depending on the situation, it can also be a genuine proposal to do it together another time.
+L12	L12.U01	L12.U01.satz.context_2	targetKo	‘다음에 같이 해요’는 분위기를 해치지 않으려는 완곡한 거절일 수 있지만, 맥락을 놓치면 함께하자는 제안을 실제로 받아들인 것으로 해석할 수도 있다.	“다음에 같이 해요”는 분위기를 해치지 않으려고 지금의 초대를 사양하는 말일 수 있지만, 상황에 따라 정말로 다음번에 함께하자는 제안일 수도 있다.
+L12	L12.U01	L12.U01.cloze.expression	fullKo	간접 요청이란 원하는 행동을 바로 말하지 않고 상대가 상황에서 알아듣도록 하는 말이다.	간접 요청이란 원하는 행동을 직접 말하지 않고 상대가 맥락을 통해 알아차리도록 하는 표현이다.
+L12	L12.U01	L12.U01.cloze.expression	sentenceKo	간접 요청이란 ＿＿＿ 행동을 바로 말하지 않고 상대가 상황에서 알아듣도록 하는 말이다.	간접 요청이란 ＿＿＿ 행동을 직접 말하지 않고 상대가 맥락을 통해 알아차리도록 하는 표현이다.
+L12	L12.U01	L12.U01.cloze.context_2	answer	받아들인	제안일
+L12	L12.U01	L12.U01.cloze.context_2	de	„Machen wir das ein andermal zusammen“ kann eine höfliche Absage sein, mit der man die Stimmung wahren will. Ohne den Kontext kann man es als echte Zusage verstehen, es ein andermal gemeinsam zu machen.	„Machen wir das ein andermal zusammen“ kann eine höfliche Absage auf die jetzige Einladung sein, um die Stimmung zu wahren. Je nach Situation kann es aber auch ein ernst gemeinter Vorschlag für ein anderes Mal sein.
+L12	L12.U01	L12.U01.cloze.context_2	distractors	"[""거절한"",""보류한""]"	"[""사과일"",""경고일""]"
+L12	L12.U01	L12.U01.cloze.context_2	en	“Let’s do it together another time” can be a tactful way of declining to preserve the mood. If you miss the context, you might take it as a genuine agreement to do it together later.	“Let’s do it together another time” can be a tactful way of declining the current invitation to preserve the mood. Depending on the situation, it can also be a genuine proposal to do it together another time.
+L12	L12.U01	L12.U01.cloze.context_2	fullKo	‘다음에 같이 해요’는 분위기를 해치지 않으려는 완곡한 거절일 수 있지만, 맥락을 놓치면 함께하자는 제안을 실제로 받아들인 것으로 해석할 수도 있다.	“다음에 같이 해요”는 분위기를 해치지 않으려고 지금의 초대를 사양하는 말일 수 있지만, 상황에 따라 정말로 다음번에 함께하자는 제안일 수도 있다.
+L12	L12.U01	L12.U01.cloze.context_2	sentenceKo	‘다음에 같이 해요’는 분위기를 해치지 않으려는 완곡한 거절일 수 있지만, 맥락을 놓치면 함께하자는 제안을 실제로 ＿＿＿ 것으로 해석할 수도 있다.	“다음에 같이 해요”는 분위기를 해치지 않으려고 지금의 초대를 사양하는 말일 수 있지만, 상황에 따라 정말로 다음번에 함께하자는 ＿＿＿ 수도 있다.
+L12	L12.U02	L12.U02.objective1	prompt.de	Hör die beiden Beiträge in einem nachgestellten gesellschaftspolitischen Gespräch. Trenne eine beobachtete Veränderung von einer Behauptung über ihre Ursache. Wessen Verhalten müsstest du beobachten, um zu prüfen, ob die neue Anrede Entscheidungsbefugnisse verschoben hat?	Hör die beiden Beiträge in einem nachgestellten gesellschaftspolitischen Gespräch. Trenne eine beobachtete Veränderung von einer Behauptung über ihre Ursache. Wessen Verhalten würdest du vor und nach der Änderung der Anrede vergleichen? Auf welche konkreten Handlungen würdest du achten, um eine Verschiebung der Entscheidungsbefugnisse zu prüfen?
+L12	L12.U02	L12.U02.objective1	prompt.en	Listen to the two speakers in a simulated current affairs discussion. Distinguish an observed change from a claim about its cause. Whose actions would you need to observe to test whether new forms of address shifted decision-making power?	Listen to the two speakers in a simulated current affairs discussion. Distinguish an observed change from a claim about its cause. To test whether the change in how people were addressed shifted decision-making power, whose behavior would you compare before and after the change, and what specific actions would you look for?
+L12	L12.U02	L12.U02.objective1	prompt.ko	시사 대담을 가정한 두 발언을 듣고, 호칭을 바꾼 뒤 나타난 변화와 그 원인이라는 주장을 구별하세요. 호칭 때문에 권한까지 분산됐다는 해석을 검증하려면 누구의 어떤 행동을 더 관찰해야 하나요?	시사 대담을 가정한 두 발언을 듣고, 호칭을 바꾼 뒤 나타난 변화와 그 원인이라는 주장을 구별하세요. 호칭 때문에 권한까지 분산됐는지 검증하려면, 호칭이 바뀌기 전후에 누구의 어떤 행동을 비교해야 하나요?
+L12	L12.U03	L12.U03.depth.platform-records	choices	"[""실제 배송 주소는 확인됐고 앱에 표시가 뜬 시각은 아직 모른다."",""배달원의 과실이 이미 입증됐고 플랫폼이 환불을 승인했다."",""완료 표시가 뜬 시각은 기록에 있고 실제 배송 주소는 확인이 필요하다.""]"	"[""완료 표시가 뜬 시각은 기록에 있고, 그때 기사가 현관을 방문한 사실도 확인된다."",""현관 사진을 통해 물건이 다른 주소로 간 사실은 확인됐고, 어느 주소인지만 기사에게 물어봐야 한다."",""완료 표시가 뜬 시각은 기록에 있고 실제 배송 주소는 확인이 필요하다.""]"
+L12	L12.U04	L12.U04.depth.ranking-hearing	feedback.de	Gehst du auf den möglichen Missbrauch ein? Prüfe auch, ob du eine konkrete Bedingung nennst und in einem für die Anhörung passenden Ton sprichst.	Begründest du sowohl die Veröffentlichung als auch die Zurückhaltung bestimmter Angaben? Gehst du auf möglichen Missbrauch ein und nennst eine Bedingung für die erneute Prüfung? Passt dein Ton zu einer Anhörung?
+L12	L12.U04	L12.U04.depth.ranking-hearing	feedback.en	Did your second reply address the risk of manipulation? Check for a clear condition for review and a register appropriate for a hearing.	Did you give reasons both for disclosing some details and for withholding others? Did you address the risk of manipulation and say when to review your proposal? Check that your tone suits a public hearing.
+L12	L12.U04	L12.U04.depth.ranking-hearing	feedback.ko	두 번째 답에서 악용 우려에 답했나요? 제안을 다시 검토할 조건이 구체적이고, 위원에게 맞는 말투인지도 확인하세요.	공개할 정보와 유보할 정보를 나누고 각각 이유를 밝혔나요? 두 번째 답에서 악용 우려에 답하고 재검토 조건을 제시했나요? 공청회에 맞는 말투인지도 살펴보세요.
+L12	L12.U04	L12.U04.depth.ranking-hearing	prompt.de	Schlag in der Anhörung vor, welche Informationen zur Suchrangfolge offengelegt werden sollen. Begründe zuerst, welche Angaben veröffentlicht und welche vorerst zurückgehalten werden sollten. Greif den Einwand auf und nenne eine Bedingung für die erneute Prüfung.	Schlag in der Anhörung vor, welche Informationen zur Suchrangfolge offengelegt werden sollen. Begründe zuerst, welche Angaben veröffentlicht und welche vorerst zurückgehalten werden sollten. Überarbeite deinen Vorschlag nach dem Einwand und nenne eine Bedingung für die erneute Prüfung.
+L12	L12.U04	L12.U04.depth.ranking-hearing	prompt.en	At a public hearing, propose what to disclose about search rankings. First explain what to release and what to withhold. Then respond to the objection and name a condition for revisiting your proposal.	At a public hearing, propose what to disclose about search rankings. First say what to release and what to withhold, giving a reason for each. Revise your proposal in light of the objection and name a condition for revisiting it.
+L12	L12.U05	L12.U05.transfer	modelKo	‘모임에 못 가는 이유, 시간과 교통도 걸림돌’이 적절하다. 방문자 응답만으로 고립의 원인을 확정할 수 없다. 다음에는 야간 근무자와 이동이 어려운 주민의 경험도 들어볼 필요가 있다.	‘도서관 방문자 중 모임에 참여하지 않는 응답자, 교통편 부족과 늦은 퇴근을 이유로 꼽아’라고 쓰겠습니다. 이 응답만으로 주민이 고립되는 원인을 단정할 수는 없습니다. 다음에는 도서관에 오지 않는 주민에게도 모임에 참여하는지 물어보겠습니다. 예를 들어 야간 근무자에게는 모임 시간에 맞출 수 있는지도 묻겠습니다.
+L12	L12.U05	L12.U05.depth.survey-reach	feedback.en	The survey covered users of the welfare center. The reasons some gave do not explain why residents across the neighborhood missed the meetings.	Some people surveyed at the welfare center said caregiving made it hard to attend evening meetings. Their answers don’t establish why other residents might find it hard to attend.
+L12	L12.U05	L12.U05.satz.context_2	promptEn	Since the survey covered only people who signed up for counseling, it cannot establish whether the cost kept other residents from signing up.	Since the survey covered only people who signed up for counseling, it’s hard to tell from these results whether the cost kept other residents from signing up.
+L12	L12.U05	L12.U05.cloze.context_2	en	Since the survey covered only people who signed up for counseling, it cannot establish whether the cost kept other residents from signing up.	Since the survey covered only people who signed up for counseling, it’s hard to tell from these results whether the cost kept other residents from signing up.
+L12	L12.U06	L12.U06.satz.context_2	promptDe	Auch wenn die erste Portion klein ist, lassen sich Lebensmittelabfälle verringern, wenn nur diejenigen einen Nachschlag bekommen, die noch mehr essen möchten.	Auch wenn die Essensausgabe dadurch etwas länger dauert, ist es besser, zunächst kleine Portionen auszugeben und nur auf Wunsch nachzulegen. So ließe sich auch die Menge an weggeworfenem Essen verringern.
+L12	L12.U06	L12.U06.satz.context_2	promptEn	Even if the first portion is small, food waste can go down if only people who want more get seconds.	Even if serving the meal takes a little longer, it’s better to start with small portions and give seconds only to people who want them. That could also reduce food waste.
+L12	L12.U06	L12.U06.satz.context_2	targetKo	첫 배식량은 적을망정, 더 먹고 싶은 사람에게만 추가로 주면 음식물 쓰레기를 줄일 수 있다.	배식에 시간이 조금 더 걸릴망정, 처음엔 적게 주고 원하는 사람에게만 더 주는 편이 낫다. 그러면 버리는 음식도 줄일 수 있다.
+L12	L12.U06	L12.U06.cloze.context_2	answer	음식물	걸릴망정
+L12	L12.U06	L12.U06.cloze.context_2	de	Auch wenn die erste Portion klein ist, lassen sich Lebensmittelabfälle verringern, wenn nur diejenigen einen Nachschlag bekommen, die noch mehr essen möchten.	Auch wenn die Essensausgabe dadurch etwas länger dauert, ist es besser, zunächst kleine Portionen auszugeben und nur auf Wunsch nachzulegen. So ließe sich auch die Menge an weggeworfenem Essen verringern.
+L12	L12.U06	L12.U06.cloze.context_2	distractors	"[""포장"",""플라스틱""]"	"[""걸릴수록"",""걸리므로""]"
+L12	L12.U06	L12.U06.cloze.context_2	en	Even if the first portion is small, food waste can go down if only people who want more get seconds.	Even if serving the meal takes a little longer, it’s better to start with small portions and give seconds only to people who want them. That could also reduce food waste.
+L12	L12.U06	L12.U06.cloze.context_2	fullKo	첫 배식량은 적을망정, 더 먹고 싶은 사람에게만 추가로 주면 음식물 쓰레기를 줄일 수 있다.	배식에 시간이 조금 더 걸릴망정, 처음엔 적게 주고 원하는 사람에게만 더 주는 편이 낫다. 그러면 버리는 음식도 줄일 수 있다.
+L12	L12.U06	L12.U06.cloze.context_2	sentenceKo	첫 배식량은 적을망정, 더 먹고 싶은 사람에게만 추가로 주면 ＿＿＿ 쓰레기를 줄일 수 있다.	배식에 시간이 조금 더 ＿＿＿, 처음엔 적게 주고 원하는 사람에게만 더 주는 편이 낫다. 그러면 버리는 음식도 줄일 수 있다.
+L12	L12.U07	L12.U07.depth.poll-headline	choices	"[""동네 주민 70%, 도서관 토요일 운영 연장 찬성"",""소식지 온라인 투표 응답자 100명 중 70명, 도서관 토요일 운영 연장 찬성"",""도서관 토요일 운영 연장에 대한 동네 전체의 찬성률, 70%로 상승""]"	"[""도서관 현장 설문 응답자 100명 중 70명, 도서관 토요일 운영 연장 찬성"",""소식지 온라인 투표 응답자 100명 중 70명, 도서관 토요일 운영 연장 찬성"",""주민 명부에서 뽑은 설문 응답자 100명 중 70명, 도서관 토요일 운영 연장 찬성""]"
+L12	L12.U07	L12.U07.depth.poll-headline	feedback.de	Die 100 Antworten gingen über den Link im Newsletter ein. Daraus lässt sich weder die Zustimmung im ganzen Viertel noch ein Anstieg ableiten.	Die Teilnehmenden stimmten über den Link im Newsletter ab. Es gab weder eine Befragung vor Ort noch eine Auswahl aus dem Melderegister. Auf welche Gruppe beziehen sich die 70 Ja-Stimmen?
+L12	L12.U07	L12.U07.depth.poll-headline	feedback.en	The hundred responses came through the newsletter link. They don’t establish neighborhood-wide support or a rise in support.	Participants followed a newsletter link. They weren’t recruited at the library or selected from a register of residents. Which group do the 70 votes in favor come from?
+L12	L12.U07	L12.U07.depth.poll-headline	feedback.ko	100명은 소식지 링크로 응답한 사람이고, 이번 자료로 동네 전체의 찬성률이나 변화는 알 수 없어요.	응답자는 소식지 링크를 눌러 참여했어요. 도서관에서 직접 조사하거나 주민 명부에서 응답자를 뽑은 조사는 아니에요. 찬성한 70명이 어느 집단에서 나온 수인지 확인하세요.
+L12	L12.U07	L12.U07.satz.expression	acceptedOrders	null	"[""여론 조사란 전체 의견을 표본을 통해 추정하는 것을 말한다.""]"
+L12	L12.U08	L12.U08.satz.context_2	promptEn	He saw that a neighbor who used a wheelchair couldn’t get on the bus. That prompted him to start campaigning for low-floor buses.	He saw that a neighbor who used a wheelchair couldn’t get on the bus. That prompted him to start a campaign to introduce low-floor buses.
+L12	L12.U08	L12.U08.cloze.context_2	en	He saw that a neighbor who used a wheelchair couldn’t get on the bus. That prompted him to start campaigning for low-floor buses.	He saw that a neighbor who used a wheelchair couldn’t get on the bus. That prompted him to start a campaign to introduce low-floor buses.
+L12	L12.U09	L12.U09.recall	choices	"[""아린은 자기 이름을 남겨 두고 다른 이름만 지웠다. 창밖의 바람과 하얀 손은 직접 지우지 않은 자기 이름을 지키고 싶은 마음으로 읽힌다."",""자기 이름만 지운 뒤 다른 이름은 바람에 맡겼다. 마지막 장면에서 바람이 교실 안 칠판까지 불어와 남은 이름을 실제로 지운 모습이 그 말을 확인해 준다."",""자기 이름만 직접 지우고 다른 이름은 바람에 맡겼다. 하얀 손과 창밖에서만 부는 바람을 보면, 그 이름은 남겨 두고 싶었던 듯하다.""]"	"[""아린은 다른 이름만 직접 지우고 자기 이름은 바람에 맡겼다. 손바닥은 하얗고 바람은 창문 너머에서만 불었다. 자기 이름이 지워졌는지는 알 수 없다."",""아린은 자기 이름만 직접 지우고 다른 이름은 바람에 맡겼다. 손바닥은 하얗고 바람은 창문을 지나 칠판 쪽으로 불었다. 남은 이름이 지워졌는지는 알 수 없다."",""아린은 자기 이름만 직접 지우고 다른 이름은 바람에 맡겼다. 손바닥은 하얗고 바람은 창문 너머에서만 불었다. 남은 이름이 지워졌는지는 알 수 없다.""]"
+L12	L12.U09	L12.U09.recall	feedback.de	Wem der andere Name gehört, bleibt offen. Prüfe, welche der angebotenen Deutungen zu Arins Handlung und dem Schlussbild passt. Wenn du selbst über die Szene schreibst, kannst du auch eine andere Lesart begründen.	Vergleiche mit dem Text, welchen Namen Arin wegwischt, wie die Handfläche aussieht und wo der Wind weht. Was Arin sich wünscht, kannst du in deiner eigenen Deutung begründen.
+L12	L12.U09	L12.U09.recall	feedback.en	The story never says whose name remains. Check which of the offered interpretations fits Arin’s action and the final image. In your own writing, you can argue for a different reading of the scene.	Check which name Arin erases, what the palm looks like and where the wind blows. In your own reading, you can explain what you think Arin wanted and why.
+L12	L12.U09	L12.U09.recall	feedback.ko	남은 이름이 누구 것인지는 나오지 않아요. 아린의 행동과 마지막 장면이 보기의 해석을 뒷받침하는지 살펴보세요. 직접 감상을 쓸 때는 같은 장면을 다르게 읽어도 돼요.	아린이 직접 지운 이름, 하얀 손바닥, 바람이 분 곳을 원문과 대조하세요. 이름을 남겨 두고 싶었는지는 열린 감상에서 근거를 들어 이야기할 수 있어요.
+L12	L12.U09	L12.U09.recall	modelKo	자기 이름만 직접 지우고 다른 이름은 바람에 맡겼다. 하얀 손과 창밖에서만 부는 바람을 보면, 그 이름은 남겨 두고 싶었던 듯하다.	아린은 자기 이름만 직접 지우고 다른 이름은 바람에 맡겼다. 손바닥은 하얗고 바람은 창문 너머에서만 불었다. 남은 이름이 지워졌는지는 알 수 없다.
+L12	L12.U09	L12.U09.listening.phase2	feedback.ko	독자 가는 주인공이 자기 이름만 지운 선택에 주목해요. 두 번째 독자는 바람이 교실에 닿지 않는다는 결말에 기대어 해석해요. 두 사람 모두 아린의 속마음을 추론하고 있어요.	첫 번째 독자는 주인공이 자기 이름만 지운 선택에 주목해요. 두 번째 독자는 바람이 교실에 닿지 않는다는 결말에 기대어 해석해요. 두 사람 모두 아린의 속마음을 추론하고 있어요.
+L12	L12.U09	L12.U09.listening.phase2	modelKo	독자 가는 자기 이름만 지웠다는 데서 남은 이름에 대한 애착을 읽는다. 두 번째 독자는 창밖에서만 바람이 분다는 점 때문에 아린이 남은 이름을 직접 지우지 않고 바람에 맡겼다고 본다. 나도 “바람은 창문 너머에서만 불었다”라는 끝 문장에 주목했다. 칠판에 닿지 않는 바람이 이름을 지워 주기를 바라는 말이라서 책임을 넘기는 핑계처럼 들렸다.	첫 번째 독자는 자기 이름만 지웠다는 데서 남은 이름에 대한 애착을 읽는다. 두 번째 독자는 창밖에서만 바람이 분다는 점 때문에 아린이 남은 이름을 직접 지우지 않고 바람에 맡겼다고 본다. 나도 “바람은 창문 너머에서만 불었다”라는 끝 문장에 주목했다. 칠판에 닿지 않는 바람이 이름을 지워 주기를 바라는 말이라서 책임을 넘기는 핑계처럼 들렸다.
+L12	L12.U09	L12.U09.listening.phase2	prompt.de	Hör einen Ausschnitt aus der fiktiven Erzählung „Kreide“ und das Gespräch darüber. Schreib, worauf die beiden ihre unterschiedlichen Deutungen stützen. Begründe deine eigene Deutung mit einem Ausdruck aus dem Gehörten.	Hör einen Ausschnitt aus der fiktiven Erzählung „Kreide“ und das Gespräch darüber. Schreib, worauf die beiden ihre unterschiedlichen Deutungen stützen. Zitiere einen Ausdruck aus dem Gehörten, um deine eigene Deutung zu begründen.
+L12	L12.U09	L12.U09.satz.context_2	promptDe	Der leere Stuhl im Roman kann bedeuten, dass jemand auf die Person wartet, die gegangen ist. Wie der Staub auf dem Stuhl beschrieben wird, lässt sich aber auch als Zeichen dafür lesen, dass das Warten aufgegeben wurde.	Der leere Stuhl in der Erzählung kann bedeuten, dass jemand auf die Person wartet, die gegangen ist. Der Staub auf dem Stuhl lässt sich aber auch als Zeichen dafür lesen, dass das Warten aufgegeben wurde.
+L12	L12.U09	L12.U09.satz.context_2	promptEn	The empty chair in the novel could suggest that someone is waiting for the person who left. But the description of dust collecting on it could also suggest that they’ve given up waiting.	The empty chair in the story could suggest that someone is waiting for the person who left. But the description of dust collecting on it could also suggest that they’ve given up waiting.
+L12	L12.U09	L12.U09.cloze.context_2	de	Der leere Stuhl im Roman kann bedeuten, dass jemand auf die Person wartet, die gegangen ist. Wie der Staub auf dem Stuhl beschrieben wird, lässt sich aber auch als Zeichen dafür lesen, dass das Warten aufgegeben wurde.	Der leere Stuhl in der Erzählung kann bedeuten, dass jemand auf die Person wartet, die gegangen ist. Der Staub auf dem Stuhl lässt sich aber auch als Zeichen dafür lesen, dass das Warten aufgegeben wurde.
+L12	L12.U09	L12.U09.cloze.context_2	en	The empty chair in the novel could suggest that someone is waiting for the person who left. But the description of dust collecting on it could also suggest that they’ve given up waiting.	The empty chair in the story could suggest that someone is waiting for the person who left. But the description of dust collecting on it could also suggest that they’ve given up waiting.
+L12	L12.U10	L12.U10.listening.phase2	feedback.en	The first critic says keeping the note hidden even after the change in viewpoint prevents hasty assumptions. The second says cutting away as the door opens breaks the tension before the consequences of the choice play out.	The first critic says that even after the viewpoint changes, the film keeps the contents of the note hidden. This keeps viewers from jumping to conclusions. The second says the screen cuts to black as the door opens, breaking the tension before we see the consequences of the choice.
+L12	L12.U10	L12.U10.standard.critical-reading-aloud	feedback.de	Hör deine Aufnahme an. Kann jemand beim Zuhören die geforderten Punkte erkennen? Das Beispiel zeigt eine Möglichkeit.	Hör deine Aufnahme an. Passen die beiden gewählten Begriffe zur Szene? Wo wird aus der Erklärung eine Frage, und hört man das an Betonung oder Tempo?
+L12	L12.U10	L12.U10.standard.critical-reading-aloud	feedback.en	Play back your recording. Could a listener pick out the requested points? The example is one possible response.	Play back your recording. Do your two terms fit the scene? Where does the explanation turn into a question, and can you hear the change in stress or pace?
+L12	L12.U10	L12.U10.standard.critical-reading-aloud	feedback.ko	녹음을 다시 듣고 지시에서 요구한 내용을 청자가 알아들을 수 있는지 확인하세요. 예시는 가능한 답 하나예요.	녹음을 다시 들어 보세요. 고른 두 용어가 장면에 맞나요? 어느 대목에서 설명이 질문으로 바뀌나요? 강조나 속도에서 그 차이가 들리나요?
+L12	L12.U10	L12.U10.standard.critical-reading-aloud	modelKo	처음의 프레이밍은 문밖의 인물을 배제합니다. 그러나 시점의 역전은 그 배제가 관객 자신의 판단이기도 했음을 드러냅니다. 문이 열릴 때의 컷은 해결일까요, 아니면 판단의 유예일까요?	처음 프레이밍은 문밖에서 유리문을 두드리는 사람의 얼굴을 보여 주지 않습니다. 문이 열리는 순간의 컷은 우리가 아린의 행동을 어떻게 해석하게 할까요?
+L12	L12.U10	L12.U10.satz.context_2	acceptedOrders	null	"[""이 웹툰은 이야기를 패배한 인물의 시점에서 풀었다는 점에서 익숙한 사건을 새롭게 보게 한다.""]"
+L12	L12.U11	L12.U11.standard.voices-and-register	modelKo	첫 자료의 “이리 오시오”와 “이리 오세요”는 같은 요청을 서로 다른 종결형으로 전달한다. 해설에서는 질문을 던진 뒤 첫 방문객 사례로 답한다. 두 자료의 속도나 음높이 차이는 실제로 들은 구간을 근거로 기술한다.	“이리 오시오”는 하오체이고 “이리 오세요”는 해요체다. 둘 다 상대를 부르지만, 이 자료에서 앞말은 옛 장면의 격식을, 뒷말은 일상에서 듣는 공손한 권유를 떠올리게 했다. 해설의 “그렇다고 누구나 쉽게 쓸까요?”는 번호표가 반가운 주민 이야기에서 첫 방문객의 경험으로 넘어가는 질문이다. 가령 ‘누구나’가 두드러져 들렸다면, 일부 주민의 경험을 모두에게 적용해도 되는지 되묻는 말로 해석할 수 있다.
+L01	L01.U01	L01.U01.extension.club-badge	추가 활동		이 이름표의 사람이 되어 친구에게 이름과 직업을 말하고 녹음하세요. 녹음을 듣고 이름과 직업이 구별되는지 확인하세요.
+L01	L01.U02	L01.U02.extension.found-objects	추가 활동		"분실물 담당자가 두 사람의 대화를 들어요. 물건을 어디에서 찾으면 되나요?
+
+낱말 도움 · 지갑은 돈을 넣는 물건, 열쇠는 문을 여는 물건이에요. 위치는 안(속), 위(↑), 아래(↓)예요."
+L01	L01.U02	L01.U02.extension.read-connected-pairs	추가 활동		낱말과 문장을 차례로 소리 내어 읽고 녹음하세요. 녹음을 들으며 집에와 옷이에서 둘째 음절이 어떻게 시작되는지 비교하세요.
+L02	L02.gate	L02.G.read-check	추가 활동		두 사람은 언제 어디에서 만나요?
+L03	L03.U03	L03.U03.extension.station-detour	추가 활동		역 앞에 있는 친구에게 길을 알려 주세요. 공원으로 못 가는 이유와 횡단보도 다음에 갈 방향을 녹음하세요. 방향을 알아듣기 쉬운지 다시 들어 보세요.
+L03	L03.U06	L03.U06.extension.evening-walk	추가 활동		저녁 산책을 준비해요. 대화를 듣고 날씨, 준비물, 기침이 시작된 때가 맞는 메모를 고르세요.
+L03	L03.gate	L03.G.read-check	추가 활동		소피는 지금 어떤 자리를 부탁하면 돼요?
+L04	L04.gate	L04.G.read-check	추가 활동		소피는 어느 집에 연락하면 좋아요?
+L05	L05.U05	L05.U05.extension.visit-fact-check	추가 활동		여행 모임의 빵집 방문기를 편집해요. 직접 겪은 일과 앞으로 확인할 일을 나눈 문장을 고르세요.
+L05	L05.gate	L05.G.read-check	추가 활동		안내에 따라 운동화를 바꿀 수 있는 손님은 누구예요?
+L06	L06.U07	L06.U07.extension.advice-and-repair	추가 활동		민지에게 조언하고, 친구의 되물음에도 대답하세요. 도움을 거절하는지, 언제 고쳐 달라는 건지 드러나게 녹음하세요.
+L06	L06.gate	L06.G.read-check	추가 활동		소피에게 보낼 메시지로 알맞은 것은 무엇인가요?
+L07	L07.U01	L07.U01.extension.revise-impression	추가 활동		첫인상과 나중에 본 행동을 친구에게 들려주세요. 마지막 질문에도 답하세요. 녹음에서 어느 말 뒤에 쉬면 관찰과 해석이 구별되는지 확인하세요.
+L07	L07.gate	L07.G.read-check	추가 활동		다른 팀에 보낼 경위서에 어느 문장을 넣을 수 있나요?
+L08	L08.U06	L08.U06.extension.support-handoff	추가 활동		다음 상담원에게 이 통화 내용을 전하려고 합니다. 대화와 일치하는 인계 메모를 고르세요.
+L08	L08.gate	L08.G.read-check	추가 활동		회의에 못 온 동료에게 전할 내용으로 알맞은 것은 무엇인가요?
+L09	L09.U02	L09.U02.extension.hear-proposal	추가 활동		회의를 듣고 메모에서 잘못 확정한 내용을 바로잡으세요. 마지막 발화에서 들린 말끝을 한 곳 인용하고, 제안이 어떻게 들렸는지 실제 들은 쉼·속도·높낮이 중 한 가지와 연결하세요.
+L09	L09.U02	L09.U02.extension.seminar-briefing	추가 활동		연구실 새 구성원에게 일정 안내를 녹음하세요. 확정 사항과 제안을 서로 다른 말끝으로 구분하고, 담당자에게 미정인 요일을 질문하세요. 녹음을 듣고 세 부분이 구분되는지 확인하세요.
+L09	L09.U07	L09.U07.extension.film-edit	추가 활동		두 영화평을 듣고 컷 카드를 상영 순서대로 적으세요. 평론가마다 어떤 화면에서 무엇을 읽었나요? 같은 생략이 한 사람에게는 장점, 다른 사람에게는 아쉬움이 된 이유를 설명하세요.
+L09	L09.U09	L09.U09.extension.opinion-under-objection	추가 활동		운영안을 지지하거나 수정해 약 1분 동안 녹음하세요. 반론을 요약하고 자기 경험 하나로 답한 뒤, 어떤 조건이라면 입장을 바꿀지도 말하세요. 다시 들으며 말이 끊긴 부분을 짧게 바꿔 보세요.
+L09	L09.gate	L09.G.read-check	추가 활동		이 상담을 이어받은 직원의 메모로 알맞은 것은 무엇인가요?
+L10	L10.gate	L10.G.read-check	추가 활동		자료가 허용하는 범위 안에서 변화와 그 원인을 설명한 문장을 고르세요.
+L11	L11.U02	L11.U02.extension.lecture-argument-map	추가 활동		강연에서 과거 사례, 현재의 반례, 다음 관찰을 연결하세요. 번호표를 반긴 사람의 말만으로 어떤 결론이 나오지 않는지 설명하고 관찰 결과에 따라 제안을 어떻게 바꿀지도 쓰세요.
+L11	L11.U04	L11.U04.extension.compare-professional-claims	추가 활동		두 업무 대화를 듣고 검토표를 채우세요. 각 분야에서 관찰과 아직 검증하지 않은 일반화를 구별하세요. 자신의 분야나 공부하는 분야에서 비슷한 자료가 필요할 질문도 하나 만드세요.
+L11	L11.U04	L11.U04.extension.field-transfer-brief	추가 활동		두 분야 중 하나를 골라 해당 분야의 담당자로서 녹음하세요. 자료로 답할 수 있는 질문과 답할 수 없는 질문을 나누어 설명하고, 자기 전공이나 직무에서 다른 소재 하나를 골라 같은 구분으로 후속 조사 방법을 제안하세요.
+L11	L11.U09	L11.U09.extension.negotiate-credit	추가 활동		전시 담당자와 두 차례 의견을 교환하세요. 먼저 새 조건에 맞는 표기안을 내고 확인 질문을 하세요. 이어지는 반론을 자기 말로 짚고 처음 제안의 조건 하나를 수정하거나 근거를 들어 유지하세요. 동료와 함께라면 서로 다른 반론으로 역할을 바꾸어 보세요.
+L11	L11.gate	L11.G.read-check	추가 활동		전시 담당자의 판단에 답하는 해설로 두 기록의 관계를 가장 정확히 설명한 것은 무엇인가요?
+L12	L12.U04	L12.U04.extension.formal-briefing-and-hearing	추가 활동		서비스 중단 회의와 공청회 발언을 듣고 두 기록을 작성하세요. 첫 회의의 실제 안내 약속과 공청회의 첫 질문·후속 반론을 구분하고, 아직 결정하지 않은 사항을 각각 적으세요.
+L12	L12.U04	L12.U04.extension.two-formal-audiences	추가 활동		같은 안건으로 운영회의 보고와 공개 설명회 발언을 이어서 녹음하세요. 내부 보고에는 추가로 볼 기록을, 공개 발언에는 자료에 정해진 다음 안내 시각을 제시하세요. 원인을 단정하지 말고 예상 질문 하나에도 답하세요.
+L12	L12.U10	L12.U10.extension.register-prosody-transfer	추가 활동		학술 세미나 발언을 녹음하세요. ‘컷’과 ‘시점’을 써서 관찰을 보고하고, 해석은 유보하며, 동료에게 열린 질문을 던지세요. 재생하며 어느 구절의 강조·속도를 바꾸면 세 의도가 더 분명해질지 정한 뒤 다시 말해 보세요.
+L12	L12.U11	L12.U11.extension.hear-critical-voices	추가 활동		같은 영화를 평한 두 사람을 듣고 시점·생략·컷을 둘러싼 근거를 구별하세요. 각 화자의 한 구절을 골라 실제로 들린 쉼, 속도 또는 높낮이가 해석에 어떤 영향을 주었는지 비교하세요.
+L12	L12.gate	L12.G.read-check	추가 활동		두 답변이 각각 무엇을 허용하거나 유보하는지 살려 다음 담당자에게 인계할 문장을 고르세요.

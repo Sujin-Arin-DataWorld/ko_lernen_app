@@ -1,7 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/foundation.dart';
 
+import '../config/hanok_release.dart';
+import '../features/traveler/traveler_picker.dart';
 import '../widgets/sori/section_header.dart';
+import '../widgets/sori/profile_folio.dart';
+import '../widgets/sori/profile_hopae.dart';
+import '../features/spielprofil/spielprofil_draft.dart';
 import '../widgets/sori/tokens.dart';
 import '../widgets/sori/mascot_preference.dart';
 import '../widgets/sori/card.dart';
@@ -21,7 +26,7 @@ import '../services/account/account_ui_operations.dart';
 import '../services/account/cloud_backup_deletion.dart';
 import '../services/account/cloud_write_session.dart';
 import '../services/storage_service.dart';
-import '../services/course_progress_service.dart';
+import '../services/course_study_progress.dart';
 import '../services/gye_service.dart';
 import '../services/learning_data_export_service.dart';
 import '../data/learner_motivation.dart';
@@ -32,10 +37,21 @@ import '../widgets/sori/account_operation_ui.dart';
 import '../l10n/generated/app_localizations.dart';
 import 'settings_screen.dart';
 
-typedef ProfilePlacementInitializer =
-    Future<void> Function(String levelCode, {required bool syncBrowseLevel});
+typedef ProfilePlacementInitializer = Future<void> Function(
+  String levelCode, {
+  required bool syncBrowseLevel,
+});
+
+enum ProfileView { details, overview, account }
 
 String _providerLabel(AppL10n t, AuthProviderState providers) {
+  if (providers.isFacebookLinked) {
+    return [
+      if (providers.isGoogleLinked) t.authProviderGoogle,
+      if (providers.isAppleLinked) t.authProviderApple,
+      'Facebook',
+    ].join(' · ');
+  }
   if (providers.isGoogleLinked && providers.isAppleLinked) {
     return t.authProviderGoogleAndApple;
   }
@@ -54,6 +70,7 @@ String _providerLabel(AppL10n t, AuthProviderState providers) {
 class ProfileScreen extends StatefulWidget {
   const ProfileScreen({
     super.key,
+    this.view = ProfileView.details,
     this.account,
     this.accountOperations,
     this.cloudDataDeletionJournalState,
@@ -91,7 +108,8 @@ class ProfileScreen extends StatefulWidget {
     this.onChangeMotivation,
     this.onChangeStartPoint,
     this.onChangeCompanion,
-  }) : cloudDataDeletion = null,
+  }) : view = ProfileView.details,
+       cloudDataDeletion = null,
        exportLearningData = null,
        initializePlacement = null,
        onOpenAccountControls = null,
@@ -101,6 +119,7 @@ class ProfileScreen extends StatefulWidget {
        previewMode = true;
 
   final AuthAccountSnapshot? account;
+  final ProfileView view;
   final AccountUiOperations? accountOperations;
   final ValueListenable<CloudBackupDeletionJournalState>?
   cloudDataDeletionJournalState;
@@ -160,12 +179,13 @@ class _ProfileScreenState extends State<ProfileScreen>
   @override
   void initState() {
     super.initState();
-    final loadGyeMetas = widget.loadGyeMetas;
-    _gyeMetas = loadGyeMetas != null
-        ? loadGyeMetas()
-        : widget.previewMode
-        ? Future<List<GyeMeta>>.value(const <GyeMeta>[])
-        : GyeService.myGyeMetas();
+    _gyeMetas = widget.view == ProfileView.overview
+        ? Future.value(const <GyeMeta>[])
+        : widget.loadGyeMetas?.call() ??
+              (widget.previewMode
+                  ? Future.value(const <GyeMeta>[])
+                  : GyeService.myGyeMetas());
+    if (widget.view == ProfileView.overview) return;
     if (widget.enableCoach) scheduleCoach();
     if (!widget.previewMode && widget.cloudDataDeletionJournalState == null) {
       WidgetsBinding.instance.addPostFrameCallback((_) async {
@@ -278,6 +298,7 @@ class _ProfileScreenState extends State<ProfileScreen>
     }
     final t = AppL10n.of(context);
     final current = _learningStartPoint;
+    final workbook = CourseStudyProgressStore();
     final selected = await showSoriDialog<LearnerLevel>(
       context: context,
       builder: (dialogContext) => SoriSimpleDialog(
@@ -304,10 +325,14 @@ class _ProfileScreenState extends State<ProfileScreen>
         ],
       ),
     );
-    if (selected == null || selected == current) {
+    if (selected == null || !mounted || !workbook.isCurrent) {
       return;
     }
-    if (!mounted) return;
+    if (selected == current &&
+        await workbook.hasChosenStartingLevel(selected)) {
+      return;
+    }
+    if (!mounted || !workbook.isCurrent) return;
     final confirmed = await showSoriDialog<bool>(
       context: context,
       builder: (dialogContext) => SoriDialog(
@@ -331,10 +356,7 @@ class _ProfileScreenState extends State<ProfileScreen>
       if (initializePlacement != null) {
         await initializePlacement(selected.code, syncBrowseLevel: false);
       } else {
-        await CourseProgressService.shared.initializeForPlacement(
-          selected.code,
-          syncBrowseLevel: false,
-        );
+        await workbook.changeStartingLevel(selected);
       }
     } catch (error, stackTrace) {
       debugPrint('Profile start-point change failed: $error\n$stackTrace');
@@ -409,9 +431,8 @@ class _ProfileScreenState extends State<ProfileScreen>
       return;
     }
     if (widget.previewMode) return;
-    await Navigator.of(
-      context,
-    ).pushNamed('/settings', arguments: SettingsInitialFocus.account);
+    await Navigator.of(context)
+        .pushNamed('/settings', arguments: SettingsInitialFocus.account);
     if (mounted) {
       setState(() {});
     }
@@ -471,14 +492,37 @@ class _ProfileScreenState extends State<ProfileScreen>
     final providers = account.providers;
     final linked = providers.isDurable;
     final providerLabel = _providerLabel(t, providers);
-    final name = account.displayName;
+    final chosenName = widget.previewMode
+        ? null
+        : SpielprofilDraft.completedNameFor(account);
+    final name =
+        chosenName ??
+        (linked ? account.displayName ?? providerLabel : t.profileGuestName);
+    if (widget.view == ProfileView.overview) {
+      return ProfileFolio(
+        name: name,
+        onGoal: _changeMotivation,
+        onLevel: _changeLevel,
+        onCompanion: _changeCompanion,
+        onStats: () => Navigator.pushNamed(context, '/stats'),
+        onAccount: () async {
+          await Navigator.pushNamed(context, '/profile/account');
+          if (mounted) setState(() {});
+        },
+        onTraveler: showUnfinishedHanok
+            ? () => showTravelerSheet(context)
+            : null,
+      );
+    }
     final motivation =
         (widget.previewMotivation ??
                 learnerMotivationFromId(Storage.motivation))
             ?.v2Canonical;
 
     return SoriStandardFrame(
-      appBarTitle: t.profileTitle,
+      appBarTitle: widget.view == ProfileView.account
+          ? t.profileMenuAccount
+          : t.profileTitle,
       // 프로필은 기존 480→640dp 읽기 컬럼 계약을 유지한다. 고정 prose 폭보다
       // 내비게이션 레일 옆 남은 공간에 자연스럽게 적응하는 편이 맞다.
       maxWidth: null,
@@ -495,137 +539,155 @@ class _ProfileScreenState extends State<ProfileScreen>
           // 06A: first surface = a learning route the learner can alter,
           // not a dashboard of account state. Account controls remain
           // below the editable learning choices.
-          SoriCard(
-            variant: SoriCardVariant.hero,
-            accent: SoriColors.primary,
-            tinted: true,
-            child: LayoutBuilder(
-              builder: (context, constraints) {
-                final textScale = MediaQuery.textScalerOf(context).scale(1);
-                final stackHero =
-                    windowClassFor(constraints.maxWidth).isCompact ||
-                    textScale >= 1.6;
-                final copy = Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      t.profileJourneyTitle(
-                        linked ? (name ?? providerLabel) : t.profileGuestName,
-                      ),
-                      style: SoriTextTheme.of(context).h2,
-                    ),
-                    const SizedBox(height: Spacing.xs),
-                    Text(
-                      '${t.profileJourneySummary(_levelLabel(t), motivation?.label(t) ?? t.profileLearningGoalNotSet)} · '
-                      '${t.profileSafeSituations(Storage.completedScenarios.length)}',
-                      style: SoriTextTheme.of(context).bodySmall,
-                    ),
-                    if (linked) ...[
-                      const SizedBox(height: 2),
-                      Text(
-                        t.profileConnectedProviderBadge(providerLabel),
-                        style: SoriTextTheme.of(context).caption,
-                      ),
-                    ],
-                  ],
-                );
-                final avatar = _Avatar(
-                  size: stackHero ? 84 : 96,
-                  preference: widget.previewCompanion,
-                  // ⚠️ 이 카드의 **실제 채움색**을 넘긴다. 아바타 클립은 흰
-                  // 매트를 multiply 로 지우므로 결과가 이 값이 되는데, 예전엔
-                  // 스캐폴드 크림(#FAF6EC)을 넘겨서 teal 카드(#EDF3ED) 위에
-                  // 크림 사각형이 떴다(Jin 2026-08-12 실기기, 실측 확인).
-                  // 위 SoriCard 의 accent·tinted 와 반드시 같은 인자를 쓴다.
-                  backdrop: SoriCard.resolvedBackground(
-                    context,
-                    accent: SoriColors.primary,
-                    tinted: true,
-                  ),
-                );
-                if (stackHero) {
-                  return Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
+          if (widget.view == ProfileView.details) ...[
+            SoriCard(
+              variant: SoriCardVariant.hero,
+              accent: SoriColors.primary,
+              tinted: true,
+              child: LayoutBuilder(
+                builder: (context, constraints) {
+                  final textScale = MediaQuery.textScalerOf(context).scale(1);
+                  final stackHero =
+                      windowClassFor(constraints.maxWidth).isCompact ||
+                      textScale >= 1.6;
+                  final copy = Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      copy,
-                      const SizedBox(height: Spacing.md),
-                      Align(alignment: Alignment.centerRight, child: avatar),
+                      if (chosenName != null)
+                        Semantics(
+                          container: true,
+                          header: true,
+                          excludeSemantics: true,
+                          label: t.profileJourneyTitle(chosenName),
+                          child: ConstrainedBox(
+                            constraints: const BoxConstraints(
+                              maxWidth: 320,
+                              maxHeight: 104,
+                            ),
+                            child: ProfileHopae(name: chosenName),
+                          ),
+                        )
+                      else
+                        Text(
+                          t.profileJourneyTitle(name),
+                          style: SoriTextTheme.of(context).h2,
+                        ),
+                      const SizedBox(height: Spacing.xs),
+                      Text(
+                        '${t.profileJourneySummary(_levelLabel(t), motivation?.label(t) ?? t.profileLearningGoalNotSet)} · '
+                        '${t.profileSafeSituations(Storage.completedScenarios.length)}',
+                        style: SoriTextTheme.of(context).bodySmall,
+                      ),
+                      if (linked) ...[
+                        const SizedBox(height: 2),
+                        Text(
+                          t.profileConnectedProviderBadge(providerLabel),
+                          style: SoriTextTheme.of(context).caption,
+                        ),
+                      ],
                     ],
                   );
-                }
-                return Row(
-                  crossAxisAlignment: CrossAxisAlignment.center,
-                  children: [
-                    Expanded(child: copy),
-                    const SizedBox(width: Spacing.sm),
-                    avatar,
-                  ],
-                );
-              },
-            ),
-          ),
-          const SizedBox(height: 20),
-
-          _ProfileSectionLabel(
-            label: t.profileLearningSection,
-            action: t.profileEditAction,
-          ),
-          SoriCard(
-            variant: SoriCardVariant.base,
-            child: Column(
-              children: [
-                _ProfileSettingTile(
-                  key: const ValueKey('profile-learning-goal'),
-                  icon: motivation?.icon ?? Icons.flag_outlined,
-                  label: t.profileLearningGoal,
-                  value: motivation?.v2Label(t) ?? t.profileLearningGoalNotSet,
-                  onTap: _changeMotivation,
-                ),
-                const Divider(height: 1),
-                _ProfileSettingTile(
-                  key: const ValueKey('profile-learning-start-point'),
-                  icon: Icons.school_outlined,
-                  label: t.profileLearningStartPoint,
-                  value: _levelLabel(t),
-                  onTap: _changeLevel,
-                ),
-                const Divider(height: 1),
-                if (widget.previewCompanion case final previewPreference?)
-                  _ProfileSettingTile(
-                    key: const ValueKey('profile-learning-companion'),
-                    icon: switch (previewPreference) {
-                      CompanionPreference.none => Icons.person_outline_rounded,
-                      CompanionPreference.tiger => Icons.pets_outlined,
-                      CompanionPreference.magpie => Icons.flutter_dash_rounded,
-                    },
-                    label: t.profileLearningCompanion,
-                    value: switch (previewPreference) {
-                      CompanionPreference.none => t.companionNoneName,
-                      CompanionPreference.tiger => t.characterNameTiger,
-                      CompanionPreference.magpie => t.characterRomanMagpie,
-                    },
-                    onTap: _changeCompanion,
-                  )
-                else
-                  ValueListenableBuilder<MascotKind>(
-                    valueListenable: MascotPreference.kind,
-                    builder: (context, kind, _) => _ProfileSettingTile(
-                      key: const ValueKey('profile-learning-companion'),
-                      icon: kind == MascotKind.magpie
-                          ? Icons.flutter_dash_rounded
-                          : Icons.pets_outlined,
-                      label: t.profileLearningCompanion,
-                      value: kind == MascotKind.magpie
-                          ? t.characterRomanMagpie
-                          : t.characterNameTiger,
-                      onTap: _changeCompanion,
+                  final avatar = _Avatar(
+                    size: stackHero ? 84 : 96,
+                    preference: widget.previewCompanion,
+                    // ⚠️ 이 카드의 **실제 채움색**을 넘긴다. 아바타 클립은 흰
+                    // 매트를 multiply 로 지우므로 결과가 이 값이 되는데, 예전엔
+                    // 스캐폴드 크림(#FAF6EC)을 넘겨서 teal 카드(#EDF3ED) 위에
+                    // 크림 사각형이 떴다(Jin 2026-08-12 실기기, 실측 확인).
+                    // 위 SoriCard 의 accent·tinted 와 반드시 같은 인자를 쓴다.
+                    backdrop: SoriCard.resolvedBackground(
+                      context,
+                      accent: SoriColors.primary,
+                      tinted: true,
                     ),
-                  ),
-              ],
+                  );
+                  if (stackHero) {
+                    return Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        copy,
+                        const SizedBox(height: Spacing.md),
+                        Align(alignment: Alignment.centerRight, child: avatar),
+                      ],
+                    );
+                  }
+                  return Row(
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    children: [
+                      Expanded(child: copy),
+                      const SizedBox(width: Spacing.sm),
+                      avatar,
+                    ],
+                  );
+                },
+              ),
             ),
-          ),
-          const SizedBox(height: Spacing.lg),
-          _ProfileSectionLabel(label: t.profileSpaceSection),
+            const SizedBox(height: 20),
+
+            _ProfileSectionLabel(
+              label: t.profileLearningSection,
+              action: t.profileEditAction,
+            ),
+            SoriCard(
+              variant: SoriCardVariant.base,
+              child: Column(
+                children: [
+                  _ProfileSettingTile(
+                    key: const ValueKey('profile-learning-goal'),
+                    icon: motivation?.icon ?? Icons.flag_outlined,
+                    label: t.profileLearningGoal,
+                    value:
+                        motivation?.v2Label(t) ?? t.profileLearningGoalNotSet,
+                    onTap: _changeMotivation,
+                  ),
+                  const Divider(height: 1),
+                  _ProfileSettingTile(
+                    key: const ValueKey('profile-learning-start-point'),
+                    icon: Icons.school_outlined,
+                    label: t.profileLearningStartPoint,
+                    value: _levelLabel(t),
+                    onTap: _changeLevel,
+                  ),
+                  const Divider(height: 1),
+                  if (widget.previewCompanion case final previewPreference?)
+                    _ProfileSettingTile(
+                      key: const ValueKey('profile-learning-companion'),
+                      icon: switch (previewPreference) {
+                        CompanionPreference.none =>
+                          Icons.person_outline_rounded,
+                        CompanionPreference.tiger => Icons.pets_outlined,
+                        CompanionPreference.magpie =>
+                          Icons.flutter_dash_rounded,
+                      },
+                      label: t.profileLearningCompanion,
+                      value: switch (previewPreference) {
+                        CompanionPreference.none => t.companionNoneName,
+                        CompanionPreference.tiger => t.characterNameTiger,
+                        CompanionPreference.magpie => t.characterRomanMagpie,
+                      },
+                      onTap: _changeCompanion,
+                    )
+                  else
+                    ValueListenableBuilder<MascotKind>(
+                      valueListenable: MascotPreference.kind,
+                      builder: (context, kind, _) => _ProfileSettingTile(
+                        key: const ValueKey('profile-learning-companion'),
+                        icon: kind == MascotKind.magpie
+                            ? Icons.flutter_dash_rounded
+                            : Icons.pets_outlined,
+                        label: t.profileLearningCompanion,
+                        value: kind == MascotKind.magpie
+                            ? t.characterRomanMagpie
+                            : t.characterNameTiger,
+                        onTap: _changeCompanion,
+                      ),
+                    ),
+                ],
+              ),
+            ),
+            const SizedBox(height: Spacing.lg),
+            _ProfileSectionLabel(label: t.profileSpaceSection),
+          ],
           SoriCard(
             variant: SoriCardVariant.base,
             child: Column(
@@ -700,7 +762,7 @@ class _ProfileScreenState extends State<ProfileScreen>
                 operations: _accountOperations,
                 builder: (context, linkAvailable) => linked
                     ? _ConnectedCard(
-                        name: name ?? providerLabel,
+                        name: account.displayName ?? providerLabel,
                         onConnectGoogle: providers.isGoogleLinked
                             ? null
                             : () => _connectWith(AccountLinkProvider.google),
@@ -741,19 +803,21 @@ class _ProfileScreenState extends State<ProfileScreen>
             ),
           ),
           const SizedBox(height: Spacing.lg),
-          _ProfileSectionLabel(label: t.profileProgressSection),
-          _StatsRow(
-            streak: Storage.streakDays,
-            level: Storage.xpLevel,
-            words: Storage.vokCorrect,
-          ),
-          const SizedBox(height: Spacing.md),
-          SoriButton.outlined(
-            label: t.profileViewStats,
-            icon: Icons.bar_chart_rounded,
-            fullWidth: true,
-            onTap: () => Navigator.pushNamed(context, '/stats'),
-          ),
+          if (widget.view == ProfileView.details) ...[
+            _ProfileSectionLabel(label: t.profileProgressSection),
+            _StatsRow(
+              streak: Storage.streakDays,
+              level: Storage.xpLevel,
+              words: Storage.vokCorrect,
+            ),
+            const SizedBox(height: Spacing.md),
+            SoriButton.outlined(
+              label: t.profileViewStats,
+              icon: Icons.bar_chart_rounded,
+              fullWidth: true,
+              onTap: () => Navigator.pushNamed(context, '/stats'),
+            ),
+          ],
         ],
       ),
     );
@@ -977,9 +1041,8 @@ class _ConnectedCard extends StatelessWidget {
                 child: Text(
                   t.settingsCloudSignedIn(name ?? 'Google'),
                   // §4.3: 카드 제목 w800 금지 — cardTitle(15/w700).
-                  style: SoriTextTheme.of(
-                    context,
-                  ).cardTitle.copyWith(color: s.text),
+                  style: SoriTextTheme.of(context).cardTitle
+                      .copyWith(color: s.text),
                 ),
               ),
             ],
@@ -1060,9 +1123,8 @@ class _ProfileSettingTile extends StatelessWidget {
       ),
       title: Text(
         label,
-        style: SoriTextTheme.of(
-          context,
-        ).cardTitle.copyWith(color: destructive ? SoriColors.danger : null),
+        style: SoriTextTheme.of(context).cardTitle
+            .copyWith(color: destructive ? SoriColors.danger : null),
       ),
       subtitle: Text(value, style: SoriTextTheme.of(context).caption),
       trailing: const Icon(Icons.chevron_right_rounded),
@@ -1143,9 +1205,8 @@ class _StatTile extends StatelessWidget {
           Text(
             value,
             // w900 은 번들에 없어 조용히 800 렌더 — numeral(tabular/w800)로.
-            style: SoriTextTheme.of(
-              context,
-            ).numeral.copyWith(fontSize: 22, color: s.text),
+            style: SoriTextTheme.of(context).numeral
+                .copyWith(fontSize: 22, color: s.text),
           ),
           const SizedBox(height: 2),
           Text(

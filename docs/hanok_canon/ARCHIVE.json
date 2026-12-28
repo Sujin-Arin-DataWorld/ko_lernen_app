@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "complete": true,
+  "remoteRefVerified": true,
+  "freshRemoteFetch": true,
+  "remote": "https://github.com/Sujin-Arin-DataWorld/hangulsori-archive.git",
+  "ref": "refs/heads/archive/ildu-canon-20261225",
+  "commit": "49c14b451364295bd2925def8c7c59c05033bcef",
+  "manifestSha256": "90ac460c59359b1665c5dba2c6da30c6541f3e34fee573db75bcf7e5962dbd4f",
+  "variants": {
+    "canon-native": 2,
+    "canon-gallery": 58,
+    "canon-tools": 132,
+    "canon-inputs": 3
+  },
+  "verifiedObjects": 224,
+  "verifiedBytes": 1475135105,
+  "runtimeIntegrated": false
+}

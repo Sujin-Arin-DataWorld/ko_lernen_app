@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:ko_lernen_app/models/hanok_estate.dart';
 import 'package:ko_lernen_app/models/yeopjeon_wallet.dart';
 import 'package:ko_lernen_app/services/cloud_sync.dart';
 import 'package:ko_lernen_app/services/local_data_lifetime.dart';
@@ -599,5 +600,192 @@ void main() {
     await Storage.init().timeout(const Duration(seconds: 1));
     store.heldReload!.complete();
     await checked;
+  });
+
+  group('estate after the Sarangchae', () {
+    late _WalletStore store;
+
+    setUp(() async {
+      store = _WalletStore();
+      await Storage.init();
+    });
+
+    Future<YeopjeonWallet> load(int units, {bool buildsEstate = true}) =>
+        YeopjeonService.loadCurrent(
+          competenceLoader: () async => hanokCompetenceFixture(
+            a1Completed: units,
+            a1Total: 40,
+            buildsEstate: buildsEstate,
+          ),
+          evidenceScanner: () async => {},
+          preferences: store,
+        );
+
+    Future<YeopjeonTransactionResult> buy(
+      int units, {
+      YeopjeonBuilding building = YeopjeonBuilding.estate,
+      bool buildsEstate = true,
+    }) => YeopjeonService.buildNext(
+      building,
+      competenceLoader: () async => hanokCompetenceFixture(
+        a1Completed: units,
+        a1Total: 40,
+        buildsEstate: buildsEstate,
+      ),
+      evidenceScanner: () async => {},
+      preferences: store,
+    );
+
+    Future<void> clearSite() => Storage.addHanokRuinSteps(
+      HanokEstateBuilding.changgo.requiredSteps,
+    );
+
+    test('a wallet without estate stages keeps the bytes of version 1', () {
+      const raw =
+          '{"schemaVersion":1,"balance":40,"sarangchaeEligibleStage":3,'
+          '"b2EligibleStage":0,"sarangchaeOwnedStage":2,"b2OwnedStage":0,'
+          '"grandfatheredSarangchaeStage":2,"grandfatheredB2Stage":0,'
+          '"claims":{"milestone:s:3":40},"completedSourceIds":["unit:u1"],'
+          '"reviewedSourceIds":[]}';
+      final wallet = YeopjeonWallet.decode(raw);
+      expect(wallet.encode(), raw);
+      expect(wallet.estateEligibleStage, 0);
+      expect(wallet.seasonEligibleStage, 3);
+    });
+
+    test('version 1 becomes version 2 with the first estate stage', () async {
+      final before = await load(16);
+      expect(before.toJson()['schemaVersion'], 1);
+      expect(before.toJson(), hasLength(11));
+
+      final after = await load(18);
+      expect(after.toJson()['schemaVersion'], 2);
+      expect(after.toJson(), hasLength(13));
+      expect(after.estateEligibleStage, 2);
+      expect(after.balance, 80);
+      expect(after.claims, {'milestone:e:1': 40, 'milestone:e:2': 40});
+      expect(after.nextConstructionGoal, YeopjeonWallet.nextConstructionCost);
+      expect(after.dominates(before), isTrue);
+      expect(before.dominates(after), isFalse);
+      expect(YeopjeonWallet.decode(after.encode()).encode(), after.encode());
+      expect((await load(18)).encode(), after.encode(), reason: 'paid once');
+    });
+
+    test('an inconsistent estate document is rejected', () async {
+      final json = (await load(18)).toJson();
+      for (final broken in <Map<String, Object>>[
+        {...json, 'schemaVersion': 1},
+        {...json, 'estateOwnedStage': 1},
+        {...json, 'estateEligibleStage': 3},
+        {...json, 'estateEligibleStage': 113},
+        {...json}..remove('estateOwnedStage'),
+      ]) {
+        expect(
+          () => YeopjeonWallet.decode(jsonEncode(broken)),
+          throwsFormatException,
+        );
+      }
+    });
+
+    test('credit stops at the last building with pictures', () async {
+      await load(16);
+      final wallet = await load(40);
+      expect(wallet.estateEligibleStage, HanokEstate.readyStage);
+      expect(wallet.balance, 40 * HanokEstate.readyStage);
+    });
+
+    test('the public release neither credits nor sells a stage', () async {
+      await load(16, buildsEstate: false);
+      final before = store.durable;
+      final wallet = await load(30, buildsEstate: false);
+      expect(wallet.estateEligibleStage, 0);
+      expect(store.durable, before);
+      await clearSite();
+      expect(
+        (await buy(30, buildsEstate: false)).status,
+        YeopjeonTransactionStatus.locked,
+      );
+      expect(store.durable, before);
+    });
+
+    test('Sarangchae, wall and site come before the first stage', () async {
+      await load(15);
+      final open = await load(17);
+      expect(open.sarangchaeOwnedStage, 15);
+      expect(open.balance, 80);
+      await clearSite();
+      expect((await buy(17)).status, YeopjeonTransactionStatus.locked);
+      expect(
+        (await buy(17, building: YeopjeonBuilding.sarangchae)).status,
+        YeopjeonTransactionStatus.built,
+      );
+      final first = await buy(17);
+      expect(first.status, YeopjeonTransactionStatus.built);
+      expect(first.wallet!.estateOwnedStage, 1);
+      expect(first.wallet!.balance, 0);
+      expect((await buy(17)).status, YeopjeonTransactionStatus.locked);
+    });
+
+    test('an uncleared site stays closed and keeps the money', () async {
+      await load(16);
+      await load(17);
+      final before = store.durable;
+      final steps = HanokEstateBuilding.changgo.requiredSteps.toList();
+      await Storage.addHanokRuinSteps(steps.take(steps.length - 1));
+      expect((await buy(17)).status, YeopjeonTransactionStatus.locked);
+      expect(store.durable, before);
+      await Storage.addHanokRuinSteps(steps);
+      expect((await buy(17)).status, YeopjeonTransactionStatus.built);
+    });
+
+    test('the next house needs its own cleared site', () async {
+      await load(16);
+      await load(25);
+      await clearSite();
+      for (var stage = 1; stage <= 8; stage++) {
+        expect((await buy(25)).status, YeopjeonTransactionStatus.built);
+      }
+      expect((await buy(25)).status, YeopjeonTransactionStatus.locked);
+      final before = YeopjeonWallet.decode(store.durable!);
+      expect(before.balance, 40);
+      expect(before.estateOwnedStage, 8);
+      await Storage.addHanokRuinSteps(
+        HanokEstateBuilding.jungmunganchae.requiredSteps,
+      );
+      final first = await buy(25);
+      expect(first.status, YeopjeonTransactionStatus.built);
+      expect(first.wallet!.estateOwnedStage, 9);
+      expect(first.wallet!.balance, 0);
+    });
+
+    test('rapid purchases serialize and cannot overspend', () async {
+      await load(16);
+      await load(19);
+      await clearSite();
+      final calls = await Future.wait(List.generate(5, (_) => buy(19)));
+      expect(
+        calls.where((c) => c.status == YeopjeonTransactionStatus.built),
+        hasLength(3),
+      );
+      final wallet = YeopjeonWallet.decode(store.durable!);
+      expect(wallet.estateOwnedStage, 3);
+      expect(wallet.balance, 0);
+    });
+
+    test('a failed write builds nothing and can be repeated', () async {
+      await load(16);
+      await load(17);
+      await clearSite();
+      final before = store.durable;
+      store.reject = true;
+      expect(
+        (await buy(17)).status,
+        isNot(YeopjeonTransactionStatus.built),
+      );
+      expect(store.durable, before);
+      store.reject = false;
+      expect((await buy(17)).status, YeopjeonTransactionStatus.built);
+      expect(YeopjeonWallet.decode(store.durable!).estateOwnedStage, 1);
+    });
   });
 }

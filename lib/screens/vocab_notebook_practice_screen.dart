@@ -1,9 +1,12 @@
 import '../data/canonical_companion_art.dart';
+
 import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
 import '../services/custom_pack_service.dart';
+import '../models/word_relation.dart';
 import '../services/vocab_nuance_service.dart';
+import '../services/word_relation_service.dart';
 import '../widgets/sori/button.dart';
 import '../widgets/sori/empty_state.dart';
 import '../widgets/sori/standard_page.dart';
@@ -24,9 +27,8 @@ class VocabNotebookPracticeScreen extends StatefulWidget {
 class _VocabNotebookPracticeScreenState
     extends State<VocabNotebookPracticeScreen> {
   Future<void> _open(String route, {Object? arguments}) async {
-    await Navigator.of(
-      context,
-    ).pushNamed(route, arguments: arguments ?? widget.packId);
+    await Navigator.of(context)
+        .pushNamed(route, arguments: arguments ?? widget.packId);
     if (mounted) {
       setState(() {});
     }
@@ -58,10 +60,6 @@ class _VocabNotebookPracticeScreenState
     final language = Localizations.localeOf(context).languageCode == 'en'
         ? 'en'
         : 'de';
-    final nuanceCount = VocabNuanceService.questionsFor(
-      pack.words,
-      language: language,
-    ).length;
 
     return SoriStandardPage(
       appBarTitle: pack.displayName(),
@@ -101,13 +99,29 @@ class _VocabNotebookPracticeScreenState
               : () => _open('/custom_pack/quiz'),
         ),
         const SizedBox(height: Spacing.sm),
-        SoriButton.outlined(
-          label: t.vocabNotebookNuanceCta,
-          fullWidth: true,
-          accent: SoriColors.goldOnLight,
-          onTap: nuanceCount == 0
-              ? null
-              : () => _open('/vocab_notebook/nuance'),
+        FutureBuilder<List<WordRelationCluster>>(
+          future: WordRelationService.loadFromBundle(
+            DefaultAssetBundle.of(context),
+          ),
+          builder: (context, snapshot) {
+            final canonical = snapshot.data ?? const <WordRelationCluster>[];
+            final playable =
+                VocabNuanceService.studyClustersFor(
+                  pack.words,
+                  canonical,
+                ).isNotEmpty ||
+                VocabNuanceService.questionsFor(
+                  pack.words,
+                  language: language,
+                  canonical: canonical,
+                ).isNotEmpty;
+            return SoriButton.outlined(
+              label: t.vocabNotebookNuanceCta,
+              fullWidth: true,
+              accent: SoriColors.goldOnLight,
+              onTap: playable ? () => _open('/vocab_notebook/nuance') : null,
+            );
+          },
         ),
         const SizedBox(height: Spacing.lg),
         SoriButton.outlined(

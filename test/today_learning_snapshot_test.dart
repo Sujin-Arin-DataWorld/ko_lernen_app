@@ -75,6 +75,44 @@ void main() {
     ),
   );
 
+  test(
+    'workbook priority keeps the exact started pack available to resume',
+    () {
+      final workbook = WorkbookPick(
+        id: 'L01.U01',
+        title: course.title,
+        checkpoint: false,
+        started: true,
+      );
+      final today = TodayLearningSnapshot.fromInputs(
+        TodayLearningInputs(
+          userLevel: LearnerLevel.a2,
+          nowNode: node,
+          dueCount: 3,
+        ),
+        workbook: workbook,
+      );
+      expect(today.destination?.route, '/course/study');
+      expect(today.resumePackId, pack.id);
+      expect(today.dueCount, 3);
+      final fresh = TodayLearningSnapshot.fromInputs(
+        TodayLearningInputs(
+          userLevel: LearnerLevel.a2,
+          nowNode: (
+            pack: pack,
+            progress: PackProgress.fresh(
+              packId: pack.id,
+              level: pack.level,
+              wordsTotal: 10,
+            ),
+          ),
+        ),
+        workbook: workbook,
+      );
+      expect(fresh.resumePackId, isNull);
+    },
+  );
+
   test('uses the existing priority once for every today surface', () {
     const a2Course = CourseUnit(
       id: 'a2_hello',

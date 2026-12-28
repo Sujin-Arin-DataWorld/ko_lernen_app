@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hanok-Tab nach dem Prolog</title>
+<meta name="claude:search" content="Klickbare Demo des Hanok-Tabs einer Koreanisch-Lern-App nach dem Prolog: Man öffnet das große Tor und tritt in ein Gehöft in Trümmern, mitten in einem Tal mit Reisfeldern, Strohdächern und Bergen. Ein altes Buch bekommt sein erstes Zeichen zurück, dann kommen Pflöcke, Seil und Steine auf den Bauplatz. Gemalte Bilder auf gerissenem Papier vor Grün.">
+<style>
+@font-face{font-family:T;src:url(art/title.woff2)}@font-face{font-family:M;src:url(art/maru.woff2)}@font-face{font-family:B;src:url(art/body.woff2)}
+:root{color-scheme:light;--ink:#3b2417;--soft:#6b4a33;--green:#06382b;--teal:#1f8a72}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:#04261d;color:var(--ink);font:17px/1.45 B,system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid #ffe08a;outline-offset:3px;border-radius:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.stage{min-height:100%;display:flex;gap:56px;justify-content:center;align-items:center}
+.app{position:relative;width:100%;max-width:460px;height:100dvh;min-height:600px;display:flex;flex-direction:column;background:var(--green) url(art/shared-background.webp) center/cover;overflow:hidden}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px 0}.top img{height:38px}.top .gear{height:28px}
+.coin{margin-left:auto;display:flex;align-items:center;gap:7px;border:1.5px solid #b98d4b;border-radius:99px;padding:3px 13px 3px 5px;color:#ffe9c2;font:700 19px/1 T,serif;min-height:34px}.coin img{height:25px}
+.coin.up{animation:up .7s}@keyframes up{40%{transform:scale(1.18);background:#8a621f}}
+.tabs{display:flex;justify-content:space-between;align-items:center;padding:4px 18px 6px}.tabs span{display:block;padding:2px 0 5px;border-bottom:4px solid transparent;opacity:.72}.tabs .on{opacity:1;border-color:#35b597}.tabs img{height:27px;display:block}
+.pic{position:relative;flex:1 1 0;margin:0 1.8% -22px;overflow:hidden;background:#cfe0ea;border-radius:5px 5px 0 0;box-shadow:0 0 0 2px #f1d3a0}
+.lay{position:absolute;inset:0;opacity:0;transition:opacity 1s;pointer-events:none}.lay.on{opacity:1;pointer-events:auto}
+.lay>img{position:absolute;width:100%;height:100%;object-fit:cover}
+#site>img{object-position:50% 42%;opacity:0;transition:opacity 1.1s}#site>img.on{opacity:1}
+#site,#sky{transition:opacity 1s,transform 1.5s cubic-bezier(.5,0,.3,1)}#wide{transition:opacity .9s,transform 2.2s cubic-bezier(.3,0,.4,1);transform-origin:50% 62%}#sky.near #wide{opacity:0;transform:scale(1.7)}#mb{opacity:0;transition:opacity .9s}#sky.near #mb{opacity:1}.gbox{position:absolute;left:50%;transform-origin:51% 59%;transition:transform 1.5s cubic-bezier(.55,0,.35,1)}.gbox img{position:absolute;inset:0;width:100%;height:100%}.gbox .f{left:33%;top:34%;width:34%;height:41%;inset:34% 33% 25% 33%;opacity:0;transition:opacity .16s linear}.gbox .f.on{opacity:1}#gate.in .gbox{transform:scale(4.6)}#gate.in{transition:opacity .75s .75s}#site.pre{transform:scale(.90)}
+.fog{display:none;position:absolute;inset:-20%;background:radial-gradient(closest-side,#fffaf0 35%,#fffaf0cc 60%,#fff0);opacity:0;pointer-events:none}.fog.go{animation:fog 1.5s}@keyframes fog{45%{opacity:.96}}
+.dust{position:absolute;left:0;right:0;bottom:20%;height:46%;background:radial-gradient(closest-side,#f3dcb8 20%,#f3dcb8aa 55%,#f3dcb800);opacity:0;pointer-events:none}.dust.go{animation:dust 1.4s}@keyframes dust{35%{opacity:.92;transform:scale(1.15)}}
+.hot{position:absolute;width:112px;height:80px;margin:-40px -56px;border-radius:50%}.hot::after{content:'';position:absolute;inset:-14px;border-radius:50%;background:radial-gradient(closest-side,#ffdf8f,#ffcf6a66 45%,#0000);mix-blend-mode:soft-light;opacity:.25;animation:pulse 2.6s infinite}@keyframes pulse{50%{opacity:1}}
+.all{position:absolute;right:10px;top:10px;min-height:44px;padding:0 15px;border-radius:99px;background:#06382be0;border:1.5px solid #d8b06a;color:#ffeccb;font-size:16px}
+.mapbox{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}.mapbox img{width:100%;height:100%;display:block}
+.pin{position:absolute;width:44px;height:44px;margin:-22px;display:grid;place-items:center}.pin i{width:24px;height:24px;border-radius:50%;background:#fff3dc;border:2.5px solid #6b4a33;box-shadow:0 2px 5px #0007;font:700 13px/19px B;font-style:normal;text-align:center;transition:.2s}.pin.now i{background:#f2b63c;width:32px;height:32px;line-height:27px;font-size:16px}.pin.gate i{background:#1f8a72;color:#fff}.pin.sel i{outline:3px solid #fff;outline-offset:1px}
+.map .pins{display:block}.pins{display:none}
+.book img{object-fit:cover;object-position:50% 45%}
+.slot{position:absolute;left:73%;top:47%;transform:translate(-50%,-50%);width:38%;text-align:center;font:min(30vw,130px)/1 M,serif;color:#2a1a12;height:1em}
+.slot b{position:absolute;inset:0;font-weight:400;opacity:0;transition:.6s}.slot .o{transform:translate(-14%,-9%)}.slot .a{transform:translate(20%,-9%)}.slot b.on{opacity:1}.slot .full{text-shadow:0 0 26px #ffc95c}.slot.done .o,.slot.done .a{opacity:0}
+.hint{position:absolute;inset:-12% 8%;border:3px dashed #a77a4a88;border-radius:18px}.slot.done .hint{display:none}
+</style>
+<div class="stage"><main class="app" id="app">
+<div class="top"><img src="art/shared-cloud.webp" alt=""><div class="coin" id="coin" aria-live="polite"><img src="art/shared-yeopjeon-front.webp" alt="Yeopjeon"><span id="bal">0</span></div><img class="gear" src="art/shared-settings-gear.webp" alt=""></div>
+<div class="tabs"><span class="on"><img src="art/word-hanok-title-mein-hanok.webp" alt="Mein Hanok"></span><span><img src="art/word-hanok-title-gye.webp" alt="Gye"></span><span><img src="art/word-hanok-title-dancheong.webp" alt="Dancheong"></span></div>
+<div class="pic" id="pic">
+ <div class="lay" id="site"><img id="i0" src="art/s0.webp" alt="Der überwucherte Platz der Sarangchae"><img id="i1" src="art/s1.webp" alt="Pflöcke und Strohseil liegen im Hof"><img id="i2" src="art/s2.webp" alt="Der Grundriss ist mit Seil abgesteckt"><img id="i3" src="art/s3.webp" alt="Behauene Steine liegen im Hof"><img id="i4" src="art/s4.webp" alt="Der steinerne Sockel steht"></div>
+ <div class="lay" id="sky"><img id="wide" src="art/map.webp" alt="Das Tal: Reisfelder, Strohdachhäuser und Berge um das zerstörte Gehöft"><div class="mapbox" id="mb"><img src="art/map2.webp" alt="Das Gehöft von oben: elf leere Plätze, nur das Tor steht"><div class="pins" id="pins"></div></div></div>
+ <div class="lay on" id="gate"><div class="gbox" id="gb"><img src="art/g0.webp" alt="Das große Tor steht wieder, ein Flügel schließt nicht ganz"><img class="f" src="art/g1.webp" alt=""><img class="f" src="art/g2.webp" alt=""><img class="f" src="art/g3.webp" alt=""><img class="f" src="art/g4.webp" alt=""><img class="f" src="art/g5.webp" alt=""></div></div>
+ <div class="lay book" id="book"><img src="art/book.webp" alt="Ein altes, leeres Buch"><div class="slot" id="slot"><div class="hint"></div><b class="o">ㅇ</b><b class="a">ㅏ</b><b class="full">아</b></div></div>
+ <div class="dust" id="dust"></div><div class="fog" id="fog"></div>
+ <button class="hot" id="hot" hidden></button>
+ <button class="all" id="all" hidden>Ganzes Gehöft</button>
+</div>
+<style>
+.lip{position:relative;width:100%;display:block;margin-bottom:-17px;z-index:2;pointer-events:none;filter:drop-shadow(0 5px 5px #0006)}
+.panel{position:relative;padding:24px 8% 20px;text-align:center;background:url(art/panel.webp) center/100% 100%;min-height:212px;display:flex;flex-direction:column;justify-content:center;gap:7px;z-index:1}
+h1{margin:0;font:700 clamp(24px,6.9vw,31px)/1.12 T,M,serif;letter-spacing:-.01em;text-wrap:balance}.panel p{margin:0;color:var(--soft);text-wrap:balance}.panel small{font-size:14px;line-height:1.35;color:var(--soft)}
+.term{color:var(--ink)}.term b{font:400 24px/1 M,serif;margin-right:7px}
+.gold{display:block;width:100%;aspect-ratio:900/147;min-height:56px;margin-top:5px;background:url(art/gold.webp) center/100% 100%;font:700 clamp(19px,5.3vw,24px)/1 T,serif;color:#40220e;text-shadow:0 1px 0 #ffdf93;transition:transform .12s}.gold img{height:1.25em;vertical-align:-.28em;margin:0 2px}.gold:active{transform:scale(.97)}
+.keys{display:flex;justify-content:center;gap:22px;margin-top:4px}.key{width:78px;height:78px;border-radius:16px;background:#fffaf0;border:2px solid #b98d4b;box-shadow:0 4px 0 #b98d4b;font:46px/1 M,serif}.key:disabled{opacity:.25;box-shadow:none}
+.nav{display:flex;justify-content:space-around;background:#fbe6c6;border-radius:18px 18px 0 0;padding:7px 8px 9px;position:relative;z-index:3}.nav span{padding:0 8px 4px;border-bottom:4px solid transparent}.nav .on{border-color:var(--teal);border-radius:2px}.nav img{height:35px;display:block}
+.demo{position:absolute;inset:0;z-index:9;background:#04261df2;color:#ffeccb;display:none;flex-direction:column;justify-content:center;gap:14px;padding:32px;text-align:center}.demo.on{display:flex}.demo h2{font:700 27px/1.2 T,serif;margin:0}.demo p{margin:0}
+</style>
+<img class="lip" src="art/lip.webp" alt=""><section class="panel" id="panel" aria-live="polite"></section>
+<div class="nav" aria-hidden="true"><span><img src="art/nav-symbol-0.webp" alt=""></span><span><img src="art/nav-symbol-1.webp" alt=""></span><span><img src="art/nav-symbol-2.webp" alt=""></span><span class="on"><img src="art/nav-symbol-3.webp" alt=""></span><span><img src="art/nav-symbol-4.webp" alt=""></span></div>
+<div class="demo" id="demo" role="dialog" aria-modal="true"></div>
+</main>
+<style>
+aside{display:none;word-break:keep-all;max-width:330px;color:#f6e3c2}aside h2{font:700 27px/1.3 B,sans-serif;margin:0 0 12px}aside ol{margin:0;padding:0 0 0 22px}aside li{padding:5px 0;color:#c6b795}aside li.on{color:#fff}aside p{color:#c6b795;font-size:15px}aside button{min-height:44px;border:1.5px solid #d8b06a;border-radius:99px;padding:0 18px;color:#ffeccb}
+@media(min-width:900px){aside{display:block}.app{width:430px;height:min(900px,96dvh);border-radius:30px;box-shadow:0 20px 60px #0008}h1{font-size:30px}.gold{font-size:24px}.slot{font-size:125px}}
+@media(max-height:700px){.panel{min-height:180px;padding-top:20px;padding-bottom:14px}.tabs img{height:23px}.key{width:62px;height:62px;font-size:36px}body{font-size:16px}}
+</style>
+<aside lang="ko"><h2>프롤로그 다음, Hanok 탭</h2><ol id="steps"><li>대문 앞에 선다</li><li>문을 열고 들어간다</li><li>책에 "아"를 되살린다</li><li>첫 수업, 말뚝과 새끼줄</li><li>터를 닦는다</li><li>둘째 수업, 기단 돌</li><li>기단이 놓인다</li></ol><p>시연입니다. 실제 앱, 수업, 엽전과 연결되어 있지 않습니다.</p><button id="re">처음부터</button></aside></div>
+<script>
+{const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const B=[['사랑채','Sarangchae',56.8,53.2],['창고','Changgo',34.5,56.6],['중문간채','Jungmunganchae',43.9,49.0],['아랫채','Araechae',37.7,38.4],['남측 측간','Südlicher Abort',24.1,68.4],['안채','Anchae',51.8,41.5],['안채 곳간채','Speicher der Anchae',31.2,46.2],['북측 측간','Nördlicher Abort',20.7,42.4],['곳간채','Gotganchae',73.1,43.2],['안사랑채','Ansarangchae',86.4,55.4],['사당','Sadang',64.4,36.7]],GATE=['솟을대문','Soteuldaemun',47.2,68.5];
+let bal=0,step=0,back=null;
+const btn=t=>`<button class="gold" id="go">${t}</button>`;
+const S=[
+ {pic:'gate',at:0,h:'Das Tor steht wieder',p:'Dokkaebi hat es aufgebaut. Nur der Riegel sitzt noch schief.',s:'Dieses Gehöft ist eine Erinnerung. Das echte Ildu Gotaek steht bis heute in Hamyang.',b:'Tor öffnen'},
+ {pic:'site',img:0,hot:[.64,.63],at:1,h:'Das alte Buch',p:'Auf dem Pult liegt ein Buch. Seine Schrift ist verschwunden.',b:'Buch öffnen'},
+ {pic:'book',at:2,h:'Setz das erste Zeichen ein',keys:1},
+ {pic:'book',at:2,h:'„아!“',p:'So klingt das erste Zeichen: a, wie in „Tag“. Das Buch erinnert sich wieder.',b:'Zur ersten Lektion',lesson:['Lektion 1','Erste Begrüßung und Nachfragen']},
+ {pic:'site',img:1,hot:[.41,.695],at:3,h:'Pflöcke und Strohseil',p:'Damit steckst du ab, wo die Räume liegen.',b:'Für 40 <img src="art/shared-yeopjeon-front.webp" alt="Yeopjeon"> holen',cost:40},
+ {pic:'site',img:2,at:4,h:'Platz für jeden Raum',t:['칸','Gefach, der Raum zwischen zwei Stützen'],b:'Weiterlernen',lesson:['Lektion 2','Name und Herkunft nennen']},
+ {pic:'site',img:3,hot:[.41,.69],at:5,h:'Steine für den Unterbau',p:'Sie heben das Haus über den Hof.',b:'Für 40 <img src="art/shared-yeopjeon-front.webp" alt="Yeopjeon"> holen',cost:40},
+ {pic:'site',img:4,at:6,h:'Der Unterbau steht',t:['기단','erhöhter Unterbau'],p:'Als Nächstes: 초석, die Fundamentsteine.',b:'Weiterlernen',end:1}];
+function fit(){const r=$('pic').getBoundingClientRect(),k=Math.max(r.width/3,r.height/4);$('mb').style.width=3*k+'px';$('mb').style.height=4*k+'px';{const q=Math.max(r.width/1080,r.height/1680);const g=$('gb').style;g.width=1080*q+'px';g.height=1680*q+'px';g.marginLeft=-540*q+'px';g.top=(r.height-1680*q)*.52+'px'}const q=Math.max(r.width/1080,r.height/1680),h=S[step].hot;if(h){$('hot').style.left=(r.width-1080*q)/2+h[0]*1080*q+'px';$('hot').style.top=(r.height-1680*q)*.42+h[1]*1680*q+'px'}}
+function show(id){for(const x of['site','sky','book','gate'])$(x).classList.toggle('on',x===id);$('app').classList.toggle('map',back!==null)}
+function run(id){const e=$(id);e.classList.remove('go');void e.offsetWidth;e.classList.add('go')}
+function focusGo(){const g=$('go');if(g&&document.activeElement===document.body)g.focus({preventScroll:true})}
+function draw(){const s=S[step];show(s.pic);if('img'in s)for(let i=0;i<5;i++)$('i'+i).classList.toggle('on',i===s.img);
+ $('all').hidden=s.pic!=='site';$('hot').hidden=!s.hot;if(s.hot)$('hot').setAttribute('aria-label',s.h);fit();$('all').textContent='Ganzes Gehöft';$('bal').textContent=bal;
+ $('panel').innerHTML=`<h1>${s.h}</h1>`+(s.t?`<p class="term"><b>${s.t[0]}</b>${s.t[1]}</p>`:'')+(s.p?`<p>${s.p}</p>`:'')+(s.s?`<small>${s.s}</small>`:'')+(s.keys?'<div class="keys"><button class="key" data-k="o" aria-label="Kreis, stummer Anlaut">ㅇ</button><button class="key" data-k="a" aria-label="Vokal a">ㅏ</button></div>':'')+(s.b?btn(s.b):'');
+ $('steps').querySelectorAll('li').forEach((l,i)=>l.classList.toggle('on',i===s.at));if($('go'))$('go').onclick=go;
+ if(s.keys){$('slot').className='slot';$('slot').querySelectorAll('b').forEach(b=>b.classList.remove('on'));document.querySelectorAll('.key').forEach(k=>k.onclick=()=>{k.disabled=true;$('slot').querySelector('.'+k.dataset.k).classList.add('on');if(!document.querySelector('.key:not(:disabled)'))setTimeout(()=>{$('slot').classList.add('done');$('slot').querySelector('.full').classList.add('on');step++;draw()},calm?0:650)})}
+ focusGo()}
+function pay(n){bal+=n;run2();$('bal').textContent=bal}function run2(){const c=$('coin');c.classList.remove('up');void c.offsetWidth;c.classList.add('up')}
+function go(){const s=S[step];
+ if(step===0){const f=[...document.querySelectorAll('.f')],t=calm?0:150;$('go').disabled=true;f.forEach((e,i)=>setTimeout(()=>e.classList.add('on'),t*(i+1)));$('site').classList.add('pre');
+  setTimeout(()=>{$('gate').classList.add('in');step=1;draw();$('all').hidden=true;$('site').classList.remove('pre');setTimeout(()=>{if(step===1&&back===null)$('all').hidden=false;$('gate').classList.remove('in');f.forEach(e=>e.classList.remove('on'))},1900)},t*6+(calm?0:350));return}
+ if(s.lesson||s.end){const d=$('demo');d.innerHTML=s.end?`<h2>Ende der Demo</h2><p>Mit jeder neuen Lektion kommt der nächste Bauteil in den Hof.</p>${btn('Noch einmal')}`:`<h2>${s.lesson[1]}</h2><p>Hier beginnt in der App ${s.lesson[0]}. Die Demo überspringt sie.</p><p>20 Yeopjeon für die Lektion, 40 für die neue Bauphase.</p>${btn('Als gelernt ansehen')}`;d.classList.add('on');const g=d.querySelector('button');g.focus({preventScroll:true});g.onclick=()=>{d.classList.remove('on');d.innerHTML='';if(s.end)return reset();step++;draw();pay(60)};return}
+ if(s.cost){pay(-s.cost);run('dust');step++;setTimeout(draw,calm?0:420);$('go').disabled=$('hot').hidden=true;return}
+ step++;draw()}
+function reset(){step=0;bal=0;back=null;$('demo').classList.remove('on');draw()}
+function map(on){if(on){back=step;$('hot').hidden=true;$('sky').classList.remove('near');show('sky');setTimeout(()=>{if(back!==null)$('sky').classList.add('near')},calm?0:900);$('all').hidden=false;$('all').textContent='Zurück zum Hof';pick(0)}else{back=null;draw()}}
+function pick(i){const g=i<0,b=g?GATE:B[i];document.querySelectorAll('.pin').forEach(p=>p.classList.toggle('sel',+p.dataset.i===i));const done=S[back].img===4?2:S[back].img>=2?1:0;
+ $('panel').innerHTML=`<h1>${b[1]}</h1><p class="term"><b>${b[0]}</b></p><p>${g?'Steht wieder. Nur der Riegel sitzt noch schief.':i?`Platz ${i+1} von 11. Hier liegen nur noch Steine.`:`Hier fängst du an. ${done}&nbsp;von&nbsp;16 Bauphasen.`}</p>`}
+$('pins').innerHTML=B.map((b,i)=>`<button class="pin${i?'':' now'}" data-i="${i}" style="left:${b[2]}%;top:${b[3]}%" aria-label="${b[1]}"><i>${i+1}</i></button>`).join('')+`<button class="pin gate" data-i="-1" style="left:${GATE[2]}%;top:${GATE[3]}%" aria-label="${GATE[1]}"><i style="background:#fff3dc url(art/nav-symbol-3.webp) center/82% no-repeat"></i></button>`;
+$('pins').onclick=e=>{const p=e.target.closest('.pin');if(p)pick(+p.dataset.i)};$('all').onclick=()=>map(back===null);$('re').onclick=reset;$('hot').onclick=go;
+const ro=new ResizeObserver(fit);ro.observe($('pic'));fit();draw();window.__d={S,go:n=>{step=n;back=null;draw()}}}
+</script></body></html>

@@ -34,6 +34,8 @@ class PlayInternalWorkflowTest(unittest.TestCase):
         )
         self.assertIn("Build signed internal-testing bundle", release)
         self.assertIn("PLAY_TRACK: internal", release)
+        self.assertIn("--dart-define=ENABLE_UNFINISHED_HANOK=false", release)
+        self.assertNotIn("--dart-define=ENABLE_UNFINISHED_HANOK=true", release)
         self.assertNotIn("closed-testing bundle", release)
         self.assertEqual(release.count("r0adkll/upload-google-play"), 1)
         self.assertEqual(release.count("tracks:"), 1)

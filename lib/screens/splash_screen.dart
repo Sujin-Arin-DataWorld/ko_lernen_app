@@ -9,9 +9,8 @@ import '../motion/transitions.dart';
 import '../services/splash_gate.dart';
 import '../services/storage_service.dart';
 import '../widgets/sori/tokens.dart';
-import 'app_shell.dart';
+import 'spielprofil/spielprofil_entry.dart';
 import 'consent_screen.dart';
-import 'intro_gate_screen.dart';
 import 'onboarding_v2/onboarding_v2_journey_screen.dart';
 import 'onboarding_v2/welcome_screen.dart';
 
@@ -84,9 +83,8 @@ class _SplashScreenState extends State<SplashScreen> {
       return;
     }
 
-    Navigator.of(
-      context,
-    ).pushReplacement(SoriTransitions.firstRun(context, (_) => nextScreen));
+    Navigator.of(context)
+        .pushReplacement(SoriTransitions.firstRun(context, (_) => nextScreen));
   }
 
   Future<Widget> _resolveNextScreen() async {
@@ -112,8 +110,10 @@ class _SplashScreenState extends State<SplashScreen> {
           firstRunCoordinator: coordinator,
           initialResolution: resolution,
         ),
-        FirstRunEntry.gate => IntroGateScreen(firstRunCoordinator: coordinator),
-        FirstRunEntry.appShell => AppShell(firstRunCoordinator: coordinator),
+        FirstRunEntry.gate => await finishEinleitung(coordinator),
+        FirstRunEntry.appShell => afterEinleitung(
+          firstRunCoordinator: coordinator,
+        ),
       };
     } catch (error) {
       debugPrint('[ONBOARD_V2] Splash resolve failed: $error');

@@ -33,6 +33,9 @@ flutterfire --version
 echo "▸ flutter pub get (generates ios/Flutter/Generated.xcconfig)"
 cd "${CI_PRIMARY_REPOSITORY_PATH}"
 python3 tool/prepare_fontshare_fonts.py
+if [ "${CI_XCODEBUILD_ACTION:-}" = archive ]; then
+  python3 tool/prepare_public_hanok_bundle.py
+fi
 flutter pub get
 python3 tool/verify_firebase_security_patch.py
 

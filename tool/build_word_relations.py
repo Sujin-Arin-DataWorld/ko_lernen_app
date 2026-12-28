@@ -24,6 +24,9 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools" / "content_factory"))
+from word_relation_context import apply_reviewed_context
+
 VOCAB = ROOT / "assets" / "data" / "korean_vocab.csv"
 OUT = ROOT / "assets" / "data" / "word_relations.json"
 
@@ -218,11 +221,12 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
             vocab,
             synonyms=[
                 neighbor(
-                    "괜찮다",
-                    "in Ordnung sein",
-                    "to be okay",
-                    "Die Grundform. 괜찮아요 ist die höfliche Alltagform.",
-                    "The dictionary form. 괜찮아요 is the polite everyday form.",
+                    "문제없어요",
+                    "kein Problem",
+                    "there is no problem",
+                    "Zur Beruhigung, wenn etwas in Ordnung ist.",
+                    "Used to reassure someone that things are okay.",
+                    "vocab_a1_0397",
                 )
             ],
             related=[
@@ -232,6 +236,13 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
                     "to worry",
                     "Oft in der Beruhigung: 걱정 마세요.",
                     "Often in reassurance: 걱정 마세요.",
+                ),
+                neighbor(
+                    "괜찮다",
+                    "in Ordnung sein",
+                    "to be okay",
+                    "Grundform der höflichen Alltagsform 괜찮아요.",
+                    "The dictionary form. 괜찮아요 is the polite everyday form.",
                 )
             ],
             expressions=[
@@ -331,8 +342,8 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
                     "엄마",
                     "Mama",
                     "mom",
-                    "Warm und nah. Vor Lehrerinnen oder in einer Vorstellung bleibt 어머니 höflicher.",
-                    "Warm and close. With teachers or in an introduction, 어머니 is more polite.",
+                    "In der Familie ist 엄마 auch bei Erwachsenen gebräuchlich. 어머니 klingt neutraler oder respektvoller.",
+                    "Adults also use 엄마 within the family. 어머니 is a more neutral or respectful term.",
                     "vocab_a1_0035",
                 )
             ],
@@ -528,8 +539,8 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
                     "괜찮다",
                     "in Ordnung / ganz gut",
                     "okay / quite good",
-                    "Schwächer als 좋다. Etwas ist akzeptabel, nicht begeistert.",
-                    "Weaker than 좋다. Something is acceptable, not exciting.",
+                    "In einer Bewertung kann 괜찮다 bedeuten, dass etwas in Ordnung ist. 좋다 drückt oft stärkere Zustimmung aus.",
+                    "In an evaluation, 괜찮다 can mean that something is okay. 좋다 often expresses stronger approval.",
                 )
             ],
             antonyms=[
@@ -537,8 +548,8 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
                     "싫다",
                     "nicht mögen / unangenehm finden",
                     "to dislike / to find unpleasant",
-                    "Gefühl gegen etwas. 좋다 mag, 싫다 lehnt ab.",
-                    "A feeling against something. 좋다 likes, 싫다 rejects.",
+                    "Bei Vorlieben stehen sich 커피가 좋아요 und 커피가 싫어요 gegenüber. Für die Qualität einer Sache ist 나쁘다 ein häufiger Gegensatz zu 좋다.",
+                    "For preferences, compare 커피가 좋아요 with 커피가 싫어요. When judging quality, 나쁘다 is a common opposite of 좋다.",
                 )
             ],
             related=[
@@ -1043,12 +1054,11 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
             ],
             related=[
                 neighbor(
-                    "모르다",
-                    "nicht wissen",
-                    "to not know",
-                    "Wissen fehlt. 없다 heißt, etwas ist nicht da.",
-                    "Knowledge is missing. 없다 means something is not there.",
-                    "vocab_a1_0106",
+                    "부족하다",
+                    "nicht ausreichen",
+                    "to be insufficient",
+                    "Etwas fehlt ganz (없다) oder reicht nicht aus (부족하다).",
+                    "Something can be absent (없다) or insufficient (부족하다).",
                 )
             ],
             expressions=[
@@ -1546,8 +1556,8 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
                     "식사",
                     "Mahlzeit",
                     "a meal",
-                    "Höflicher und weiter als 밥. Frühstück, Mittag, Abend.",
-                    "More polite and broader than 밥. Breakfast, lunch, dinner.",
+                    "식사 bezeichnet eine Mahlzeit oder das Essen als Tätigkeit und klingt oft förmlicher. 밥 kann auch gekochten Reis bezeichnen.",
+                    "식사 refers to a meal or the act of eating and often sounds more formal. 밥 can also mean cooked rice.",
                 )
             ],
             related=[
@@ -1722,12 +1732,12 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
             ],
             related=[
                 neighbor(
-                    "공부하다",
-                    "lernen / studieren",
-                    "to study",
-                    "공부하다 beschreibt das Lernen als Tätigkeit; 배우다 den Erwerb von Wissen oder Fähigkeiten.",
-                    "공부하다 describes studying as an activity; 배우다 describes acquiring knowledge or skills.",
-                    "vocab_a2_0039",
+                    "수업",
+                    "Unterricht",
+                    "class or lesson",
+                    "In einer 수업 kann man eine Sprache lernen.",
+                    "A class is one setting in which people learn a language.",
+                    "vocab_a1_0436",
                 )
             ],
             expressions=[
@@ -1792,11 +1802,11 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
             ],
             related=[
                 neighbor(
-                    "함께",
-                    "gemeinsam",
-                    "together / along with",
-                    "Etwas förmlicher als 같이.",
-                    "A bit more formal than 같이.",
+                    "동행",
+                    "gemeinsamer Weg",
+                    "traveling together",
+                    "Zwei Menschen sind gemeinsam unterwegs.",
+                    "Two people are making a journey together.",
                 )
             ],
             expressions=[
@@ -1816,11 +1826,11 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
             vocab,
             synonyms=[
                 neighbor(
-                    "졸리다",
-                    "schläfrig sein",
-                    "to be sleepy",
-                    "Betont das Bedürfnis zu schlafen. 피곤하다 bezeichnet körperliche oder geistige Müdigkeit, auch ohne Schläfrigkeit.",
-                    "Emphasizes wanting to sleep. 피곤하다 describes physical or mental tiredness, which need not include sleepiness.",
+                    "지치다",
+                    "erschöpft sein",
+                    "to be worn out",
+                    "Nach großer Anstrengung. 피곤하다 kann eine leichtere Müdigkeit bezeichnen.",
+                    "Used after exertion. 피곤하다 can describe milder tiredness.",
                 )
             ],
             related=[
@@ -1831,6 +1841,13 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
                     "Was man bei Müdigkeit braucht.",
                     "What you need when you're tired.",
                     "vocab_a2_0045",
+                ),
+                neighbor(
+                    "졸리다",
+                    "schläfrig sein",
+                    "to be sleepy",
+                    "Betont das Bedürfnis zu schlafen. 피곤하다 bezeichnet körperliche oder geistige Müdigkeit, auch ohne Schläfrigkeit.",
+                    "Emphasizes wanting to sleep. 피곤하다 describes physical or mental tiredness, which need not include sleepiness.",
                 )
             ],
             expressions=[
@@ -2064,8 +2081,8 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
                     "소중하다",
                     "wertvoll / wichtig sein",
                     "to be precious / valued",
-                    "Mehr Herz. 중요하다 kann auch nur sachlich nötig sein.",
-                    "More heart. 중요하다 can also just be factually needed.",
+                    "소중하다 drückt aus, dass jemand oder etwas einem viel bedeutet. 중요하다 kann auch die sachliche Bedeutung meinen.",
+                    "소중하다 describes someone or something you treasure. 중요하다 can also refer to practical importance.",
                 )
             ],
             antonyms=[
@@ -2193,8 +2210,8 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
                     "성실하다",
                     "gewissenhaft sein",
                     "to be conscientious",
-                    "Man macht die Arbeit sauber. 부지런하다 betont das stete Dranbleiben.",
-                    "You do the work cleanly. 부지런하다 stresses staying on it.",
+                    "성실하다 betont Gewissenhaftigkeit und Zuverlässigkeit. 부지런하다 hebt hervor, dass jemand fleißig und ausdauernd arbeitet.",
+                    "성실하다 emphasizes being conscientious and reliable. 부지런하다 emphasizes sustained, diligent effort.",
                 )
             ],
             antonyms=[
@@ -2237,8 +2254,8 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
                     "관념적이다",
                     "begrifflich / ideell sein",
                     "to be conceptual",
-                    "Noch näher an Ideen als an Dingen. 추상적이다 ist der Schulwortschatz.",
-                    "Even closer to ideas than things. 추상적이다 is the classroom word.",
+                    "관념적이다 betont die Ausrichtung an Ideen und Vorstellungen. 추상적이다 beschreibt etwas ohne konkrete Einzelheiten.",
+                    "관념적이다 emphasizes a focus on ideas or concepts. 추상적이다 describes something without concrete details.",
                 )
             ],
             antonyms=[
@@ -2263,12 +2280,12 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
             ],
             expressions=[
                 expression(
-                    "구체적으로 말하다",
-                    "sich konkret ausdrücken",
-                    "to be specific",
-                    "추상적으로 말고 구체적으로 말해 주세요.",
-                    "Bitte drück dich konkret aus, nicht abstrakt.",
-                    "Please be specific rather than abstract.",
+                    "추상적인 개념",
+                    "ein abstrakter Begriff",
+                    "an abstract concept",
+                    "추상적인 개념을 예로 설명했어요.",
+                    "Ich habe einen abstrakten Begriff mit einem Beispiel erklärt.",
+                    "I explained an abstract concept with an example.",
                 )
             ],
         ),
@@ -2331,12 +2348,11 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
             ],
             antonyms=[
                 neighbor(
-                    "위험",
-                    "Gefahr",
-                    "danger",
-                    "Das, wovor 안전하다 schützt.",
-                    "What 안전하다 protects you from.",
-                    "vocab_b2_0157",
+                    "위험하다",
+                    "gefährlich sein",
+                    "to be dangerous",
+                    "Beschreibt eine Situation mit einem Risiko.",
+                    "Describes a situation involving risk.",
                 )
             ],
             related=[
@@ -2347,6 +2363,14 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
                     "Ein unerwünschtes Ereignis, etwa ein Verkehrsunfall. Sicherheitsmaßnahmen können das Risiko verringern.",
                     "An unwanted event, such as a traffic accident. Safety measures can reduce the risk.",
                     "vocab_b2_0164",
+                ),
+                neighbor(
+                    "위험",
+                    "Gefahr",
+                    "danger",
+                    "Das Nomen für eine Gefahr.",
+                    "The noun for a danger.",
+                    "vocab_b2_0157",
                 )
             ],
             expressions=[
@@ -2558,12 +2582,11 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
             ],
             related=[
                 neighbor(
-                    "신념",
-                    "Überzeugung",
-                    "conviction",
-                    "Eine feste Überzeugung kann helfen, in einer schwierigen Lage ruhig zu bleiben.",
-                    "A firm conviction can help someone stay composed in a difficult situation.",
-                    "vocab_b2_0233",
+                    "평정심",
+                    "innere Ruhe",
+                    "composure",
+                    "Wer ruhig bleibt, bewahrt 평정심.",
+                    "Someone who stays calm keeps their composure.",
                 )
             ],
             expressions=[
@@ -2578,6 +2601,40 @@ def build(vocab: dict[str, dict[str, str]]) -> list[dict[str, object]]:
             ],
         ),
     ]
+
+
+RELATED_QUIZ_EXCLUSIONS = {
+    "rel_a1_0006": ["오빠", "누나", "언니"],
+    "rel_a1_0007": ["가족", "오빠", "누나", "언니"],
+    "rel_a1_0008": ["가족"],
+    "rel_a1_0011": ["사이즈"],
+    "rel_a1_0013": ["할인"],
+    "rel_a1_0014": ["돈"],
+    "rel_a1_0015": ["밥"],
+    "rel_a1_0018": ["문제", "시험"],
+    "rel_a1_0019": ["문제"],
+    "rel_a1_0021": ["시간"],
+    "rel_a1_0023": ["도착하다"],
+    "rel_a1_0026": ["돈", "시간"],
+    "rel_a1_0030": ["공부하다", "이해하다"],
+    "rel_a1_0031": ["돈", "문자"],
+    "rel_a1_0032": ["선물", "돈"],
+    "rel_a1_0033": ["소리"],
+    "rel_a1_0034": ["모레", "그제"],
+    "rel_a1_0035": ["어제"],
+    "rel_a1_0036": ["내일", "모레"],
+    "rel_a1_0042": ["공부하다", "시험"],
+    "rel_a2_0002": ["외롭다"],
+    "rel_a2_0003": ["시간"],
+    "rel_a2_0004": ["학교", "선생님", "이해하다"],
+    "rel_a2_0007": ["일하다"],
+    "rel_a2_0008": ["쉬다"],
+    "rel_b1_0001": ["시험", "공부하다"],
+    "rel_b1_0002": ["상황"],
+    "rel_b1_0003": ["노력하다"],
+    "rel_b1_0007": ["공부하다", "노력하다"],
+    "rel_b1_0008": ["노력하다", "일하다"],
+}
 
 
 def enrich(clusters: list[dict[str, object]]) -> list[dict[str, object]]:
@@ -2603,8 +2660,8 @@ def enrich(clusters: list[dict[str, object]]) -> list[dict[str, object]]:
                     "형님",
                     "älterer Bruder (ehrerbietig)",
                     "older brother (honorific)",
-                    "Dieselbe Person, aber mit mehr Abstand und Respekt.",
-                    "The same person, but with more distance and respect.",
+                    "Ein Mann kann seinen älteren Bruder respektvoll 형님 nennen. Die Anrede kann auch in einer vertrauten Beziehung Respekt ausdrücken.",
+                    "A man may address his older brother respectfully as 형님. It can express respect within a close relationship.",
                 )
             ]
         },
@@ -2647,8 +2704,8 @@ def enrich(clusters: list[dict[str, object]]) -> list[dict[str, object]]:
                     "고요하다",
                     "still / ruhig sein",
                     "to be still / calm",
-                    "Mehr Atmosphäre als Regel. 조용하다 kann auch eine Bitte sein.",
-                    "More atmosphere than a rule. 조용하다 can also be a request.",
+                    "고요하다 beschreibt eine stille, ruhige Atmosphäre. Mit 조용히 해 주세요 bittet man jemanden, leise zu sein.",
+                    "고요하다 describes a still, peaceful atmosphere. 조용히 해 주세요 asks someone to be quiet.",
                 )
             ]
         },
@@ -2713,8 +2770,8 @@ def enrich(clusters: list[dict[str, object]]) -> list[dict[str, object]]:
                     "찾아오다",
                     "vorbeikommen",
                     "to come by / to visit",
-                    "Jemand kommt absichtlich zu dir. 오다 ist nur die Richtung.",
-                    "Someone comes to you on purpose. 오다 is only the direction.",
+                    "찾아오다 kann einen gezielten Besuch bezeichnen. 오다 beschreibt allgemeiner eine Bewegung zum Sprecher oder zum genannten Ort.",
+                    "찾아오다 can describe coming to visit someone. 오다 more generally describes movement toward the speaker or a place of reference.",
                 )
             ]
         },
@@ -2724,8 +2781,8 @@ def enrich(clusters: list[dict[str, object]]) -> list[dict[str, object]]:
                     "드시다",
                     "essen (ehrerbietig)",
                     "to eat (honorific)",
-                    "Für Ältere und Gäste. Über dich selbst bleibt 먹다.",
-                    "For elders and guests. About yourself, keep 먹다.",
+                    "Mit 드시다 zeigt man der Person, die isst, Respekt. Für das eigene Essen verwendet man gewöhnlich 먹다.",
+                    "Use 드시다 to show respect for the person who eats. When speaking about your own eating, normally use 먹다.",
                     "vocab_b2_0202",
                 )
             ]
@@ -2736,8 +2793,8 @@ def enrich(clusters: list[dict[str, object]]) -> list[dict[str, object]]:
                     "존재하다",
                     "existieren",
                     "to exist",
-                    "Geschriebener, größerer Rahmen. 있다 ist Ort, Besitz und Dasein.",
-                    "More written, larger frame. 있다 is place, having, and being there.",
+                    "존재하다 betont, dass etwas existiert. 있다 kann auch angeben, wo etwas ist oder was jemand hat.",
+                    "존재하다 emphasizes that something exists. 있다 can also say where something is or what someone has.",
                 )
             ]
         },
@@ -2780,8 +2837,8 @@ def enrich(clusters: list[dict[str, object]]) -> list[dict[str, object]]:
                     "이해하다",
                     "verstehen",
                     "to understand",
-                    "Sinn und Zusammenhang. 알다 kann auch nur eine Tatsache kennen.",
-                    "Sense and connection. 알다 can also just know a fact.",
+                    "이해하다 betont das Verstehen einer Bedeutung oder eines Zusammenhangs. 알다 kann sich auch auf eine bekannte Tatsache beziehen.",
+                    "이해하다 emphasizes understanding a meaning or connection. 알다 can also refer to knowing a fact.",
                     "vocab_a2_0047",
                 )
             ]
@@ -2904,8 +2961,8 @@ def enrich(clusters: list[dict[str, object]]) -> list[dict[str, object]]:
                     "학습자",
                     "Lernende / Lernender",
                     "learner",
-                    "Kurs und Text. 학생 bleibt Schule und Alltag.",
-                    "Courses and texts. 학생 stays school and daily life.",
+                    "학습자 sind Menschen, die etwas lernen. 학생 bezeichnet meist jemanden, der eine Schule oder Hochschule besucht.",
+                    "A 학습자 is someone who is learning. 학생 usually refers to someone enrolled in a school or university.",
                 )
             ]
         },
@@ -2937,8 +2994,8 @@ def enrich(clusters: list[dict[str, object]]) -> list[dict[str, object]]:
                     "정신없다",
                     "den Kopf nicht frei haben",
                     "to be swamped",
-                    "Alles auf einmal. 바쁘다 kann auch nur ein voller Kalender sein.",
-                    "Everything at once. 바쁘다 can also just be a full calendar.",
+                    "정신없다 betont, dass gerade so viel passiert, dass die Konzentration schwerfällt. Auch ein gut organisierter Tag kann 바쁘다 sein.",
+                    "정신없다 suggests that so much is happening that it is hard to concentrate. An orderly day can also be 바쁘다.",
                 )
             ]
         },
@@ -3000,6 +3057,8 @@ def enrich(clusters: list[dict[str, object]]) -> list[dict[str, object]]:
         },
     }
     for cluster in clusters:
+        if exclusions := RELATED_QUIZ_EXCLUSIONS.get(str(cluster["id"])):
+            cluster["relatedQuizExclusions"] = exclusions
         patch = extra.get(str(cluster["id"]))
         if patch is None:
             continue
@@ -3008,7 +3067,7 @@ def enrich(clusters: list[dict[str, object]]) -> list[dict[str, object]]:
             if isinstance(current, list) and current:
                 continue
             cluster[key] = items
-    return clusters
+    return apply_reviewed_context(clusters, include_new_seeds=True)
 
 
 def validate_clusters(clusters: list[dict[str, object]]) -> None:
@@ -3031,9 +3090,20 @@ def validate_clusters(clusters: list[dict[str, object]]) -> None:
             for item in record[field]:
                 require_strings(item, ("ko", "de", "en"))
                 optional = (("exampleKo", "exampleDe", "exampleEn") if field == "expressions"
-                            else ("nuanceDe", "nuanceEn", "vocabId"))
+                            else ("nuanceDe", "nuanceEn", "vocabId", "quizSenseDe", "quizSenseEn"))
                 if any(key in item and not isinstance(item[key], str) for key in optional):
                     raise ValueError(f"{record['id']}: malformed {field} metadata")
+                if "quizSenseDe" in item or "quizSenseEn" in item:
+                    require_strings(item, ("quizSenseDe", "quizSenseEn"))
+                if "quizDistractorsKo" in item:
+                    options = item["quizDistractorsKo"]
+                    if (
+                        not isinstance(options, list) or len(options) < 3
+                        or any(not isinstance(w, str) or not w or w != w.strip() for w in options)
+                        or len(options) != len(set(options))
+                        or item["ko"] in options or record["sourceKo"] in options
+                    ):
+                        raise ValueError(f"{record['id']}: invalid Korean quiz distractors")
     for field, label in (("id", "cluster ids"), ("sourceKo", "source words")):
         values = [c[field] for c in clusters]
         if len(values) != len(set(values)):

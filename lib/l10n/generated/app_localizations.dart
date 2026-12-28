@@ -97,6 +97,372 @@ abstract class AppL10n {
     Locale('en'),
   ];
 
+  /// No description provided for @spielprofilAllowLookup.
+  ///
+  /// In de, this message translates to:
+  /// **'Über meine Handynummer gefunden werden'**
+  String get spielprofilAllowLookup;
+
+  /// No description provided for @spielprofilLookupDescription.
+  ///
+  /// In de, this message translates to:
+  /// **'Wer deine Nummer gespeichert hat, kann dich beim Kontaktabgleich finden.'**
+  String get spielprofilLookupDescription;
+
+  /// No description provided for @spielprofilNoContactMatches.
+  ///
+  /// In de, this message translates to:
+  /// **'Keine passenden Kontakte gefunden.'**
+  String get spielprofilNoContactMatches;
+
+  /// No description provided for @spielprofilContactsUnavailable.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Kontaktabgleich ist gerade nicht verfügbar.'**
+  String get spielprofilContactsUnavailable;
+
+  /// No description provided for @spielprofilRetryContacts.
+  ///
+  /// In de, this message translates to:
+  /// **'Erneut versuchen'**
+  String get spielprofilRetryContacts;
+
+  /// No description provided for @spielprofilFacebookUnavailable.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Facebook-Anmeldung ist derzeit nicht verfügbar. Wähle eine andere Anmeldeart oder lerne als Gast weiter.'**
+  String get spielprofilFacebookUnavailable;
+
+  /// No description provided for @spielprofilTitleSelect.
+  ///
+  /// In de, this message translates to:
+  /// **'Wer möchtest du sein?'**
+  String get spielprofilTitleSelect;
+
+  /// No description provided for @spielprofilBodySelect.
+  ///
+  /// In de, this message translates to:
+  /// **'Such dir einen Charakter aus, der zu dir passt.'**
+  String get spielprofilBodySelect;
+
+  /// No description provided for @spielprofilMore.
+  ///
+  /// In de, this message translates to:
+  /// **'Mehr entdecken'**
+  String get spielprofilMore;
+
+  /// No description provided for @spielprofilFirstChoice.
+  ///
+  /// In de, this message translates to:
+  /// **'Zur ersten Auswahl'**
+  String get spielprofilFirstChoice;
+
+  /// No description provided for @spielprofilChoose.
+  ///
+  /// In de, this message translates to:
+  /// **'Das bin ich'**
+  String get spielprofilChoose;
+
+  /// No description provided for @spielprofilAlready.
+  ///
+  /// In de, this message translates to:
+  /// **'Schon ein Konto?'**
+  String get spielprofilAlready;
+
+  /// No description provided for @spielprofilLogin.
+  ///
+  /// In de, this message translates to:
+  /// **'Anmelden'**
+  String get spielprofilLogin;
+
+  /// No description provided for @spielprofilTitleProfile.
+  ///
+  /// In de, this message translates to:
+  /// **'Wie dürfen wir dich nennen?'**
+  String get spielprofilTitleProfile;
+
+  /// No description provided for @spielprofilName.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein Spielname'**
+  String get spielprofilName;
+
+  /// No description provided for @spielprofilAge.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein Alter'**
+  String get spielprofilAge;
+
+  /// No description provided for @spielprofilYears.
+  ///
+  /// In de, this message translates to:
+  /// **'Jahre'**
+  String get spielprofilYears;
+
+  /// No description provided for @spielprofilLegalIntro.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit deiner Registrierung bei Hangul Sori stimmst du den'**
+  String get spielprofilLegalIntro;
+
+  /// No description provided for @spielprofilTerms.
+  ///
+  /// In de, this message translates to:
+  /// **'Nutzungsbedingungen'**
+  String get spielprofilTerms;
+
+  /// No description provided for @spielprofilLegalAnd.
+  ///
+  /// In de, this message translates to:
+  /// **'und der'**
+  String get spielprofilLegalAnd;
+
+  /// No description provided for @spielprofilPrivacy.
+  ///
+  /// In de, this message translates to:
+  /// **'Datenschutzerklärung'**
+  String get spielprofilPrivacy;
+
+  /// No description provided for @spielprofilLegalEnd.
+  ///
+  /// In de, this message translates to:
+  /// **'zu.'**
+  String get spielprofilLegalEnd;
+
+  /// No description provided for @spielprofilNext.
+  ///
+  /// In de, this message translates to:
+  /// **'Weiter'**
+  String get spielprofilNext;
+
+  /// No description provided for @spielprofilTitleAccount.
+  ///
+  /// In de, this message translates to:
+  /// **'Wie möchtest du starten?'**
+  String get spielprofilTitleAccount;
+
+  /// No description provided for @spielprofilBodyAccount.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit einem Konto kannst du auf mehreren Geräten weiterlernen.'**
+  String get spielprofilBodyAccount;
+
+  /// No description provided for @spielprofilGoogle.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Google registrieren'**
+  String get spielprofilGoogle;
+
+  /// No description provided for @spielprofilFacebook.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Facebook registrieren'**
+  String get spielprofilFacebook;
+
+  /// No description provided for @spielprofilApple.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Apple registrieren'**
+  String get spielprofilApple;
+
+  /// No description provided for @spielprofilGuest.
+  ///
+  /// In de, this message translates to:
+  /// **'Als Gast weiterlernen'**
+  String get spielprofilGuest;
+
+  /// No description provided for @spielprofilTitleContacts.
+  ///
+  /// In de, this message translates to:
+  /// **'Lernt gemeinsam Koreanisch'**
+  String get spielprofilTitleContacts;
+
+  /// No description provided for @spielprofilBodyContacts.
+  ///
+  /// In de, this message translates to:
+  /// **'Finde Freunde aus deinen Kontakten, die schon bei Hangul Sori lernen.'**
+  String get spielprofilBodyContacts;
+
+  /// No description provided for @spielprofilContacts.
+  ///
+  /// In de, this message translates to:
+  /// **'Kontakte synchronisieren'**
+  String get spielprofilContacts;
+
+  /// No description provided for @spielprofilSkipContacts.
+  ///
+  /// In de, this message translates to:
+  /// **'Ohne Synchronisierung weiter'**
+  String get spielprofilSkipContacts;
+
+  /// No description provided for @spielprofilTitlePhone.
+  ///
+  /// In de, this message translates to:
+  /// **'Wie lautet deine Handynummer?'**
+  String get spielprofilTitlePhone;
+
+  /// No description provided for @spielprofilBodyPhone.
+  ///
+  /// In de, this message translates to:
+  /// **'Du bekommst einen sechsstelligen Code per SMS.'**
+  String get spielprofilBodyPhone;
+
+  /// No description provided for @spielprofilPhone.
+  ///
+  /// In de, this message translates to:
+  /// **'Handynummer'**
+  String get spielprofilPhone;
+
+  /// No description provided for @spielprofilCountry.
+  ///
+  /// In de, this message translates to:
+  /// **'Ländervorwahl'**
+  String get spielprofilCountry;
+
+  /// No description provided for @spielprofilSend.
+  ///
+  /// In de, this message translates to:
+  /// **'SMS-Code anfordern'**
+  String get spielprofilSend;
+
+  /// No description provided for @spielprofilTitleCode.
+  ///
+  /// In de, this message translates to:
+  /// **'Wie lautet dein Code?'**
+  String get spielprofilTitleCode;
+
+  /// No description provided for @spielprofilBodyCode.
+  ///
+  /// In de, this message translates to:
+  /// **'Gib die sechs Ziffern aus der SMS ein.'**
+  String get spielprofilBodyCode;
+
+  /// No description provided for @spielprofilCode.
+  ///
+  /// In de, this message translates to:
+  /// **'SMS-Code'**
+  String get spielprofilCode;
+
+  /// No description provided for @spielprofilVerify.
+  ///
+  /// In de, this message translates to:
+  /// **'Code bestätigen'**
+  String get spielprofilVerify;
+
+  /// No description provided for @spielprofilResend.
+  ///
+  /// In de, this message translates to:
+  /// **'Code erneut senden'**
+  String get spielprofilResend;
+
+  /// No description provided for @spielprofilChangeNumber.
+  ///
+  /// In de, this message translates to:
+  /// **'Nummer ändern'**
+  String get spielprofilChangeNumber;
+
+  /// No description provided for @spielprofilBadName.
+  ///
+  /// In de, this message translates to:
+  /// **'Gib deinen Spielnamen ein.'**
+  String get spielprofilBadName;
+
+  /// No description provided for @spielprofilBadAge.
+  ///
+  /// In de, this message translates to:
+  /// **'Gib dein Alter zwischen 1 und 120 Jahren ein.'**
+  String get spielprofilBadAge;
+
+  /// No description provided for @spielprofilBadCountry.
+  ///
+  /// In de, this message translates to:
+  /// **'Gib eine gültige Ländervorwahl ein, etwa +49.'**
+  String get spielprofilBadCountry;
+
+  /// No description provided for @spielprofilBadPhone.
+  ///
+  /// In de, this message translates to:
+  /// **'Prüfe deine Handynummer und die Ländervorwahl.'**
+  String get spielprofilBadPhone;
+
+  /// No description provided for @spielprofilBadCode.
+  ///
+  /// In de, this message translates to:
+  /// **'Gib alle sechs Ziffern aus der SMS ein.'**
+  String get spielprofilBadCode;
+
+  /// No description provided for @spielprofilServiceError.
+  ///
+  /// In de, this message translates to:
+  /// **'Das hat nicht geklappt. Bitte versuche es erneut.'**
+  String get spielprofilServiceError;
+
+  /// No description provided for @spielprofilSmsFailed.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Code konnte nicht gesendet werden. Prüfe deine Nummer und versuche es erneut.'**
+  String get spielprofilSmsFailed;
+
+  /// No description provided for @spielprofilCodeFailed.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Code konnte nicht bestätigt werden. Prüfe die Ziffern oder fordere einen neuen Code an.'**
+  String get spielprofilCodeFailed;
+
+  /// No description provided for @spielprofilSmsSent.
+  ///
+  /// In de, this message translates to:
+  /// **'Ein neuer Code wurde angefordert.'**
+  String get spielprofilSmsSent;
+
+  /// No description provided for @spielprofilSaveError.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein Profil konnte nicht gespeichert werden. Versuche es erneut.'**
+  String get spielprofilSaveError;
+
+  /// No description provided for @spielprofilLoginGoogle.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Google anmelden'**
+  String get spielprofilLoginGoogle;
+
+  /// No description provided for @spielprofilLoginApple.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Apple anmelden'**
+  String get spielprofilLoginApple;
+
+  /// No description provided for @spielprofilLoginFacebook.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Facebook anmelden'**
+  String get spielprofilLoginFacebook;
+
+  /// No description provided for @spielprofilCharacter.
+  ///
+  /// In de, this message translates to:
+  /// **'Figur'**
+  String get spielprofilCharacter;
+
+  /// No description provided for @hanokTeaserTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Ein Hof wartet auf dich.'**
+  String get hanokTeaserTitle;
+
+  /// No description provided for @hanokTeaserBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein Hanok öffnet später. Bis dahin kannst du weiter Koreanisch lernen.'**
+  String get hanokTeaserBody;
+
+  /// No description provided for @hanokTeaserContinue.
+  ///
+  /// In de, this message translates to:
+  /// **'Weiterlernen'**
+  String get hanokTeaserContinue;
+
   /// No description provided for @settingsHaptics.
   ///
   /// In de, this message translates to:
@@ -5632,7 +5998,7 @@ abstract class AppL10n {
   /// No description provided for @statsXpTitle.
   ///
   /// In de, this message translates to:
-  /// **'Szenario-Fortschritt'**
+  /// **'Lernpunkte (XP)'**
   String get statsXpTitle;
 
   /// No description provided for @statsXp.
@@ -7582,8 +7948,20 @@ abstract class AppL10n {
   /// No description provided for @clozeInstruction.
   ///
   /// In de, this message translates to:
-  /// **'Wähle das fehlende Wort.'**
+  /// **'Ergänze den Satz, den du hörst. Du kannst das fehlende Wort auch mithilfe der Übersetzung wählen.'**
   String get clozeInstruction;
+
+  /// No description provided for @courseClozeMeaningInstruction.
+  ///
+  /// In de, this message translates to:
+  /// **'Wähle das fehlende Wort, das zur Übersetzung passt.'**
+  String get courseClozeMeaningInstruction;
+
+  /// No description provided for @courseUnitWordGameScope.
+  ///
+  /// In de, this message translates to:
+  /// **'Diese Spiele verwenden die Wörter dieser Einheit. In der Spielhalle können Wortketten und Kreuzworträtsel auch Wörter aus früheren Einheiten enthalten.'**
+  String get courseUnitWordGameScope;
 
   /// No description provided for @clozeEmptyBody.
   ///
@@ -8574,6 +8952,36 @@ abstract class AppL10n {
   /// **'Profil'**
   String get profileTitle;
 
+  /// No description provided for @profileMenuGoal.
+  ///
+  /// In de, this message translates to:
+  /// **'Lernziel'**
+  String get profileMenuGoal;
+
+  /// No description provided for @profileMenuLevel.
+  ///
+  /// In de, this message translates to:
+  /// **'Startniveau ändern'**
+  String get profileMenuLevel;
+
+  /// No description provided for @profileMenuStats.
+  ///
+  /// In de, this message translates to:
+  /// **'Lernstatistik'**
+  String get profileMenuStats;
+
+  /// No description provided for @profileMenuAccount.
+  ///
+  /// In de, this message translates to:
+  /// **'Konto & Gruppe'**
+  String get profileMenuAccount;
+
+  /// No description provided for @profileNavRewards.
+  ///
+  /// In de, this message translates to:
+  /// **'Belohnungen'**
+  String get profileNavRewards;
+
   /// No description provided for @profileGuestName.
   ///
   /// In de, this message translates to:
@@ -8685,7 +9093,7 @@ abstract class AppL10n {
   /// No description provided for @profileLearningStartPointConfirmBody.
   ///
   /// In de, this message translates to:
-  /// **'Dabei werden dein bisheriger Lernpfad-Fortschritt, abgeschlossene Einheiten, Übungsnachweise und Szenen-Checks zurückgesetzt. Gespeicherte Vokabeln und Kontodaten bleiben erhalten.'**
+  /// **'Deine nächste Lektion richtet sich nach der gewählten Stufe. Deine abgeschlossenen Lektionen, Übungsergebnisse und gespeicherten Vokabeln bleiben erhalten.'**
   String get profileLearningStartPointConfirmBody;
 
   /// No description provided for @profileLearningStartPointConfirmCancel.
@@ -11117,6 +11525,12 @@ abstract class AppL10n {
   /// In de, this message translates to:
   /// **'Tippe auf ein Szenario und übe echte Alltagssituationen. Alle Niveaus sind direkt verfügbar.'**
   String get coachScenariosBody;
+
+  /// No description provided for @questRebuildRecordingInstruction.
+  ///
+  /// In de, this message translates to:
+  /// **'Bilde den Satz aus der Aufnahme nach. Achte auf die Reihenfolge der Wörter.'**
+  String get questRebuildRecordingInstruction;
 
   /// No description provided for @questSatzBauenInstruction.
   ///
@@ -14640,6 +15054,102 @@ abstract class AppL10n {
   /// **'Gye'**
   String get soriStageNavGye;
 
+  /// No description provided for @soriStageNavRewards.
+  ///
+  /// In de, this message translates to:
+  /// **'Belohnungen'**
+  String get soriStageNavRewards;
+
+  /// No description provided for @fiveTabsPrevious.
+  ///
+  /// In de, this message translates to:
+  /// **'Bisher gelernt'**
+  String get fiveTabsPrevious;
+
+  /// No description provided for @fiveTabsPreviousEmpty.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein erster geübter Ausdruck erscheint hier.'**
+  String get fiveTabsPreviousEmpty;
+
+  /// No description provided for @fiveTabsDailyTasks.
+  ///
+  /// In de, this message translates to:
+  /// **'Lernaufgaben'**
+  String get fiveTabsDailyTasks;
+
+  /// No description provided for @fiveTabsHanokTasks.
+  ///
+  /// In de, this message translates to:
+  /// **'Hanok-Aufgaben'**
+  String get fiveTabsHanokTasks;
+
+  /// No description provided for @fiveTabsOwned.
+  ///
+  /// In de, this message translates to:
+  /// **'In deiner Sammlung'**
+  String get fiveTabsOwned;
+
+  /// No description provided for @fiveTabsExample.
+  ///
+  /// In de, this message translates to:
+  /// **'Übungsbeispiel'**
+  String get fiveTabsExample;
+
+  /// No description provided for @fiveTabsHearingQuestion.
+  ///
+  /// In de, this message translates to:
+  /// **'Was hörst du?'**
+  String get fiveTabsHearingQuestion;
+
+  /// No description provided for @fiveTabsAllScenarios.
+  ///
+  /// In de, this message translates to:
+  /// **'Alle Szenarien'**
+  String get fiveTabsAllScenarios;
+
+  /// No description provided for @fiveTabsAllListening.
+  ///
+  /// In de, this message translates to:
+  /// **'Alle Hörübungen'**
+  String get fiveTabsAllListening;
+
+  /// No description provided for @fiveTabsFirstUnit.
+  ///
+  /// In de, this message translates to:
+  /// **'Erste neue Einheit'**
+  String get fiveTabsFirstUnit;
+
+  /// No description provided for @fiveTabsSecondUnit.
+  ///
+  /// In de, this message translates to:
+  /// **'Zweite neue Einheit'**
+  String get fiveTabsSecondUnit;
+
+  /// No description provided for @fiveTabsCredited.
+  ///
+  /// In de, this message translates to:
+  /// **'Gutgeschrieben'**
+  String get fiveTabsCredited;
+
+  /// No description provided for @fiveTabsPending.
+  ///
+  /// In de, this message translates to:
+  /// **'Noch offen'**
+  String get fiveTabsPending;
+
+  /// No description provided for @fiveTabsChoosePack.
+  ///
+  /// In de, this message translates to:
+  /// **'Wortpaket wählen'**
+  String get fiveTabsChoosePack;
+
+  /// No description provided for @fiveTabsNeedWords.
+  ///
+  /// In de, this message translates to:
+  /// **'Für diese Übung brauchst du ein Paket mit {count, plural, =1{mindestens einem Wort} other{mindestens {count} Wörtern}}.'**
+  String fiveTabsNeedWords(int count);
+
   /// No description provided for @soriStageProfileTooltip.
   ///
   /// In de, this message translates to:
@@ -16623,7 +17133,7 @@ abstract class AppL10n {
   /// No description provided for @settingsCourseStartDescription.
   ///
   /// In de, this message translates to:
-  /// **'Legt fest, wo dein fortlaufender Lernpfad beginnt. Eine neue Wahl ersetzt den aktuellen Lernpfad; frühere Einheiten gelten dadurch weder als beherrscht noch erhältst du XP oder Belohnungen.'**
+  /// **'Wähle die Stufe, auf der du weiterlernen möchtest. Deine abgeschlossenen Lektionen und Übungsergebnisse bleiben gespeichert.'**
   String get settingsCourseStartDescription;
 
   /// No description provided for @settingsBrowseLevelTitle.
@@ -16689,7 +17199,7 @@ abstract class AppL10n {
   /// No description provided for @settingsCourseStartConfirmDescription.
   ///
   /// In de, this message translates to:
-  /// **'Dein fortlaufender Lernpfad startet bei {level} neu und ersetzt den bisherigen Lernpfad-Fortschritt. Andere Übungsdaten, XP, Belohnungen und Sammlungen bleiben erhalten; frühere Einheiten gelten nicht als abgeschlossen.'**
+  /// **'Möchtest du auf Stufe {level} weiterlernen? Deine abgeschlossenen Lektionen, Übungsergebnisse und Belohnungen bleiben erhalten.'**
   String settingsCourseStartConfirmDescription(String level);
 
   /// No description provided for @settingsCourseStartConfirmAction.
@@ -17733,7 +18243,7 @@ abstract class AppL10n {
   /// No description provided for @phaseTaskRecordingNotice.
   ///
   /// In de, this message translates to:
-  /// **'Die Aufnahme bleibt nur für diese Aufgabe im Speicher und wird nicht hochgeladen.'**
+  /// **'Deine Aufnahme bleibt auf deinem Gerät. Zum Abspielen kann die App vorübergehend eine Datei anlegen.'**
   String get phaseTaskRecordingNotice;
 
   /// No description provided for @phaseStepDone.
@@ -20922,6 +21432,12 @@ abstract class AppL10n {
   /// **'Wähle ein Stück für dein Zimmer. Die anderen Stücke können in einer späteren Schatztruhe wiederkommen.'**
   String get najeonChestPickBody;
 
+  /// No description provided for @rewardChestCoinsSaved.
+  ///
+  /// In de, this message translates to:
+  /// **'Diese Yeopjeon sind bereits sicher in deinem Guthaben.'**
+  String get rewardChestCoinsSaved;
+
   /// No description provided for @najeonChestEmptyTitle.
   ///
   /// In de, this message translates to:
@@ -22247,6 +22763,2412 @@ abstract class AppL10n {
   /// In de, this message translates to:
   /// **'Lektion wiederholen'**
   String get hangulStartReplayLesson;
+
+  /// No description provided for @courseStudyTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Lernpfad Koreanisch'**
+  String get courseStudyTitle;
+
+  /// No description provided for @courseScenarioToday.
+  ///
+  /// In de, this message translates to:
+  /// **'Szene des Tages'**
+  String get courseScenarioToday;
+
+  /// No description provided for @courseActivityFree.
+  ///
+  /// In de, this message translates to:
+  /// **'Frei üben'**
+  String get courseActivityFree;
+
+  /// No description provided for @courseActivityEmpty.
+  ///
+  /// In de, this message translates to:
+  /// **'Für diese Aktivität brauchst du mehr Material aus deinen Einheiten.'**
+  String get courseActivityEmpty;
+
+  /// No description provided for @courseObjectivePractice.
+  ///
+  /// In de, this message translates to:
+  /// **'Übungen zum Lernziel'**
+  String get courseObjectivePractice;
+
+  /// No description provided for @courseCoreWords.
+  ///
+  /// In de, this message translates to:
+  /// **'Grundwortschatz'**
+  String get courseCoreWords;
+
+  /// No description provided for @courseAdditionalWords.
+  ///
+  /// In de, this message translates to:
+  /// **'Erweiterter Wortschatz'**
+  String get courseAdditionalWords;
+
+  /// No description provided for @courseStudyBrowse.
+  ///
+  /// In de, this message translates to:
+  /// **'Alle Stufen erkunden'**
+  String get courseStudyBrowse;
+
+  /// No description provided for @courseStudyFreeNote.
+  ///
+  /// In de, this message translates to:
+  /// **'Hier kannst du jede Einheit ausprobieren. Wir speichern, wo du im Lernpfad aufgehört hast.'**
+  String get courseStudyFreeNote;
+
+  /// No description provided for @courseStudyGames.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Gelerntem üben'**
+  String get courseStudyGames;
+
+  /// No description provided for @courseStudyGamesEmpty.
+  ///
+  /// In de, this message translates to:
+  /// **'Lies zuerst die Erklärung in deiner aktuellen Einheit. Danach kannst du hier damit üben.'**
+  String get courseStudyGamesEmpty;
+
+  /// No description provided for @courseStudyLegacy.
+  ///
+  /// In de, this message translates to:
+  /// **'Bisheriger Lernpfad'**
+  String get courseStudyLegacy;
+
+  /// No description provided for @courseStudyStory.
+  ///
+  /// In de, this message translates to:
+  /// **'Wie Hangeul entstand'**
+  String get courseStudyStory;
+
+  /// No description provided for @courseStudyAssemble.
+  ///
+  /// In de, this message translates to:
+  /// **'Deine erste Silbe'**
+  String get courseStudyAssemble;
+
+  /// No description provided for @courseStudyRecall.
+  ///
+  /// In de, this message translates to:
+  /// **'Aus dem Gedächtnis'**
+  String get courseStudyRecall;
+
+  /// No description provided for @courseStudyTransfer.
+  ///
+  /// In de, this message translates to:
+  /// **'Selbst anwenden'**
+  String get courseStudyTransfer;
+
+  /// No description provided for @courseStudyGate.
+  ///
+  /// In de, this message translates to:
+  /// **'Stufenrückblick'**
+  String get courseStudyGate;
+
+  /// No description provided for @courseStudyGateDone.
+  ///
+  /// In de, this message translates to:
+  /// **'Stufenrückblick abgeschlossen'**
+  String get courseStudyGateDone;
+
+  /// No description provided for @courseStudyCompare.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit dem Beispiel vergleichen'**
+  String get courseStudyCompare;
+
+  /// No description provided for @courseStudySpoken.
+  ///
+  /// In de, this message translates to:
+  /// **'Ich habe laut geantwortet'**
+  String get courseStudySpoken;
+
+  /// No description provided for @courseStudySelfChecked.
+  ///
+  /// In de, this message translates to:
+  /// **'Ich habe meine Antwort verglichen'**
+  String get courseStudySelfChecked;
+
+  /// No description provided for @courseStudySelfNote.
+  ///
+  /// In de, this message translates to:
+  /// **'Vergleiche deine Antwort mit dem Beispiel und den Hinweisen. Du schätzt selbst ein, was dir schon gelingt.'**
+  String get courseStudySelfNote;
+
+  /// No description provided for @courseStudyModel.
+  ///
+  /// In de, this message translates to:
+  /// **'Beispielantwort'**
+  String get courseStudyModel;
+
+  /// No description provided for @courseStudyAnswer.
+  ///
+  /// In de, this message translates to:
+  /// **'Deine Antwort'**
+  String get courseStudyAnswer;
+
+  /// No description provided for @courseStudyReview.
+  ///
+  /// In de, this message translates to:
+  /// **'Erklärung noch einmal lesen'**
+  String get courseStudyReview;
+
+  /// No description provided for @courseStudyReturn.
+  ///
+  /// In de, this message translates to:
+  /// **'Zurück zur Aufgabe'**
+  String get courseStudyReturn;
+
+  /// No description provided for @courseStudyReviewTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Noch einmal ansehen'**
+  String get courseStudyReviewTitle;
+
+  /// No description provided for @courseStudyStartExercise.
+  ///
+  /// In de, this message translates to:
+  /// **'Zur ersten Aufgabe'**
+  String get courseStudyStartExercise;
+
+  /// No description provided for @courseStudyStartNext.
+  ///
+  /// In de, this message translates to:
+  /// **'Im Lernpfad weiterlernen'**
+  String get courseStudyStartNext;
+
+  /// No description provided for @courseStudyFinished.
+  ///
+  /// In de, this message translates to:
+  /// **'Du hast alle Stufen bearbeitet.'**
+  String get courseStudyFinished;
+
+  /// No description provided for @courseStudyTranscript.
+  ///
+  /// In de, this message translates to:
+  /// **'Hörtext'**
+  String get courseStudyTranscript;
+
+  /// No description provided for @courseStudyListenFirst.
+  ///
+  /// In de, this message translates to:
+  /// **'Hör dir zuerst die Aufnahme an.'**
+  String get courseStudyListenFirst;
+
+  /// No description provided for @courseStudySpeaker.
+  ///
+  /// In de, this message translates to:
+  /// **'Am Mikrofon'**
+  String get courseStudySpeaker;
+
+  /// No description provided for @courseStudyLegacyPractice.
+  ///
+  /// In de, this message translates to:
+  /// **'Schon im bisherigen Lernpfad geübt'**
+  String get courseStudyLegacyPractice;
+
+  /// No description provided for @courseStudyAssembleHint.
+  ///
+  /// In de, this message translates to:
+  /// **'Tippe die beiden Buchstaben in der richtigen Reihenfolge an.'**
+  String get courseStudyAssembleHint;
+
+  /// No description provided for @courseStudyCheckpointRetry.
+  ///
+  /// In de, this message translates to:
+  /// **'Offene Aufgaben noch einmal üben'**
+  String get courseStudyCheckpointRetry;
+
+  /// No description provided for @courseStudyCount.
+  ///
+  /// In de, this message translates to:
+  /// **'Aufgabe {current} von {total}'**
+  String courseStudyCount(int current, int total);
+
+  /// No description provided for @courseStudySource.
+  ///
+  /// In de, this message translates to:
+  /// **'Koreanischer Text'**
+  String get courseStudySource;
+
+  /// No description provided for @courseStudySilentPlay.
+  ///
+  /// In de, this message translates to:
+  /// **'Stumme Szenen ansehen'**
+  String get courseStudySilentPlay;
+
+  /// No description provided for @courseStudySceneDescription.
+  ///
+  /// In de, this message translates to:
+  /// **'Szenenbeschreibungen lesen'**
+  String get courseStudySceneDescription;
+
+  /// No description provided for @courseStudyMotionPause.
+  ///
+  /// In de, this message translates to:
+  /// **'Pause'**
+  String get courseStudyMotionPause;
+
+  /// No description provided for @courseStudyMotionResume.
+  ///
+  /// In de, this message translates to:
+  /// **'Fortsetzen'**
+  String get courseStudyMotionResume;
+
+  /// No description provided for @courseStudyMotionUnavailable.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Szenen konnten nicht abgespielt werden. Ihre Beschreibungen findest du in der Aufgabe.'**
+  String get courseStudyMotionUnavailable;
+
+  /// No description provided for @courseStudyExamples.
+  ///
+  /// In de, this message translates to:
+  /// **'Beispiele'**
+  String get courseStudyExamples;
+
+  /// No description provided for @courseStudySavedReview.
+  ///
+  /// In de, this message translates to:
+  /// **'Einheit bearbeitet'**
+  String get courseStudySavedReview;
+
+  /// No description provided for @courseStudyRetrySound.
+  ///
+  /// In de, this message translates to:
+  /// **'Aufnahme erneut abspielen'**
+  String get courseStudyRetrySound;
+
+  /// No description provided for @courseStudyCompletedPractice.
+  ///
+  /// In de, this message translates to:
+  /// **'Übung beendet'**
+  String get courseStudyCompletedPractice;
+
+  /// No description provided for @courseStudyCheckpointsScope.
+  ///
+  /// In de, this message translates to:
+  /// **'Offene Aufgaben vergleichst du selbst mit einem Beispiel. Dafür gibt es keine Bewertung.'**
+  String get courseStudyCheckpointsScope;
+
+  /// No description provided for @courseStudyStopAudio.
+  ///
+  /// In de, this message translates to:
+  /// **'Wiedergabe stoppen'**
+  String get courseStudyStopAudio;
+
+  /// No description provided for @courseStudyBuildSentence.
+  ///
+  /// In de, this message translates to:
+  /// **'Sätze aus dieser Lektion bauen'**
+  String get courseStudyBuildSentence;
+
+  /// No description provided for @courseReadFirst.
+  ///
+  /// In de, this message translates to:
+  /// **'Lies das Wort zuerst selbst laut.'**
+  String get courseReadFirst;
+
+  /// No description provided for @courseReadModelFirst.
+  ///
+  /// In de, this message translates to:
+  /// **'Hör zuerst zu. Sprich das Wort dann nach.'**
+  String get courseReadModelFirst;
+
+  /// No description provided for @courseCheckReading.
+  ///
+  /// In de, this message translates to:
+  /// **'Aussprache vergleichen'**
+  String get courseCheckReading;
+
+  /// No description provided for @fiveTabsCollected.
+  ///
+  /// In de, this message translates to:
+  /// **'Gesammelt'**
+  String get fiveTabsCollected;
+
+  /// No description provided for @fiveTabsBojagiReady.
+  ///
+  /// In de, this message translates to:
+  /// **'Bojagi bereit'**
+  String get fiveTabsBojagiReady;
+
+  /// No description provided for @fiveTabsPreview.
+  ///
+  /// In de, this message translates to:
+  /// **'Vorschau'**
+  String get fiveTabsPreview;
+
+  /// No description provided for @fiveTabsStillOpen.
+  ///
+  /// In de, this message translates to:
+  /// **'Noch offen'**
+  String get fiveTabsStillOpen;
+
+  /// No description provided for @fiveTabsCollectionChest.
+  ///
+  /// In de, this message translates to:
+  /// **'Sammeltruhe · Geschenk auspacken'**
+  String get fiveTabsCollectionChest;
+
+  /// No description provided for @fiveTabsOpenGroup.
+  ///
+  /// In de, this message translates to:
+  /// **'Gruppe öffnen'**
+  String get fiveTabsOpenGroup;
+
+  /// No description provided for @fiveTabsConstructionStage.
+  ///
+  /// In de, this message translates to:
+  /// **'Baustufe {stage}'**
+  String fiveTabsConstructionStage(int stage);
+
+  /// No description provided for @hanokRuinGateTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Das Tor steht wieder'**
+  String get hanokRuinGateTitle;
+
+  /// No description provided for @hanokRuinGateBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Dokkaebi hat es aufgebaut. Nur der Riegel sitzt noch schief.'**
+  String get hanokRuinGateBody;
+
+  /// No description provided for @hanokRuinGateNote.
+  ///
+  /// In de, this message translates to:
+  /// **'Dieses Gehöft ist eine Erinnerung. Das echte Ildu Gotaek steht bis heute in Hamyang.'**
+  String get hanokRuinGateNote;
+
+  /// No description provided for @hanokRuinGateAction.
+  ///
+  /// In de, this message translates to:
+  /// **'Tor öffnen'**
+  String get hanokRuinGateAction;
+
+  /// No description provided for @hanokRuinDeskTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Das alte Buch'**
+  String get hanokRuinDeskTitle;
+
+  /// No description provided for @hanokRuinDeskBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Auf dem Pult liegt ein Buch. Seine Schrift ist verschwunden.'**
+  String get hanokRuinDeskBody;
+
+  /// No description provided for @hanokRuinDeskAction.
+  ///
+  /// In de, this message translates to:
+  /// **'Buch öffnen'**
+  String get hanokRuinDeskAction;
+
+  /// No description provided for @hanokRuinBookScene.
+  ///
+  /// In de, this message translates to:
+  /// **'Ein altes, leeres Buch'**
+  String get hanokRuinBookScene;
+
+  /// No description provided for @hanokRuinLettersTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Setz das erste Zeichen ein'**
+  String get hanokRuinLettersTitle;
+
+  /// No description provided for @hanokRuinLetterCircle.
+  ///
+  /// In de, this message translates to:
+  /// **'Kreis, stummer Anlaut'**
+  String get hanokRuinLetterCircle;
+
+  /// No description provided for @hanokRuinLetterVowel.
+  ///
+  /// In de, this message translates to:
+  /// **'Vokal a'**
+  String get hanokRuinLetterVowel;
+
+  /// No description provided for @hanokRuinSyllableTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'„아!“'**
+  String get hanokRuinSyllableTitle;
+
+  /// No description provided for @hanokRuinSyllableBody.
+  ///
+  /// In de, this message translates to:
+  /// **'So klingt das erste Zeichen: a, wie in „Tag“. Das Buch erinnert sich wieder.'**
+  String get hanokRuinSyllableBody;
+
+  /// No description provided for @hanokRuinSyllableAction.
+  ///
+  /// In de, this message translates to:
+  /// **'Weiter'**
+  String get hanokRuinSyllableAction;
+
+  /// No description provided for @hanokRuinStonesTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Erst wird aufgeräumt'**
+  String get hanokRuinStonesTitle;
+
+  /// No description provided for @hanokRuinStonesBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Dokkaebi packt mit an. Was noch etwas taugt, hebt ihr auf.'**
+  String get hanokRuinStonesBody;
+
+  /// No description provided for @hanokRuinStonesAction.
+  ///
+  /// In de, this message translates to:
+  /// **'Steine aussuchen'**
+  String get hanokRuinStonesAction;
+
+  /// No description provided for @hanokRuinWeedsTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Sortiert und gestapelt'**
+  String get hanokRuinWeedsTitle;
+
+  /// No description provided for @hanokRuinWeedsTerm.
+  ///
+  /// In de, this message translates to:
+  /// **'Stein'**
+  String get hanokRuinWeedsTerm;
+
+  /// No description provided for @hanokRuinWeedsBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Steine, Ziegel und Holz bleiben im Hof. Ihr braucht sie noch.'**
+  String get hanokRuinWeedsBody;
+
+  /// No description provided for @hanokRuinWeedsAction.
+  ///
+  /// In de, this message translates to:
+  /// **'Gras schneiden'**
+  String get hanokRuinWeedsAction;
+
+  /// No description provided for @hanokRuinSweepTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Bauplatz kommt zum Vorschein'**
+  String get hanokRuinSweepTitle;
+
+  /// No description provided for @hanokRuinSweepTerm.
+  ///
+  /// In de, this message translates to:
+  /// **'Gras, Unkraut'**
+  String get hanokRuinSweepTerm;
+
+  /// No description provided for @hanokRuinSweepBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Unter dem Gras lag der Platz für ein ganzes Haus.'**
+  String get hanokRuinSweepBody;
+
+  /// No description provided for @hanokRuinSweepAction.
+  ///
+  /// In de, this message translates to:
+  /// **'Hof fegen'**
+  String get hanokRuinSweepAction;
+
+  /// No description provided for @hanokRuinCleanTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Hof ist sauber'**
+  String get hanokRuinCleanTitle;
+
+  /// No description provided for @hanokRuinCleanTerm.
+  ///
+  /// In de, this message translates to:
+  /// **'Hof'**
+  String get hanokRuinCleanTerm;
+
+  /// No description provided for @hanokRuinCleanBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Jetzt kann hier etwas Neues stehen.'**
+  String get hanokRuinCleanBody;
+
+  /// No description provided for @hanokRuinCleanAction.
+  ///
+  /// In de, this message translates to:
+  /// **'Zur ersten Lektion'**
+  String get hanokRuinCleanAction;
+
+  /// No description provided for @hanokRuinMaterial1Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Pflöcke und Strohseil'**
+  String get hanokRuinMaterial1Title;
+
+  /// No description provided for @hanokRuinMaterial1Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Damit steckst du ab, wo die Räume liegen.'**
+  String get hanokRuinMaterial1Body;
+
+  /// No description provided for @hanokRuinMaterial2Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Steine für den Unterbau'**
+  String get hanokRuinMaterial2Title;
+
+  /// No description provided for @hanokRuinMaterial2Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie heben das Haus über den Hof.'**
+  String get hanokRuinMaterial2Body;
+
+  /// No description provided for @hanokRuinMaterial3Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Steine für die Stützen'**
+  String get hanokRuinMaterial3Title;
+
+  /// No description provided for @hanokRuinMaterial3Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Unter jeder Holzstütze liegt später einer davon.'**
+  String get hanokRuinMaterial3Body;
+
+  /// No description provided for @hanokRuinMaterial4Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Ein Stamm auf Böcken'**
+  String get hanokRuinMaterial4Title;
+
+  /// No description provided for @hanokRuinMaterial4Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sein Fuß wird Stück für Stück dem Stein angepasst.'**
+  String get hanokRuinMaterial4Body;
+
+  /// No description provided for @hanokRuinMaterial5Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Stämme für die Stützen'**
+  String get hanokRuinMaterial5Title;
+
+  /// No description provided for @hanokRuinMaterial5Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie sind geschält und liegen trocken auf Balken.'**
+  String get hanokRuinMaterial5Body;
+
+  /// No description provided for @hanokRuinMaterial6Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Balken mit Zapfen'**
+  String get hanokRuinMaterial6Title;
+
+  /// No description provided for @hanokRuinMaterial6Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie greifen in die Stützen und halten sie zusammen.'**
+  String get hanokRuinMaterial6Body;
+
+  /// No description provided for @hanokRuinMaterial7Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Firstbalken'**
+  String get hanokRuinMaterial7Title;
+
+  /// No description provided for @hanokRuinMaterial7Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit weißem Tuch umwickelt wartet er auf seinen Platz ganz oben.'**
+  String get hanokRuinMaterial7Body;
+
+  /// No description provided for @hanokRuinMaterial8Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Dünne Stämme für das Dach'**
+  String get hanokRuinMaterial8Title;
+
+  /// No description provided for @hanokRuinMaterial8Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie werden zu Dachsparren.'**
+  String get hanokRuinMaterial8Body;
+
+  /// No description provided for @hanokRuinMaterial9Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Bretter und Matten'**
+  String get hanokRuinMaterial9Title;
+
+  /// No description provided for @hanokRuinMaterial9Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie schließen das Dach von oben.'**
+  String get hanokRuinMaterial9Body;
+
+  /// No description provided for @hanokRuinMaterial10Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Erde für das Dach'**
+  String get hanokRuinMaterial10Title;
+
+  /// No description provided for @hanokRuinMaterial10Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie kommt unter die Ziegel.'**
+  String get hanokRuinMaterial10Body;
+
+  /// No description provided for @hanokRuinMaterial11Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Neue Dachziegel'**
+  String get hanokRuinMaterial11Title;
+
+  /// No description provided for @hanokRuinMaterial11Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Jetzt wird das Dach dicht.'**
+  String get hanokRuinMaterial11Body;
+
+  /// No description provided for @hanokRuinMaterial12Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Lehm mit Stroh'**
+  String get hanokRuinMaterial12Title;
+
+  /// No description provided for @hanokRuinMaterial12Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Daraus werden die Wände.'**
+  String get hanokRuinMaterial12Body;
+
+  /// No description provided for @hanokRuinMaterial13Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Flache Steine'**
+  String get hanokRuinMaterial13Title;
+
+  /// No description provided for @hanokRuinMaterial13Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie kommen unter den Boden der Zimmer.'**
+  String get hanokRuinMaterial13Body;
+
+  /// No description provided for @hanokRuinMaterial14Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Dielen aus Holz'**
+  String get hanokRuinMaterial14Title;
+
+  /// No description provided for @hanokRuinMaterial14Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie werden zum offenen Boden, auf dem man sitzt.'**
+  String get hanokRuinMaterial14Body;
+
+  /// No description provided for @hanokRuinMaterial15Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Türen mit Papier'**
+  String get hanokRuinMaterial15Title;
+
+  /// No description provided for @hanokRuinMaterial15Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Durch das Papier kommt weiches Licht ins Zimmer.'**
+  String get hanokRuinMaterial15Body;
+
+  /// No description provided for @hanokRuinMaterial16Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Namenstafel'**
+  String get hanokRuinMaterial16Title;
+
+  /// No description provided for @hanokRuinMaterial16Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie kommt als Letztes an das Haus.'**
+  String get hanokRuinMaterial16Body;
+
+  /// No description provided for @hanokRuinPay.
+  ///
+  /// In de, this message translates to:
+  /// **'Für {cost} {coin} holen'**
+  String hanokRuinPay(int cost, String coin);
+
+  /// No description provided for @hanokRuinCoinName.
+  ///
+  /// In de, this message translates to:
+  /// **'Yeopjeon'**
+  String get hanokRuinCoinName;
+
+  /// No description provided for @hanokRuinNextMaterial.
+  ///
+  /// In de, this message translates to:
+  /// **'Nächstes Material'**
+  String get hanokRuinNextMaterial;
+
+  /// No description provided for @hanokRuinStudy.
+  ///
+  /// In de, this message translates to:
+  /// **'Nächste Lektion'**
+  String get hanokRuinStudy;
+
+  /// No description provided for @hanokRuinStudyHint.
+  ///
+  /// In de, this message translates to:
+  /// **'Die nächste Bauphase wartet in deinem Lernbuch.'**
+  String get hanokRuinStudyHint;
+
+  /// No description provided for @hanokRuinWallGo.
+  ///
+  /// In de, this message translates to:
+  /// **'Zur Hofmauer'**
+  String get hanokRuinWallGo;
+
+  /// No description provided for @hanokRuinWall1Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Eine Lücke in der Mauer'**
+  String get hanokRuinWall1Title;
+
+  /// No description provided for @hanokRuinWall1Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Das Haus steht. Die Mauer daneben ist noch eingestürzt.'**
+  String get hanokRuinWall1Body;
+
+  /// No description provided for @hanokRuinWall1Action.
+  ///
+  /// In de, this message translates to:
+  /// **'Steine herbringen'**
+  String get hanokRuinWall1Action;
+
+  /// No description provided for @hanokRuinWall2Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Stein auf Stein'**
+  String get hanokRuinWall2Title;
+
+  /// No description provided for @hanokRuinWall2Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Das sind die Steine vom ersten Tag. Du hast sie selbst aufgehoben.'**
+  String get hanokRuinWall2Body;
+
+  /// No description provided for @hanokRuinWall2Action.
+  ///
+  /// In de, this message translates to:
+  /// **'Weiter mauern'**
+  String get hanokRuinWall2Action;
+
+  /// No description provided for @hanokRuinWall3Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Hof ist wieder ein Hof'**
+  String get hanokRuinWall3Title;
+
+  /// No description provided for @hanokRuinWall3Term.
+  ///
+  /// In de, this message translates to:
+  /// **'Steinmauer'**
+  String get hanokRuinWall3Term;
+
+  /// No description provided for @hanokRuinWall3Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Als Nächstes: 창고, der Speicher. Auch dort wird zuerst aufgeräumt.'**
+  String get hanokRuinWall3Body;
+
+  /// No description provided for @hanokRuinEstate.
+  ///
+  /// In de, this message translates to:
+  /// **'Ganzes Gehöft'**
+  String get hanokRuinEstate;
+
+  /// No description provided for @hanokRuinEstateBack.
+  ///
+  /// In de, this message translates to:
+  /// **'Zurück zum Hof'**
+  String get hanokRuinEstateBack;
+
+  /// No description provided for @hanokRuinValleyScene.
+  ///
+  /// In de, this message translates to:
+  /// **'Das Tal: Reisfelder, Strohdachhäuser und Berge um das zerstörte Gehöft'**
+  String get hanokRuinValleyScene;
+
+  /// No description provided for @hanokRuinPlotScene.
+  ///
+  /// In de, this message translates to:
+  /// **'Das Gehöft von oben: elf Plätze, nur das Tor steht von Anfang an'**
+  String get hanokRuinPlotScene;
+
+  /// No description provided for @hanokRuinPlotGate.
+  ///
+  /// In de, this message translates to:
+  /// **'Steht wieder. Nur der Riegel sitzt noch schief.'**
+  String get hanokRuinPlotGate;
+
+  /// No description provided for @hanokRuinPlotStart.
+  ///
+  /// In de, this message translates to:
+  /// **'Hier fängst du an.'**
+  String get hanokRuinPlotStart;
+
+  /// No description provided for @hanokRuinPlotBuilding.
+  ///
+  /// In de, this message translates to:
+  /// **'Hier baust du gerade.'**
+  String get hanokRuinPlotBuilding;
+
+  /// No description provided for @hanokRuinPlotDone.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein erstes Haus steht.'**
+  String get hanokRuinPlotDone;
+
+  /// No description provided for @hanokRuinPlotStages.
+  ///
+  /// In de, this message translates to:
+  /// **'{count} von {total} Bauphasen'**
+  String hanokRuinPlotStages(int count, int total);
+
+  /// No description provided for @hanokRuinPlotEmpty.
+  ///
+  /// In de, this message translates to:
+  /// **'Platz {number} von {total}. Hier liegen nur noch Steine.'**
+  String hanokRuinPlotEmpty(int number, int total);
+
+  /// No description provided for @hanokRuinRoom.
+  ///
+  /// In de, this message translates to:
+  /// **'Ins Studierzimmer'**
+  String get hanokRuinRoom;
+
+  /// No description provided for @hanokRuinNameGate.
+  ///
+  /// In de, this message translates to:
+  /// **'Soteuldaemun'**
+  String get hanokRuinNameGate;
+
+  /// No description provided for @hanokRuinNameSarangchae.
+  ///
+  /// In de, this message translates to:
+  /// **'Sarangchae'**
+  String get hanokRuinNameSarangchae;
+
+  /// No description provided for @hanokRuinNameChanggo.
+  ///
+  /// In de, this message translates to:
+  /// **'Changgo'**
+  String get hanokRuinNameChanggo;
+
+  /// No description provided for @hanokRuinNameJungmunganchae.
+  ///
+  /// In de, this message translates to:
+  /// **'Jungmunganchae'**
+  String get hanokRuinNameJungmunganchae;
+
+  /// No description provided for @hanokRuinNameAraechae.
+  ///
+  /// In de, this message translates to:
+  /// **'Araechae'**
+  String get hanokRuinNameAraechae;
+
+  /// No description provided for @hanokRuinNameSouthPrivy.
+  ///
+  /// In de, this message translates to:
+  /// **'Südlicher Abort'**
+  String get hanokRuinNameSouthPrivy;
+
+  /// No description provided for @hanokRuinNameAnchae.
+  ///
+  /// In de, this message translates to:
+  /// **'Anchae'**
+  String get hanokRuinNameAnchae;
+
+  /// No description provided for @hanokRuinNameAnchaeStore.
+  ///
+  /// In de, this message translates to:
+  /// **'Speicher der Anchae'**
+  String get hanokRuinNameAnchaeStore;
+
+  /// No description provided for @hanokRuinNameNorthPrivy.
+  ///
+  /// In de, this message translates to:
+  /// **'Nördlicher Abort'**
+  String get hanokRuinNameNorthPrivy;
+
+  /// No description provided for @hanokRuinNameGotganchae.
+  ///
+  /// In de, this message translates to:
+  /// **'Gotganchae'**
+  String get hanokRuinNameGotganchae;
+
+  /// No description provided for @hanokRuinNameAnsarangchae.
+  ///
+  /// In de, this message translates to:
+  /// **'Ansarangchae'**
+  String get hanokRuinNameAnsarangchae;
+
+  /// No description provided for @hanokRuinNameSadang.
+  ///
+  /// In de, this message translates to:
+  /// **'Sadang'**
+  String get hanokRuinNameSadang;
+
+  /// No description provided for @hanokBuildLine01.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit steckst du die Räume deines Hauses ab.'**
+  String get hanokBuildLine01;
+
+  /// No description provided for @hanokBuildLine02.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit baust du den steinernen Unterbau.'**
+  String get hanokBuildLine02;
+
+  /// No description provided for @hanokBuildLine03.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit legst du die Fundamentsteine.'**
+  String get hanokBuildLine03;
+
+  /// No description provided for @hanokBuildLine04.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit passt du die Holzstützen an die Steine an.'**
+  String get hanokBuildLine04;
+
+  /// No description provided for @hanokBuildLine05.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit stellst du die Holzstützen auf.'**
+  String get hanokBuildLine05;
+
+  /// No description provided for @hanokBuildLine06.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit verbindest du die Stützen mit Balken.'**
+  String get hanokBuildLine06;
+
+  /// No description provided for @hanokBuildLine07.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit richtest du den Firstbalken auf.'**
+  String get hanokBuildLine07;
+
+  /// No description provided for @hanokBuildLine08.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit bringst du die Dachsparren an.'**
+  String get hanokBuildLine08;
+
+  /// No description provided for @hanokBuildLine09.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit verlegst du die Unterlage für die Dachziegel.'**
+  String get hanokBuildLine09;
+
+  /// No description provided for @hanokBuildLine10.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit kommt die Erdschicht aufs Dach.'**
+  String get hanokBuildLine10;
+
+  /// No description provided for @hanokBuildLine11.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit deckst du das Dach mit Ziegeln.'**
+  String get hanokBuildLine11;
+
+  /// No description provided for @hanokBuildLine12.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit ziehst du die Lehmwände hoch.'**
+  String get hanokBuildLine12;
+
+  /// No description provided for @hanokBuildLine13.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit bekommt dein Haus eine Fußbodenheizung.'**
+  String get hanokBuildLine13;
+
+  /// No description provided for @hanokBuildLine14.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit bekommt dein Haus einen Platz zum Ausruhen.'**
+  String get hanokBuildLine14;
+
+  /// No description provided for @hanokBuildLine15.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit setzt du Türen und Fenster ein.'**
+  String get hanokBuildLine15;
+
+  /// No description provided for @hanokBuildLine16.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit stellst du dein Sarangchae fertig.'**
+  String get hanokBuildLine16;
+
+  /// No description provided for @hanokMomentTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Das wartet jetzt auf dich'**
+  String get hanokMomentTitle;
+
+  /// No description provided for @hanokMomentBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Das Material liegt im Hof bereit. In deinem Hanok baust du damit weiter.'**
+  String get hanokMomentBody;
+
+  /// No description provided for @hanokVoicePrompt.
+  ///
+  /// In de, this message translates to:
+  /// **'Sprich das Wort nach oder hör einfach zu. Beides zählt.'**
+  String get hanokVoicePrompt;
+
+  /// No description provided for @hanokVoiceSaid.
+  ///
+  /// In de, this message translates to:
+  /// **'Ich hab’s gesagt'**
+  String get hanokVoiceSaid;
+
+  /// No description provided for @hanokVoiceListenOnly.
+  ///
+  /// In de, this message translates to:
+  /// **'Nur zuhören'**
+  String get hanokVoiceListenOnly;
+
+  /// No description provided for @hanokVoiceNoSound.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Ton ist gerade nicht verfügbar. Du kannst trotzdem weitermachen.'**
+  String get hanokVoiceNoSound;
+
+  /// No description provided for @hanokRuinStudyFirst.
+  ///
+  /// In de, this message translates to:
+  /// **'Weiterlernen'**
+  String get hanokRuinStudyFirst;
+
+  /// No description provided for @hanokRuinPayThem.
+  ///
+  /// In de, this message translates to:
+  /// **'Für {cost} {coin} holen'**
+  String hanokRuinPayThem(int cost, String coin);
+
+  /// No description provided for @hanokRuinWakeTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'TalSunbi ist wach'**
+  String get hanokRuinWakeTitle;
+
+  /// No description provided for @hanokRuinWakeBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Dokkaebis alter Freund hat lange in diesem Buch geschlafen.'**
+  String get hanokRuinWakeBody;
+
+  /// No description provided for @hanokRuinWakeAction.
+  ///
+  /// In de, this message translates to:
+  /// **'Zurück in den Hof'**
+  String get hanokRuinWakeAction;
+
+  /// No description provided for @travelerTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Wähle deine Reisefigur'**
+  String get travelerTitle;
+
+  /// No description provided for @travelerWomen.
+  ///
+  /// In de, this message translates to:
+  /// **'Frauen'**
+  String get travelerWomen;
+
+  /// No description provided for @travelerMen.
+  ///
+  /// In de, this message translates to:
+  /// **'Männer'**
+  String get travelerMen;
+
+  /// No description provided for @travelerHint.
+  ///
+  /// In de, this message translates to:
+  /// **'Wer reist für dich mit? Tippe auf ein Bild.'**
+  String get travelerHint;
+
+  /// No description provided for @travelerStart.
+  ///
+  /// In de, this message translates to:
+  /// **'Reise beginnen'**
+  String get travelerStart;
+
+  /// No description provided for @travelerProfileEntry.
+  ///
+  /// In de, this message translates to:
+  /// **'Reisefigur'**
+  String get travelerProfileEntry;
+
+  /// No description provided for @travelerMagnolia.
+  ///
+  /// In de, this message translates to:
+  /// **'Cremefarbene Jacke mit gestickten Blüten, weinroter Rock'**
+  String get travelerMagnolia;
+
+  /// No description provided for @travelerWillow.
+  ///
+  /// In de, this message translates to:
+  /// **'Helle Jacke mit grünen Bündchen, grüner Rock'**
+  String get travelerWillow;
+
+  /// No description provided for @travelerRiver.
+  ///
+  /// In de, this message translates to:
+  /// **'Hellblaue Jacke, dunkelvioletter Rock'**
+  String get travelerRiver;
+
+  /// No description provided for @travelerAzalea.
+  ///
+  /// In de, this message translates to:
+  /// **'Korallenrote Jacke mit gestickten Blüten, rosa Rock'**
+  String get travelerAzalea;
+
+  /// No description provided for @travelerPersimmon.
+  ///
+  /// In de, this message translates to:
+  /// **'Ockerfarbene Jacke mit gestickten Blüten, rostroter Rock'**
+  String get travelerPersimmon;
+
+  /// No description provided for @travelerPlumBlossom.
+  ///
+  /// In de, this message translates to:
+  /// **'Fliederfarbene Jacke mit gestickten Blüten, violetter Rock'**
+  String get travelerPlumBlossom;
+
+  /// No description provided for @travelerPine.
+  ///
+  /// In de, this message translates to:
+  /// **'Dunkelgrüner Mantel mit weiten Ärmeln, helle Hose'**
+  String get travelerPine;
+
+  /// No description provided for @travelerMidnight.
+  ///
+  /// In de, this message translates to:
+  /// **'Dunkelblauer Mantel, helle Hose'**
+  String get travelerMidnight;
+
+  /// No description provided for @travelerMaple.
+  ///
+  /// In de, this message translates to:
+  /// **'Rostroter Mantel, helle Hose, sitzt auf einer Holzbank'**
+  String get travelerMaple;
+
+  /// No description provided for @travelerHarvest.
+  ///
+  /// In de, this message translates to:
+  /// **'Ockerfarbene Weste über blauer Jacke, braune Hose'**
+  String get travelerHarvest;
+
+  /// No description provided for @travelerReed.
+  ///
+  /// In de, this message translates to:
+  /// **'Sandfarbener Mantel mit weiten Ärmeln, graue Hose'**
+  String get travelerReed;
+
+  /// No description provided for @travelerMoonrise.
+  ///
+  /// In de, this message translates to:
+  /// **'Pflaumenfarbener Mantel und schwarzer Hut mit breiter Krempe'**
+  String get travelerMoonrise;
+
+  /// No description provided for @hanokChanggoVinesTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Hier soll der Speicher hin'**
+  String get hanokChanggoVinesTitle;
+
+  /// No description provided for @hanokChanggoVinesBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Ranken haben alles überwuchert. Zieht alle zusammen!'**
+  String get hanokChanggoVinesBody;
+
+  /// No description provided for @hanokChanggoVinesButton.
+  ///
+  /// In de, this message translates to:
+  /// **'Kräftig ziehen'**
+  String get hanokChanggoVinesButton;
+
+  /// No description provided for @hanokChanggoStonesTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Alle auf dem Hosenboden!'**
+  String get hanokChanggoStonesTitle;
+
+  /// No description provided for @hanokChanggoStonesGloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Ranke'**
+  String get hanokChanggoStonesGloss;
+
+  /// No description provided for @hanokChanggoStonesBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Ranken sind weg. Darunter liegen Steine.'**
+  String get hanokChanggoStonesBody;
+
+  /// No description provided for @hanokChanggoStonesButton.
+  ///
+  /// In de, this message translates to:
+  /// **'Steine umdrehen'**
+  String get hanokChanggoStonesButton;
+
+  /// No description provided for @hanokChanggoGroundTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Hier wohnt schon jemand'**
+  String get hanokChanggoGroundTitle;
+
+  /// No description provided for @hanokChanggoGroundGloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Kröte'**
+  String get hanokChanggoGroundGloss;
+
+  /// No description provided for @hanokChanggoGroundBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Kröte will nicht weg. Sie bekommt einen Platz im Schatten.'**
+  String get hanokChanggoGroundBody;
+
+  /// No description provided for @hanokChanggoGroundButton.
+  ///
+  /// In de, this message translates to:
+  /// **'Boden feststampfen'**
+  String get hanokChanggoGroundButton;
+
+  /// No description provided for @hanokChanggoReadyTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Boden ist fest'**
+  String get hanokChanggoReadyTitle;
+
+  /// No description provided for @hanokChanggoReadyGloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Bauplatz'**
+  String get hanokChanggoReadyGloss;
+
+  /// No description provided for @hanokChanggoReadyBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Jetzt kann hier gebaut werden.'**
+  String get hanokChanggoReadyBody;
+
+  /// No description provided for @hanokChanggoSignsTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Schilder sind durcheinander'**
+  String get hanokChanggoSignsTitle;
+
+  /// No description provided for @hanokChanggoSignsBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Dokkaebi hat sie geschrieben. Bring die Silben in die richtige Reihenfolge.'**
+  String get hanokChanggoSignsBody;
+
+  /// No description provided for @hanokChanggoSignsMeaning.
+  ///
+  /// In de, this message translates to:
+  /// **'Auf dem Schild soll stehen: {gloss}'**
+  String hanokChanggoSignsMeaning(String gloss);
+
+  /// No description provided for @hanokChanggoSignsAgain.
+  ///
+  /// In de, this message translates to:
+  /// **'Hör noch einmal hin. Welche Silbe kommt zuerst?'**
+  String get hanokChanggoSignsAgain;
+
+  /// No description provided for @hanokChanggoSignWood.
+  ///
+  /// In de, this message translates to:
+  /// **'Holz, Baum'**
+  String get hanokChanggoSignWood;
+
+  /// No description provided for @hanokChanggoSignTool.
+  ///
+  /// In de, this message translates to:
+  /// **'Werkzeug'**
+  String get hanokChanggoSignTool;
+
+  /// No description provided for @hanokChanggoSignFloor.
+  ///
+  /// In de, this message translates to:
+  /// **'Holzboden'**
+  String get hanokChanggoSignFloor;
+
+  /// No description provided for @hanokChanggoMaterial1Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Ein Haufen Feldsteine'**
+  String get hanokChanggoMaterial1Title;
+
+  /// No description provided for @hanokChanggoMaterial1Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Jeder sieht anders aus. Sie kommen so in den Sockel, wie sie sind.'**
+  String get hanokChanggoMaterial1Body;
+
+  /// No description provided for @hanokChanggoResult1Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Steine, wie sie sind'**
+  String get hanokChanggoResult1Title;
+
+  /// No description provided for @hanokChanggoResult1Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'unbehauener Stein'**
+  String get hanokChanggoResult1Gloss;
+
+  /// No description provided for @hanokChanggoResult1Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Unbehauene Steine fassen einen langen, niedrigen Sockel ein.'**
+  String get hanokChanggoResult1Body;
+
+  /// No description provided for @hanokChanggoMaterial2Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Vierzehn Stützen'**
+  String get hanokChanggoMaterial2Title;
+
+  /// No description provided for @hanokChanggoMaterial2Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sieben kommen nach vorn, sieben nach hinten.'**
+  String get hanokChanggoMaterial2Body;
+
+  /// No description provided for @hanokChanggoResult2Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Stützen in zwei Reihen'**
+  String get hanokChanggoResult2Title;
+
+  /// No description provided for @hanokChanggoResult2Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Holzstütze'**
+  String get hanokChanggoResult2Gloss;
+
+  /// No description provided for @hanokChanggoResult2Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Vierzehn Stützen teilen das Haus in sechs Felder.'**
+  String get hanokChanggoResult2Body;
+
+  /// No description provided for @hanokChanggoMaterial3Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Lange und kurze Hölzer'**
+  String get hanokChanggoMaterial3Title;
+
+  /// No description provided for @hanokChanggoMaterial3Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Aus den langen werden Pfetten, aus den kurzen Balken.'**
+  String get hanokChanggoMaterial3Body;
+
+  /// No description provided for @hanokChanggoResult3Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Alles hängt zusammen'**
+  String get hanokChanggoResult3Title;
+
+  /// No description provided for @hanokChanggoResult3Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Pfette'**
+  String get hanokChanggoResult3Gloss;
+
+  /// No description provided for @hanokChanggoResult3Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Pfetten werden später das lange Dach tragen.'**
+  String get hanokChanggoResult3Body;
+
+  /// No description provided for @hanokChanggoMaterial4Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Bündel von Dachsparren'**
+  String get hanokChanggoMaterial4Title;
+
+  /// No description provided for @hanokChanggoMaterial4Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Dafür taugen nur dünne, gerade Stämme.'**
+  String get hanokChanggoMaterial4Body;
+
+  /// No description provided for @hanokChanggoResult4Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Das Dach reicht weiter'**
+  String get hanokChanggoResult4Title;
+
+  /// No description provided for @hanokChanggoResult4Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Dachüberstand'**
+  String get hanokChanggoResult4Gloss;
+
+  /// No description provided for @hanokChanggoResult4Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Sparren ragen über die Wand hinaus und halten den Regen ab.'**
+  String get hanokChanggoResult4Body;
+
+  /// No description provided for @hanokChanggoMaterial5Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Breite Bretter'**
+  String get hanokChanggoMaterial5Title;
+
+  /// No description provided for @hanokChanggoMaterial5Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie werden dicht an dicht auf die Sparren gelegt.'**
+  String get hanokChanggoMaterial5Body;
+
+  /// No description provided for @hanokChanggoResult5Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Brett für Brett wird es dunkler'**
+  String get hanokChanggoResult5Title;
+
+  /// No description provided for @hanokChanggoResult5Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Dachschalung'**
+  String get hanokChanggoResult5Gloss;
+
+  /// No description provided for @hanokChanggoResult5Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Bretter tragen später die Dachziegel.'**
+  String get hanokChanggoResult5Body;
+
+  /// No description provided for @hanokChanggoMaterial6Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Neue Ziegel fürs Dach'**
+  String get hanokChanggoMaterial6Title;
+
+  /// No description provided for @hanokChanggoMaterial6Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Reihe für Reihe decken sie das lange Dach.'**
+  String get hanokChanggoMaterial6Body;
+
+  /// No description provided for @hanokChanggoResult6Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Die höchste Linie des Dachs'**
+  String get hanokChanggoResult6Title;
+
+  /// No description provided for @hanokChanggoResult6Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Dachfirst'**
+  String get hanokChanggoResult6Gloss;
+
+  /// No description provided for @hanokChanggoResult6Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Wo sich beide Dachflächen treffen, liegt der First.'**
+  String get hanokChanggoResult6Body;
+
+  /// No description provided for @hanokChanggoMaterial7Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Bretter, Latten und Stroh'**
+  String get hanokChanggoMaterial7Title;
+
+  /// No description provided for @hanokChanggoMaterial7Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Drei Seiten werden geschlossen, vorn bleibt es offen.'**
+  String get hanokChanggoMaterial7Body;
+
+  /// No description provided for @hanokChanggoResult7Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Drei Seiten sind zu'**
+  String get hanokChanggoResult7Title;
+
+  /// No description provided for @hanokChanggoResult7Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Bretterwand'**
+  String get hanokChanggoResult7Gloss;
+
+  /// No description provided for @hanokChanggoResult7Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Hinten Bretter, an den Seiten Lehm und Kalkputz.'**
+  String get hanokChanggoResult7Body;
+
+  /// No description provided for @hanokChanggoMaterial8Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Zwölf Türflügel'**
+  String get hanokChanggoMaterial8Title;
+
+  /// No description provided for @hanokChanggoMaterial8Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie sind aus Brettern gebaut und haben Griffe aus Eisen.'**
+  String get hanokChanggoMaterial8Body;
+
+  /// No description provided for @hanokChanggoResult8Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein Speicher ist fertig'**
+  String get hanokChanggoResult8Title;
+
+  /// No description provided for @hanokChanggoResult8Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Brettertür'**
+  String get hanokChanggoResult8Gloss;
+
+  /// No description provided for @hanokChanggoResult8Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sechs Felder, zwölf Türflügel. Jetzt lässt sich alles schließen.'**
+  String get hanokChanggoResult8Body;
+
+  /// No description provided for @hanokChanggoBoxTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Da stand eben eine Kiste'**
+  String get hanokChanggoBoxTitle;
+
+  /// No description provided for @hanokChanggoBoxBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie war mit einer Schnur verknotet. Wer sie hingestellt hat, weißt du nicht.'**
+  String get hanokChanggoBoxBody;
+
+  /// No description provided for @hanokChanggoBoxButton.
+  ///
+  /// In de, this message translates to:
+  /// **'Nur das notieren'**
+  String get hanokChanggoBoxButton;
+
+  /// No description provided for @hanokChanggoOpen.
+  ///
+  /// In de, this message translates to:
+  /// **'Speicher öffnen'**
+  String get hanokChanggoOpen;
+
+  /// No description provided for @hanokChanggoPouchTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Ein leerer Beutel'**
+  String get hanokChanggoPouchTitle;
+
+  /// No description provided for @hanokChanggoPouchBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Dokkaebi weiß selbst nicht, warum er ihn behalten muss. Jetzt liegt er in seinem Fach.'**
+  String get hanokChanggoPouchBody;
+
+  /// No description provided for @hanokChanggoPouchButton.
+  ///
+  /// In de, this message translates to:
+  /// **'Gut aufbewahren'**
+  String get hanokChanggoPouchButton;
+
+  /// No description provided for @hanokChanggoWall1Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Eine Kröte im Weg'**
+  String get hanokChanggoWall1Title;
+
+  /// No description provided for @hanokChanggoWall1Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Hier soll die Mauer hin. Die Kröte bleibt sitzen.'**
+  String get hanokChanggoWall1Body;
+
+  /// No description provided for @hanokChanggoWall1Button.
+  ///
+  /// In de, this message translates to:
+  /// **'Steine setzen'**
+  String get hanokChanggoWall1Button;
+
+  /// No description provided for @hanokChanggoWall2Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Hier bleibt ein Loch'**
+  String get hanokChanggoWall2Title;
+
+  /// No description provided for @hanokChanggoWall2Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Ein flacher Stein liegt jetzt über der Kröte wie ein Dach.'**
+  String get hanokChanggoWall2Body;
+
+  /// No description provided for @hanokChanggoWall2Button.
+  ///
+  /// In de, this message translates to:
+  /// **'Lücken füllen'**
+  String get hanokChanggoWall2Button;
+
+  /// No description provided for @hanokChanggoWall3Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Eine Tür für die Kröte'**
+  String get hanokChanggoWall3Title;
+
+  /// No description provided for @hanokChanggoWall3Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Mauer'**
+  String get hanokChanggoWall3Gloss;
+
+  /// No description provided for @hanokChanggoWall3Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Als Nächstes: 중문간채, das zweite Tor auf dem Weg ins Innere.'**
+  String get hanokChanggoWall3Body;
+
+  /// No description provided for @hanokBuildLine17.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit setzt du den Steinsockel für den Speicher.'**
+  String get hanokBuildLine17;
+
+  /// No description provided for @hanokBuildLine18.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit stellst du die Stützen für den Speicher auf.'**
+  String get hanokBuildLine18;
+
+  /// No description provided for @hanokBuildLine19.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit verbindest du die Stützen mit Balken und Pfetten.'**
+  String get hanokBuildLine19;
+
+  /// No description provided for @hanokBuildLine20.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit bringst du die Dachsparren am Speicher an.'**
+  String get hanokBuildLine20;
+
+  /// No description provided for @hanokBuildLine21.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit legst du die Bretter aufs Speicherdach.'**
+  String get hanokBuildLine21;
+
+  /// No description provided for @hanokBuildLine22.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit deckst du den Speicher mit Ziegeln.'**
+  String get hanokBuildLine22;
+
+  /// No description provided for @hanokBuildLine23.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit schließt du drei Wände des Speichers.'**
+  String get hanokBuildLine23;
+
+  /// No description provided for @hanokBuildLine24.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit hängst du die Türen ein und stellst den Speicher fertig.'**
+  String get hanokBuildLine24;
+
+  /// No description provided for @hanokRuinPlotNext.
+  ///
+  /// In de, this message translates to:
+  /// **'Hier geht es weiter.'**
+  String get hanokRuinPlotNext;
+
+  /// No description provided for @hanokRuinPlotStands.
+  ///
+  /// In de, this message translates to:
+  /// **'Dieses Haus steht wieder.'**
+  String get hanokRuinPlotStands;
+
+  /// No description provided for @hanokJungmunTilesTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Hör dir die Ziegel an'**
+  String get hanokJungmunTilesTitle;
+
+  /// No description provided for @hanokJungmunTilesBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Klingt ein Ziegel hell, ist er noch heil.'**
+  String get hanokJungmunTilesBody;
+
+  /// No description provided for @hanokJungmunTilesButton.
+  ///
+  /// In de, this message translates to:
+  /// **'Ziegel abklopfen'**
+  String get hanokJungmunTilesButton;
+
+  /// No description provided for @hanokJungmunBranchesTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Nur die heilen bleiben'**
+  String get hanokJungmunBranchesTitle;
+
+  /// No description provided for @hanokJungmunBranchesGloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Klang, Laut'**
+  String get hanokJungmunBranchesGloss;
+
+  /// No description provided for @hanokJungmunBranchesBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Es sind nicht viele, aber ihr hebt sie auf. Auch die Erde braucht ihr noch, für die Wände.'**
+  String get hanokJungmunBranchesBody;
+
+  /// No description provided for @hanokJungmunBranchesButton.
+  ///
+  /// In de, this message translates to:
+  /// **'Holz wegräumen'**
+  String get hanokJungmunBranchesButton;
+
+  /// No description provided for @hanokJungmunPathTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Weg ist frei'**
+  String get hanokJungmunPathTitle;
+
+  /// No description provided for @hanokJungmunPathGloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Ast, Zweig'**
+  String get hanokJungmunPathGloss;
+
+  /// No description provided for @hanokJungmunPathBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Nur Joy hängt mit einem langen Ast noch irgendwo fest.'**
+  String get hanokJungmunPathBody;
+
+  /// No description provided for @hanokJungmunPathButton.
+  ///
+  /// In de, this message translates to:
+  /// **'Alten Weg suchen'**
+  String get hanokJungmunPathButton;
+
+  /// No description provided for @hanokJungmunReadyTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Füße wissen es noch'**
+  String get hanokJungmunReadyTitle;
+
+  /// No description provided for @hanokJungmunReadyGloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Weg'**
+  String get hanokJungmunReadyGloss;
+
+  /// No description provided for @hanokJungmunReadyBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Dokkaebi hebt immer an derselben Stelle den Fuß. Hier ging es durch.'**
+  String get hanokJungmunReadyBody;
+
+  /// No description provided for @hanokJungmunMaterial1Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Wieder Pflöcke und Strohseil'**
+  String get hanokJungmunMaterial1Title;
+
+  /// No description provided for @hanokJungmunMaterial1Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Diesmal steckst du zuerst den Weg ab, dann die Zimmer.'**
+  String get hanokJungmunMaterial1Body;
+
+  /// No description provided for @hanokJungmunResult1Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Zuerst bleibt der Weg frei'**
+  String get hanokJungmunResult1Title;
+
+  /// No description provided for @hanokJungmunResult1Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Durchgang'**
+  String get hanokJungmunResult1Gloss;
+
+  /// No description provided for @hanokJungmunResult1Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Neben den beiden Zimmern bleibt Platz zum Durchgehen.'**
+  String get hanokJungmunResult1Body;
+
+  /// No description provided for @hanokJungmunMaterial2Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Unbehauene Steine'**
+  String get hanokJungmunMaterial2Title;
+
+  /// No description provided for @hanokJungmunMaterial2Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Dieser Sockel wird viel höher als der vom Speicher.'**
+  String get hanokJungmunMaterial2Body;
+
+  /// No description provided for @hanokJungmunResult2Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Hoch über dem Hof'**
+  String get hanokJungmunResult2Title;
+
+  /// No description provided for @hanokJungmunResult2Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Steintreppe'**
+  String get hanokJungmunResult2Gloss;
+
+  /// No description provided for @hanokJungmunResult2Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Zu einem hohen Sockel gehört eine Treppe.'**
+  String get hanokJungmunResult2Body;
+
+  /// No description provided for @hanokJungmunMaterial3Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Holz für vierzehn Stützen'**
+  String get hanokJungmunMaterial3Title;
+
+  /// No description provided for @hanokJungmunMaterial3Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Manche stehen später am Zimmer, andere am Tor.'**
+  String get hanokJungmunMaterial3Body;
+
+  /// No description provided for @hanokJungmunResult3Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Gleiche Stützen, verschiedene Plätze'**
+  String get hanokJungmunResult3Title;
+
+  /// No description provided for @hanokJungmunResult3Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Holzstütze'**
+  String get hanokJungmunResult3Gloss;
+
+  /// No description provided for @hanokJungmunResult3Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Vierzehn Stützen teilen Maru, Zimmer und Durchgang.'**
+  String get hanokJungmunResult3Body;
+
+  /// No description provided for @hanokJungmunMaterial4Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Lange und kurze Hölzer'**
+  String get hanokJungmunMaterial4Title;
+
+  /// No description provided for @hanokJungmunMaterial4Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Oben auf den Stützen greifen sie ineinander.'**
+  String get hanokJungmunMaterial4Body;
+
+  /// No description provided for @hanokJungmunResult4Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Man erkennt schon das Haus'**
+  String get hanokJungmunResult4Title;
+
+  /// No description provided for @hanokJungmunResult4Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Holzgerüst'**
+  String get hanokJungmunResult4Gloss;
+
+  /// No description provided for @hanokJungmunResult4Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Lange und kurze Hölzer werden zum Gerüst.'**
+  String get hanokJungmunResult4Body;
+
+  /// No description provided for @hanokJungmunMaterial5Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Bündel von Dachsparren'**
+  String get hanokJungmunMaterial5Title;
+
+  /// No description provided for @hanokJungmunMaterial5Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Vom Speicher kennst du das schon. Diesmal geht es schneller.'**
+  String get hanokJungmunMaterial5Body;
+
+  /// No description provided for @hanokJungmunResult5Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Zwei Seiten, ein Dach'**
+  String get hanokJungmunResult5Title;
+
+  /// No description provided for @hanokJungmunResult5Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Satteldach'**
+  String get hanokJungmunResult5Gloss;
+
+  /// No description provided for @hanokJungmunResult5Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Vorn und hinten fällt das Dach ab, oben treffen sich beide Seiten.'**
+  String get hanokJungmunResult5Body;
+
+  /// No description provided for @hanokJungmunMaterial6Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Bretter für das Dach'**
+  String get hanokJungmunMaterial6Title;
+
+  /// No description provided for @hanokJungmunMaterial6Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie decken den Himmel zwischen den Sparren zu.'**
+  String get hanokJungmunMaterial6Body;
+
+  /// No description provided for @hanokJungmunResult6Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Endlich ein Dach über dem Kopf'**
+  String get hanokJungmunResult6Title;
+
+  /// No description provided for @hanokJungmunResult6Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Dach'**
+  String get hanokJungmunResult6Gloss;
+
+  /// No description provided for @hanokJungmunResult6Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Bretter liegen, und im Durchgang wird es schattig.'**
+  String get hanokJungmunResult6Body;
+
+  /// No description provided for @hanokJungmunMaterial7Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Neue Dachziegel'**
+  String get hanokJungmunMaterial7Title;
+
+  /// No description provided for @hanokJungmunMaterial7Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Dieses Dach bekommt lauter neue Ziegel.'**
+  String get hanokJungmunMaterial7Body;
+
+  /// No description provided for @hanokJungmunResult7Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Ein Weg für den Regen'**
+  String get hanokJungmunResult7Title;
+
+  /// No description provided for @hanokJungmunResult7Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Rinne zwischen den Ziegelreihen'**
+  String get hanokJungmunResult7Gloss;
+
+  /// No description provided for @hanokJungmunResult7Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Zwischen den Ziegelreihen läuft der Regen ab.'**
+  String get hanokJungmunResult7Body;
+
+  /// No description provided for @hanokJungmunMaterial8Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Flechtwerk, Stroh und Lehm'**
+  String get hanokJungmunMaterial8Title;
+
+  /// No description provided for @hanokJungmunMaterial8Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Bambus und Zweige werden verflochten, darauf kommt Lehm mit Stroh.'**
+  String get hanokJungmunMaterial8Body;
+
+  /// No description provided for @hanokJungmunResult8Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Jetzt sieht man nicht mehr hinein'**
+  String get hanokJungmunResult8Title;
+
+  /// No description provided for @hanokJungmunResult8Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'weiß verputzte Wand'**
+  String get hanokJungmunResult8Gloss;
+
+  /// No description provided for @hanokJungmunResult8Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Geflecht, Lehm und Putz: Schon gibt es zwei Zimmer.'**
+  String get hanokJungmunResult8Body;
+
+  /// No description provided for @hanokJungmunMaterial9Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Flache Steine für den Boden'**
+  String get hanokJungmunMaterial9Title;
+
+  /// No description provided for @hanokJungmunMaterial9Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Je flacher, desto besser. Die Wärme zieht in diese Steine.'**
+  String get hanokJungmunMaterial9Body;
+
+  /// No description provided for @hanokJungmunResult9Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Steine, die man nicht mehr sieht'**
+  String get hanokJungmunResult9Title;
+
+  /// No description provided for @hanokJungmunResult9Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Steinplatte unter dem warmen Boden'**
+  String get hanokJungmunResult9Gloss;
+
+  /// No description provided for @hanokJungmunResult9Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Flache Steine tragen den Boden der beiden Zimmer. Vom ersten Probefeuer steigt Rauch auf.'**
+  String get hanokJungmunResult9Body;
+
+  /// No description provided for @hanokJungmunMaterial10Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Dielenbretter'**
+  String get hanokJungmunMaterial10Title;
+
+  /// No description provided for @hanokJungmunMaterial10Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie kommen ans südliche Ende. Dort bleibt es ohne Wände.'**
+  String get hanokJungmunMaterial10Body;
+
+  /// No description provided for @hanokJungmunResult10Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Ein guter Platz zum Warten'**
+  String get hanokJungmunResult10Title;
+
+  /// No description provided for @hanokJungmunResult10Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Dielenbrett'**
+  String get hanokJungmunResult10Gloss;
+
+  /// No description provided for @hanokJungmunResult10Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Über die offene Diele weht der Wind.'**
+  String get hanokJungmunResult10Body;
+
+  /// No description provided for @hanokJungmunMaterial11Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Türen aus Holz und Papier'**
+  String get hanokJungmunMaterial11Title;
+
+  /// No description provided for @hanokJungmunMaterial11Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie sind für die Zimmer. Der Durchgang bekommt zwei Flügel aus Holz.'**
+  String get hanokJungmunMaterial11Body;
+
+  /// No description provided for @hanokJungmunResult11Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Ein Schritt darüber'**
+  String get hanokJungmunResult11Title;
+
+  /// No description provided for @hanokJungmunResult11Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Türschwelle'**
+  String get hanokJungmunResult11Gloss;
+
+  /// No description provided for @hanokJungmunResult11Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Über der geschwungenen Schwelle schließen sich zwei Torflügel.'**
+  String get hanokJungmunResult11Body;
+
+  /// No description provided for @hanokJungmunMaterial12Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Besen und ein paar Ziegel'**
+  String get hanokJungmunMaterial12Title;
+
+  /// No description provided for @hanokJungmunMaterial12Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Noch fegen und die Ziegel stapeln, dann ist es geschafft.'**
+  String get hanokJungmunMaterial12Body;
+
+  /// No description provided for @hanokJungmunResult12Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein Jungmunganchae ist fertig'**
+  String get hanokJungmunResult12Title;
+
+  /// No description provided for @hanokJungmunResult12Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Haus mit dem mittleren Tor'**
+  String get hanokJungmunResult12Gloss;
+
+  /// No description provided for @hanokJungmunResult12Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Maru, Zimmer und Tor liegen unter einem Dach.'**
+  String get hanokJungmunResult12Body;
+
+  /// No description provided for @hanokJungmunTagsGo.
+  ///
+  /// In de, this message translates to:
+  /// **'Schilder aufhängen'**
+  String get hanokJungmunTagsGo;
+
+  /// No description provided for @hanokJungmunTagsTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Was ist was?'**
+  String get hanokJungmunTagsTitle;
+
+  /// No description provided for @hanokJungmunTagsBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Häng jedes Schild an seinen Platz. Dann verläuft sich niemand mehr.'**
+  String get hanokJungmunTagsBody;
+
+  /// No description provided for @hanokJungmunTagsRetry.
+  ///
+  /// In de, this message translates to:
+  /// **'Hör noch einmal hin. Welches Schild passt?'**
+  String get hanokJungmunTagsRetry;
+
+  /// No description provided for @hanokJungmunTagGate.
+  ///
+  /// In de, this message translates to:
+  /// **'Tor, Tür'**
+  String get hanokJungmunTagGate;
+
+  /// No description provided for @hanokJungmunTagRoom.
+  ///
+  /// In de, this message translates to:
+  /// **'Zimmer'**
+  String get hanokJungmunTagRoom;
+
+  /// No description provided for @hanokJungmunTagYard.
+  ///
+  /// In de, this message translates to:
+  /// **'Hof'**
+  String get hanokJungmunTagYard;
+
+  /// No description provided for @hanokJungmunGatekeeperGo.
+  ///
+  /// In de, this message translates to:
+  /// **'Zum Durchgang'**
+  String get hanokJungmunGatekeeperGo;
+
+  /// No description provided for @hanokJungmunGatekeeperTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Heute bewacht Dokkaebi das Tor'**
+  String get hanokJungmunGatekeeperTitle;
+
+  /// No description provided for @hanokJungmunGatekeeperBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Sag ihm, wie du heißt. Wenn du etwas nicht verstehst, frag einfach nach.'**
+  String get hanokJungmunGatekeeperBody;
+
+  /// No description provided for @hanokJungmunGatekeeperButton.
+  ///
+  /// In de, this message translates to:
+  /// **'Antworten'**
+  String get hanokJungmunGatekeeperButton;
+
+  /// No description provided for @hanokJungmunGatekeeperWho.
+  ///
+  /// In de, this message translates to:
+  /// **'Wer bist du?'**
+  String get hanokJungmunGatekeeperWho;
+
+  /// No description provided for @hanokJungmunGatekeeperAgain.
+  ///
+  /// In de, this message translates to:
+  /// **'Sag das bitte noch einmal.'**
+  String get hanokJungmunGatekeeperAgain;
+
+  /// No description provided for @hanokJungmunGatekeeperWind.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Wind verschluckt, was Dokkaebi sagt.'**
+  String get hanokJungmunGatekeeperWind;
+
+  /// No description provided for @hanokJungmunAskGo.
+  ///
+  /// In de, this message translates to:
+  /// **'Vor das Tor treten'**
+  String get hanokJungmunAskGo;
+
+  /// No description provided for @hanokJungmunAskTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Darf ich hereinkommen?'**
+  String get hanokJungmunAskTitle;
+
+  /// No description provided for @hanokJungmunAskBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Am Tor fragt man zuerst. Drinnen wartet Dokkaebi.'**
+  String get hanokJungmunAskBody;
+
+  /// No description provided for @hanokJungmunAskButton.
+  ///
+  /// In de, this message translates to:
+  /// **'Über die Schwelle'**
+  String get hanokJungmunAskButton;
+
+  /// No description provided for @hanokJungmunMemoryTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Jemand ist vorbeigelaufen'**
+  String get hanokJungmunMemoryTitle;
+
+  /// No description provided for @hanokJungmunMemoryBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Du hast Regen und Schritte gehört und ein Tuch mit Büchern gesehen. Wer es war, weißt du nicht.'**
+  String get hanokJungmunMemoryBody;
+
+  /// No description provided for @hanokJungmunRestTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Sonne ist zurück'**
+  String get hanokJungmunRestTitle;
+
+  /// No description provided for @hanokJungmunRestBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Joy und Taego setzen sich zu Dokkaebi. Niemand sagt etwas.'**
+  String get hanokJungmunRestBody;
+
+  /// No description provided for @hanokJungmunNextTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Dokkaebi zeigt schon weiter'**
+  String get hanokJungmunNextTitle;
+
+  /// No description provided for @hanokJungmunNextBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Als Nächstes: 아랫채. Dokkaebi hat angeblich schon einen Zeitplan.'**
+  String get hanokJungmunNextBody;
+
+  /// No description provided for @hanokBuildLine25.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit steckst du den Weg am mittleren Tor ab.'**
+  String get hanokBuildLine25;
+
+  /// No description provided for @hanokBuildLine26.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit setzt du den hohen Steinsockel am mittleren Tor.'**
+  String get hanokBuildLine26;
+
+  /// No description provided for @hanokBuildLine27.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit stellst du vierzehn Stützen auf den hohen Sockel.'**
+  String get hanokBuildLine27;
+
+  /// No description provided for @hanokBuildLine28.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit verbindest du die Stützen am mittleren Tor zu einem Gerüst.'**
+  String get hanokBuildLine28;
+
+  /// No description provided for @hanokBuildLine29.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit bringst du die Dachsparren am mittleren Tor an.'**
+  String get hanokBuildLine29;
+
+  /// No description provided for @hanokBuildLine30.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit legst du die Bretter aufs Dach am mittleren Tor.'**
+  String get hanokBuildLine30;
+
+  /// No description provided for @hanokBuildLine31.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit deckst du das Dach am mittleren Tor mit Ziegeln.'**
+  String get hanokBuildLine31;
+
+  /// No description provided for @hanokBuildLine32.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit bekommen die beiden Zimmer am mittleren Tor ihre Wände.'**
+  String get hanokBuildLine32;
+
+  /// No description provided for @hanokBuildLine33.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit legst du flache Steine unter den warmen Boden der beiden Zimmer.'**
+  String get hanokBuildLine33;
+
+  /// No description provided for @hanokBuildLine34.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit verlegst du die Bretter für die offene Maru.'**
+  String get hanokBuildLine34;
+
+  /// No description provided for @hanokBuildLine35.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit hängst du die Torflügel und die Papiertüren ein.'**
+  String get hanokBuildLine35;
+
+  /// No description provided for @hanokBuildLine36.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit stellst du das Haus mit dem mittleren Tor fertig.'**
+  String get hanokBuildLine36;
 }
 
 class _AppL10nDelegate extends LocalizationsDelegate<AppL10n> {

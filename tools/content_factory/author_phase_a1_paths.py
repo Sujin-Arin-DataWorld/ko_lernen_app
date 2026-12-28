@@ -8,18 +8,18 @@ def kp01():
         '처음 만난 사람의 질문과 답을 연결하세요. 못 들은 이름은 다시 묻고, 도움에는 감사해요. 죄송해요에 괜찮아요로 답할 수 있어요. 가족 관계와 직업은 인물마다 따로 확인해요. 질문 말끝과 상대가 응답하기 전의 휴지도 들어 보세요.',
         'Match each question to its reply in a first meeting. Ask again for a name you missed, thank someone for help, and acknowledge an apology. Keep each person’s family relationship and job separate. Listen to question endings and the pause before the reply.',
         'Ordne bei einer ersten Begegnung Fragen und Antworten einander zu. Frage nach einem überhörten Namen, bedanke dich für Hilfe und reagiere auf eine Entschuldigung. Halte Familienbeziehungen und Berufe der Personen auseinander. Achte auf Frageendungen und die Pause vor der Antwort.')
-    def dialogue(name, sibling, job, room):
+    def dialogue(name, sibling, job, room, other_room):
         job_copula = "이에요" if (ord(job[-1]) - 0xAC00) % 28 else "예요"
         return packet(f'학생: 안녕하세요. 저는 {name}예요.\n동료: 안녕하세요. 죄송해요. 이름을 다시 말씀해 주세요.\n학생: 괜찮아요. {name}예요.\n동료: 네, {name} 씨. 저는 민수예요. 저 사람은 누구예요?\n학생: 제 {sibling}이에요. 직업은 {job}{job_copula}.\n동료: 한국어 수업은 어디예요?\n학생: {room}호예요.\n동료: {room}호 맞아요?\n학생: 네, 맞아요.\n동료: 감사합니다. 도움이 됐어요.\n학생: 아니에요. 같이 가요.', [
             choice('repair', loc('동료가 다시 물은 것은?', 'What did the classmate ask to hear again?', 'Was wollte die andere Person noch einmal hören?'), ['이름', '직업'], teaching),
             choice('relationship', loc('소개한 가족은 누구예요?', 'Which relative was introduced?', 'Welches Familienmitglied wurde vorgestellt?'), [sibling, '부모님'], teaching),
             choice('job', loc('가족의 직업은?', 'What is the relative’s job?', 'Welchen Beruf hat das Familienmitglied?'), [job, '학생'], teaching),
-            choice('confirmation', loc('끝에 확인한 정보는?', 'Which detail was confirmed at the end?', 'Welche Angabe wurde zum Schluss bestätigt?'), [f'수업 교실은 {room}호', f'수업은 {room}시에 시작'], teaching),
+            choice('confirmation', loc('끝에 확인한 정보는?', 'Which detail was confirmed at the end?', 'Welche Angabe wurde zum Schluss bestätigt?'), [f'수업 교실은 {room}호', f'수업 교실은 {other_room}호'], teaching),
             choice('thanks', loc('도움을 받은 뒤 한 말은?', 'What was said after receiving help?', 'Was wurde nach der Hilfe gesagt?'), ['감사합니다. 도움이 됐어요.', '안녕히 주무세요.'], teaching),
             choice('apology', loc('못 들어서 죄송하다는 말에 어떻게 답했어요?', 'How was the apology for not hearing acknowledged?', 'Wie wurde auf die Entschuldigung wegen des Überhörens reagiert?'), ['괜찮아요.', '처음 뵙겠습니다.'], teaching),
         ], 'audio')
     listen = task('KP01', 'listening:03', 'listening', loc('첫 만남에서 다시 묻고 확인하기', 'Clarify and confirm at a first meeting', 'Beim Kennenlernen nachfragen und bestätigen'), teaching,
-        dialogue('미나', '동생', '의사', '201'), dialogue('유나', '동생', '회사원', '302'))
+        dialogue('미나', '동생', '의사', '201', '210'), dialogue('유나', '동생', '회사원', '302', '320'))
     speak = task('KP01', 'speaking:02', 'speaking', loc('이름 소리와 소개 대화', 'Name sounds and an introduction dialogue', 'Namenslaute und eine Vorstellung im Kurs'),
         loc('달·딸·탈을 각각 말하고 이름의 받침을 끝까지 발음해요. 인사→소개→못 들은 이름 다시 묻기→교실 확인→감사 순서로 녹음하세요. 상대의 사과에는 괜찮아요로 응답해요. 다시 듣고 말끝과 쉬는 위치를 고쳐 재녹음하세요. 발음·억양·의미는 미채점이에요.',
             'Say 달, 딸 and 탈 separately, then pronounce the final consonant of the name. Record a greeting, introduction, request to repeat a name, room confirmation and thanks. Respond to an apology. Replay and revise endings and pauses; pronunciation, intonation and meaning remain unscored.',

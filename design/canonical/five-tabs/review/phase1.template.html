@@ -1,0 +1,1142 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>HangulSori · Touchstudio</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:#09382d}body{display:grid;place-items:center}
+main{width:min(100vw,50vh);width:min(100vw,50dvh);aspect-ratio:1/2;position:relative;overflow:hidden;isolation:isolate}
+.layer,#objects,#detail{position:absolute;inset:0;width:100%;height:100%}.layer{object-fit:contain;pointer-events:none}
+[hidden]{display:none!important}button{background:transparent;color:inherit;border:0;padding:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:2px solid #ba8143;outline-offset:-3px;border-radius:4px}#objects button{position:absolute}
+nav{position:absolute;inset:90% 0 0;display:grid;grid-template-columns:repeat(5,1fr);z-index:4}#detail{height:90%;z-index:3;overflow:hidden;background:var(--green) center / cover}
+.paper{position:absolute;inset:9% 2.7% 2%;background:var(--paper) center / cover;box-shadow:0 3px 4px #001c1680}
+#back,#mark{position:absolute;z-index:2;display:grid;place-items:center;width:16%;min-height:48px;height:9%;top:0}
+#back{left:1%}#mark{right:1%}#back img{width:29%;max-height:28px;object-fit:contain}#mark img{width:44%;filter:grayscale(.85);opacity:.73}
+#mark[aria-pressed=true] img{filter:none;opacity:1}.folio-title,.hero,.words,.quiz{position:absolute;left:8%;width:84%}
+.folio-title{left:15%;width:70%;top:6%;height:15%;object-fit:contain}.hero{top:24%;height:34%;overflow:hidden}.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.words{top:63%;height:31%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:7%}
+.words img:first-child{max-width:96%;max-height:53%;object-fit:contain}.words img+img{max-width:80%;max-height:35%;object-fit:contain}
+#detail[data-page=hearing] .folio-title{left:24%;width:52%;height:10%}#detail[data-page=hearing] .hero{top:19%;height:31%}
+#detail[data-page=hearing] .words{top:51%;height:43%}.quiz{top:51%;height:43%;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly}
+.quiz>img{max-height:16%;max-width:68%}.quiz button{width:100%;min-height:48px;height:29%;border-bottom:1px solid #ad947a80;display:grid;place-items:center}
+.quiz button img{max-width:91%;max-height:86%}.quiz button[data-wrong=true]{outline:1px dashed #8d4127;outline-offset:-2px}
+#detail[data-page=room] .hero{top:23%;height:70%}.room .words{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(prefers-reduced-motion:no-preference){#detail.enter{animation:page-in .18s ease-out}@keyframes page-in{from{opacity:0;translate:0 3px}to{opacity:1;translate:0 0}}}
+.book-art{position:absolute;inset:17.12963% auto auto 1.11111%;width:97.77778%;height:73.33333%;pointer-events:none}
+#secondBook{position:absolute;left:1.11111%;top:17.12963%;width:97.77778%;height:52.55%;overflow:hidden;pointer-events:none}
+#secondBook img{position:absolute;width:100%;height:192%;left:0;top:-32.6%}
+#bookWord{position:absolute;z-index:2}
+.content-name{object-fit:contain;pointer-events:none;opacity:0}
+.content-name.show{opacity:1}
+.content-name[data-phase=enter]{transition:opacity 160ms cubic-bezier(.16,1,.3,1)}
+.content-name[data-phase=exit]{transition:opacity 240ms cubic-bezier(.4,0,.7,1)}
+#bookWord[data-market="true"]{background:radial-gradient(ellipse,#f7e9cfff 42%,#f7e9cfea 62%,transparent 77%)}#atlas{position:absolute;inset:0;width:100%;height:90%;border:0;z-index:6;background:#0d352b}
+.fold{min-width:48px;min-height:48px}.fold img{width:24%;height:30%;object-fit:contain}.fold.forward img{transform:rotate(180deg)}
+@media(prefers-reduced-motion:reduce){.content-name[data-phase]{transition:none}}
+main{--rail-height:max(8.611111%,48px);background:var(--green) center / cover}
+nav,.rail-art{position:absolute;inset:auto 0 0;width:100%;height:var(--rail-height)}
+.rail-art{pointer-events:none;z-index:4;border-radius:clamp(5px,1.8vw,11px) clamp(5px,1.8vw,11px) 0 0}
+nav{z-index:5}
+.rail-underlay{position:absolute;z-index:2;inset:var(--old-nav,90%) 0 0;background:#073c30;pointer-events:none}
+main:has(#detail:not([hidden]),#atlas:not([hidden])) .rail-underlay{display:none}
+
+#objects .reward-open {
+  right: 4%; top: 53.8%; width: 18%; height: 7%; min-height: 48px;
+  display: grid; place-items: center;
+}
+.reward-open img { width: 28%; max-width: 22px; transform: rotate(180deg); }
+#objects .hanok-ledger-link { inset: 80.4% 19% auto; width: 62%; height: 6.1%; display: flex; justify-content: center; align-items: center; gap: 8px; }
+.hanok-ledger-link img:first-child { width: 48%; height: 85%; max-width: 150px; object-fit: contain; transform: none; }
+.hanok-ledger-link img:last-child { width: 12px; }
+#rewardLedger {
+  position: absolute; z-index: 3; inset: 0 0 10%; display: flex; flex-direction: column;
+  background: #153f33 var(--green) center / cover; color: #382518; font-family: Georgia, serif;
+}
+#rewardLedger header {
+  display: flex; align-items: center; position: relative; flex: 0 0 auto; justify-content: center;
+  margin: 3% 3% 0; padding: 2% 15% 1.5%; min-height: 52px;
+  background: linear-gradient(90deg, #ead1a8, #f8e6c6 25%, #f9e9cf 70%, #edd3ab);
+  border: 1px solid #aa7c44; border-radius: 6px 12px 0 0; box-shadow: inset 0 1px #fff3d3;
+}
+#rewardLedger h1 { width: min(80%, 212px); margin: 0; line-height: 0; }
+#rewardLedger h1 img { width: 100%; max-height: 58px; object-fit: contain; }
+#rewardLedger .reward-back { position: absolute; left: 1%; inset-block: 0; min-height: 48px; min-width: 48px; display: grid; place-content: center; }
+.reward-back::before { content: ''; position: absolute; width: 30px; height: 30px; inset: 50% auto auto 50%; transform: translate(-50%,-50%); background: #24503e; border: 1px solid #9a7a48; border-radius: 50%; box-shadow: inset 0 1px #47715a, 0 1px 2px #85663f88; }
+.reward-back img { position: relative; width: 29px; }
+.reward-sheet {
+  display: flex; flex: 1; min-height: 0; flex-direction: column;
+  margin: 0 3% max(16px, 2%); border: 1px solid #aa7c44; border-top: 0; border-radius: 0 0 9px 5px;
+  background: linear-gradient(90deg, #a46b2d26 0, transparent 4%, transparent 98%, #92633130), #f5dfb9;
+  box-shadow: inset 0 1px #fff3d3, 0 3px #8c6236, 0 5px 9px #0f241d88;
+}
+.reward-sections { display: grid; grid-template-columns: repeat(2, 1fr); gap: 5px; padding: 7px 8px; border-bottom: 1px solid #ab885c; }
+.reward-sections button, .reward-states button {
+  min-height: 48px; padding: 6px 4px; font: bold .94rem/1.2 Georgia, serif; color: #523a24;
+  border: 1px solid #b39468; border-radius: 4px; background: #fae9c9;
+  box-shadow: inset 0 1px #fff5dc, 0 2px #ad895b; overflow-wrap: anywhere;
+}
+.reward-sections button[aria-pressed=true], .reward-states button[aria-pressed=true] {
+  background: #234f40; color: #fff3d4; border-color: #47634b; box-shadow: inset 0 1px 2px #072f25;
+}
+.reward-records { padding: 6px clamp(8px, 3vw, 18px) 16px; overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; }
+.reward-caption, .reward-state { font: .82rem/1.4 Arial, sans-serif; color: #584128; }
+.reward-caption { margin: 5px 0 4px; }
+.reward-record { border-bottom: 1px solid #bc9a6d; box-shadow: 0 1px #fff0cf; }
+.reward-record summary { min-height: 58px; display: flex; align-items: center; gap: 7px; padding: 6px 1px; cursor: pointer; list-style: none; }
+.reward-record summary::-webkit-details-marker { display:none; }
+.reward-record summary::after { content: ''; width: 7px; height: 7px; flex: 0 0 7px; border: solid #6c5234; border-width: 0 2px 2px 0; transform: rotate(-45deg); margin: 0 4px; }
+.reward-record[open] summary::after { transform: rotate(45deg); }
+.reward-record summary div { flex: 1; min-width: 0; }
+.reward-record strong { display: block; font-size: 1.08rem; line-height: 1.22; overflow-wrap: anywhere; }
+.reward-record summary img { object-fit: contain; max-width: 18%; }
+.reward-record summary:focus-visible { outline: 2px solid #315943; outline-offset: -2px; }
+.reward-state { display: block; margin-top: 3px; }
+.reward-state[data-done=true] { color: #23513a; font-weight: bold; }
+.reward-state[data-done=true]::before { content: '✓ '; }
+.reward-record summary .reward-lettering, .reward-record summary .sori-master { width: auto; height: auto; max-width: 100%; max-height: 1.68rem; object-fit: contain; vertical-align: middle; }
+.reward-amount { display: flex; align-items: center; gap: 2px; max-width: 27%; }
+.reward-record .reward-amount img { display: block; width: auto; max-width: 60%; max-height: 1.35rem; object-fit: contain; }
+.reward-record .reward-amount img:first-child { max-width: 34%; }
+.reward-record-body { padding: 0 1px 12px; }
+.reward-record-body p { font: .96rem/1.45 Georgia, serif; margin: 0; }
+.reward-states { margin: 12px 0 0; padding: 8px; border: 1px solid #b19672; border-radius: 4px; min-inline-size: 0; }
+.reward-states legend { padding: 0 4px; font-weight: bold; max-width: 100%; overflow-wrap: anywhere; }
+.reward-states > div { display: flex; flex-wrap: wrap; gap: 5px; }
+.reward-states button { flex: 1; font-size: .86rem; }
+.reward-states p { margin: 8px 0 0; }
+.reward-day-example { margin: 5px 0; }
+.reward-day-example select { font: bold .94rem Georgia,serif; color: #3a3225; min-height: 48px; max-width: 100%; padding: 4px 8px; border: 1px solid #aa8558; border-radius: 4px; background: #fae9c9; }
+.reward-day-example output { display: inline-flex; gap: .4em; align-items: center; padding: 0 3px; color: #214e3d; font-weight: bold; }
+@media (prefers-reduced-motion:no-preference) {
+  .reward-sections button:active, .reward-states button:active { transform: translateY(1px); }
+}
+
+@font-face{font-family:SoriHanji;src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/fonts/HangulSori-Hanji.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:SoriJade;src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/fonts/HangulSori-Jade.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:SoriInk;src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/fonts/HangulSori-Ink.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:SoriGold;src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/fonts/HangulSori-Gold.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-HeuteTitel";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/HeuteTitel.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-HeuteLektion";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/HeuteLektion.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-LernenTitel";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/LernenTitel.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-LernenInhalt";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/LernenInhalt.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-SpieleInhalt";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/SpieleInhalt.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-HanokRegister";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/HanokRegister.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-HanokAktion";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/HanokAktion.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-BelohnungenTitel";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/BelohnungenTitel.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-BelohnungenAufgabe";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/BelohnungenAufgabe.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-Stufe";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/Stufe.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-Gold";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/Gold.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-Lernpfad";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/Lernpfad.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-AufgabenKopf";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/AufgabenKopf.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-Tageschallenge";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/Tageschallenge.ttf}}') format('truetype');font-display:swap}
+@font-face{font-family:"HS-Lektionszahl";src:url('data:font/ttf;base64,{{SORI_ASSET:lettering/reference-fonts/Lektionszahl.ttf}}') format('truetype');font-display:swap}
+sori-lettering{display:block;min-width:0;font-weight:400;font-style:normal;font-synthesis:none;font-kerning:normal;text-rendering:optimizeLegibility;overflow-wrap:anywhere;white-space:normal;line-height:1.32}
+sori-lettering .sori-master{display:block;max-width:100%;max-height:2em;width:auto;height:auto;object-fit:contain;object-position:left center}
+@media(forced-colors:active){sori-lettering{font-family:system-ui!important} sori-lettering[data-source=master]::after{content:attr(label)} sori-lettering .sori-master{display:none}}
+.sori-composed{display:flex;align-items:baseline;gap:.22em;flex-wrap:wrap}.sori-composed img{height:1em;max-width:100%;object-fit:contain}
+
+/* Registered artwork aligns with the original 1024 × 1536 book. */
+#secondBook {
+  inset:17.12963% auto auto 1.11111%;
+  width:97.77778%;
+  height:73.33333%;
+}
+#secondBook img:first-child {inset:0;width:100%;height:100%;clip-path:inset(0 0 28.7%);}
+#secondBook img[data-prop] {position:absolute;object-fit:contain;}
+#objects .fold.backward {
+  left: 1.5% !important;
+  top: auto !important;
+  bottom: 30.5% !important;
+  width: 48px !important;
+  height: 48px !important;
+}
+#objects .fold.backward img {
+  width: 15px;
+  height: 23px;
+  filter: drop-shadow(0 1px 1px #704a20);
+}
+
+.spiele-drawer-arrow{position:absolute;right:3%;top:10%;width:9%;height:34%;object-fit:contain;pointer-events:none}
+#spieleTwo{position:absolute;z-index:3;inset:8% 0 10%;background:var(--green) center / cover;container-type:inline-size}
+.spiele-folio{position:absolute;inset:1% 2.5% 2.5%;display:flex;flex-direction:column;align-items:stretch;overflow:auto;overscroll-behavior:contain;color:#263d33;background:var(--paper) center / 100% 100%;padding:5% 6% 6%;box-shadow:0 3px 4px #001c1680}
+.spiele-head{position:relative;display:grid;place-items:center;min-height:51px;height:15%;flex:none;padding-inline:9% 25%;margin:0}
+.spiele-head h1{width:100%;margin:0;display:grid;place-items:center;height:100%}.spiele-head h1 img{width:100%;max-height:47px;object-fit:contain}
+#spieleTwo .spiele-back{position:absolute;left:-4%;top:50%;transform:translateY(-50%);width:48px;height:48px;display:grid;place-items:center}
+.spiele-back::before{content:"";position:absolute;width:30px;height:30px;border-radius:50%;background:#dfc89960;box-shadow:inset 0 1px #fffae5,0 1px 2px #86683a65}
+.spiele-back img{position:relative;width:24px;height:24px;object-fit:contain;filter:brightness(.51) saturate(.78)}
+.spiele-example{margin:0 auto 3%;height:clamp(14px,4cqw,20px);max-width:60%;object-fit:contain;flex:none}
+.spiele-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(105px,1fr));gap:4% 5%;flex:1;align-content:stretch;min-height:230px;padding:3% 0 5%}
+.spiele-mode{display:flex;align-items:center;justify-content:center;flex-direction:column;min-width:0;gap:4%;border:1px solid #ac8b5599;border-radius:4px 8px 5px 7px;background:linear-gradient(148deg,#fff5d471,#fdf5db0f 48%,#bd8e4725);box-shadow:inset 0 1px #fff9dd,0 2px 0 #aa865c66,0 3px 4px #6549272b}
+.spiele-mode canvas{width:95%;max-height:55%;object-fit:contain}
+.spiele-mode .spiele-name{max-width:88%;height:5.5cqw;object-fit:contain}
+.spiele-mode .spiele-minimum{max-width:87%;height:clamp(11px,3.55cqw,18px);object-fit:contain;opacity:.87}
+.spiele-round{display:flex;flex:1;min-height:0;flex-direction:column;align-items:center;justify-content:center;gap:clamp(5px,2cqw,14px)}
+.spiele-round .spiele-instruction,.spiele-response img{height:clamp(14px,4cqw,22px);max-width:100%;object-fit:contain}
+.spiele-round .spiele-prompt{width:87%;height:clamp(31px,11cqw,59px);object-fit:contain}
+.spiele-round .spiele-action,.spiele-choice{display:grid;place-items:center;min-height:48px;width:min(100%,290px);padding:5px 10px;background:#fffae151;border:1px solid #92774291;border-radius:4px;box-shadow:inset 0 1px #fffae6,0 2px 1px #a683563d}
+.spiele-action img,.spiele-choice img{height:clamp(14px,4.6cqw,25px);max-width:100%;object-fit:contain}
+.spiele-choice[aria-pressed=true]{background:#e5e9d8;outline:2px solid #4d715b;outline-offset:-2px}
+.spiele-choice:disabled{opacity:.55;color:inherit}
+.spiele-round .spiele-actions{width:97%;display:grid;gap:8px;justify-items:center}
+.spiele-round .spiele-actions.pairs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.spiele-round .spiele-input{font:1.15rem Georgia,serif;width:91%;border:1px solid #8e7655;border-radius:4px;background:#fff9e6;min-height:48px;color:#213e32;text-align:center;padding:4px}
+.spiele-response{height:auto;min-height:21px;display:grid;place-items:center;text-align:center}
+.spiele-round .spiele-flash{width:94%;min-height:110px;display:grid;place-items:center;gap:11px;padding:16px 5%;border:1px solid #a48a61;box-shadow:inset 0 1px #fffae2,0 3px #ab8c6266;background:#fffae271;border-radius:5px}
+.spiele-flash .spiele-caption{height:14px;max-width:78%;object-fit:contain}
+@media(max-height:650px){.spiele-round{justify-content:flex-start}.spiele-round .spiele-actions.pairs{gap:4px}.spiele-round .spiele-response{min-height:17px}}
+@media(prefers-reduced-motion:no-preference){.spiele-mode{transition:box-shadow 150ms cubic-bezier(.2,.8,.2,1)}.spiele-mode:active{box-shadow:inset 0 2px 3px #64442433}}
+
+</style></head>
+<body><main id="stage"><img id="base" class="layer" alt=""><img id="bookArt" class="book-art" alt="" hidden><div id="secondBook" hidden><img alt=""></div><video id="motion" class="layer" playsinline muted hidden></video><img id="pose" class="layer" alt="" hidden><img id="bookWord" alt="" hidden><div id="objects" role="group"></div>
+<section id="detail" hidden><button id="back" aria-label="Zurück"><img alt=""></button><button id="mark" aria-label="Ausdruck speichern" aria-pressed="false"><img alt=""></button>
+<div class="paper"><img id="title" class="folio-title" alt=""><button class="hero" id="hero"><img alt=""></button><button class="words" id="words"><img id="ko" alt=""><img id="de" alt=""></button><div class="quiz" id="quiz" hidden><img id="question" alt="Was hörst du?"><button id="option0"><img alt=""></button><button id="option1"><img alt=""></button></div></div></section>
+<nav aria-label="Hauptnavigation"></nav><iframe id="atlas" title="Lernpfad · Sternkarte" sandbox="allow-scripts" hidden></iframe><span id="status" role="status" aria-live="polite" class="sr"></span></main>
+<script>
+const data={"tabs":[{"name":"Heute","idle":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/c73a459aeb9e015fa009.webp}}","actions":[{"name":"Weiter","box":[3.7,56.35,92.6,10.4],"video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/99c323b9a6eeb96535dd.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/69b6289e24c71cb3032f.webp}}","route":"market","cue":false,"contentKey":"preview.market"},{"name":"Marktlaterne","box":[6.8,21.6,20.6,10.1],"video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/b1a7475dd8046c62c6d9.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/bbec7d0871e4527c06af.webp}}","progressCue":false,"clip":"inset(20.8% 72% 67.5% 5.2%)","source":"previous-preview"},{"name":"Lesezeichen","video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/8f4a245c4311aed1b8ff.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/2a8cb1c884d6d59612ed.webp}}","cueOnly":true,"cue":true},{"name":"Bisher gelernt · 이름이 뭐예요?","contentKey":"introduction.ask-name","route":"previous","box":[3,70.5,94,15]}]},{"name":"Lernen","idle":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/9622d87b5ce05ddd7278.webp}}","actions":[{"name":"Aussprache","book":true,"box":[4.166666666666667,18.275462962962962,44.6875,17.903645833333332],"cell":[4.166666666666667,18.275462962962962,44.6875,17.903645833333332],"titleBox":[4.453125,32.72728587962963,43.35069444444444,2.75],"route":null,"frames":{"x":158,"y":139,"width":705,"height":475,"columns":6,"count":31,"fps":24,"peak":8,"sheet":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/8f0bdc3816b2393cc9be.webp}}"},"word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/18a4d20f43ffc89d7478.webp}}"},{"name":"Wortpakete","book":true,"box":[49.61805555555556,18.275462962962962,42.77777777777778,17.903645833333332],"cell":[49.61805555555556,18.275462962962962,42.77777777777778,17.903645833333332],"titleBox":[50.286458333333336,32.77502893518518,41.536458333333336,2.75],"route":null,"video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/6dc9a83e0eb635197e6e.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/fb48ef7b0ec193a5c5d5.webp}}","word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/67a9143a059f6d18022a.webp}}"},{"name":"Hören","book":true,"box":[4.166666666666667,36.417824074074076,44.782986111111114,15.946180555555555],"cell":[4.166666666666667,36.417824074074076,44.782986111111114,15.946180555555555],"titleBox":[4.739583333333333,49.27025462962963,43.255208333333336,2.75],"route":"hearing","video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/f638bcd51459acb5a9bf.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/9a9166a5394c75a11b74.webp}}","word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/cc12ec43cc150b176cdf.webp}}"},{"name":"Grammatik","book":true,"box":[49.61805555555556,36.417824074074076,42.77777777777778,15.946180555555555],"cell":[49.61805555555556,36.417824074074076,42.77777777777778,15.946180555555555],"titleBox":[50.0,49.270254629629626,41.822916666666664,2.75],"route":null,"video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/a01e73775f146d8dd2ed.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/0905363a27485ecdc5ad.webp}}","word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/41edeb75d9b9305c2fd9.webp}}"},{"name":"Alltagsszenen","book":true,"box":[4.166666666666667,52.65046296296296,44.782986111111114,16.805555555555557],"cell":[4.166666666666667,52.65046296296296,44.782986111111114,16.805555555555557],"titleBox":[4.548611111111111,66.12355324074073,43.923611111111114,2.75],"route":null,"video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/a00668bce2aed93ef9c4.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/8cb53f0feb8cd3208069.webp}}","word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/fb733849f895066ee2f8.webp}}"},{"name":"Hangul","book":true,"box":[49.61805555555556,52.65046296296296,42.77777777777778,16.805555555555557],"cell":[49.61805555555556,52.65046296296296,42.77777777777778,16.805555555555557],"titleBox":[50.572916666666664,66.21903935185186,34.947916666666664,2.75],"route":null,"frames":{"x":1463,"y":1773,"width":122,"height":182,"columns":6,"count":31,"fps":24,"peak":14,"sheet":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/caf10ba9f44d928fa1e6.webp}}"},"word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/e1aef93c03794cd45dad.webp}}"},{"name":"Lernpfad","book":true,"box":[5.980902777777778,70.60185185185185,40.295138888888886,17.28298611111111],"cell":[5.980902777777778,70.60185185185185,40.295138888888886,17.28298611111111],"titleBox":[6.171875,83.5402199074074,40.677083333333336,4.440104166666667],"route":"atlas","word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/df3f39b81494254497f1.webp}}","video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/b80ba1b1dfa608f82b4c.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/528b0d948e268a4ef1ad.webp}}"},{"name":"03 · Im Laden etwas finden","book":true,"box":[50.859375,70.31539351851852,44.114583333333336,17.999131944444443],"cell":[53.91493055555556,70.98379629629629,36.953125,4.822048611111111],"titleBox":[52.19618055555556,79.81626157407408,39.72222222222222,7.925347222222222],"route":"market","frames":{"x":1413,"y":2288,"width":170,"height":122,"columns":6,"count":31,"fps":24,"peak":7,"sheet":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/5afbabaf111b8872463f.webp}}"},"contentKey":"preview.market"}],"more":[{"name":"Buchstabe des Tages","book":true,"box":[3.9756944444444446,18.32320601851852,42.395833333333336,17.760416666666668],"titleBox":[4.453125,33.01374421296296,41.44097222222222,2.75],"propId":"buchstabe","prop":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/35a0036404aa5e3ab39a.webp}}","placement":[12.498306539017342,4.427083333333333,25.198699421965316,15.625],"motion":[[0.0,0.0,-0.0],[0.052,-0.047,0.033],[0.236,-0.182,0.139],[0.594,-0.393,0.329],[1.168,-0.67,0.613],[2.0,-1.0,1.0],[3.104,-1.371,1.492],[4.383,-1.757,2.047],[5.71,-2.134,2.615],[6.961,-2.473,3.145],[8.01,-2.748,3.586],[8.732,-2.932,3.888],[9.0,-3.0,4.0],[8.677,-2.688,3.48],[7.831,-1.944,2.24],[6.647,-1.056,0.76],[5.309,-0.312,-0.48],[4.0,0.0,-1.0],[2.873,0.0,-0.945],[1.95,0.0,-0.802],[1.219,0.0,-0.606],[0.669,0.0,-0.394],[0.29,0.0,-0.198],[0.071,0.0,-0.055],[0.0,0.0,-0.0]],"word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/0f21cb7e7e6eb66e9052.webp}}"},{"name":"Wiederholen","book":true,"box":[49.713541666666664,18.32320601851852,42.395833333333336,17.760416666666668],"titleBox":[50.19097222222222,33.01374421296296,41.44097222222222,2.75],"propId":"wiederholen","placement":[57.01254986702128,4.427083333333333,29.920212765957448,15.625],"detailAtlas":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/f7fffa103886e731951c.webp}}","word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/ce525e1fe0927e1f9499.webp}}"},{"name":"Meine Wörter","book":true,"box":[3.9756944444444446,36.417824074074076,42.395833333333336,15.8984375],"titleBox":[4.453125,49.24638310185185,41.44097222222222,2.75],"propId":"meine-woerter","placement":[10.562772529069766,28.190104166666668,29.069767441860467,15.625],"detailAtlas":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/74c9d5b2070a54893433.webp}}","word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/829d87cbf05ddec6adb4.webp}}"},{"name":"Buch fotografieren","book":true,"box":[49.713541666666664,36.417824074074076,42.395833333333336,15.8984375],"titleBox":[50.19097222222222,49.24638310185185,41.44097222222222,2.75],"propId":"buch-fotografieren","prop":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/565bdacbcc7705c13320.webp}}","placement":[54.879794692521635,28.190104166666668,34.18572311495674,15.624999999999998],"shutter":{"alpha":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.09,0.36,0.75,0.96,0.96,0.8167,0.5046,0.2,0.0395,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"polygon":"44.0678% 13.1026%,34.1526% 58.4673%,61.0170% 63.1644%,71.0169% 16.8109%"},"word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/33750a24edbb0e0897f6.webp}}"},{"name":"Small Talk","book":true,"box":[3.9756944444444446,52.65046296296296,42.395833333333336,16.51909722222222],"titleBox":[4.453125,66.09968171296296,41.44097222222222,2.75],"propId":"small-talk","placement":[9.558982216850827,50.260416666666664,31.077348066298345,15.625],"detailAtlas":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/9a594e32d69a397f52da.webp}}","word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/cd78796de1882d43f2e5.webp}}"},{"name":"Nuancen & Gegenteile","book":true,"box":[49.713541666666664,52.65046296296296,42.395833333333336,16.51909722222222],"titleBox":[50.19097222222222,66.09968171296296,41.44097222222222,2.75],"propId":"nuancen","prop":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/50bc54293c8f8af5e59c.webp}}","placement":[53.61328125,52.44229202097506,36.71875,11.261249291383221],"motion":[[0.0,0.0,-0.0],[-0.332,0.0,0.083],[-1.189,0.0,0.297],[-2.362,0.0,0.59],[-3.638,0.0,0.91],[-4.81,0.0,1.203],[-5.668,0.0,1.417],[-6.0,0.0,1.5],[-5.484,0.0,1.371],[-4.125,0.0,1.031],[-2.203,0.0,0.551],[0.0,0.0,-0.0],[2.203,0.0,-0.551],[4.125,0.0,-1.031],[5.484,0.0,-1.371],[6.0,0.0,-1.5],[5.736,0.0,-1.422],[5.048,0.0,-1.223],[4.092,0.0,-0.953],[3.024,0.0,-0.662],[2.0,0.0,-0.4],[1.153,0.0,-0.208],[0.525,0.0,-0.085],[0.134,0.0,-0.019],[0.0,0.0,-0.0]],"word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/d8ff8abd9bec735ba803.webp}}"}],"bookArt":"data:image/png;base64,{{SORI_ASSET:lernen/hd/Lernen-HD-registered.png}}","second":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/59750bc613cb9797f2fa.webp}}","atlas":"{{SORI_ASSET:review/phase1-media/atlas.html}}"},{"name":"Spiele","idle":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/50a68e71be0f62aa1743.webp}}","actions":[{"name":"Silben-Rätsel","video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/d391d4a338eb47cd581e.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/86e2bdc30ccbebf97a46.webp}}","box":[5,26.2,45,16.2],"cue":false,"word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/1ce3e336087a63620c5a.webp}}","titleBox":[6,39.95,43,2.4]},{"name":"Anlaut-Quiz","video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/dd23ea1e4ef98f2537f8.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/21735003bb3b2486f97d.webp}}","box":[50,26.2,45,16.2],"cue":false,"word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/372fb08fc1a4489b2176.webp}}","titleBox":[51,39.95,43,2.4]},{"name":"Lückentext","video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/d8698e6b4ef46eb32bc7.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/0c4d7ec5c141b3e58e98.webp}}","box":[5,42.4,45,13.800000000000004],"cue":false,"word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/2bfc8721ba7e092c5f5f.webp}}","titleBox":[6,53.55,43,2.55]},{"name":"Satz-Arcade","video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/f3c2ef078b9ab11c6d79.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/199ea14be60e9c4f8753.webp}}","box":[50,42.4,45,13.800000000000004],"cue":false,"word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/b5ffc32c45dd08574097.webp}}","titleBox":[51,53.55,43,2.55]},{"name":"Blitz-Paare","video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/6cf3a8a673def63c3db9.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/dc898861005c7dcc9ebf.webp}}","box":[5,56.2,45,17.39999999999999],"cue":false,"word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/4315602af09a4047fda5.webp}}","titleBox":[6,70.7,43,2.75]},{"name":"Wortkette","video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/3451cf5b93645971e7f2.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/14ec2350012fa3667e5b.webp}}","box":[50,56.2,45,17.39999999999999],"cue":false,"word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/9f5c3e8510fe7f052dde.webp}}","titleBox":[51,70.7,43,2.75]},{"name":"Tageschallenge","video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/24dd6ab9c9c60c6c38ef.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/b00e2775a8e91b456933.webp}}","box":[14,17.4,72,8.8],"cue":true,"word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/e139093b06a187535b3c.webp}}","titleBox":[38,20.78,35,2.75]},{"name":"Eigene Wörter üben","video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/c689e43bcb49ecb09661.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/9b3280f222c1b0f6cc7a.webp}}","box":[8,75.2,84,13.9],"cue":false,"drawerTrack":{"fps":24,"dy":[0.0,-0.00417,-0.03341,-0.11274,-0.38035,-0.91953,-1.67304,-2.58361,-3.59401,-4.64698,-5.68527,-6.65163,-7.49014,-8.15013,-8.5823,-8.73732,-8.73732,-8.73732,-8.73732,-8.73732,-8.73732,-8.72688,-8.6538,-8.45547,-8.0665,-7.49074,-6.76939,-5.94365,-5.05472,-4.14381,-3.25209,-2.42079,-1.69109,-1.09556,-0.63217,-0.2903,-0.05929,0.07151,0.11274,0.10101,0.07306,0.03968,0.01173,0.0,0.0,0.0,0.0,0.0],"lipY":75.16910935738444,"anchorY":78.97406989853438,"unit":"viewport-percent"},"word":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/5a033e2887e56c5de374.webp}}","titleBox":[29,77.83,42,2.75]}],"second":{"modes":[{"id":"cards","name":"Karten lernen","minWords":1,"route":"/custom_pack/play"},{"id":"pairs","name":"Paare finden","minWords":2,"route":"/custom_pack/matching"},{"id":"typing","name":"Schreiben","minWords":1,"route":"/custom_pack/typing"},{"id":"quiz","name":"Quiz","minWords":4,"route":"/custom_pack/quiz"}],"words":[{"id":"vocab_a1_0574","ko":"감","de":"Kaki (Persimone)"},{"id":"vocab_a1_0065","ko":"사과","de":"Apfel"},{"id":"vocab_a1_0573","ko":"포도","de":"Weintraube"},{"id":"vocab_a1_0463","ko":"우유","de":"Milch"}],"ui":{"example":"Beispielpaket · A1","turn":"Karte umdrehen","next":"Weiter","finish":"Zur Übersicht","check":"Prüfen","which":"Welche Bedeutung passt?","write":"Schreibe das koreanische Wort.","pair":"Verbinde Koreanisch und Deutsch.","right":"Richtig!","retry":"Versuch es noch einmal.","matched":"Alle Paare gefunden.","again":"Noch einmal","minimum1":"ab 1 Wort","minimum2":"ab 2 Wörtern","minimum4":"ab 4 Wörtern"},"heading":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/c31b03a80fe54df80977.webp}}","arrow":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/df5735e460e3afe8ff69.webp}}","wordsArt":{"again":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/736bd019bb98d9f9895c.webp}}","cards":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/a143a4ba9b8addf83642.webp}}","check":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/3be70730db091b916703.webp}}","de0":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/70518fdb0e9c53349e6c.webp}}","de1":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/f7f811d9038abe8e418e.webp}}","de2":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/e579ad25db148479e799.webp}}","de3":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/d269246bb0d64ca2576f.webp}}","example":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/62825adb6f5420ef4001.webp}}","finish":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/d58577febdf7fa013230.webp}}","ko0":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/a1ee47c357f6b9dfe2ff.webp}}","ko1":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/cbfe7754234823ebb959.webp}}","ko2":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/522db71662d803660631.webp}}","ko3":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/57b964c73370bfa46bc5.webp}}","matched":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/76b0c0d4a364dbd68c52.webp}}","minimum1":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/9e393fc04728cab1b477.webp}}","minimum2":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/497aadf947217f9d8c44.webp}}","minimum4":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/4d3d3143f8e08855596a.webp}}","next":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/dbc216d267bee1d2a749.webp}}","pair":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/1d21223215aa44b6264b.webp}}","pairs":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/63457b3c4193b4ccb2af.webp}}","quiz":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/675ee2cff9f59503cf17.webp}}","retry":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/108da0a3fde3add74de3.webp}}","right":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/de1361fbcd3b5b1778e2.webp}}","turn":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/df1dae5aa34006cd2786.webp}}","typing":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/8c28d636ebadfae92f1c.webp}}","which":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/fc8823a732fb749b44de.webp}}","write":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/12821df997c8184f93ef.webp}}"},"sprites":{"cards":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/e7fb08a8fd59998a6bf0.webp}}","pairs":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/1dc013f21bafa0608630.webp}}","typing":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/eb2cf8f2a929e683c244.webp}}","quiz":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/99a2c98ec9f0b8afe3ba.webp}}"}}},{"name":"Hanok","idle":"data:image/png;base64,{{SORI_ASSET:review/phase1-media/05aed6a7f2c72eca2323.png}}","actions":[{"name":"Sarangbang betreten","box":[34.2,51.4,31.9,14.4],"video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/e245b41df6e515b19392.mp4}}","steady":"data:image/png;base64,{{SORI_ASSET:review/phase1-media/de2274cb9f6df9588e01.png}}","route":"room","cue":false,"cell":[40.0,53.07692307692308,21.153846153846153,11.41025641025641]}]},{"name":"Belohnungen","idle":"data:image/png;base64,{{SORI_ASSET:review/phase1-media/68091ffdb5d56f3e9ee6.png}}","actions":[{"name":"+10 Yeopjeon · noch offen","box":[67,68.6,29.3,9],"video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/791d5aa9f3514d19cda1.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/9c885d30451b0fc3b978.webp}}","route":null,"cue":false,"clip":"inset(70.011274% 4.171364% 24.464487% 74.859076%)"},{"name":"Sechster Knoten · 6 von 10","box":[32.5,80.8,18.3,8.7],"video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/aee2802278dc807c9911.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/49f505bb2476e226d86b.webp}}","route":null,"cue":true,"clip":"inset(82.187148% 53.776776% 12.965051% 37.542277%)"},{"name":"Windspiel · Vorschau","box":[62.6,79.7,18.3,10],"video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/c5a410a423dddbec75ab.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/61c9fd232eb31903fc35.webp}}","route":null,"cue":false,"clip":"inset(79.368658% 19.503946% 10.710259% 61.781285%)"},{"name":"+20 Yeopjeon · gutgeschrieben","box":[67,59.4,29.3,8.9],"video":"data:video/mp4;base64,{{SORI_ASSET:review/phase1-media/2fcae084893a79b136b9.mp4}}","steady":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/fb0f01585b6ef2ee2427.webp}}","route":null,"cue":false,"clip":"inset(63.979707% 6.651635% 31.961669% 76.437430%)"}],"heroHD":"data:image/png;base64,{{SORI_ASSET:review/phase1-media/506ef9538050e931147c.png}}","ledger":{"quests":[{"id":"q_jangdokdae","name":"Krugterrasse","description":"Meistere 15 Wörter zu Essen und Trinken, dann entsteht eine Krug-Terrasse.","target":15,"thumb":"decoration_jangdokdae","season":null,"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/7fab24eb7f7fedb0f4c8.webp}}"},{"id":"q_maehwa","name":"Pflaumenbaum","description":"Meistere 30 Adjektive und Gefühle.","target":30,"thumb":"decoration_maehwa","season":null,"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/ceb1903751ebe18646a5.webp}}"},{"id":"q_sonamu","name":"Alte Kiefer","description":"Schließe 10 Szenarien ab.","target":10,"thumb":"decoration_sonamu","season":null,"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/d7160fdddd6f0c241b75.webp}}"},{"id":"q_pond","name":"Teich & Karpfen","description":"Meistere 10 Natur- & Wetterwörter.","target":10,"thumb":"decoration_pond","season":null,"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/5da91f47944cb609eca0.webp}}"},{"id":"q_seokdeung","name":"Steinlaterne","description":"Erreiche 100-mal mindestens 80 % in der Aussprachebewertung.","target":100,"thumb":"decoration_seokdeung","season":null,"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/8697a2aed1614a648b27.webp}}"},{"id":"q_punggyeong","name":"Windspiel","description":"Gewinne 10 Runden Kkeunmari.","target":10,"thumb":"decoration_punggyeong","season":null,"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/0b51bac719b36a062704.webp}}"},{"id":"q_pyeonaek","name":"Namenstafel","description":"Meistere alle Hangul Jamo (100%).","target":100,"thumb":"decoration_pyeonaek","season":null,"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/b7d7069d7b82484d0310.webp}}"},{"id":"q_doldam","name":"Steinmauer","description":"Lerne mit 5 aktiven, eindeutigen Gye-Mitgliedern.","target":5,"thumb":"decoration_doldam","season":null,"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/d0f0c57e9a865c4d6a8a.webp}}"},{"id":"q_kkachi_nest","name":"Elsternnest","description":"30 Tage Lern-Streak.","target":30,"thumb":"decoration_kkachi_nest","season":null,"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/f8ec29ec874cb9d7a0a6.webp}}"},{"id":"q_dokkaebi_fire","name":"Irrlicht","description":"Meistere 25 Wörter aus Beruf und Bildung, dann wacht ein Irrlicht über die Nachtstunden.","target":25,"thumb":"decoration_dokkaebi_fire","season":null,"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/ad5bbbbb8d37b35d60bb.webp}}"},{"id":"q_sagunja_maehwa","name":"Sagunja: Pflaume","description":"Meistere 20 Hanja-Wörter (Frühling-Polyptychon).","target":20,"thumb":"decoration_sagunja_maehwa","season":null,"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/ced9d1d5feaac4f75353.webp}}"},{"id":"q_sagunja_nan","name":"Sagunja: Orchidee","description":"Meistere 40 Hanja-Wörter (Sommer-Polyptychon).","target":40,"thumb":"decoration_sagunja_nan","season":null,"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/b3b02c90bbf0f2cba97c.webp}}"},{"id":"q_sagunja_guk","name":"Sagunja: Chrysantheme","description":"Meistere 60 Hanja-Wörter (Herbst-Polyptychon).","target":60,"thumb":"decoration_sagunja_guk","season":null,"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/eda14a6731504a9df645.webp}}"},{"id":"q_sagunja_juk","name":"Sagunja: Bambus","description":"Meistere 80 Hanja-Wörter (Winter-Polyptychon).","target":80,"thumb":"decoration_sagunja_juk","season":null,"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/b3159cab49d97fac2c3e.webp}}"},{"id":"q_seollal","name":"Seollal-Yutspiel","description":"Spiele 5 Anlaut-Quiz-Runden während Seollal.","target":5,"thumb":"decoration_seollal_flag","season":[1,15,2,20],"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/eab0940597ac2208a735.webp}}"},{"id":"q_chuseok","name":"Chuseok-Vollmond","description":"Meistere 8 Festtafel-Wörter während Chuseok.","target":8,"thumb":"decoration_chuseok_moon","season":[9,1,10,15],"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/ccdd867ee94007bfa0d6.webp}}"},{"id":"q_hangeulday","name":"Hangul-Tag Sejong-Tafel","description":"Schließe 7 Tage Kalligraphie während Hangul-Tag ab.","target":7,"thumb":"decoration_hangeulday_plaque","season":[10,2,10,16],"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/c97359f2c9569b3e4297.webp}}"},{"id":"q_kite","name":"Kinder-Tag Drachen","description":"5 Kalligraphie-Tage in Folge während Kindertag.","target":5,"thumb":"decoration_kite","season":[4,28,5,8],"image":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/05031980f0d0b5ba90da.webp}}"}],"title":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/dc3a29358d9c62e588ea.webp}}","graphics":{"unit1":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/653b9c2772e015a7233c.webp}}","unit2":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/7a6b1e0ac5dc15505149.webp}}","wordchain":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/518aaf6287131a5bc09c.webp}}","plus20":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/edc0182170953a8777d5.webp}}","plus10":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/26c301529a8275ea9c33.webp}}","coin":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/c014d65a734094c1d867.webp}}"}}}],"art":{"green":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/73b2039bc846230e7b3b.webp}}","paper":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/264c2c36205a4a93a791.webp}}","back":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/6383f3ce9d6ef8544f3f.webp}}","heart":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/00fb5361f022325f8cee.webp}}","marketTitle":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/dc1bb5838881ba9198a9.webp}}","hearingTitle":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/638b56b0bf5416067024.webp}}","roomTitle":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/f3e12ec7f57192a5b427.webp}}","marketArt":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/f7d465679f21a9402d5f.webp}}","hearingArt":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/82441761456cc56d2ea9.webp}}","roomArt":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/7d8842de2a0ebc4729ab.webp}}","question":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/e369b4abd7f844d9c47f.webp}}","alternative":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/d5ebe2e24aba2cfe7472.webp}}","marketDe":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/490e26c0c7838250fcb9.webp}}","marketKo":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/0ebb89679ce5d8c361c9.webp}}","hearingDe":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/5b9b5da3c7b0f36e0529.webp}}","hearingKo":"data:image/webp;base64,{{SORI_ASSET:review/phase1-media/33e1e91d405ced310eb3.webp}}"},"lessons":{"market":{"id":"mart_grocery","dialogIndex":0,"ko":"저기요. 두부는 어디에 있어요?","de":"Entschuldigung, wo finde ich Tofu?","audioSHA256":"6f307b16d28d4adbd139371277f89da9546453c4ce09c6450fe34006d552ea31","audioSource":"assets/tts/v3/male/b41189ee075dca0bed5f878fcd6d1835d2155cda.mp3","audio":"data:audio/mpeg;base64,{{SORI_ASSET:review/phase1-media/6f307b16d28d4adbd139.mp3}}"},"hearing":{"id":"bakery_payment_bag","dialogIndex":0,"ko":"봉투 필요하세요?","de":"Brauchen Sie eine Tüte?","audioSHA256":"23fa445c538aa6f6ab7e115c866f6cf0965d41764d61848b3b2110af82f289ab","audioSource":"assets/tts/v3/female/b12085d024c2424346b97aa8e9c143722f6f4600.mp3","distractor":"Das sind zwei Brötchen, richtig?","audio":"data:audio/mpeg;base64,{{SORI_ASSET:review/phase1-media/23fa445c538aa6f6ab7e.mp3}}"}},"learning":{"scope":"approved design preview","resume":{"key":"preview.market","scenario":"mart_grocery","route":"market","topicLettering":"heute/Im-Laden-lesson-example.png","displayNumber":"03","curriculumUnit":null},"previous":{"key":"introduction.ask-name","ko":"이름이 뭐예요?","level":"A1.1","unit":"L01_U01","atlasPosition":1,"source":"docs/curriculum/level_canon/L01_1-1.md","revision":"5ed4ffdb0","presentation":"approved Heute composition, previous phrase example"}},"navigation":{"reference":"Lernen first page, approved 2026-12-02","coordinates":"540 x 1080 reference, visual y relative to top of rail","top":987,"height":93,"width":540,"background":["#f8e0bc","#fbe6c7","#f7dfb9"],"marker":{"xOffset":0,"y":75,"width":52,"height":5,"color":"#39765b"},"items":[{"label":"Heute","source":"calendar.png","sourceRect":[210,146,822,957],"rect":[30,12,48,56]},{"label":"Lernen","source":"navigation-four.png","sourceRect":[12,239,444,324],"rect":[129,21,66,48]},{"label":"Spiele","source":"navigation-four.png","sourceRect":[465,212,378,363],"rect":[238,14,64,61]},{"label":"Hanok","source":"navigation-four.png","sourceRect":[850,181,459,385],"rect":[345,12,66,56]},{"label":"Belohnungen","source":"navigation-four.png","sourceRect":[1325,224,381,335],"rect":[457,14,59,52]}],"images":{"calendar.png":"data:image/png;base64,{{SORI_ASSET:shared/calendar.png}}","navigation-four.png":"data:image/png;base64,{{SORI_ASSET:shared/navigation-four.png}}"}}}, tabs=data.tabs, a=data.art, lessons=data.lessons;
+const $=id=>document.getElementById(id), objects=$('objects'), base=$('base'), video=$('motion'), pose=$('pose'), detail=$('detail'), nav=document.querySelector('nav');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)'), audio=new Audio();
+const word=$('bookWord'),atlas=$('atlas');
+const bookFrame=document.createElement('canvas'),sheets=new WeakMap();
+bookFrame.id='bookFrame';bookFrame.className='book-art';bookFrame.hidden=true;
+bookFrame.setAttribute('aria-hidden','true');
+bookFrame.width=2048;bookFrame.height=3072;$('bookArt').after(bookFrame);
+let frameRequest=0,drawerFrame=0;
+async function playBookFrames(frames,token){
+  if(!sheets.has(frames)){
+    const sheet=new Image();sheet.src=frames.sheet;
+    sheets.set(frames,sheet.decode().then(()=>sheet));
+  }
+  const sheet=await sheets.get(frames);
+  const book=$('bookArt');await book.decode();
+  if(token!==seq)return;
+  const ctx=bookFrame.getContext('2d');
+  ctx.clearRect(0,0,bookFrame.width,bookFrame.height);
+  ctx.drawImage(book,0,0);
+  const start=performance.now();
+  let previous=-1;
+  function draw(now){
+    if(token!==seq)return;
+    const i=reduce.matches?frames.peak:Math.floor((now-start)*frames.fps/1000);
+    if(i>=frames.count){stopMotion();return}
+    if(i!==previous){
+      ctx.drawImage(sheet,(i%frames.columns)*frames.width,Math.floor(i/frames.columns)*frames.height,
+        frames.width,frames.height,frames.x,frames.y,frames.width,frames.height);
+      previous=i;bookFrame.dataset.frame=String(i);bookFrame.hidden=false;
+    }
+    if(reduce.matches)timer=setTimeout(stopMotion,950);
+    else frameRequest=requestAnimationFrame(draw);
+  }
+  draw(start);
+}
+let wordTimer=0,wordEpoch=0,currentWord=null,bookPage=1,atlasLoaded=false;
+word.classList.add('content-name');
+function position(el,box){['left','top','width','height'].forEach((key,i)=>el.style[key]=box[i]+'%');el.style.right=el.style.bottom='auto'}
+function hideWord(){
+  ++wordEpoch;clearTimeout(wordTimer);
+  if(currentWord){
+    currentWord.dataset.phase='idle';currentWord.classList.remove('show');
+    if(currentWord===word)word.hidden=true;
+    currentWord=null;
+  }
+}
+async function presentTitle(image,src,name,keyboard=false){
+  hideWord();if(document.hidden)return;
+  const epoch=wordEpoch;currentWord=image;image.hidden=false;
+  image.dataset.name=name;image.dataset.phase='idle';
+  const tab=tabs[index].name;
+  if(src) HangulSoriLettering.register(tab,'content',name,src);
+  src=HangulSoriLettering.displayURL(tab,'content',name);
+  if(!src){
+    try{src=await HangulSoriLettering.png(tab,'content',name)}
+    catch{if(epoch===wordEpoch)hideWord();return}
+  }
+  if(epoch!==wordEpoch)return;
+  if(image.getAttribute('src')!==src)image.src=src;
+  try{await image.decode()}catch{return}
+  if(epoch!==wordEpoch||!image.isConnected)return;
+  const enter=reduce.matches||keyboard?0:160;
+  const exit=reduce.matches?0:240;
+  // Commit the transparent start even on a cached image and a rapid target switch.
+  void image.offsetWidth;
+  image.dataset.phase=enter?'enter':'hold';image.classList.add('show');
+  if(keyboard)return;
+  function hold(){
+    image.dataset.phase='hold';
+    wordTimer=setTimeout(()=>{
+      image.dataset.phase='exit';image.classList.remove('show');
+      if(exit)wordTimer=setTimeout(hideWord,exit);else hideWord();
+    },1100);
+  }
+  if(enter)wordTimer=setTimeout(hold,enter);else hold();
+}
+function showWord(item,keyboard){
+  if(!item.titleBox||(!item.word&&item.route==='market')){hideWord();return}
+  word.dataset.market=String(item.route==='market');position(word,item.titleBox);
+  presentTitle(word,item.word,item.name,keyboard);
+}
+function trackDrawerTitle(item,token){
+  const track=item.drawerTrack;
+  if(!track||!item.word||!track.dy.length)return;
+  const [,top,,height]=item.titleBox;
+  function draw(_now,metadata){
+    if(token!==seq||currentWord!==word||word.dataset.name!==item.name)return;
+    const time=metadata?.mediaTime??video.currentTime;
+    const frame=Math.min(track.dy.length-1,Math.max(0,Math.floor(time*track.fps+.001)));
+    const dy=track.dy[frame],covered=Math.max(0,Math.min(100,(track.lipY-top-dy)/height*100));
+    word.style.translate='0 '+(dy/height*100)+'%';
+    word.style.clipPath='inset('+covered+'% 0 0)';
+    if(video.requestVideoFrameCallback)drawerFrame=video.requestVideoFrameCallback(draw);
+    else frameRequest=requestAnimationFrame(draw);
+  }
+  draw();
+}
+let index=0,scene=null,active=null,seq=0,timer=0,pressed=null,lastTap=null,focusOrigin=null;
+// The same source art and optical positions belong to every tab.
+const rail=document.createElement('canvas');
+rail.className='rail-art';rail.setAttribute('aria-hidden','true');nav.before(rail);
+const navSpec=data.navigation;
+const railSources=Promise.all(Object.entries(navSpec.images).map(async ([name,src])=>{
+  const image=new Image();image.src=src;await image.decode();return [name,image];
+})).then(Object.fromEntries);
+let railVersion=0;
+async function drawRail(){
+  const version=++railVersion,images=await railSources;
+  if(version!==railVersion)return;
+  const w=Math.max(1,Math.round(rail.clientWidth*devicePixelRatio));
+  const h=Math.max(1,Math.round(rail.clientHeight*devicePixelRatio));
+  rail.width=w;rail.height=h;
+  const g=rail.getContext('2d');g.scale(w/navSpec.width,h/navSpec.height);
+  const grad=g.createLinearGradient(0,0,540,93);
+  navSpec.background.forEach((v,i)=>grad.addColorStop(i/2,v));
+  g.fillStyle=grad;g.fillRect(0,0,540,93);
+  g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';
+  for(const item of navSpec.items)g.drawImage(images[item.source],...item.sourceRect,...item.rect);
+  const m=navSpec.marker;g.fillStyle=m.color;
+  g.beginPath();g.roundRect((index+.5)*108-m.width/2,m.y,m.width,m.height,2.5);g.fill();
+}
+new ResizeObserver(drawRail).observe(rail);
+
+const railUnderlay=document.createElement('div');railUnderlay.className='rail-underlay';
+railUnderlay.setAttribute('aria-hidden','true');rail.before(railUnderlay);
+let detailPress=null;
+detail.addEventListener('pointerdown',e=>{detailPress={page:scene,button:e.target.closest('button')}},true);
+detail.addEventListener('pointercancel',()=>{detailPress=null},true);
+detail.addEventListener('click',e=>{
+  if(e.detail>0&&(!detailPress||detailPress.page!==scene||detailPress.button!==e.target.closest('button'))){
+    e.preventDefault();e.stopImmediatePropagation();
+  }
+  detailPress=null;
+},true);
+const visited=new Set(), storageKey='hangulsori:phase1:study:v1';
+stage.style.setProperty('--green','url("'+a.green+'")');stage.style.setProperty('--paper','url("'+a.paper+'")');
+$('back').firstChild.src=a.back;$('mark').firstChild.src=a.heart;
+function announce(s){$('status').textContent=s}
+function stopMotion(){seq++;clearTimeout(timer);cancelAnimationFrame(frameRequest);if(drawerFrame)video.cancelVideoFrameCallback(drawerFrame);drawerFrame=0;word.style.removeProperty('translate');word.style.removeProperty('clip-path');bookFrame.hidden=true;$('secondBook').getAnimations({subtree:true}).forEach(animation=>animation.cancel());active=null;video.onended=null;video.onplaying=null;video.pause();video.hidden=true;pose.hidden=true}
+function stop(){stopMotion();hideWord()}
+function hush(){audio.pause();audio.currentTime=0;lastTap=null}
+function tilePosition(i){return (i%7)*100/6+'% '+Math.floor(i/7)*100/6+'%'}
+function animate(item,keyboard=false,revealTitle=true){
+  stopMotion();const token=seq;active=item.name;
+  if(revealTitle)showWord(item,keyboard);else hideWord();
+  if(item.shutter){
+    const shutter=$('secondBook').querySelector('[data-shutter]');
+    if(!reduce.matches)shutter.animate(item.shutter.alpha.map(opacity=>({opacity})),1500);
+    return;
+  }
+  if(item.detailAtlas){
+    const prop=$('secondBook').querySelector('[data-prop="'+item.propId+'"]');
+    const card=item.propId==='wiederholen', backward=card&&prop.dataset.swapped==='true';
+    const end=backward?0:45;
+    if(reduce.matches){
+      prop.style.backgroundPosition=tilePosition(card?end:item.propId==='meine-woerter'?22:45);
+      if(card)prop.dataset.swapped=String(!backward);
+      else timer=setTimeout(()=>{if(token===seq)prop.style.backgroundPosition=tilePosition(item.propId==='small-talk'?7:0)},1050);
+    }else{
+      const poses=Array.from({length:46},(_,i)=>({backgroundPosition:tilePosition(backward?45-i:i),easing:'steps(1,end)'}));
+      const playback=prop.animate(poses,1500);
+      playback.onfinish=()=>{
+        if(token!==seq)return;
+        prop.style.backgroundPosition=tilePosition(end);
+        if(card)prop.dataset.swapped=String(!backward);
+      };
+    }
+    return;
+  }
+  if(item.propId&&!reduce.matches){
+    const prop=$('secondBook').querySelector('[data-prop="'+item.propId+'"]');
+    if(prop){
+      const width=$('secondBook').getBoundingClientRect().width/1024;
+      prop.animate(item.motion.map(([x,y,a])=>({transform:'translate('+x*width+'px,'+y*width+'px) rotate('+a+'deg)'})),1000);
+    }
+  }
+  if(item.frames){playBookFrames(item.frames,token).catch(()=>{if(token===seq)stopMotion()});return}
+  if(!item.video){timer=setTimeout(stopMotion,1150);return}
+  for(const el of [video,pose]){if(item.cell)position(el,item.cell);else el.removeAttribute('style')}
+  video.style.clipPath=pose.style.clipPath=item.clip||'none';
+  function staticPose(){if(token!==seq)return;video.hidden=true;pose.src=item.steady||tabs[index].idle;pose.hidden=false;timer=setTimeout(stopMotion,950)}
+  if(reduce.matches){staticPose();return}
+  video.src=item.video;
+  video.onplaying=()=>{if(token===seq){video.hidden=false;if(!drawerFrame)trackDrawerTitle(item,token)}};
+  video.onended=()=>{if(token===seq)stopMotion()};video.play().catch(staticPose)
+}
+function saved(){try{return JSON.parse(localStorage.getItem(storageKey)||'{}')||{}}catch{return {}}}
+function markState(){const on=!!saved()[scene];$('mark').setAttribute('aria-pressed',String(on));$('mark').setAttribute('aria-label',on?'Aus Sammlung entfernen':'Ausdruck speichern')}
+function mark(){if(!lessons[scene])return;const all=saved();if(all[scene])delete all[scene];else all[scene]=true;
+  try{localStorage.setItem(storageKey,JSON.stringify(all));markState();announce(all[scene]?'Gespeichert':'Entfernt')}catch{announce('Speichern nicht möglich')}}
+function speak(){if(!lessons[scene])return;audio.pause();audio.currentTime=0;audio.play().catch(()=>announce('Zum Anhören erneut antippen'))}
+function phraseTap(e){if(e.detail!==0&&lastTap&&lastTap.id===scene&&performance.now()-lastTap.t<330){lastTap=null;mark();return}
+  lastTap={id:scene,t:performance.now()};speak()}
+function enter(page,push=true){
+  if(scene===page)return;
+  hideWord();
+  if(page==='rewardLedger'){enterRewardLedger(push);return}
+  if(page==='spiele-two'){showSpieleTwo(push);return}
+  if(page==='atlas'||page==='previous'){
+    stop();scene=page;pressed=null;objects.hidden=true;atlas.hidden=false;
+    if(!atlasLoaded){
+      const bytes=Uint8Array.from(atob(tabs[1].atlas),c=>c.charCodeAt(0));
+      let documentText=new TextDecoder().decode(bytes);
+      if(page==='previous')documentText=documentText.replace('navigate();setup();','navigate();jump('+data.learning.previous.atlasPosition+');setup();');
+      atlas.srcdoc=documentText;atlasLoaded=true
+    }
+    if(push)history.pushState({tab:index,scene:page},'','#'+page);
+    atlas.focus();return
+  }
+  if(active&&!reduce.matches){const token=seq;timer=setTimeout(()=>{if(seq===token)stop()},195)}else stop();
+  hush();pressed=null;detailPress=null;scene=page;objects.hidden=true;detail.hidden=false;
+  detail.dataset.page=page;detail.classList.remove('enter');void detail.offsetWidth;detail.classList.add('enter');
+  if(push)history.pushState({tab:index,scene:page},'','#'+page);
+  const titleName=page==='market'?'Im Laden etwas finden':page==='hearing'?'Hören':'Sarangbang';
+  HangulSoriLettering.bindImage($('title'),tabs[index].name,page==='market'?'action':'content',titleName,a[page+'Title']);
+  $('hero').firstChild.src=a[page+'Art'];$('mark').hidden=page==='room';$('hero').disabled=page==='room';
+  $('hero').setAttribute('aria-label',page==='room'?'Sarangbang':'Koreanischen Satz anhören');
+  $('words').hidden=page!=='market';$('quiz').hidden=page!=='hearing';
+  if(page!=='room'){
+    const l=lessons[page];audio.src=l.audio;$('ko').src=a[page+'Ko'];$('de').src=a[page+'De'];$('ko').alt=l.ko;$('de').alt=l.de;
+    $('words').setAttribute('aria-label',l.ko+' · '+l.de+' · Anhören');markState();
+    if(page==='hearing'){
+      $('question').src=a.question;
+      for(const [i,key,label] of [[0,'alternative',l.distractor],[1,'hearingDe',l.de]]){
+        const b=$('option'+i);b.firstChild.src=a[key];b.setAttribute('aria-label',label);delete b.dataset.wrong;
+      }
+      speak()
+    }
+  }
+  $('back').focus({preventScroll:true});announce($('title').alt);
+}
+function closeDetail(){if(!scene)return;if(history.state?.scene){history.back();return}display(index);focusOrigin?.focus({preventScroll:true})}
+function tapAction(item,previewed=false){
+  if(tabs[index].name==='Spiele'&&item.name==='Eigene Wörter üben'){openSpieleTwo(item);return}
+  if(item.route==='room'&&!reduce.matches){
+    if(active!==item.name)animate(item);
+    const token=seq;
+    clearTimeout(timer);
+    const remaining=Math.max(0,.76-video.currentTime);
+    timer=setTimeout(()=>{if(seq===token&&!scene)enter('room')},remaining*1000);
+    return;
+  }
+  if(item.route){enter(item.route);return}
+  if(!previewed)animate(item)
+}
+function display(i){
+  hideSpieleTwo();
+  stop();hush();pressed=null;scene=null;index=i;detail.hidden=true;atlas.hidden=true;
+  if(atlasLoaded){atlas.removeAttribute('srcdoc');atlasLoaded=false}
+  objects.hidden=false;objects.replaceChildren();base.src=tabs[i].idle;
+  let hd=$('rewardHeroHD');
+  if(tabs[i].heroHD){
+    if(!hd){hd=new Image();hd.id='rewardHeroHD';hd.alt='';hd.className='layer';base.after(hd)}
+    hd.src=tabs[i].heroHD;hd.hidden=false;
+  }else if(hd){hd.hidden=true}
+  stage.style.setProperty('--old-nav',['88.5%','91.35%','89.95%','90.28%','90.26%'][i]);drawRail();
+  const isBook=tabs[i].name==='Lernen';$('bookArt').hidden=!isBook;$('secondBook').hidden=!isBook||bookPage===1;
+  if(isBook){
+    $('bookArt').src=tabs[i].bookArt;
+    if(bookPage===2){
+      const cover=$('secondBook'), frame=cover.firstElementChild;
+      cover.replaceChildren(frame);frame.src=tabs[i].second;
+      for(const item of tabs[i].more){
+        let prop;
+        if(item.detailAtlas){
+          prop=document.createElement('div');prop.setAttribute('aria-hidden','true');
+          prop.style.cssText='position:absolute;background-repeat:no-repeat;background-size:700% 700%';
+          prop.style.backgroundImage='url("'+item.detailAtlas+'")';
+          prop.style.backgroundPosition=tilePosition(item.propId==='small-talk'?7:0);
+        }else{prop=new Image();prop.alt='';prop.src=item.prop}
+        prop.dataset.prop=item.propId;
+        position(prop,item.placement);cover.append(prop);
+        if(item.shutter){
+          const shutter=document.createElement('div');shutter.dataset.shutter='';shutter.setAttribute('aria-hidden','true');
+          shutter.style.cssText='position:absolute;pointer-events:none;opacity:0;background:#131714';
+          shutter.style.clipPath='polygon('+item.shutter.polygon+')';position(shutter,item.placement);cover.append(shutter);
+        }
+      }
+    }
+  }
+  objects.setAttribute('aria-label',tabs[i].name);nav.querySelectorAll('button').forEach((b,n)=>{if(n===i)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+  const items=isBook&&bookPage===2?[...tabs[i].more,...tabs[i].actions.slice(6)]:tabs[i].actions;
+  for(const item of items.filter(v=>!v.cueOnly)){
+    const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',item.name);
+    ['left','top','width','height'].forEach((k,j)=>b.style[k]=item.box[j]+'%');
+    const shouldPreview=Boolean(item.route||item.book||item.word);
+    b.onpointerdown=e=>{
+      if(!e.isPrimary||e.button!==0)return;
+      pressed={id:e.pointerId,x:e.clientX,y:e.clientY,b,cancelled:false};b.setPointerCapture(e.pointerId);
+      if(!shouldPreview){stop();return}
+      const alreadyPreviewing=e.pointerType==='mouse'&&currentWord===word&&word.dataset.name===item.name&&active===item.name;
+      if(!alreadyPreviewing)animate(item);
+    };
+    b.onpointermove=e=>{if(pressed?.b===b&&pressed.id===e.pointerId&&Math.hypot(e.clientX-pressed.x,e.clientY-pressed.y)>12){pressed.cancelled=true;stop()}};
+    b.onpointercancel=()=>{pressed=null;stop()};
+    b.onpointerup=e=>{if(pressed?.b!==b||pressed.id!==e.pointerId)return;const rect=b.getBoundingClientRect();const ok=!pressed.cancelled&&e.clientX>=rect.left&&e.clientX<rect.right&&e.clientY>=rect.top&&e.clientY<rect.bottom;pressed=null;if(ok){focusOrigin=b;tapAction(item,shouldPreview)}else stop()};
+    b.onpointerenter=e=>{if(e.pointerType==='mouse'&&e.buttons===0)animate(item)};
+    if(item.book||item.word){
+      b.onfocus=()=>{if(b.matches(':focus-visible'))animate(item,true)};
+      b.onblur=()=>{if(currentWord===word&&word.dataset.name===item.name)hideWord()};
+    }
+    b.onclick=e=>{if(e.detail===0){focusOrigin=b;tapAction(item)}};objects.append(b)
+  }
+  if(isBook){
+    const b=document.createElement('button');b.type='button';b.className='fold '+(bookPage===1?'forward':'backward');b.setAttribute('aria-label',bookPage===1?'Nächste Buchseite':'Vorherige Buchseite');
+    position(b,[bookPage===1?83:3,62.5,15,7]);const icon=new Image();icon.src=a.back;icon.alt='';b.append(icon);
+    b.onclick=()=>{bookPage=3-bookPage;display(i);objects.lastChild.focus({preventScroll:true})};objects.append(b);
+  }
+  if(tabs[i].name==='Spiele')decorateSpieleDrawer();
+  displayRewardTools(i);announce(tabs[i].name);
+  const cue=tabs[i].actions.find(o=>o.cue);if(cue&&!visited.has(i)&&!reduce.matches){visited.add(i);const t=seq;timer=setTimeout(()=>{if(seq===t&&!scene&&!document.hidden)animate(cue,false,false)},700)}
+}
+tabs.forEach((v,i)=>{const b=document.createElement('button');b.setAttribute('aria-label',v.name);b.onclick=()=>{history.replaceState({tab:i},'','#'+v.name);display(i)};
+  b.onkeydown=e=>{if(!['ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();const n=(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;nav.children[n].click();nav.children[n].focus()};nav.append(b)});
+$('back').onclick=closeDetail;$('mark').onclick=mark;$('hero').onclick=$('words').onclick=phraseTap;
+$('option0').onclick=()=>{$('option0').dataset.wrong='true';announce('Noch einmal anhören');speak()};
+$('option1').onclick=()=>{$('quiz').hidden=true;$('words').hidden=false;announce(lessons.hearing.ko+' · '+lessons.hearing.de);$('words').focus({preventScroll:true})};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&scene){e.preventDefault();closeDetail()}});
+addEventListener('popstate',()=>{const state=history.state||{};display(state.tab??0);if(state.scene)enter(state.scene,false);else if(focusOrigin){[...objects.children].find(b=>b.ariaLabel===focusOrigin.ariaLabel)?.focus({preventScroll:true})}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){stop();hush();pressed=null}});
+reduce.addEventListener('change',()=>{
+  stop();pressed=null;
+  const focused=document.activeElement;
+  if(focused?.matches('#objects button:focus-visible, .spiele-mode:focus-visible'))focused.onfocus?.();
+});
+globalThis.SoriReferenceFaces={"tabs":{"Heute":{"title":"HeuteTitel","content":"HeuteLektion","action":"HeuteLektion","quest":"BelohnungenAufgabe","level":"Stufe","amount":"Gold"},"Lernen":{"title":"LernenTitel","content":"LernenInhalt","action":"HeuteLektion","quest":"BelohnungenAufgabe","level":"Stufe","amount":"Gold","path":"Lernpfad","lessonNumber":"Lektionszahl"},"Spiele":{"title":"LernenTitel","content":"SpieleInhalt","action":"SpieleInhalt","quest":"BelohnungenAufgabe","level":"Stufe","amount":"Gold","daily":"Tageschallenge"},"Hanok":{"title":"HanokRegister","content":"HanokAktion","action":"HanokAktion","quest":"BelohnungenAufgabe","level":"Stufe","amount":"Gold"},"Belohnungen":{"title":"BelohnungenTitel","content":"BelohnungenAufgabe","action":"BelohnungenAufgabe","quest":"BelohnungenAufgabe","level":"Stufe","amount":"Gold","section":"AufgabenKopf"}},"special":[["Lernen","title","Lernpfad","path"],["Lernen","level","03","lessonNumber"],["Spiele","content","Tageschallenge","daily"],["Belohnungen","quest","Aufgaben","section"]],"coverage":{"HeuteTitel":{"a":"constructed","b":"constructed","c":"constructed","d":"constructed","e":"measured","f":"constructed","g":"measured","h":"measured","i":"constructed","j":"constructed","k":"constructed","l":"measured","m":"constructed","n":"measured","o":"measured","p":"constructed","q":"constructed","r":"measured","s":"constructed","t":"measured","u":"measured","v":"constructed","w":"constructed","x":"constructed","y":"constructed","z":"constructed","A":"measured","B":"measured","C":"measured","D":"constructed","E":"constructed","F":"constructed","G":"constructed","H":"measured","I":"constructed","J":"constructed","K":"constructed","L":"measured","M":"constructed","N":"constructed","O":"constructed","P":"constructed","Q":"constructed","R":"constructed","S":"constructed","T":"constructed","U":"constructed","V":"constructed","W":"constructed","X":"constructed","Y":"constructed","Z":"constructed","0":"constructed","1":"measured","2":"measured","3":"constructed","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"constructed","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"constructed","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"constructed",",":"constructed","-":"constructed",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"accent","ö":"accent","ü":"accent","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"},"LernenTitel":{"a":"constructed","b":"constructed","c":"constructed","d":"constructed","e":"measured","f":"constructed","g":"measured","h":"measured","i":"constructed","j":"constructed","k":"constructed","l":"measured","m":"constructed","n":"measured","o":"measured","p":"constructed","q":"constructed","r":"measured","s":"constructed","t":"measured","u":"measured","v":"constructed","w":"constructed","x":"constructed","y":"constructed","z":"constructed","A":"measured","B":"measured","C":"measured","D":"constructed","E":"constructed","F":"constructed","G":"constructed","H":"measured","I":"constructed","J":"constructed","K":"constructed","L":"measured","M":"constructed","N":"constructed","O":"constructed","P":"constructed","Q":"constructed","R":"constructed","S":"constructed","T":"constructed","U":"constructed","V":"constructed","W":"constructed","X":"constructed","Y":"constructed","Z":"constructed","0":"constructed","1":"measured","2":"measured","3":"constructed","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"constructed","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"constructed","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"constructed",",":"constructed","-":"constructed",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"accent","ö":"accent","ü":"accent","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"},"BelohnungenTitel":{"a":"constructed","b":"constructed","c":"constructed","d":"constructed","e":"measured","f":"constructed","g":"measured","h":"measured","i":"constructed","j":"constructed","k":"constructed","l":"measured","m":"constructed","n":"measured","o":"measured","p":"constructed","q":"constructed","r":"measured","s":"constructed","t":"measured","u":"measured","v":"constructed","w":"constructed","x":"constructed","y":"constructed","z":"constructed","A":"measured","B":"measured","C":"measured","D":"constructed","E":"constructed","F":"constructed","G":"constructed","H":"measured","I":"constructed","J":"constructed","K":"constructed","L":"measured","M":"constructed","N":"constructed","O":"constructed","P":"constructed","Q":"constructed","R":"constructed","S":"constructed","T":"constructed","U":"constructed","V":"constructed","W":"constructed","X":"constructed","Y":"constructed","Z":"constructed","0":"constructed","1":"measured","2":"measured","3":"constructed","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"constructed","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"constructed","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"constructed",",":"constructed","-":"constructed",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"accent","ö":"accent","ü":"accent","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"},"LernenInhalt":{"a":"measured","b":"measured","c":"measured","d":"measured","e":"measured","f":"measured","g":"measured","h":"measured","i":"measured","j":"constructed","k":"measured","l":"measured","m":"measured","n":"measured","o":"measured","p":"measured","q":"constructed","r":"measured","s":"measured","t":"measured","u":"measured","v":"constructed","w":"related","x":"measured","y":"constructed","z":"measured","A":"measured","B":"measured","C":"constructed","D":"constructed","E":"related","F":"constructed","G":"measured","H":"measured","I":"related","J":"constructed","K":"measured","L":"measured","M":"constructed","N":"measured","O":"constructed","P":"measured","Q":"measured","R":"measured","S":"measured","T":"measured","U":"constructed","V":"constructed","W":"measured","X":"constructed","Y":"constructed","Z":"related","0":"constructed","1":"constructed","2":"constructed","3":"constructed","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"constructed","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"measured","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"constructed",",":"constructed","-":"measured",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"measured","ö":"measured","ü":"measured","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"},"SpieleInhalt":{"a":"measured","b":"measured","c":"measured","d":"measured","e":"measured","f":"measured","g":"measured","h":"measured","i":"measured","j":"constructed","k":"measured","l":"measured","m":"measured","n":"measured","o":"measured","p":"measured","q":"constructed","r":"measured","s":"measured","t":"measured","u":"measured","v":"constructed","w":"related","x":"measured","y":"constructed","z":"measured","A":"measured","B":"measured","C":"constructed","D":"constructed","E":"related","F":"constructed","G":"measured","H":"measured","I":"related","J":"constructed","K":"measured","L":"measured","M":"constructed","N":"measured","O":"constructed","P":"measured","Q":"measured","R":"measured","S":"measured","T":"measured","U":"constructed","V":"constructed","W":"measured","X":"constructed","Y":"constructed","Z":"related","0":"constructed","1":"constructed","2":"constructed","3":"constructed","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"constructed","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"measured","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"constructed",",":"constructed","-":"measured",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"measured","ö":"measured","ü":"measured","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"},"HeuteLektion":{"a":"measured","b":"related","c":"related","d":"measured","e":"measured","f":"measured","g":"measured","h":"related","i":"measured","j":"constructed","k":"measured","l":"related","m":"measured","n":"measured","o":"measured","p":"related","q":"constructed","r":"measured","s":"measured","t":"measured","u":"measured","v":"constructed","w":"measured","x":"related","y":"constructed","z":"related","A":"measured","B":"related","C":"constructed","D":"constructed","E":"measured","F":"constructed","G":"related","H":"related","I":"measured","J":"constructed","K":"related","L":"measured","M":"constructed","N":"related","O":"constructed","P":"related","Q":"related","R":"related","S":"related","T":"related","U":"constructed","V":"constructed","W":"measured","X":"constructed","Y":"constructed","Z":"measured","0":"constructed","1":"constructed","2":"constructed","3":"constructed","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"constructed","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"related","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"constructed",",":"constructed","-":"related",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"accent","ö":"accent","ü":"accent","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"},"BelohnungenAufgabe":{"a":"measured","b":"related","c":"related","d":"measured","e":"measured","f":"measured","g":"measured","h":"related","i":"measured","j":"constructed","k":"measured","l":"related","m":"measured","n":"measured","o":"measured","p":"related","q":"constructed","r":"measured","s":"measured","t":"measured","u":"measured","v":"constructed","w":"measured","x":"related","y":"constructed","z":"related","A":"measured","B":"related","C":"constructed","D":"constructed","E":"measured","F":"constructed","G":"related","H":"related","I":"measured","J":"constructed","K":"related","L":"measured","M":"constructed","N":"related","O":"constructed","P":"related","Q":"related","R":"related","S":"related","T":"related","U":"constructed","V":"constructed","W":"measured","X":"constructed","Y":"constructed","Z":"measured","0":"constructed","1":"constructed","2":"constructed","3":"constructed","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"constructed","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"related","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"constructed",",":"constructed","-":"related",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"accent","ö":"accent","ü":"accent","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"},"HanokRegister":{"a":"measured","b":"related","c":"measured","d":"related","e":"measured","f":"constructed","g":"measured","h":"measured","i":"measured","j":"constructed","k":"measured","l":"related","m":"constructed","n":"measured","o":"measured","p":"related","q":"constructed","r":"related","s":"related","t":"related","u":"related","v":"constructed","w":"related","x":"constructed","y":"measured","z":"constructed","A":"constructed","B":"related","C":"constructed","D":"measured","E":"constructed","F":"related","G":"measured","H":"measured","I":"constructed","J":"constructed","K":"related","L":"constructed","M":"measured","N":"constructed","O":"related","P":"constructed","Q":"constructed","R":"related","S":"constructed","T":"constructed","U":"constructed","V":"constructed","W":"constructed","X":"constructed","Y":"constructed","Z":"constructed","0":"constructed","1":"constructed","2":"constructed","3":"constructed","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"related","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"constructed","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"constructed",",":"constructed","-":"constructed",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"accent","ö":"accent","ü":"accent","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"},"HanokAktion":{"a":"measured","b":"measured","c":"measured","d":"measured","e":"measured","f":"constructed","g":"related","h":"measured","i":"measured","j":"constructed","k":"measured","l":"measured","m":"constructed","n":"measured","o":"related","p":"measured","q":"constructed","r":"measured","s":"measured","t":"measured","u":"measured","v":"constructed","w":"measured","x":"constructed","y":"related","z":"constructed","A":"constructed","B":"measured","C":"constructed","D":"measured","E":"constructed","F":"measured","G":"measured","H":"related","I":"constructed","J":"constructed","K":"measured","L":"constructed","M":"measured","N":"constructed","O":"measured","P":"constructed","Q":"constructed","R":"measured","S":"constructed","T":"constructed","U":"constructed","V":"constructed","W":"constructed","X":"constructed","Y":"constructed","Z":"constructed","0":"constructed","1":"constructed","2":"constructed","3":"constructed","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"measured","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"constructed","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"constructed",",":"constructed","-":"constructed",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"accent","ö":"accent","ü":"accent","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"},"Stufe":{"a":"constructed","b":"constructed","c":"constructed","d":"constructed","e":"measured","f":"constructed","g":"measured","h":"measured","i":"constructed","j":"constructed","k":"constructed","l":"measured","m":"constructed","n":"measured","o":"measured","p":"constructed","q":"constructed","r":"measured","s":"constructed","t":"measured","u":"measured","v":"constructed","w":"constructed","x":"constructed","y":"constructed","z":"constructed","A":"measured","B":"measured","C":"measured","D":"constructed","E":"constructed","F":"constructed","G":"constructed","H":"measured","I":"constructed","J":"constructed","K":"constructed","L":"measured","M":"constructed","N":"constructed","O":"constructed","P":"constructed","Q":"constructed","R":"constructed","S":"constructed","T":"constructed","U":"constructed","V":"constructed","W":"constructed","X":"constructed","Y":"constructed","Z":"constructed","0":"constructed","1":"measured","2":"measured","3":"constructed","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"constructed","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"constructed","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"constructed",",":"constructed","-":"constructed",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"accent","ö":"accent","ü":"accent","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"},"Gold":{"a":"constructed","b":"constructed","c":"constructed","d":"constructed","e":"constructed","f":"constructed","g":"constructed","h":"constructed","i":"constructed","j":"constructed","k":"constructed","l":"constructed","m":"constructed","n":"constructed","o":"constructed","p":"constructed","q":"constructed","r":"constructed","s":"constructed","t":"constructed","u":"constructed","v":"constructed","w":"constructed","x":"constructed","y":"constructed","z":"constructed","A":"constructed","B":"constructed","C":"constructed","D":"constructed","E":"constructed","F":"constructed","G":"constructed","H":"constructed","I":"constructed","J":"constructed","K":"constructed","L":"constructed","M":"constructed","N":"constructed","O":"constructed","P":"constructed","Q":"constructed","R":"constructed","S":"constructed","T":"constructed","U":"constructed","V":"constructed","W":"constructed","X":"constructed","Y":"constructed","Z":"constructed","0":"measured","1":"measured","2":"measured","3":"constructed","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"constructed","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"constructed","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"measured",",":"constructed","-":"constructed",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"accent","ö":"accent","ü":"accent","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"},"Lernpfad":{"a":"measured","b":"constructed","c":"constructed","d":"measured","e":"measured","f":"measured","g":"related","h":"constructed","i":"related","j":"constructed","k":"related","l":"constructed","m":"related","n":"measured","o":"related","p":"measured","q":"constructed","r":"measured","s":"related","t":"related","u":"related","v":"constructed","w":"related","x":"constructed","y":"constructed","z":"constructed","A":"related","B":"constructed","C":"constructed","D":"constructed","E":"related","F":"constructed","G":"constructed","H":"constructed","I":"related","J":"constructed","K":"constructed","L":"measured","M":"constructed","N":"constructed","O":"constructed","P":"constructed","Q":"constructed","R":"constructed","S":"constructed","T":"constructed","U":"constructed","V":"constructed","W":"related","X":"constructed","Y":"constructed","Z":"related","0":"measured","1":"constructed","2":"constructed","3":"measured","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"constructed","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"constructed","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"constructed",",":"constructed","-":"constructed",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"accent","ö":"accent","ü":"accent","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"},"AufgabenKopf":{"a":"related","b":"constructed","c":"constructed","d":"related","e":"measured","f":"measured","g":"measured","h":"constructed","i":"related","j":"constructed","k":"related","l":"constructed","m":"related","n":"measured","o":"related","p":"constructed","q":"constructed","r":"related","s":"related","t":"related","u":"measured","v":"constructed","w":"related","x":"constructed","y":"constructed","z":"constructed","A":"measured","B":"constructed","C":"constructed","D":"constructed","E":"related","F":"constructed","G":"constructed","H":"constructed","I":"related","J":"constructed","K":"constructed","L":"related","M":"constructed","N":"constructed","O":"constructed","P":"constructed","Q":"constructed","R":"constructed","S":"constructed","T":"constructed","U":"constructed","V":"constructed","W":"related","X":"constructed","Y":"constructed","Z":"related","0":"constructed","1":"constructed","2":"constructed","3":"constructed","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"constructed","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"constructed","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"constructed",",":"constructed","-":"constructed",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"accent","ö":"accent","ü":"accent","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"},"Tageschallenge":{"a":"measured","b":"related","c":"measured","d":"related","e":"measured","f":"related","g":"measured","h":"measured","i":"related","j":"constructed","k":"related","l":"measured","m":"related","n":"measured","o":"related","p":"related","q":"constructed","r":"related","s":"measured","t":"related","u":"related","v":"constructed","w":"constructed","x":"related","y":"constructed","z":"related","A":"related","B":"related","C":"constructed","D":"constructed","E":"constructed","F":"constructed","G":"related","H":"related","I":"constructed","J":"constructed","K":"related","L":"related","M":"constructed","N":"related","O":"constructed","P":"related","Q":"related","R":"related","S":"related","T":"measured","U":"constructed","V":"constructed","W":"related","X":"constructed","Y":"constructed","Z":"constructed","0":"constructed","1":"constructed","2":"constructed","3":"constructed","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"constructed","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"related","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"constructed",",":"constructed","-":"related",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"accent","ö":"accent","ü":"accent","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"},"Lektionszahl":{"a":"constructed","b":"constructed","c":"constructed","d":"constructed","e":"constructed","f":"constructed","g":"constructed","h":"constructed","i":"constructed","j":"constructed","k":"constructed","l":"constructed","m":"constructed","n":"constructed","o":"constructed","p":"constructed","q":"constructed","r":"constructed","s":"constructed","t":"constructed","u":"constructed","v":"constructed","w":"constructed","x":"constructed","y":"constructed","z":"constructed","A":"constructed","B":"constructed","C":"constructed","D":"constructed","E":"constructed","F":"constructed","G":"constructed","H":"constructed","I":"constructed","J":"constructed","K":"constructed","L":"constructed","M":"constructed","N":"constructed","O":"constructed","P":"constructed","Q":"constructed","R":"constructed","S":"constructed","T":"constructed","U":"constructed","V":"constructed","W":"constructed","X":"constructed","Y":"constructed","Z":"constructed","0":"measured","1":"constructed","2":"constructed","3":"measured","4":"constructed","5":"constructed","6":"constructed","7":"constructed","8":"constructed","9":"constructed","!":"constructed","\"":"constructed","#":"constructed","$":"constructed","%":"constructed","&":"constructed","'":"constructed","(":"constructed",")":"constructed","*":"constructed","+":"constructed",",":"constructed","-":"constructed",".":"constructed","/":"constructed",":":"constructed",";":"constructed","<":"constructed","=":"constructed",">":"constructed","?":"constructed","@":"constructed","[":"constructed","\\":"constructed","]":"constructed","^":"constructed","_":"constructed","`":"constructed","{":"constructed","|":"constructed","}":"constructed","~":"constructed","Ä":"accent","Ö":"accent","Ü":"accent","ä":"accent","ö":"accent","ü":"accent","ß":"constructed","ẞ":"constructed","É":"constructed","é":"constructed","À":"constructed","à":"constructed","È":"constructed","è":"constructed","Á":"constructed","á":"constructed","Ç":"constructed","ç":"constructed","Ñ":"constructed","ñ":"constructed","Ô":"constructed","ô":"constructed","Ê":"constructed","ê":"constructed","Ï":"accent","ï":"accent","Ë":"accent","ë":"accent","Å":"constructed","å":"constructed","ø":"constructed","Ø":"constructed","«":"constructed","»":"constructed","„":"constructed","“":"constructed","”":"constructed","‚":"constructed","‘":"constructed","’":"constructed","–":"constructed","—":"constructed","…":"constructed","·":"constructed","×":"constructed","€":"constructed"}},"optical":{"originals/Heute-1.png":[2.4922,0.7212],"originals/Heute-2.png":[4.9045,0.7367],"originals/Lernen-3.png":[2.7717,0.7971],"originals/Lernen-4.png":[4.9512,0.7728],"originals/Lernen-5.png":[4.9117,0.7651],"originals/Lernen-6.png":[2.8122,0.7218],"originals/Lernen-8.png":[5.4815,0.7699],"originals/Lernen-9.png":[3.1149,0.7503],"originals/Lernen-10.png":[7.38,0.7676],"originals/Lernen-11.png":[4.8758,0.7341],"originals/Lernen-13.png":[6.79,0.7781],"originals/Lernen-14.png":[4.2269,0.7341],"originals/Lernen-15.png":[8.3037,0.7358],"originals/Spiele-16.png":[4.8603,0.7397],"originals/Spiele-18.png":[4.4429,0.7441],"originals/Spiele-19.png":[4.5611,0.7482],"originals/Spiele-20.png":[4.4296,0.7518],"originals/Spiele-21.png":[4.2024,0.7536],"originals/Spiele-22.png":[5.7107,0.7515],"originals/Spiele-24.png":[5.0106,0.7555],"originals/Spiele-25.png":[4.8071,0.739],"originals/Spiele-26.png":[3.9883,0.7422],"originals/Spiele-27.png":[1.7986,0.6056],"originals/Hanok-28.png":[4.9028,0.7605],"originals/Hanok-29.png":[1.7842,0.9307],"originals/Hanok-30.png":[4.7968,0.7516],"originals/Hanok-31.png":[3.0983,0.7504],"originals/Hanok-32.png":[5.1828,0.7477],"originals/Hanok-33.png":[9.3108,0.7424],"originals/Lernen-34.png":[1.3036,0.7306],"originals/Lernen-35.png":[1.3063,0.731],"originals/Lernen-36.png":[1.254,0.7325],"originals/Lernen-37.png":[1.2607,0.7335],"originals/Lernen-38.png":[1.1775,0.7222],"originals/Lernen-39.png":[1.1697,0.7218],"originals/Belohnungen-40.png":[7.6008,0.7757],"originals/Belohnungen-41.png":[7.8661,0.7855],"originals/Belohnungen-42.png":[4.1614,0.7714],"originals/Belohnungen-43.png":[1.9258,0.7385],"originals/Belohnungen-44.png":[1.7671,0.7375],"originals/Belohnungen-45.png":[4.0393,0.7066],"originals/Belohnungen-46.png":[3.8379,0.7467],"originals/Hanok-47.png":[8.6032,0.7568],"originals/Hanok-49.png":[6.4038,0.7433],"originals/Lernen-50.png":[3.9953,0.7926],"originals/Lernen-51.png":[1.1155,0.7222]}};
+/* Shared interface for headings, lesson/game names, actions, levels and rewards. */
+(() => {
+  const tabs = ['Heute','Lernen','Spiele','Hanok','Belohnungen'];
+  const roles = Object.freeze({title:'Hanji',content:'Jade',action:'Ink',quest:'Ink',level:'Hanji',amount:'Gold',path:'Hanji',lessonNumber:'Gold',daily:'Hanji',section:'Ink'});
+  const originals = new Map();
+  const normalized = value => String(value ?? '').normalize('NFC').trim();
+  const specials=globalThis.SoriReferenceFaces.special;
+  function roleFor(tab,role,value){
+    return specials.find(([t,r,v])=>t===tab && r===role && v===normalized(value))?.[3]||role;
+  }
+  const key = (tab,role,value) => {
+    const text=normalized(value);
+    const art=specials.find(([t,,v,preferred])=>t===tab && v===text && preferred===role);
+    return JSON.stringify([tab,art?art[1]:role,text]);
+  };
+  const layout=new Map();
+  function register(tab, role, label, src, bounds, size) {
+    if (!roles[role] || !tabs.includes(tab) || !normalized(label) || !src) throw new Error('Invalid lettering master');
+    const id=key(tab,role,label);
+    if(layout.has(id)&&!bounds)return;
+    if(surfaces.has(id)){URL.revokeObjectURL(surfaces.get(id));surfaces.delete(id)}
+    originals.set(id,src);
+    if(bounds) layout.set(id,{bounds,size});
+  }
+  function lookup(tab,role,label) {return originals.get(key(tab,role,label))}
+  function family(role) {
+    if(!Object.hasOwn(roles,role)) throw new Error('Unknown lettering role');
+    return 'Sori'+roles[role];
+  }
+  function faceFor(tab,role,label='') {
+    const map=globalThis.SoriReferenceFaces.tabs[tab];
+    if(!map || !Object.hasOwn(roles,role)) throw new Error('Unknown lettering tab or role');
+    return map[roleFor(tab,role,label)]||map.title;
+  }
+  function families(tab,role,label){
+    return '"HS-'+faceFor(tab,role,label)+'", "'+family(role)+'", serif';
+  }
+  function provenance(tab,role,value){
+    const chars=[...normalized(value)].filter(c=>c.trim());
+    const face=faceFor(tab,role,value), map=globalThis.SoriReferenceFaces.coverage[face];
+    const counts={measured:0,related:0,accent:0,constructed:0,fallback:0};
+    for(const c of chars)counts[map[c]||'fallback']++;
+    return {face,total:chars.length,...counts};
+  }
+  const surfaces=new Map();
+  function displayURL(tab,role,label){
+    const id=key(tab,role,label),src=originals.get(id),geometry=layout.get(id);
+    if(!geometry)return src;
+    if(surfaces.has(id))return surfaces.get(id);
+    const [x,y,w,h]=geometry.bounds,[width,height]=geometry.size;
+    const doc='<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="'+w+'" height="'+h+'" viewBox="'+[x,y,w,h].join(' ')+'"><image width="'+width+'" height="'+height+'" xlink:href="'+src+'"/></svg>';
+    const url=URL.createObjectURL(new Blob([doc],{type:'image/svg+xml'}));
+    surfaces.set(id,url);return url;
+  }
+  function pieces(tab,role,label){
+    const words=normalized(label).split(/\s+/u);
+    if(words.length<2 || lookup(tab,role,label))return null;
+    const tokens=[];
+    for(let i=0;i<words.length;){
+      let end=words.length;
+      while(end>i && !lookup(tab,role,words.slice(i,end).join(' ')))end--;
+      if(end===i)return null;
+      tokens.push(words.slice(i,end).join(' '));i=end;
+    }
+    return tokens;
+  }
+  async function loadImage(src) {
+    const im=new Image(); im.src=src; await im.decode(); return im;
+  }
+  async function png(tab,role,label,{size=160,width=1800,typeset=false}={}) {
+    const text=normalized(label);
+    if(!text) throw new Error('Empty lettering');
+    if(!Number.isFinite(width)||width<64||width>8192||!Number.isFinite(size)||size<12||size>512) throw new RangeError('Invalid export size');
+    const master=!typeset && lookup(tab,role,text);
+    if(master && /^data:image\/png[;,]/.test(master))return master;
+    if(master) {
+      const im=await loadImage(master), c=document.createElement('canvas');
+      c.width=im.naturalWidth;c.height=im.naturalHeight;c.getContext('2d').drawImage(im,0,0);
+      return c.toDataURL('image/png');
+    }
+    const runs=!typeset && pieces(tab,role,text);
+    if(runs){
+      const parts=await Promise.all(runs.map(async word=>{
+        const im=await loadImage(lookup(tab,role,word));
+        const box=layout.get(key(tab,role,word))?.bounds||[0,0,im.width,im.height];
+        const w=Math.min(width,size*box[2]/box[3]),h=w*box[3]/box[2];
+        return {im,box,w,h};
+      }));
+      let x=0,y=0,lineHeight=0,used=0;
+      for(const part of parts){
+        if(x && x+part.w>width){y+=lineHeight+size*.22;x=0;lineHeight=0}
+        part.x=x;part.y=y;used=Math.max(used,x+part.w);
+        x+=part.w+size*.22;lineHeight=Math.max(lineHeight,part.h);
+      }
+      const c=document.createElement('canvas');c.width=Math.ceil(used);c.height=Math.ceil(y+lineHeight);
+      if(c.height>16384)throw new RangeError('Label exceeds PNG height');
+      const ctx=c.getContext('2d');ctx.imageSmoothingQuality='high';
+      for(const p of parts)ctx.drawImage(p.im,...p.box,p.x,p.y,p.w,p.h);
+      return c.toDataURL('image/png');
+    }
+    const font=size+'px '+families(tab,role,text);
+    await document.fonts.load(font,text);
+    const probe=document.createElement('canvas').getContext('2d');
+    function setFont(ctx){ctx.font=font;ctx.fontKerning='normal';ctx.textRendering='optimizeLegibility'}
+    setFont(probe);
+    const inset=Math.min(Math.ceil(size*.12),Math.floor(width*.09));
+    const limit=width-2*inset;
+    const measure=v=>{
+      const m=probe.measureText(v), left=Math.max(0,m.actualBoundingBoxLeft);
+      return {w:Math.max(m.width,m.actualBoundingBoxRight)+left,left,
+              top:m.actualBoundingBoxAscent,bottom:m.actualBoundingBoxDescent};
+    };
+    const lines=[];let line='';
+    for(const word of text.split(/\s+/u)){
+      const joined=line?line+' '+word:word;
+      if(measure(joined).w<=limit){line=joined;continue}
+      if(line) lines.push(line);
+      line='';
+      const graphemes=typeof Intl.Segmenter==='function'?Array.from(new Intl.Segmenter(undefined,{granularity:'grapheme'}).segment(word),s=>s.segment):Array.from(word);
+      for(const g of graphemes){
+        if(line && measure(line+g).w>limit){lines.push(line);line=''}
+        line+=g;
+      }
+    }
+    if(line)lines.push(line);
+    const metrics=lines.map(measure);
+    const top=Math.max(0,...metrics.map(m=>m.top)), bottom=Math.max(0,...metrics.map(m=>m.bottom));
+    const step=Math.max(Math.ceil(size*1.32),top+bottom+Math.ceil(size*.08));
+    const c=document.createElement('canvas');
+    c.width=Math.min(width,Math.ceil(Math.max(...metrics.map(m=>m.w)))+inset*2);
+    c.height=Math.max(1,Math.ceil(top+bottom+(lines.length-1)*step+inset*2));
+    if(c.height>16384) throw new RangeError('Label exceeds PNG height');
+    const ctx=c.getContext('2d');setFont(ctx);
+    lines.forEach((v,i)=>{
+      ctx.save();
+      const scale=Math.min(1,limit/Math.max(1,metrics[i].w));
+      ctx.translate(inset, inset+top+i*step);ctx.scale(scale,scale);
+      ctx.fillText(v,metrics[i].left,0);ctx.restore();
+    });
+    return c.toDataURL('image/png');
+  }
+  class SoriLettering extends HTMLElement {
+    static observedAttributes=['tab','kind','label','typeset'];
+    connectedCallback(){this.render()}
+    attributeChangedCallback(){if(this.isConnected)this.render()}
+    render(){
+      const role=this.getAttribute('kind')||'content', text=normalized(this.getAttribute('label'));
+      const tab=this.getAttribute('tab');if(!tab)return;
+      this.style.fontFamily=families(tab,role,text);
+      const typeset=this.hasAttribute('typeset');
+      const source=!typeset && lookup(tab,role,text);
+      const runs=!typeset && pieces(tab,role,text);
+      this.dataset.source=source?'master':runs?'composed':'typeset';
+      if(runs){
+        const span=document.createElement('span');span.className='sori-composed';
+        span.setAttribute('role','img');span.setAttribute('aria-label',text);
+        for(const word of runs){const im=new Image();im.src=displayURL(tab,role,word);im.alt='';span.append(im)}
+        this.replaceChildren(span);return;
+      }
+      if(!source){
+        this.textContent=text;
+        return;
+      }
+      const geometry=layout.get(key(this.getAttribute('tab'),role,text));
+      if(!geometry){
+        const im=new Image();im.src=source;im.alt=text;im.className='sori-master';
+        this.replaceChildren(im);return;
+      }
+      const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),im=document.createElementNS(ns,'image');
+      const [x,y,w,h]=geometry.bounds;
+      svg.setAttribute('viewBox',[x,y,w,h].join(' '));
+      svg.style.width=w/h+'em';svg.style.height='auto';
+      svg.classList.add('sori-master');svg.setAttribute('role','img');svg.setAttribute('aria-label',text);
+      im.setAttribute('href',source);im.setAttribute('width',geometry.size[0]);im.setAttribute('height',geometry.size[1]);
+      svg.append(im);this.replaceChildren(svg);
+    }
+  }
+  // Existing image-only interactive regions retain their geometry and semantic names.
+  const entries=tab=>Array.from(originals.keys(),id=>JSON.parse(id)).filter(parts=>parts[0]===tab);
+  const requests=new WeakMap();
+  async function bindImage(image,tab,role,text,original) {
+    const ticket=Symbol();requests.set(image,ticket);
+    if(original) register(tab,role,text,original);
+    const master=lookup(tab,role,text);
+    image.alt=text;
+    if(master){image.src=displayURL(tab,role,text);image.dataset.source='master';return}
+    image.removeAttribute('src');
+    if(!normalized(text)){delete image.dataset.source;return}
+    const url=await png(tab,role,text);
+    if(requests.get(image)===ticket){image.src=url;image.dataset.source=pieces(tab,role,text)?'composed':'typeset'}
+  }
+  window.HangulSoriLettering=Object.freeze({tabs:Object.freeze(tabs),roles,register,lookup,displayURL,entries,pieces,png,bindImage,roleFor,faceFor,families,provenance});
+  customElements.define('sori-lettering',SoriLettering);
+})();
+
+for(const entry of [["Heute", "title", "Heute", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Heute-1.png}}", [53, 52, 2063, 629], [2172, 724]], ["Heute", "action", "Im Laden etwas finden", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Heute-2.png}}", [292, 112, 1611, 505], [2172, 724]], ["Lernen", "title", "Lernen", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-3.png}}", [73, 30, 2048, 644], [2172, 724]], ["Lernen", "content", "Aussprache", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-4.png}}", [49, 166, 2063, 408], [2172, 724]], ["Lernen", "content", "Wortpakete", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-5.png}}", [50, 179, 2067, 393], [2172, 724]], ["Lernen", "content", "Hören", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-6.png}}", [318, 163, 1535, 401], [2172, 724]], ["Lernen", "content", "Grammatik", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-7.png}}", [70, 177, 2037, 328], [2172, 724]], ["Lernen", "content", "Alltagsszenen", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-8.png}}", [52, 171, 2086, 388], [2172, 724]], ["Lernen", "content", "Hangul", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-9.png}}", [264, 129, 1644, 512], [2172, 724]], ["Lernen", "content", "Buchstabe des Tages", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-10.png}}", [41, 221, 2091, 277], [2172, 724]], ["Lernen", "content", "Wiederholen", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-11.png}}", [52, 188, 2079, 318], [2172, 724]], ["Lernen", "content", "Meine Wörter", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-12.png}}", [41, 201, 2102, 303], [2172, 724]], ["Lernen", "content", "Buch fotografieren", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-13.png}}", [39, 208, 2103, 310], [2172, 724]], ["Lernen", "content", "Small Talk", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-14.png}}", [113, 176, 1952, 346], [2172, 724]], ["Lernen", "content", "Nuancen & Gegenteile", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-15.png}}", [40, 239, 2099, 245], [2172, 724]], ["Spiele", "content", "Silben-Rätsel", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Spiele-16.png}}", [46, 208, 2096, 323], [2172, 724]], ["Spiele", "content", "Anlaut-Quiz", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Spiele-17.png}}", [77, 175, 2017, 390], [2172, 724]], ["Spiele", "content", "Lückentext", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Spiele-18.png}}", [77, 185, 2024, 342], [2172, 724]], ["Spiele", "content", "Satz-Arcade", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Spiele-19.png}}", [75, 179, 2024, 337], [2172, 724]], ["Spiele", "content", "Blitz-Paare", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Spiele-20.png}}", [84, 180, 2021, 348], [2172, 724]], ["Spiele", "content", "Wortkette", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Spiele-21.png}}", [97, 176, 2002, 360], [2172, 724]], ["Spiele", "content", "Tageschallenge", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Spiele-22.png}}", [52, 193, 2086, 356], [2172, 724]], ["Spiele", "content", "Eigene Wörter üben", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Spiele-23.png}}", [50, 224, 2081, 286], [2172, 724]], ["Spiele", "content", "Karten lernen", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Spiele-24.png}}", [71, 187, 2046, 315], [2172, 724]], ["Spiele", "content", "Paare finden", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Spiele-25.png}}", [85, 191, 2023, 315], [2172, 724]], ["Spiele", "content", "Schreiben", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Spiele-26.png}}", [104, 175, 1972, 372], [2172, 724]], ["Spiele", "content", "Quiz", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Spiele-27.png}}", [439, 134, 1274, 512], [2172, 724]], ["Hanok", "title", "Mein Hanok", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Hanok-28.png}}", [151, 200, 1876, 301], [2172, 724]], ["Hanok", "title", "Gye", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Hanok-29.png}}", [347, 106, 1016, 624], [1774, 887]], ["Hanok", "title", "Dancheong", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Hanok-30.png}}", [101, 193, 1972, 397], [2172, 724]], ["Hanok", "action", "Muster", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Hanok-31.png}}", [401, 187, 1377, 343], [2172, 724]], ["Hanok", "action", "Kunstwerke", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Hanok-32.png}}", [194, 222, 1778, 268], [2172, 724]], ["Hanok", "action", "Ohne Gruppe weiterlernen", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Hanok-33.png}}", [45, 254, 2082, 212], [2172, 724]], ["Lernen", "level", "A1", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-34.png}}", [108, 112, 1348, 813], [1536, 1024]], ["Lernen", "level", "A2", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-35.png}}", [95, 106, 1368, 816], [1536, 1024]], ["Lernen", "level", "B1", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-36.png}}", [148, 109, 1308, 817], [1536, 1024]], ["Lernen", "level", "B2", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-37.png}}", [133, 107, 1308, 816], [1536, 1024]], ["Lernen", "level", "C1", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-38.png}}", [115, 113, 1332, 823], [1536, 1024]], ["Lernen", "level", "C2", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-39.png}}", [118, 118, 1320, 823], [1536, 1024]], ["Belohnungen", "quest", "Erste neue Einheit", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Belohnungen-40.png}}", [68, 243, 2048, 211], [2172, 724]], ["Belohnungen", "quest", "Zweite neue Einheit", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Belohnungen-41.png}}", [66, 241, 2043, 212], [2172, 724]], ["Belohnungen", "quest", "Wortkette", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Belohnungen-42.png}}", [115, 182, 1942, 361], [2172, 724]], ["Belohnungen", "amount", "+20", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Belohnungen-43.png}}", [123, 70, 1665, 735], [1920, 819]], ["Belohnungen", "amount", "+10", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Belohnungen-44.png}}", [241, 173, 1264, 594], [1756, 896]], ["Belohnungen", "title", "Belohnungen", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Belohnungen-45.png}}", [34, 142, 2115, 473], [2172, 724]], ["Belohnungen", "quest", "Aufgaben", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Belohnungen-46.png}}", [148, 148, 1871, 473], [2172, 724]], ["Hanok", "action", "Dein erstes Buch wartet", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Hanok-47.png}}", [35, 249, 2103, 192], [2172, 724]], ["Hanok", "action", "Ein Team, ein Wochenziel", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Hanok-48.png}}", [43, 251, 2089, 212], [2172, 724]], ["Hanok", "action", "Ran an die Farben!", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Hanok-49.png}}", [59, 227, 2059, 248], [2172, 724]], ["Lernen", "title", "Lernpfad", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-50.png}}", [151, 132, 1870, 479], [2172, 724]], ["Lernen", "level", "03", "data:image/png;base64,{{SORI_ASSET:lettering/originals/Lernen-51.png}}", [487, 196, 777, 507], [1774, 887]]]) HangulSoriLettering.register(...entry);
+// The approved plate supplies the three visible sample records. This ledger reads
+// catalog metadata only. It has no wallet, profile, completion or inventory writers.
+const rewardPanel = document.createElement('section');
+rewardPanel.id = 'rewardLedger';
+rewardPanel.hidden = true;
+rewardPanel.setAttribute('aria-label', 'Aufgabenbuch');
+nav.before(rewardPanel);
+
+function rewardElement(tag, text, className) {
+  const element = document.createElement(tag);
+  if (text) element.textContent = text;
+  if (className) element.className = className;
+  return element;
+}
+
+function displayRewardTools(i) {
+  rewardPanel.hidden = true;
+  rewardPanel.replaceChildren();
+  const inHanok = tabs[i].name === 'Hanok';
+  if (!tabs[i].ledger && !inHanok) return;
+  const ledger = tabs.find(tab=>tab.ledger).ledger;
+  const opener = rewardElement('button', '', 'reward-open');
+  opener.type = 'button';
+  opener.setAttribute('aria-label', inHanok ? 'Hanok-Aufgaben ansehen' : 'Alle Aufgaben ansehen');
+  opener.setAttribute('aria-controls', 'rewardLedger');
+  const arrow = new Image();
+  arrow.src = a.back;
+  arrow.alt = '';
+  if (inHanok) {
+    opener.classList.add('hanok-ledger-link');
+    const lettering = rewardElement('img');
+    lettering.src = ledger.title;
+    lettering.alt = '';
+    opener.append(lettering);
+  }
+  opener.append(arrow);
+  opener.onclick = () => {
+    focusOrigin = opener;
+    enter('rewardLedger');
+  };
+  objects.append(opener);
+}
+
+function enterRewardLedger(push) {
+  const inHanok = tabs[index].name === 'Hanok';
+  const ledger = tabs[index].ledger || (inHanok && tabs.find(tab=>tab.ledger)?.ledger);
+  if (!ledger) return;
+  stop();
+  hush();
+  pressed = null;
+  scene = 'rewardLedger';
+  objects.hidden = true;
+  rewardPanel.hidden = false;
+  rewardPanel.replaceChildren();
+  if (push) history.pushState({tab: index, scene}, '', '#rewardLedger');
+  const header = rewardElement('header');
+  const back = rewardElement('button', '', 'reward-back');
+  back.type = 'button';
+  back.setAttribute('aria-label', inHanok ? 'Zurück zum Hanok' : 'Zurück zu Belohnungen');
+  const arrow = new Image();
+  arrow.src = a.back;
+  arrow.alt = '';
+  back.append(arrow);
+  back.onclick = closeDetail;
+  const title = rewardElement('h1');
+  const art = new Image();
+  art.src = ledger.title;
+  art.alt = 'Aufgaben';
+  title.append(art);
+  header.append(back, title);
+  const sheet = rewardElement('div', '', 'reward-sheet');
+  const categories = rewardElement('div', '', 'reward-sections');
+  const contents = rewardElement('div', '', 'reward-records');
+  contents.id = 'rewardRecords';
+  contents.tabIndex = 0;
+  contents.setAttribute('role', 'region');
+  const buttons = [];
+
+  function show(group) {
+    buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.group === group)));
+    contents.replaceChildren();
+    contents.setAttribute('aria-label', group === 'daily' ? 'Lernaufgaben' : 'Hanok-Aufgaben');
+    if (group === 'daily') {
+      appendDailyExamples(contents, ledger);
+    } else {
+      contents.append(rewardElement('p', 'Hanok-Katalog · persönlicher Stand nicht geladen', 'reward-caption'));
+      const byRelevance = [...ledger.quests].sort((a,b) => Number(b.id==='q_punggyeong') - Number(a.id==='q_punggyeong'));
+      for (const q of byRelevance) {
+        const asDate = (month, day) => new Intl.DateTimeFormat('de-DE', {day:'numeric', month:'long', timeZone:'UTC'}).format(new Date(Date.UTC(2024,month-1,day)));
+        const season = q.season ? asDate(...q.season.slice(0,2))+' – '+asDate(...q.season.slice(2)) : '';
+        const isWind = q.id === 'q_punggyeong';
+        const row = appendRewardRecord(contents, {
+          name:q.name, state:isWind ? 'Beispiel · 6 von 10 Siegen' : season ? 'Saison · '+season : 'Stand unbekannt',
+          description:q.description, image:q.image,
+        });
+        if (isWind) row.append(exampleRewardStates(row.parentElement.querySelector('.reward-state')));
+      }
+    }
+    contents.scrollTop = 0;
+  }
+  for (const [group, label] of [['daily', 'Lernaufgaben'], ['hanok', 'Hanok-Aufgaben']]) {
+    const b = rewardElement('button', label);
+    b.type = 'button';
+    b.dataset.group = group;
+    b.setAttribute('aria-controls', contents.id);
+    b.onclick = () => show(group);
+    buttons.push(b);
+    categories.append(b);
+  }
+  sheet.append(categories, contents);
+  rewardPanel.append(header, sheet);
+  show(inHanok ? 'hanok' : 'daily');
+  back.focus({preventScroll:true});
+  announce('Aufgabenbuch');
+}
+
+function appendDailyExamples(container, ledger) {
+  const field = rewardElement('fieldset', '', 'reward-states reward-day-example');
+  field.append(rewardElement('legend', 'Beispiel · Erfüllte Aufgaben'));
+  const choices = rewardElement('div');
+  const selector = rewardElement('select');
+  selector.setAttribute('aria-label','Beispielstand der Aufgaben');
+  const result = rewardElement('output');
+  const diamonds = rewardElement('span');
+  diamonds.setAttribute('aria-hidden','true');
+  const digits = rewardElement('span');
+  result.append(diamonds,digits);
+  const group = rewardElement('section', '', 'reward-day-rows');
+  group.setAttribute('aria-label','Aufgaben im gewählten Beispiel');
+  function showCount(count) {
+    diamonds.textContent = '◆'.repeat(count)+'◇'.repeat(3-count);
+    digits.textContent = count+'/3';
+    result.setAttribute('aria-label',count+' von 3 Aufgaben erfüllt');
+    group.replaceChildren();
+    appendRewardRecord(group, {
+      name:'Erste neue Einheit', lettering:ledger.graphics.unit1, state:'Gutgeschrieben', done:true,
+      description:'Die erste bestätigte neue Einheit des Tages bringt automatisch 20 Yeopjeon.',
+      amount:'+20', amountArt:ledger.graphics.plus20, coin:ledger.graphics.coin,
+    });
+    appendRewardRecord(group, {
+      name:'Zweite neue Einheit', lettering:ledger.graphics.unit2, state:count>=2?'Gutgeschrieben':'Noch offen', done:count>=2,
+      description:'Für die zweite bestätigte neue Einheit desselben Tages werden automatisch 10 Yeopjeon gutgeschrieben.',
+      amount:'+10', amountArt:ledger.graphics.plus10, coin:ledger.graphics.coin,
+    });
+    const wind = ledger.quests.find(q=>q.id==='q_punggyeong');
+    appendRewardRecord(group, {
+      name:'Wortkette', lettering:ledger.graphics.wordchain,
+      state:count===3?'Erfüllt · 10 von 10 Siegen':'6 von 10 Siegen', done:count===3, image:wind.image,
+      description:count===3?'Das Bojagi liegt zum Öffnen bereit. Die Dekoration wird beim Abholen ausgewählt.':'Zehn gewonnene Runden Kkeunmari erfüllen die Hanok-Aufgabe „Windspiel“. Dafür wird ein Bojagi bereitgelegt.',
+    });
+  }
+  ['Eine erfüllt','Zwei erfüllt','Alle erfüllt'].forEach((label,i)=>{
+    const option = rewardElement('option',label);
+    option.value = String(i+1);
+    selector.append(option);
+  });
+  selector.onchange = ()=>showCount(Number(selector.value));
+  choices.append(selector,result);
+  field.append(choices);
+  container.append(field,group);
+  showCount(1);
+}
+
+function appendRewardRecord(container, record) {
+  const card = rewardElement('details', '', 'reward-record');
+  const head = rewardElement('summary');
+  const name = rewardElement('strong', record.name);
+  const tab=tabs[index].name;
+  if (record.lettering) HangulSoriLettering.register(tab,'quest',record.name,record.lettering);
+  const lettering = document.createElement('sori-lettering');
+  lettering.setAttribute('tab',tab);
+  lettering.setAttribute('kind','quest');
+  lettering.setAttribute('label',record.name);
+  name.replaceChildren(lettering);
+  const state = rewardElement('span', record.state, 'reward-state');
+  if (record.done) state.dataset.done = 'true';
+  const label = rewardElement('div');
+  label.append(name, state);
+  head.append(label);
+  if (record.image) {
+    const icon = new Image();
+    icon.src = record.image;
+    icon.alt = '';
+    icon.width = 52;
+    icon.height = 52;
+    head.append(icon);
+  } else if (record.amount) {
+    const amount = rewardElement('span', '', 'reward-amount');
+    if(record.coin){const coin=new Image();coin.src=record.coin;coin.alt='';amount.append(coin)}
+    if(record.amountArt)HangulSoriLettering.register(tab,'amount',record.amount,record.amountArt);
+    const value=new Image();value.alt=record.amount+' Yeopjeon';
+    const caption=value.alt;
+    HangulSoriLettering.bindImage(value,tab,'amount',record.amount).then(()=>{value.alt=caption});
+    amount.append(value);
+    head.append(amount);
+  }
+  const body = rewardElement('div', '', 'reward-record-body');
+  body.append(rewardElement('p', record.description));
+  card.append(head,body);
+  container.append(card);
+  return body;
+}
+
+function exampleRewardStates(rowState) {
+  const field = rewardElement('fieldset', '', 'reward-states');
+  field.append(rewardElement('legend', 'Statusbeispiele für das Windspiel'));
+  const descriptions = [
+    ['In Arbeit', '6 von 10 Siegen. Vier Siege fehlen noch.'],
+    ['Erfüllt', '10 von 10 Siegen. Die Aufgabe ist abgeschlossen. Ein Bojagi liegt zum Öffnen bereit.'],
+    ['Abgeholt', 'Die Aufgabe bleibt abgeschlossen. Die im Bojagi gewählte Dekoration gehört jetzt zur Sammlung.'],
+  ];
+  const feedback = rewardElement('p');
+  feedback.setAttribute('aria-live','polite');
+  const choices = rewardElement('div');
+  const controls = [];
+  function select(index) {
+    controls.forEach((b, n) => b.setAttribute('aria-pressed', String(n === index)));
+    rowState.textContent = ['Beispiel · 6 von 10 Siegen','Beispiel · Erfüllt · Bojagi bereit','Beispiel · Erfüllt · Abgeholt'][index];
+    rowState.dataset.done = String(index > 0);
+    feedback.textContent = descriptions[index][1];
+  }
+  descriptions.forEach(([label], n) => {
+    const b = rewardElement('button', label);
+    b.type = 'button';
+    b.onclick = () => select(n);
+    controls.push(b);
+    choices.append(b);
+  });
+  select(0);
+  field.append(choices, feedback);
+  return field;
+}
+
+// The catalog has eight top-level activities. This panel belongs to custom_practice.
+const spielePanel=document.createElement('section');
+spielePanel.id='spieleTwo';spielePanel.hidden=true;spielePanel.setAttribute('aria-labelledby','spieleHeading');
+objects.after(spielePanel);
+let spieleFrame=0, spieleLastMode=null, spieleMediaEpoch=0;
+const spieleSheets=new Map();
+function stopSpieleFrame(){
+  spieleMediaEpoch++;cancelAnimationFrame(spieleFrame);
+  for(const canvas of spielePanel.querySelectorAll('canvas'))canvas.restorePose?.();
+}
+function hideSpieleTwo(){
+  stopSpieleFrame();spielePanel.hidden=true;spielePanel.replaceChildren();
+}
+function decorateSpieleDrawer(){
+  const drawer=[...objects.querySelectorAll('button')].find(b=>b.ariaLabel==='Eigene Wörter üben');
+  if(!drawer)return;
+  const icon=new Image();icon.src=tabs[index].second.arrow;icon.alt='';icon.className='spiele-drawer-arrow';
+  drawer.append(icon);drawer.setAttribute('aria-controls','spieleTwo');
+}
+function openSpieleTwo(item){
+  if(reduce.matches||focusOrigin?.matches(':focus-visible')){showSpieleTwo(true);return}
+  if(active!==item.name)animate(item);
+  const token=seq;
+  clearTimeout(timer);
+  timer=setTimeout(()=>{if(token===seq&&!scene)showSpieleTwo(true)},680);
+}
+function spieleImage(src,alt='',cls=''){
+  const im=new Image();im.src=src;im.alt=alt;if(cls)im.className=cls;return im;
+}
+function spieleButton(label,cls,handler){
+  const b=document.createElement('button');b.type='button';b.className=cls;b.setAttribute('aria-label',label);
+  b.onclick=handler;return b;
+}
+function showSpieleTwo(push=true){
+  stop();hush();pressed=null;detail.hidden=true;objects.hidden=true;scene='spiele-two';
+  if(push){spieleLastMode=null;history.pushState({tab:index,scene},'','#Spiele-Woerter')}
+  const pack=tabs[index].second;
+  const mode=push?null:pack.modes.find(m=>m.id===history.state?.mode);
+  stopSpieleFrame();spielePanel.replaceChildren();spielePanel.hidden=false;
+  const folio=document.createElement('div');folio.className='spiele-folio';spielePanel.append(folio);
+  const head=document.createElement('header');head.className='spiele-head';folio.append(head);
+  const back=spieleButton(mode?'Zurück zu den Übungsformen':'Zurück zu Spiele','spiele-back',closeDetail);
+  back.append(spieleImage(a.back));head.append(back);
+  const heading=document.createElement('h1');heading.id='spieleHeading';
+  heading.append(spieleImage(mode?pack.wordsArt[mode.id]:pack.heading,mode?.name||'Meine Wörter'));
+  head.append(heading);folio.append(spieleImage(pack.wordsArt.example,pack.ui.example,'spiele-example'));
+  if(mode){
+    spieleLastMode=mode.id;
+    renderSpieleRound(folio,mode,pack);
+    back.focus({preventScroll:true});announce(mode.name+' · '+pack.ui.example);return;
+  }
+  const grid=document.createElement('div');grid.className='spiele-grid';folio.append(grid);
+  for(const m of pack.modes){
+    const b=spieleButton(m.name,'spiele-mode',()=>{
+      history.pushState({tab:index,scene,mode:m.id},'','#Spiele-'+m.id);showSpieleTwo(false)
+    });
+    const minimum='minimum'+m.minWords;
+    const minArt=spieleImage(pack.wordsArt[minimum],pack.ui[minimum],'spiele-minimum');
+    minArt.id='spiele-'+minimum+'-'+m.id;b.setAttribute('aria-describedby',minArt.id);
+    const name=spieleImage(pack.wordsArt[m.id],'','spiele-name content-name');
+    name.dataset.phase='idle';name.dataset.name=m.name;
+    b.append(spieleSprite(b,m,pack,name),name,minArt);
+    b.dataset.mode=m.id;grid.append(b);
+  }
+  (grid.querySelector('[data-mode="'+spieleLastMode+'"]')||back).focus({preventScroll:true});
+  announce('Meine Wörter · '+pack.ui.example);
+}
+function spieleSprite(button,mode,pack,name){
+  const canvas=document.createElement('canvas');canvas.width=324;canvas.height=210;canvas.setAttribute('aria-hidden','true');
+  if(!spieleSheets.has(mode.id)){
+    const im=spieleImage(pack.sprites[mode.id]);spieleSheets.set(mode.id,im.decode().then(()=>im));
+  }
+  const raster=spieleSheets.get(mode.id);
+  function draw(im,i){
+    const ctx=canvas.getContext('2d');ctx.clearRect(0,0,324,210);
+    ctx.drawImage(im,(i%5)*324,Math.floor(i/5)*210,324,210,0,0,324,210);canvas.dataset.frame=String(i);
+  }
+  raster.then(im=>{canvas.restorePose=()=>draw(im,0);draw(im,0)}).catch(()=>{canvas.hidden=true});
+  function preview(keyboard=false){
+    if(!canvas.isConnected||document.hidden)return;
+    presentTitle(name,pack.wordsArt[mode.id],mode.name,keyboard);
+    stopSpieleFrame();const token=spieleMediaEpoch;
+    raster.then(im=>{
+      if(token!==spieleMediaEpoch||!canvas.isConnected)return;
+      if(keyboard||reduce.matches){draw(im,7);return}
+      const start=performance.now();
+      function frame(now){
+        if(token!==spieleMediaEpoch||!canvas.isConnected)return;
+        const i=Math.min(18,Math.max(0,Math.floor((now-start)*24/1000)));
+        draw(im,i);if(i<18)spieleFrame=requestAnimationFrame(frame);
+      }
+      frame(start);
+    }).catch(()=>{canvas.hidden=true});
+  }
+  button.onpointerenter=e=>{if(e.pointerType==='mouse'&&!e.buttons)preview()};
+  button.onpointerdown=e=>{
+    if(e.isPrimary&&e.button===0&&(e.pointerType!=='mouse'||currentWord!==name))preview();
+  };
+  button.onpointercancel=()=>{stopSpieleFrame();hideWord()};
+  button.onfocus=()=>{if(button.matches(':focus-visible'))preview(true)};
+  button.onblur=()=>{if(currentWord===name){stopSpieleFrame();hideWord()}};
+  return canvas;
+}
+function renderSpieleRound(folio,mode,pack){
+  const round=document.createElement('div');round.className='spiele-round';folio.append(round);
+  const opts=document.createElement('div');opts.className='spiele-actions';
+  const response=document.createElement('div');response.className='spiele-response';response.setAttribute('role','status');
+  let step=0,chosen=null,matchingDone=new Set(),locked=false;
+  const text=(key,cls='')=>spieleImage(pack.wordsArt[key],pack.ui[key]||'',cls);
+  const word=(i,lang,cls='')=>spieleImage(pack.wordsArt[lang+i],pack.words[i][lang],cls);
+  const action=(key,fn)=>{const b=spieleButton(pack.ui[key],'spiele-action',fn);b.append(text(key));return b};
+  function feedback(key){response.replaceChildren(text(key))}
+  function advance(){
+    if(step===pack.words.length-1){closeDetail();return}
+    step++;present();(round.querySelector('input,button')||folio.querySelector('button')).focus({preventScroll:true});
+  }
+  function next(){return action(step===pack.words.length-1?'finish':'next',advance)}
+  function present(){
+    round.replaceChildren();opts.replaceChildren();response.replaceChildren();locked=false;
+    if(mode.id==='cards'){
+      let turned=false;
+      const card=spieleButton(pack.ui.turn,'spiele-flash',()=>{
+        turned=!turned;card.firstChild.replaceWith(word(step,turned?'de':'ko','spiele-prompt'));
+        card.setAttribute('aria-label',pack.words[step][turned?'de':'ko']+' · '+pack.ui.turn);
+        card.setAttribute('aria-pressed',String(turned));
+        if(turned&&!nextCard.isConnected)round.append(nextCard);
+      });
+      card.setAttribute('aria-pressed','false');card.setAttribute('aria-label',pack.words[step].ko+' · '+pack.ui.turn);
+      card.append(word(step,'ko','spiele-prompt'),text('turn','spiele-caption'));
+      const nextCard=next();round.append(card);return;
+    }
+    if(mode.id==='pairs'){
+      round.append(text('pair','spiele-instruction'));opts.classList.add('pairs');
+      const selected=new Map();
+      const buttons=[];
+      function choose(button,i,lang){
+        if(matchingDone.has(i))return;
+        if(chosen&&chosen.lang===lang)chosen.button.setAttribute('aria-pressed','false');
+        button.setAttribute('aria-pressed','true');selected.set(lang,{button,i});
+        chosen={button,lang};
+        if(selected.size!==2)return;
+        const ko=selected.get('ko'),de=selected.get('de');
+        if(ko.i===de.i){matchingDone.add(i);ko.button.disabled=true;de.button.disabled=true;feedback('right')}
+        else feedback('retry');
+        for(const entry of selected.values())entry.button.setAttribute('aria-pressed','false');
+        selected.clear();chosen=null;
+        if(matchingDone.size===pack.words.length){
+          feedback('matched');const end=action('finish',closeDetail);round.append(end);end.focus({preventScroll:true});
+        }else if(button.disabled){buttons.find(b=>!b.disabled)?.focus({preventScroll:true})}
+      }
+      const order=[2,0,3,1];
+      for(let j=0;j<pack.words.length;j++){
+        for(const [lang,i] of [['ko',j],['de',order[j]]]){
+          const b=spieleButton(pack.words[i][lang],'spiele-choice',()=>choose(b,i,lang));
+          b.setAttribute('aria-pressed','false');b.append(word(i,lang));opts.append(b);buttons.push(b);
+        }
+      }
+      round.append(opts,response);return;
+    }
+    const writing=mode.id==='typing';
+    round.append(text(writing?'write':'which','spiele-instruction'),word(step,writing?'de':'ko','spiele-prompt'));
+    function check(ok){
+      if(locked)return;feedback(ok?'right':'retry');
+      if(ok){locked=true;const b=next();round.append(b);b.focus({preventScroll:true})}
+    }
+    if(writing){
+      const input=document.createElement('input');input.className='spiele-input';input.lang='ko';input.autocomplete='off';input.spellcheck=false;
+      input.setAttribute('aria-label','Koreanisches Wort');input.enterKeyHint='done';
+      const submit=()=>{
+        const norm=s=>s.normalize('NFC').replace(/\s+/gu,'').trim();
+        const correct=norm(input.value)===norm(pack.words[step].ko);
+        check(correct);if(correct)input.readOnly=true;
+      };
+      input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();submit()}});
+      opts.append(input,action('check',submit));
+    }else{
+      for(const offset of [2,0,3,1]){
+        const i=(step+offset)%pack.words.length;
+        const button=spieleButton(pack.words[i].de,'spiele-choice',()=>check(i===step));button.append(word(i,'de'));opts.append(button);
+      }
+    }
+    round.append(opts,response);
+  }
+  present();
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopSpieleFrame()});
+reduce.addEventListener('change',stopSpieleFrame);
+
+const secondSpread=location.hash==='#Lernen-2';
+if(secondSpread)bookPage=2;
+const initialTab=Math.max(0,tabs.findIndex(v=>v.name===(secondSpread?'Lernen':location.hash.slice(1))));
+addEventListener('message',e=>{if(e.source===atlas.contentWindow&&['atlas','previous'].includes(scene)&&e.data==='close-hangulsori-atlas')closeDetail()});
+history.replaceState({tab:initialTab},'','#'+(secondSpread?'Lernen-2':tabs[initialTab].name));display(initialTab);
+</script></body></html>

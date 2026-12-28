@@ -497,12 +497,6 @@ class ApprovedFigmaNavigation extends StatelessWidget {
     selectedIndex: selectedIndex,
     onDestinationSelected: onSelected,
     labels: labels,
-    assets: const [
-      ApprovedChromeAssets.today,
-      ApprovedChromeAssets.learn,
-      ApprovedChromeAssets.games,
-      ApprovedChromeAssets.hanok,
-      ApprovedChromeAssets.gye,
-    ],
+    assets: ApprovedChromeAssets.fiveTabNavigation,
   );
 }

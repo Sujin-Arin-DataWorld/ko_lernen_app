@@ -1,4 +1,5 @@
 import '../data/canonical_companion_art.dart';
+
 import 'package:flutter/material.dart';
 
 import '../l10n/generated/app_localizations.dart';
@@ -122,9 +123,8 @@ class _VocabNotebookStudioScreenState extends State<VocabNotebookStudioScreen> {
   }
 
   Future<void> _openPage(Widget page) async {
-    await Navigator.of(
-      context,
-    ).push<void>(SoriTransitions.page<void>((_) => page));
+    await Navigator.of(context)
+        .push<void>(SoriTransitions.page<void>((_) => page));
     if (mounted) {
       setState(() {});
     }
@@ -171,10 +171,12 @@ class _VocabNotebookStudioScreenState extends State<VocabNotebookStudioScreen> {
     final source = VocabDeckSource(packId: pack.id, words: selected);
     final ownVocab = source.vocabulary;
     final ownChosung = source.chosung;
-    final nuanceCount = VocabNuanceService.questionsFor(
+    final studyRelations = VocabNuanceService.studyClustersFor(selected, match.wordWeb);
+    final hasNuance = studyRelations.isNotEmpty || VocabNuanceService.questionsFor(
       selected,
       language: language,
-    ).length;
+      canonical: match.wordWeb,
+    ).isNotEmpty;
     final surfaces = SoriSurfaces.of(context);
 
     return SoriStandardPage(
@@ -327,10 +329,14 @@ class _VocabNotebookStudioScreenState extends State<VocabNotebookStudioScreen> {
           label: t.vocabNotebookNuanceCta,
           fullWidth: true,
           accent: SoriColors.goldOnLight,
-          onTap: nuanceCount == 0
+          onTap: !hasNuance
               ? null
               : () => _openPage(
-                  VocabNuanceScreen(packId: pack.id, words: selected),
+                  VocabNuanceScreen(
+                    packId: pack.id,
+                    words: selected,
+                    canonical: match.wordWeb,
+                  ),
                 ),
         ),
         const SizedBox(height: Spacing.sm),
@@ -360,9 +366,8 @@ class _VocabNotebookStudioScreenState extends State<VocabNotebookStudioScreen> {
         const SizedBox(height: Spacing.sm),
         Text(
           t.kkeunmariSelectionHint,
-          style: SoriTextTheme.of(
-            context,
-          ).caption.copyWith(color: surfaces.textMuted),
+          style: SoriTextTheme.of(context).caption
+              .copyWith(color: surfaces.textMuted),
         ),
         const SizedBox(height: Spacing.lg),
         Semantics(
@@ -371,9 +376,8 @@ class _VocabNotebookStudioScreenState extends State<VocabNotebookStudioScreen> {
         ),
         Text(
           t.vocabNotebookStudioCorpusHint,
-          style: SoriTextTheme.of(
-            context,
-          ).caption.copyWith(color: surfaces.textMuted),
+          style: SoriTextTheme.of(context).caption
+              .copyWith(color: surfaces.textMuted),
         ),
         const SizedBox(height: Spacing.sm),
         if (_loading)

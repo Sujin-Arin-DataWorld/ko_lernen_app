@@ -13,6 +13,15 @@ import AVFoundation
 
   func didInitializeImplicitFlutterEngine(_ engineBridge: FlutterImplicitEngineBridge) {
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "FacebookConfiguration") {
+      let channel = FlutterMethodChannel(name: "hangul_sori/facebook_configuration", binaryMessenger: registrar.messenger())
+      channel.setMethodCallHandler { call, result in
+        guard call.method == "isConfigured" else { result(FlutterMethodNotImplemented); return }
+        let id = Bundle.main.object(forInfoDictionaryKey: "FacebookAppID") as? String ?? ""
+        let token = Bundle.main.object(forInfoDictionaryKey: "FacebookClientToken") as? String ?? ""
+        result(id.range(of: "^[1-9][0-9]*$", options: .regularExpression) != nil && !token.isEmpty)
+      }
+    }
     if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "PrivateTtsPlayerPlugin") {
       PrivateTtsPlayerPlugin.register(with: registrar)
     }

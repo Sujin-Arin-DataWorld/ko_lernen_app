@@ -6,8 +6,10 @@ import 'package:crypto/crypto.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:ko_lernen_app/widgets/sori/approved_chrome_assets.dart';
 import 'package:ko_lernen_app/widgets/sori/image_navigation_bar.dart';
+import 'package:ko_lernen_app/widgets/sori/learning_stage_navigation.dart';
 
 const _labels = ['Today', 'Learn', 'Games', 'Hanok', 'Gye'];
 const _assets = [
@@ -19,6 +21,41 @@ const _assets = [
 ];
 
 void main() {
+  testWidgets('study footers show all five Lernen originals in order', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(402, 874);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetDevicePixelRatio);
+    addTearDown(tester.view.resetPhysicalSize);
+    await tester.pumpWidget(
+      MaterialApp(
+        locale: const Locale('en'),
+        supportedLocales: AppL10n.supportedLocales,
+        localizationsDelegates: AppL10n.localizationsDelegates,
+        home: const Scaffold(
+          bottomNavigationBar: SoriLearningStageNavigation(),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    final bar = tester.widget<SoriImageNavigationBar>(
+      find.byType(SoriImageNavigationBar),
+    );
+    final paths = [
+      for (var i = 0; i < 5; i++) 'assets/five_tabs/art/nav-symbol-$i.webp',
+    ];
+    expect(bar.assets, paths);
+    expect(bar.selectedIndex, 1);
+    for (final path in paths) {
+      expect(
+        find.byKey(ValueKey('sori-image-destination-$path')),
+        findsOneWidget,
+      );
+    }
+    expect(bar.labels.last, 'Rewards');
+  });
+
   test('learning book matches the latest explicit user attachment', () {
     expect(
       sha256
@@ -29,13 +66,9 @@ void main() {
   });
 
   test('all nine bundled originals retain their recorded source bytes', () {
-    final provenance =
-        jsonDecode(
-              File(
-                'docs/assets/APPROVED_CHROME_20261030.json',
-              ).readAsStringSync(),
-            )
-            as Map<String, dynamic>;
+    final provenance = jsonDecode(
+      File('docs/assets/APPROVED_CHROME_20261030.json').readAsStringSync(),
+    ) as Map<String, dynamic>;
     final assets = provenance['assets'] as List<dynamic>;
     expect(assets, hasLength(9));
     for (final record in assets.cast<Map<String, dynamic>>()) {

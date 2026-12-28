@@ -29,7 +29,8 @@ void main() {
 
   test('noteFor 조회 + text(lang) 폴백', () async {
     await CultureNotesService.load();
-    final note = CultureNotesService.noteFor('화이팅');
+    final note = CultureNotesService.noteFor('파이팅');
+    expect(CultureNotesService.noteFor(' 화이팅 '), same(note));
     expect(note, isNotNull);
     expect(note!.text('en'), note.en);
     expect(note.text('de'), note.de);

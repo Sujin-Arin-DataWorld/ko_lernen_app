@@ -140,13 +140,12 @@ void main() {
   });
 
   group('Blitz-Paare — long German labels stay in one viewport', () {
-    const longGerman = 'Freut mich, Sie kennenzulernen';
     const entries = <(String, String)>[
-      ('처음 뵙겠습니다', longGerman),
-      ('반갑습니다', longGerman),
-      ('어서 오세요', longGerman),
-      ('잘 부탁드립니다', longGerman),
-      ('만나서 반가워요', longGerman),
+      ('처음 뵙겠습니다', 'Freut mich, Sie kennenzulernen'),
+      ('잠깐만 기다려 주세요', 'Warten Sie bitte einen Augenblick'),
+      ('길을 좀 알려 주세요', 'Können Sie mir den Weg zeigen?'),
+      ('짐을 여기에 놓으세요', 'Stellen Sie Ihr Gepäck hier ab'),
+      ('나중에 다시 전화할게요', 'Ich rufe später noch einmal an'),
     ];
     const scenarios = [
       (
@@ -182,6 +181,7 @@ void main() {
         for (final entry in entries) {
           final tile = find.byKey(ValueKey('speed-match-right-${entry.$1}'));
           if (tile.evaluate().isNotEmpty) {
+            expect(find.descendant(of: tile, matching: find.text(entry.$2)), findsOneWidget);
             visibleRightTiles.add(tile);
           }
         }
@@ -215,7 +215,10 @@ void main() {
             heights.reduce((a, b) => a < b ? a : b);
         expect(spread, lessThan(0.01), reason: '타일 높이가 서로 달라졌다: $heights');
 
-        final labels = find.text(longGerman);
+        final meanings = entries.map((entry) => entry.$2).toSet();
+        final labels = find.byWidgetPredicate(
+          (widget) => widget is Text && meanings.contains(widget.data),
+        );
         expect(labels, findsNWidgets(scenario.expectedPairs));
         for (final element in labels.evaluate()) {
           final renderObject = element.renderObject;

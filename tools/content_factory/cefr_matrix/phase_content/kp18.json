@@ -1837,7 +1837,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-다시피 문장 만들기",
@@ -1869,15 +1869,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "표에서 보시다시피 올해 신청이 늘었습니다."
+              "표에서 보시다시피 올해 신청이 늘었습니다.",
+              "표에서 보다시피 올해 신청이 늘었습니다."
             ],
             "rejectedAnswers": [
               "표로 신청 증가의 원인까지 증명했습니다."
             ],
             "explanation": {
-              "ko": "예: 표에서 보시다시피 올해 신청이 늘었습니다. 의미가 다른 예: 표로 신청 증가의 원인까지 증명했습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 표에서 보시다시피 올해 신청이 늘었습니다. Meaning or register error: 표로 신청 증가의 원인까지 증명했습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 표에서 보시다시피 올해 신청이 늘었습니다. Fehler bei Bedeutung oder Register: 표로 신청 증가의 원인까지 증명했습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 표에서 보시다시피 올해 신청이 늘었습니다. 뜻이나 말투가 달라진 예: 표로 신청 증가의 원인까지 증명했습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 표에서 보시다시피 올해 신청이 늘었습니다. Wrong meaning or register: 표로 신청 증가의 원인까지 증명했습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 표에서 보시다시피 올해 신청이 늘었습니다. Falsch in Bedeutung oder Ton: 표로 신청 증가의 원인까지 증명했습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1897,15 +1898,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "기록에서 확인하시다시피 작년에는 운영하지 않았습니다."
+              "기록에서 확인하시다시피 작년에는 운영하지 않았습니다.",
+              "기록에서 확인하시다시피 작년엔 운영하지 않았습니다."
             ],
             "rejectedAnswers": [
               "작년에도 운영했습니다."
             ],
             "explanation": {
-              "ko": "예: 기록에서 확인하시다시피 작년에는 운영하지 않았습니다. 의미가 다른 예: 작년에도 운영했습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 기록에서 확인하시다시피 작년에는 운영하지 않았습니다. Meaning or register error: 작년에도 운영했습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 기록에서 확인하시다시피 작년에는 운영하지 않았습니다. Fehler bei Bedeutung oder Register: 작년에도 운영했습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 기록에서 확인하시다시피 작년에는 운영하지 않았습니다. 뜻이나 말투가 달라진 예: 작년에도 운영했습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 기록에서 확인하시다시피 작년에는 운영하지 않았습니다. Wrong meaning or register: 작년에도 운영했습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 기록에서 확인하시다시피 작년에는 운영하지 않았습니다. Falsch in Bedeutung oder Ton: 작년에도 운영했습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -1921,75 +1923,77 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
-        "ko": "-거니와 문장 만들기",
-        "en": "-거니와: write a sentence",
-        "de": "-거니와: einen Satz bilden"
+        "ko": "-거니와 · 오늘 쓰는 말로 바꾸기",
+        "en": "-거니와 · Rephrase in modern Korean",
+        "de": "-거니와 · In heutigem Koreanisch ausdrücken"
       },
       "teaching": {
-        "ko": "앞 사실을 인정하면서 다른 논거를 추가해요. 간단함과 비용이 각각의 장점이며 서로의 원인이라는 뜻은 아니에요.",
-        "en": "Acknowledge one fact and add another reason. Simplicity and low cost are separate benefits, not necessarily causes of each other.",
-        "de": "Erkenne einen Fakt an und ergänze einen weiteren Grund. Einfachheit und geringe Kosten sind getrennte Vorteile, nicht zwingend gegenseitige Ursachen."
+        "ko": "원문의 뜻을 읽고, 지금 이 상황이라면 어떻게 말하거나 쓸지 생각해 보세요.",
+        "en": "Read the original and consider how you would express its meaning in this situation today.",
+        "de": "Lies den Ausgangssatz und überlege, wie du seinen Sinn heute in dieser Situation ausdrücken würdest."
       },
       "examplesKo": [
-        "이 방법은 비용이 적게 들거니와 사용도 쉬워요."
+        "이 방법은 비용이 적게 들고 쓰기도 쉬워요."
       ],
       "minimumScore": 1,
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "form",
-        "sourceKo": "두 장점을 추가 / 이 방법은 비용이 적게 들다 + 사용도 쉽다 / -거니와, 해요체",
+        "sourceKo": "비교할 표현: “이 방법은 비용이 적게 들거니와 사용도 쉬워요.”\n두 가지 특징을 하나도 빠뜨리지 않고 동료에게 해요체로 소개하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 방법은 비용이 적게 들거니와 사용도 쉬워요."
+              "이 방법은 비용이 적게 들고 쓰기도 쉬워요.",
+              "이 방법은 돈도 적게 들고 사용하기도 편해요."
             ],
             "rejectedAnswers": [
-              "비용이 적게 들어서 반드시 사용이 쉬워요."
+              "이 방법은 비용이 많이 들지만 쓰기는 쉬워요."
             ],
             "explanation": {
-              "ko": "예: 이 방법은 비용이 적게 들거니와 사용도 쉬워요. 의미가 다른 예: 비용이 적게 들어서 반드시 사용이 쉬워요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 방법은 비용이 적게 들거니와 사용도 쉬워요. Meaning or register error: 비용이 적게 들어서 반드시 사용이 쉬워요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 방법은 비용이 적게 들거니와 사용도 쉬워요. Fehler bei Bedeutung oder Register: 비용이 적게 들어서 반드시 사용이 쉬워요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이 방법은 비용이 적게 들고 쓰기도 쉬워요.”",
+              "en": "One possible answer is “이 방법은 비용이 적게 들고 쓰기도 쉬워요.”",
+              "de": "Eine mögliche Antwort lautet „이 방법은 비용이 적게 들고 쓰기도 쉬워요.“"
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "두 문제를 추가 / 이 자료는 오래되다 + 출처도 불분명하다 / -거니와, 해요체",
+        "sourceKo": "비교할 표현: “이 자료는 오래되었거니와 출처도 불분명해요.”\n두 가지 특징을 하나도 빠뜨리지 않고 동료에게 해요체로 소개하세요.",
         "questions": [
           {
             "id": "sentence",
             "kind": "boundedSentence",
             "prompt": {
-              "ko": "조건에 맞는 완전한 문장을 쓰세요.",
-              "en": "Write a complete sentence that meets the given conditions.",
-              "de": "Schreibe einen vollständigen Satz, der die Vorgaben erfüllt."
+              "ko": "원문의 뜻을 살려 바꿔 쓰세요.",
+              "en": "Rephrase the original, keeping its meaning.",
+              "de": "Formuliere den Ausgangstext um und erhalte seinen Sinn."
             },
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "이 자료는 오래되었거니와 출처도 불분명해요."
+              "이 자료는 오래됐고 출처도 불분명해요.",
+              "이 자료는 나온 지 오래됐고 어디서 나온 건지도 확실하지 않아요."
             ],
             "rejectedAnswers": [
-              "오래되었다는 이유만으로 출처가 거짓임을 증명했어요."
+              "이 자료는 오래됐지만 출처는 확실해요."
             ],
             "explanation": {
-              "ko": "예: 이 자료는 오래되었거니와 출처도 불분명해요. 의미가 다른 예: 오래되었다는 이유만으로 출처가 거짓임을 증명했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 이 자료는 오래되었거니와 출처도 불분명해요. Meaning or register error: 오래되었다는 이유만으로 출처가 거짓임을 증명했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 이 자료는 오래되었거니와 출처도 불분명해요. Fehler bei Bedeutung oder Register: 오래되었다는 이유만으로 출처가 거짓임을 증명했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "이렇게 쓸 수 있어요. “이 자료는 오래됐고 출처도 불분명해요.”",
+              "en": "One possible answer is “이 자료는 오래됐고 출처도 불분명해요.”",
+              "de": "Eine mögliche Antwort lautet „이 자료는 오래됐고 출처도 불분명해요.“"
             }
           }
         ]
@@ -2005,7 +2009,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "에 의하여 문장 만들기",
@@ -2037,15 +2041,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "운영 규정에 의하여 신청을 검토합니다."
+              "운영 규정에 의하여 신청을 검토합니다.",
+              "운영 규정에 의하여 신청 건을 검토합니다."
             ],
             "rejectedAnswers": [
               "규정에 따라 모든 신청을 자동 승인합니다."
             ],
             "explanation": {
-              "ko": "예: 운영 규정에 의하여 신청을 검토합니다. 의미가 다른 예: 규정에 따라 모든 신청을 자동 승인합니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 운영 규정에 의하여 신청을 검토합니다. Meaning or register error: 규정에 따라 모든 신청을 자동 승인합니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 운영 규정에 의하여 신청을 검토합니다. Fehler bei Bedeutung oder Register: 규정에 따라 모든 신청을 자동 승인합니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 운영 규정에 의하여 신청을 검토합니다. 뜻이나 말투가 달라진 예: 규정에 따라 모든 신청을 자동 승인합니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 운영 규정에 의하여 신청을 검토합니다. Wrong meaning or register: 규정에 따라 모든 신청을 자동 승인합니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 운영 규정에 의하여 신청을 검토합니다. Falsch in Bedeutung oder Ton: 규정에 따라 모든 신청을 자동 승인합니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2065,15 +2070,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "공개된 기준에 의하여 자료를 분류합니다."
+              "공개된 기준에 의하여 자료를 분류합니다.",
+              "공개된 기준에 의하여 자료를 분류하고 있습니다."
             ],
             "rejectedAnswers": [
               "기준 없이 자료를 분류합니다."
             ],
             "explanation": {
-              "ko": "예: 공개된 기준에 의하여 자료를 분류합니다. 의미가 다른 예: 기준 없이 자료를 분류합니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 공개된 기준에 의하여 자료를 분류합니다. Meaning or register error: 기준 없이 자료를 분류합니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 공개된 기준에 의하여 자료를 분류합니다. Fehler bei Bedeutung oder Register: 기준 없이 자료를 분류합니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 공개된 기준에 의하여 자료를 분류합니다. 뜻이나 말투가 달라진 예: 기준 없이 자료를 분류합니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 공개된 기준에 의하여 자료를 분류합니다. Wrong meaning or register: 기준 없이 자료를 분류합니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 공개된 기준에 의하여 자료를 분류합니다. Falsch in Bedeutung oder Ton: 기준 없이 자료를 분류합니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2089,7 +2095,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-으므로 문장 만들기",
@@ -2121,15 +2127,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자료가 부족하므로 결론을 유보합니다."
+              "자료가 부족하므로 결론을 유보합니다.",
+              "자료가 부족하므로 결론을 내리는 일은 유보합니다."
             ],
             "rejectedAnswers": [
               "자료가 부족하므로 주장이 거짓이라고 확정합니다."
             ],
             "explanation": {
-              "ko": "예: 자료가 부족하므로 결론을 유보합니다. 의미가 다른 예: 자료가 부족하므로 주장이 거짓이라고 확정합니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 자료가 부족하므로 결론을 유보합니다. Meaning or register error: 자료가 부족하므로 주장이 거짓이라고 확정합니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 자료가 부족하므로 결론을 유보합니다. Fehler bei Bedeutung oder Register: 자료가 부족하므로 주장이 거짓이라고 확정합니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 자료가 부족하므로 결론을 유보합니다. 뜻이나 말투가 달라진 예: 자료가 부족하므로 주장이 거짓이라고 확정합니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 자료가 부족하므로 결론을 유보합니다. Wrong meaning or register: 자료가 부족하므로 주장이 거짓이라고 확정합니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 자료가 부족하므로 결론을 유보합니다. Falsch in Bedeutung oder Ton: 자료가 부족하므로 주장이 거짓이라고 확정합니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2149,15 +2156,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "집계 기준이 다르므로 두 수치를 합산하지 않습니다."
+              "집계 기준이 다르므로 두 수치를 합산하지 않습니다.",
+              "집계 기준이 서로 다르므로 두 수치를 합산하지 않습니다."
             ],
             "rejectedAnswers": [
               "집계 기준이 같으므로 두 수치를 합산합니다."
             ],
             "explanation": {
-              "ko": "예: 집계 기준이 다르므로 두 수치를 합산하지 않습니다. 의미가 다른 예: 집계 기준이 같으므로 두 수치를 합산합니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 집계 기준이 다르므로 두 수치를 합산하지 않습니다. Meaning or register error: 집계 기준이 같으므로 두 수치를 합산합니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 집계 기준이 다르므로 두 수치를 합산하지 않습니다. Fehler bei Bedeutung oder Register: 집계 기준이 같으므로 두 수치를 합산합니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 집계 기준이 다르므로 두 수치를 합산하지 않습니다. 뜻이나 말투가 달라진 예: 집계 기준이 같으므로 두 수치를 합산합니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 집계 기준이 다르므로 두 수치를 합산하지 않습니다. Wrong meaning or register: 집계 기준이 같으므로 두 수치를 합산합니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 집계 기준이 다르므로 두 수치를 합산하지 않습니다. Falsch in Bedeutung oder Ton: 집계 기준이 같으므로 두 수치를 합산합니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2173,7 +2181,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-나 싶다 문장 만들기",
@@ -2205,15 +2213,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "내가 설명을 너무 줄였나 싶어요."
+              "내가 설명을 너무 줄였나 싶어요.",
+              "제가 설명을 너무 줄였나 싶어요."
             ],
             "rejectedAnswers": [
               "모든 문제가 제 책임이라고 확정했어요."
             ],
             "explanation": {
-              "ko": "예: 내가 설명을 너무 줄였나 싶어요. 의미가 다른 예: 모든 문제가 제 책임이라고 확정했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 내가 설명을 너무 줄였나 싶어요. Meaning or register error: 모든 문제가 제 책임이라고 확정했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 내가 설명을 너무 줄였나 싶어요. Fehler bei Bedeutung oder Register: 모든 문제가 제 책임이라고 확정했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 내가 설명을 너무 줄였나 싶어요. 뜻이나 말투가 달라진 예: 모든 문제가 제 책임이라고 확정했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 내가 설명을 너무 줄였나 싶어요. Wrong meaning or register: 모든 문제가 제 책임이라고 확정했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 내가 설명을 너무 줄였나 싶어요. Falsch in Bedeutung oder Ton: 모든 문제가 제 책임이라고 확정했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2233,15 +2242,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "우리가 확인을 서둘렀나 싶어요."
+              "우리가 확인을 서둘렀나 싶어요.",
+              "저희가 확인을 서둘렀나 싶어요."
             ],
             "rejectedAnswers": [
               "우리가 고의로 거짓말했다고 확정했어요."
             ],
             "explanation": {
-              "ko": "예: 우리가 확인을 서둘렀나 싶어요. 의미가 다른 예: 우리가 고의로 거짓말했다고 확정했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 우리가 확인을 서둘렀나 싶어요. Meaning or register error: 우리가 고의로 거짓말했다고 확정했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 우리가 확인을 서둘렀나 싶어요. Fehler bei Bedeutung oder Register: 우리가 고의로 거짓말했다고 확정했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 우리가 확인을 서둘렀나 싶어요. 뜻이나 말투가 달라진 예: 우리가 고의로 거짓말했다고 확정했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 우리가 확인을 서둘렀나 싶어요. Wrong meaning or register: 우리가 고의로 거짓말했다고 확정했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 우리가 확인을 서둘렀나 싶어요. Falsch in Bedeutung oder Ton: 우리가 고의로 거짓말했다고 확정했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2257,7 +2267,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 듯 문장 만들기",
@@ -2289,15 +2299,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그는 무언가를 기다리는 듯해요."
+              "그는 무언가를 기다리는 듯해요.",
+              "그는 뭔가를 기다리는 듯해요."
             ],
             "rejectedAnswers": [
               "그가 기다리는 대상을 확인했어요."
             ],
             "explanation": {
-              "ko": "예: 그는 무언가를 기다리는 듯해요. 의미가 다른 예: 그가 기다리는 대상을 확인했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그는 무언가를 기다리는 듯해요. Meaning or register error: 그가 기다리는 대상을 확인했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그는 무언가를 기다리는 듯해요. Fehler bei Bedeutung oder Register: 그가 기다리는 대상을 확인했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 그는 무언가를 기다리는 듯해요. 뜻이나 말투가 달라진 예: 그가 기다리는 대상을 확인했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 그는 무언가를 기다리는 듯해요. Wrong meaning or register: 그가 기다리는 대상을 확인했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 그는 무언가를 기다리는 듯해요. Falsch in Bedeutung oder Ton: 그가 기다리는 대상을 확인했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2317,15 +2328,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "두 사람은 같은 곳을 바라보는 듯해요."
+              "두 사람은 같은 곳을 바라보는 듯해요.",
+              "두 사람이 같은 곳을 바라보는 듯해요."
             ],
             "rejectedAnswers": [
               "두 사람의 의도를 직접 확인했어요."
             ],
             "explanation": {
-              "ko": "예: 두 사람은 같은 곳을 바라보는 듯해요. 의미가 다른 예: 두 사람의 의도를 직접 확인했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 두 사람은 같은 곳을 바라보는 듯해요. Meaning or register error: 두 사람의 의도를 직접 확인했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 두 사람은 같은 곳을 바라보는 듯해요. Fehler bei Bedeutung oder Register: 두 사람의 의도를 직접 확인했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 두 사람은 같은 곳을 바라보는 듯해요. 뜻이나 말투가 달라진 예: 두 사람의 의도를 직접 확인했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 두 사람은 같은 곳을 바라보는 듯해요. Wrong meaning or register: 두 사람의 의도를 직접 확인했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 두 사람은 같은 곳을 바라보는 듯해요. Falsch in Bedeutung oder Ton: 두 사람의 의도를 직접 확인했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2341,7 +2353,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-을걸 문장 만들기",
@@ -2373,15 +2385,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "미리 공지를 확인할걸 그랬어요."
+              "미리 공지를 확인할걸 그랬어요.",
+              "공지를 미리 확인할걸 그랬어요."
             ],
             "rejectedAnswers": [
               "미리 공지를 확인할 확률이 높아요."
             ],
             "explanation": {
-              "ko": "예: 미리 공지를 확인할걸 그랬어요. 의미가 다른 예: 미리 공지를 확인할 확률이 높아요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 미리 공지를 확인할걸 그랬어요. Meaning or register error: 미리 공지를 확인할 확률이 높아요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 미리 공지를 확인할걸 그랬어요. Fehler bei Bedeutung oder Register: 미리 공지를 확인할 확률이 높아요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 미리 공지를 확인할걸 그랬어요. 뜻이나 말투가 달라진 예: 미리 공지를 확인할 확률이 높아요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 미리 공지를 확인할걸 그랬어요. Wrong meaning or register: 미리 공지를 확인할 확률이 높아요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 미리 공지를 확인할걸 그랬어요. Falsch in Bedeutung oder Ton: 미리 공지를 확인할 확률이 높아요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2401,15 +2414,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "원문을 끝까지 읽을걸 그랬어요."
+              "원문을 끝까지 읽을걸 그랬어요.",
+              "끝까지 원문을 읽을걸 그랬어요."
             ],
             "rejectedAnswers": [
               "원문을 끝까지 읽었다고 보고해요."
             ],
             "explanation": {
-              "ko": "예: 원문을 끝까지 읽을걸 그랬어요. 의미가 다른 예: 원문을 끝까지 읽었다고 보고해요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 원문을 끝까지 읽을걸 그랬어요. Meaning or register error: 원문을 끝까지 읽었다고 보고해요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 원문을 끝까지 읽을걸 그랬어요. Fehler bei Bedeutung oder Register: 원문을 끝까지 읽었다고 보고해요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 원문을 끝까지 읽을걸 그랬어요. 뜻이나 말투가 달라진 예: 원문을 끝까지 읽었다고 보고해요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 원문을 끝까지 읽을걸 그랬어요. Wrong meaning or register: 원문을 끝까지 읽었다고 보고해요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 원문을 끝까지 읽을걸 그랬어요. Falsch in Bedeutung oder Ton: 원문을 끝까지 읽었다고 보고해요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2425,7 +2439,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-을 모양이다 문장 만들기",
@@ -2457,15 +2471,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "먹구름이 끼니 곧 비가 올 모양이에요."
+              "먹구름이 끼니 곧 비가 올 모양이에요.",
+              "먹구름이 끼어서 곧 비가 올 모양이에요."
             ],
             "rejectedAnswers": [
               "비가 이미 온 것을 확인했어요."
             ],
             "explanation": {
-              "ko": "예: 먹구름이 끼니 곧 비가 올 모양이에요. 의미가 다른 예: 비가 이미 온 것을 확인했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 먹구름이 끼니 곧 비가 올 모양이에요. Meaning or register error: 비가 이미 온 것을 확인했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 먹구름이 끼니 곧 비가 올 모양이에요. Fehler bei Bedeutung oder Register: 비가 이미 온 것을 확인했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 먹구름이 끼니 곧 비가 올 모양이에요. 뜻이나 말투가 달라진 예: 비가 이미 온 것을 확인했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 먹구름이 끼니 곧 비가 올 모양이에요. Wrong meaning or register: 비가 이미 온 것을 확인했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 먹구름이 끼니 곧 비가 올 모양이에요. Falsch in Bedeutung oder Ton: 비가 이미 온 것을 확인했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2485,15 +2500,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "줄이 길어서 오래 기다릴 모양이에요."
+              "줄이 길어서 오래 기다릴 모양이에요.",
+              "줄이 기니까 오래 기다릴 모양이에요."
             ],
             "rejectedAnswers": [
               "기다릴 시간을 정확히 확인했어요."
             ],
             "explanation": {
-              "ko": "예: 줄이 길어서 오래 기다릴 모양이에요. 의미가 다른 예: 기다릴 시간을 정확히 확인했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 줄이 길어서 오래 기다릴 모양이에요. Meaning or register error: 기다릴 시간을 정확히 확인했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 줄이 길어서 오래 기다릴 모양이에요. Fehler bei Bedeutung oder Register: 기다릴 시간을 정확히 확인했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 줄이 길어서 오래 기다릴 모양이에요. 뜻이나 말투가 달라진 예: 기다릴 시간을 정확히 확인했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 줄이 길어서 오래 기다릴 모양이에요. Wrong meaning or register: 기다릴 시간을 정확히 확인했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 줄이 길어서 오래 기다릴 모양이에요. Falsch in Bedeutung oder Ton: 기다릴 시간을 정확히 확인했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2509,7 +2525,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "까지2 문장 만들기",
@@ -2541,15 +2557,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "평소 조용하던 동료까지 질문했어요."
+              "평소 조용하던 동료까지 질문했어요.",
+              "평소에 조용하던 동료까지 질문했어요."
             ],
             "rejectedAnswers": [
               "모든 동료가 반드시 질문했어요."
             ],
             "explanation": {
-              "ko": "예: 평소 조용하던 동료까지 질문했어요. 의미가 다른 예: 모든 동료가 반드시 질문했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 평소 조용하던 동료까지 질문했어요. Meaning or register error: 모든 동료가 반드시 질문했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 평소 조용하던 동료까지 질문했어요. Fehler bei Bedeutung oder Register: 모든 동료가 반드시 질문했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 평소 조용하던 동료까지 질문했어요. 뜻이나 말투가 달라진 예: 모든 동료가 반드시 질문했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 평소 조용하던 동료까지 질문했어요. Wrong meaning or register: 모든 동료가 반드시 질문했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 평소 조용하던 동료까지 질문했어요. Falsch in Bedeutung oder Ton: 모든 동료가 반드시 질문했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2569,15 +2586,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "발표를 마친 사람까지 남아서 들었어요."
+              "발표를 마친 사람까지 남아서 들었어요.",
+              "발표를 마친 사람까지 남아서 이야기를 들었어요."
             ],
             "rejectedAnswers": [
               "발표를 마친 사람은 모두 떠났어요."
             ],
             "explanation": {
-              "ko": "예: 발표를 마친 사람까지 남아서 들었어요. 의미가 다른 예: 발표를 마친 사람은 모두 떠났어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 발표를 마친 사람까지 남아서 들었어요. Meaning or register error: 발표를 마친 사람은 모두 떠났어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 발표를 마친 사람까지 남아서 들었어요. Fehler bei Bedeutung oder Register: 발표를 마친 사람은 모두 떠났어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 발표를 마친 사람까지 남아서 들었어요. 뜻이나 말투가 달라진 예: 발표를 마친 사람은 모두 떠났어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 발표를 마친 사람까지 남아서 들었어요. Wrong meaning or register: 발표를 마친 사람은 모두 떠났어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 발표를 마친 사람까지 남아서 들었어요. Falsch in Bedeutung oder Ton: 발표를 마친 사람은 모두 떠났어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2593,7 +2611,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "마저 문장 만들기",
@@ -2625,15 +2643,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "마지막 기회마저 놓쳤어요."
+              "마지막 기회마저 놓쳤어요.",
+              "마지막 남은 기회마저 놓쳤어요."
             ],
             "rejectedAnswers": [
               "마지막 기회만은 남아 있어요."
             ],
             "explanation": {
-              "ko": "예: 마지막 기회마저 놓쳤어요. 의미가 다른 예: 마지막 기회만은 남아 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 마지막 기회마저 놓쳤어요. Meaning or register error: 마지막 기회만은 남아 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 마지막 기회마저 놓쳤어요. Fehler bei Bedeutung oder Register: 마지막 기회만은 남아 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 마지막 기회마저 놓쳤어요. 뜻이나 말투가 달라진 예: 마지막 기회만은 남아 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 마지막 기회마저 놓쳤어요. Wrong meaning or register: 마지막 기회만은 남아 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 마지막 기회마저 놓쳤어요. Falsch in Bedeutung oder Ton: 마지막 기회만은 남아 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2653,15 +2672,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "예비 공간마저 사용할 수 없게 됐어요."
+              "예비 공간마저 사용할 수 없게 됐어요.",
+              "예비 공간마저 사용할 수 없게 되었어요."
             ],
             "rejectedAnswers": [
               "예비 공간은 사용할 수 있어요."
             ],
             "explanation": {
-              "ko": "예: 예비 공간마저 사용할 수 없게 됐어요. 의미가 다른 예: 예비 공간은 사용할 수 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 예비 공간마저 사용할 수 없게 됐어요. Meaning or register error: 예비 공간은 사용할 수 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 예비 공간마저 사용할 수 없게 됐어요. Fehler bei Bedeutung oder Register: 예비 공간은 사용할 수 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 예비 공간마저 사용할 수 없게 됐어요. 뜻이나 말투가 달라진 예: 예비 공간은 사용할 수 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 예비 공간마저 사용할 수 없게 됐어요. Wrong meaning or register: 예비 공간은 사용할 수 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 예비 공간마저 사용할 수 없게 됐어요. Falsch in Bedeutung oder Ton: 예비 공간은 사용할 수 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2677,7 +2697,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "이야 문장 만들기",
@@ -2709,15 +2729,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "다른 것은 몰라도 시간이야 조정할 수 있어요."
+              "다른 것은 몰라도 시간이야 조정할 수 있어요.",
+              "다른 것은 몰라도 시간이야 조정할 수 있죠."
             ],
             "rejectedAnswers": [
               "모든 조건을 바꿀 수 있어요."
             ],
             "explanation": {
-              "ko": "예: 다른 것은 몰라도 시간이야 조정할 수 있어요. 의미가 다른 예: 모든 조건을 바꿀 수 있어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 다른 것은 몰라도 시간이야 조정할 수 있어요. Meaning or register error: 모든 조건을 바꿀 수 있어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 다른 것은 몰라도 시간이야 조정할 수 있어요. Fehler bei Bedeutung oder Register: 모든 조건을 바꿀 수 있어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 다른 것은 몰라도 시간이야 조정할 수 있어요. 뜻이나 말투가 달라진 예: 모든 조건을 바꿀 수 있어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 다른 것은 몰라도 시간이야 조정할 수 있어요. Wrong meaning or register: 모든 조건을 바꿀 수 있어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 다른 것은 몰라도 시간이야 조정할 수 있어요. Falsch in Bedeutung oder Ton: 모든 조건을 바꿀 수 있어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2737,15 +2758,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "다른 부분은 몰라도 제목이야 다시 쓸 수 있어요."
+              "다른 부분은 몰라도 제목이야 다시 쓸 수 있어요.",
+              "다른 부분은 몰라도 제목이야 다시 쓸 수 있죠."
             ],
             "rejectedAnswers": [
               "본문의 사실까지 바꿔도 돼요."
             ],
             "explanation": {
-              "ko": "예: 다른 부분은 몰라도 제목이야 다시 쓸 수 있어요. 의미가 다른 예: 본문의 사실까지 바꿔도 돼요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 다른 부분은 몰라도 제목이야 다시 쓸 수 있어요. Meaning or register error: 본문의 사실까지 바꿔도 돼요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 다른 부분은 몰라도 제목이야 다시 쓸 수 있어요. Fehler bei Bedeutung oder Register: 본문의 사실까지 바꿔도 돼요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 다른 부분은 몰라도 제목이야 다시 쓸 수 있어요. 뜻이나 말투가 달라진 예: 본문의 사실까지 바꿔도 돼요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 다른 부분은 몰라도 제목이야 다시 쓸 수 있어요. Wrong meaning or register: 본문의 사실까지 바꿔도 돼요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 다른 부분은 몰라도 제목이야 다시 쓸 수 있어요. Falsch in Bedeutung oder Ton: 본문의 사실까지 바꿔도 돼요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2761,7 +2783,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "커녕 문장 만들기",
@@ -2793,15 +2815,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "쉬기는커녕 밥 먹을 시간도 없었어요."
+              "쉬기는커녕 밥 먹을 시간도 없었어요.",
+              "쉬기는커녕 밥을 먹을 시간도 없었어요."
             ],
             "rejectedAnswers": [
               "쉬지는 못했지만 식사는 충분히 했어요."
             ],
             "explanation": {
-              "ko": "예: 쉬기는커녕 밥 먹을 시간도 없었어요. 의미가 다른 예: 쉬지는 못했지만 식사는 충분히 했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 쉬기는커녕 밥 먹을 시간도 없었어요. Meaning or register error: 쉬지는 못했지만 식사는 충분히 했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 쉬기는커녕 밥 먹을 시간도 없었어요. Fehler bei Bedeutung oder Register: 쉬지는 못했지만 식사는 충분히 했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 쉬기는커녕 밥 먹을 시간도 없었어요. 뜻이나 말투가 달라진 예: 쉬지는 못했지만 식사는 충분히 했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 쉬기는커녕 밥 먹을 시간도 없었어요. Wrong meaning or register: 쉬지는 못했지만 식사는 충분히 했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 쉬기는커녕 밥 먹을 시간도 없었어요. Falsch in Bedeutung oder Ton: 쉬지는 못했지만 식사는 충분히 했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2821,15 +2844,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자세한 검토는커녕 제목도 못 읽었어요."
+              "자세한 검토는커녕 제목도 못 읽었어요.",
+              "자세한 검토는커녕 제목조차 못 읽었어요."
             ],
             "rejectedAnswers": [
               "제목을 읽고 상세 검토도 했어요."
             ],
             "explanation": {
-              "ko": "예: 자세한 검토는커녕 제목도 못 읽었어요. 의미가 다른 예: 제목을 읽고 상세 검토도 했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 자세한 검토는커녕 제목도 못 읽었어요. Meaning or register error: 제목을 읽고 상세 검토도 했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 자세한 검토는커녕 제목도 못 읽었어요. Fehler bei Bedeutung oder Register: 제목을 읽고 상세 검토도 했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 자세한 검토는커녕 제목도 못 읽었어요. 뜻이나 말투가 달라진 예: 제목을 읽고 상세 검토도 했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 자세한 검토는커녕 제목도 못 읽었어요. Wrong meaning or register: 제목을 읽고 상세 검토도 했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 자세한 검토는커녕 제목도 못 읽었어요. Falsch in Bedeutung oder Ton: 제목을 읽고 상세 검토도 했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2845,7 +2869,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-을 따름이다 문장 만들기",
@@ -2877,15 +2901,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "저는 확인된 사실을 말씀드렸을 따름입니다."
+              "저는 확인된 사실을 말씀드렸을 따름입니다.",
+              "저는 확인된 사실만 말씀드렸을 따름입니다."
             ],
             "rejectedAnswers": [
               "저는 모든 책임자를 확정했습니다."
             ],
             "explanation": {
-              "ko": "예: 저는 확인된 사실을 말씀드렸을 따름입니다. 의미가 다른 예: 저는 모든 책임자를 확정했습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 저는 확인된 사실을 말씀드렸을 따름입니다. Meaning or register error: 저는 모든 책임자를 확정했습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 저는 확인된 사실을 말씀드렸을 따름입니다. Fehler bei Bedeutung oder Register: 저는 모든 책임자를 확정했습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 저는 확인된 사실을 말씀드렸을 따름입니다. 뜻이나 말투가 달라진 예: 저는 모든 책임자를 확정했습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 저는 확인된 사실을 말씀드렸을 따름입니다. Wrong meaning or register: 저는 모든 책임자를 확정했습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 저는 확인된 사실을 말씀드렸을 따름입니다. Falsch in Bedeutung oder Ton: 저는 모든 책임자를 확정했습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2905,15 +2930,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "저희는 두 자료를 비교했을 따름입니다."
+              "저희는 두 자료를 비교했을 따름입니다.",
+              "저희는 두 자료를 비교해 보았을 따름입니다."
             ],
             "rejectedAnswers": [
               "저희는 원인을 실험으로 입증했습니다."
             ],
             "explanation": {
-              "ko": "예: 저희는 두 자료를 비교했을 따름입니다. 의미가 다른 예: 저희는 원인을 실험으로 입증했습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 저희는 두 자료를 비교했을 따름입니다. Meaning or register error: 저희는 원인을 실험으로 입증했습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 저희는 두 자료를 비교했을 따름입니다. Fehler bei Bedeutung oder Register: 저희는 원인을 실험으로 입증했습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 저희는 두 자료를 비교했을 따름입니다. 뜻이나 말투가 달라진 예: 저희는 원인을 실험으로 입증했습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 저희는 두 자료를 비교했을 따름입니다. Wrong meaning or register: 저희는 원인을 실험으로 입증했습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 저희는 두 자료를 비교했을 따름입니다. Falsch in Bedeutung oder Ton: 저희는 원인을 실험으로 입증했습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2929,7 +2955,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-고자 문장 만들기",
@@ -2961,15 +2987,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "문제의 원인을 밝히고자 조사를 시작했습니다."
+              "문제의 원인을 밝히고자 조사를 시작했습니다.",
+              "조사는 문제의 원인을 밝히고자 시작했습니다."
             ],
             "rejectedAnswers": [
               "문제의 원인을 이미 밝혔습니다."
             ],
             "explanation": {
-              "ko": "예: 문제의 원인을 밝히고자 조사를 시작했습니다. 의미가 다른 예: 문제의 원인을 이미 밝혔습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 문제의 원인을 밝히고자 조사를 시작했습니다. Meaning or register error: 문제의 원인을 이미 밝혔습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 문제의 원인을 밝히고자 조사를 시작했습니다. Fehler bei Bedeutung oder Register: 문제의 원인을 이미 밝혔습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 문제의 원인을 밝히고자 조사를 시작했습니다. 뜻이나 말투가 달라진 예: 문제의 원인을 이미 밝혔습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 문제의 원인을 밝히고자 조사를 시작했습니다. Wrong meaning or register: 문제의 원인을 이미 밝혔습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 문제의 원인을 밝히고자 조사를 시작했습니다. Falsch in Bedeutung oder Ton: 문제의 원인을 이미 밝혔습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -2989,15 +3016,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "의견 차이를 줄이고자 대화를 제안했습니다."
+              "의견 차이를 줄이고자 대화를 제안했습니다.",
+              "의견 차이를 줄이고자 대화를 나누자고 제안했습니다."
             ],
             "rejectedAnswers": [
               "대화가 끝나서 모든 이견이 해소됐습니다."
             ],
             "explanation": {
-              "ko": "예: 의견 차이를 줄이고자 대화를 제안했습니다. 의미가 다른 예: 대화가 끝나서 모든 이견이 해소됐습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 의견 차이를 줄이고자 대화를 제안했습니다. Meaning or register error: 대화가 끝나서 모든 이견이 해소됐습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 의견 차이를 줄이고자 대화를 제안했습니다. Fehler bei Bedeutung oder Register: 대화가 끝나서 모든 이견이 해소됐습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 의견 차이를 줄이고자 대화를 제안했습니다. 뜻이나 말투가 달라진 예: 대화가 끝나서 모든 이견이 해소됐습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 의견 차이를 줄이고자 대화를 제안했습니다. Wrong meaning or register: 대화가 끝나서 모든 이견이 해소됐습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 의견 차이를 줄이고자 대화를 제안했습니다. Falsch in Bedeutung oder Ton: 대화가 끝나서 모든 이견이 해소됐습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3013,7 +3041,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-고도 문장 만들기",
@@ -3045,15 +3073,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "설명을 듣고도 이해하지 못했어요."
+              "설명을 듣고도 이해하지 못했어요.",
+              "설명을 듣고도 이해를 못 했어요."
             ],
             "rejectedAnswers": [
               "설명을 듣지 않았어요."
             ],
             "explanation": {
-              "ko": "예: 설명을 듣고도 이해하지 못했어요. 의미가 다른 예: 설명을 듣지 않았어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 설명을 듣고도 이해하지 못했어요. Meaning or register error: 설명을 듣지 않았어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 설명을 듣고도 이해하지 못했어요. Fehler bei Bedeutung oder Register: 설명을 듣지 않았어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 설명을 듣고도 이해하지 못했어요. 뜻이나 말투가 달라진 예: 설명을 듣지 않았어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 설명을 듣고도 이해하지 못했어요. Wrong meaning or register: 설명을 듣지 않았어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 설명을 듣고도 이해하지 못했어요. Falsch in Bedeutung oder Ton: 설명을 듣지 않았어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3073,15 +3102,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "두 번 확인하고도 오류를 놓쳤어요."
+              "두 번 확인하고도 오류를 놓쳤어요.",
+              "두 차례 확인하고도 오류를 놓쳤어요."
             ],
             "rejectedAnswers": [
               "확인을 한 번도 하지 않았어요."
             ],
             "explanation": {
-              "ko": "예: 두 번 확인하고도 오류를 놓쳤어요. 의미가 다른 예: 확인을 한 번도 하지 않았어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 두 번 확인하고도 오류를 놓쳤어요. Meaning or register error: 확인을 한 번도 하지 않았어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 두 번 확인하고도 오류를 놓쳤어요. Fehler bei Bedeutung oder Register: 확인을 한 번도 하지 않았어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 두 번 확인하고도 오류를 놓쳤어요. 뜻이나 말투가 달라진 예: 확인을 한 번도 하지 않았어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 두 번 확인하고도 오류를 놓쳤어요. Wrong meaning or register: 확인을 한 번도 하지 않았어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 두 번 확인하고도 오류를 놓쳤어요. Falsch in Bedeutung oder Ton: 확인을 한 번도 하지 않았어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3097,7 +3127,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-고 들다 문장 만들기",
@@ -3129,15 +3159,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그는 설명을 듣지도 않고 따지고 들었어요."
+              "그는 설명을 듣지도 않고 따지고 들었어요.",
+              "그는 설명도 듣지 않고 따지고 들었어요."
             ],
             "rejectedAnswers": [
               "그는 설명을 끝까지 듣고 동의했어요."
             ],
             "explanation": {
-              "ko": "예: 그는 설명을 듣지도 않고 따지고 들었어요. 의미가 다른 예: 그는 설명을 끝까지 듣고 동의했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그는 설명을 듣지도 않고 따지고 들었어요. Meaning or register error: 그는 설명을 끝까지 듣고 동의했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그는 설명을 듣지도 않고 따지고 들었어요. Fehler bei Bedeutung oder Register: 그는 설명을 끝까지 듣고 동의했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 그는 설명을 듣지도 않고 따지고 들었어요. 뜻이나 말투가 달라진 예: 그는 설명을 끝까지 듣고 동의했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 그는 설명을 듣지도 않고 따지고 들었어요. Wrong meaning or register: 그는 설명을 끝까지 듣고 동의했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 그는 설명을 듣지도 않고 따지고 들었어요. Falsch in Bedeutung oder Ton: 그는 설명을 끝까지 듣고 동의했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3157,15 +3188,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "그 사람은 답을 듣기도 전에 반박하고 들었어요."
+              "그 사람은 답을 듣기도 전에 반박하고 들었어요.",
+              "그 사람은 답을 채 듣기도 전에 반박하고 들었어요."
             ],
             "rejectedAnswers": [
               "그 사람은 답을 검증한 뒤에만 반박했어요."
             ],
             "explanation": {
-              "ko": "예: 그 사람은 답을 듣기도 전에 반박하고 들었어요. 의미가 다른 예: 그 사람은 답을 검증한 뒤에만 반박했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 그 사람은 답을 듣기도 전에 반박하고 들었어요. Meaning or register error: 그 사람은 답을 검증한 뒤에만 반박했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 그 사람은 답을 듣기도 전에 반박하고 들었어요. Fehler bei Bedeutung oder Register: 그 사람은 답을 검증한 뒤에만 반박했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 그 사람은 답을 듣기도 전에 반박하고 들었어요. 뜻이나 말투가 달라진 예: 그 사람은 답을 검증한 뒤에만 반박했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 그 사람은 답을 듣기도 전에 반박하고 들었어요. Wrong meaning or register: 그 사람은 답을 검증한 뒤에만 반박했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 그 사람은 답을 듣기도 전에 반박하고 들었어요. Falsch in Bedeutung oder Ton: 그 사람은 답을 검증한 뒤에만 반박했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3181,7 +3213,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-고 보다 문장 만들기",
@@ -3213,15 +3245,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "급해서 일단 신청하고 봤어요."
+              "급해서 일단 신청하고 봤어요.",
+              "급해서 우선 신청하고 봤어요."
             ],
             "rejectedAnswers": [
               "조건을 모두 검토해 승인을 받았어요."
             ],
             "explanation": {
-              "ko": "예: 급해서 일단 신청하고 봤어요. 의미가 다른 예: 조건을 모두 검토해 승인을 받았어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 급해서 일단 신청하고 봤어요. Meaning or register error: 조건을 모두 검토해 승인을 받았어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 급해서 일단 신청하고 봤어요. Fehler bei Bedeutung oder Register: 조건을 모두 검토해 승인을 받았어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 급해서 일단 신청하고 봤어요. 뜻이나 말투가 달라진 예: 조건을 모두 검토해 승인을 받았어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 급해서 일단 신청하고 봤어요. Wrong meaning or register: 조건을 모두 검토해 승인을 받았어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 급해서 일단 신청하고 봤어요. Falsch in Bedeutung oder Ton: 조건을 모두 검토해 승인을 받았어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3241,15 +3274,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "시간이 없어 일단 적고 봤어요."
+              "시간이 없어 일단 적고 봤어요.",
+              "시간이 없어서 일단 적고 봤어요."
             ],
             "rejectedAnswers": [
               "정확성을 먼저 검증한 뒤 적었어요."
             ],
             "explanation": {
-              "ko": "예: 시간이 없어 일단 적고 봤어요. 의미가 다른 예: 정확성을 먼저 검증한 뒤 적었어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 시간이 없어 일단 적고 봤어요. Meaning or register error: 정확성을 먼저 검증한 뒤 적었어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 시간이 없어 일단 적고 봤어요. Fehler bei Bedeutung oder Register: 정확성을 먼저 검증한 뒤 적었어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 시간이 없어 일단 적고 봤어요. 뜻이나 말투가 달라진 예: 정확성을 먼저 검증한 뒤 적었어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 시간이 없어 일단 적고 봤어요. Wrong meaning or register: 정확성을 먼저 검증한 뒤 적었어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 시간이 없어 일단 적고 봤어요. Falsch in Bedeutung oder Ton: 정확성을 먼저 검증한 뒤 적었어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3265,7 +3299,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-고 해서 문장 만들기",
@@ -3297,15 +3331,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "날씨도 춥고 해서 실내에서 만났어요."
+              "날씨도 춥고 해서 실내에서 만났어요.",
+              "날씨가 춥고 해서 실내에서 만났어요."
             ],
             "rejectedAnswers": [
               "추위만이 유일한 이유였어요."
             ],
             "explanation": {
-              "ko": "예: 날씨도 춥고 해서 실내에서 만났어요. 의미가 다른 예: 추위만이 유일한 이유였어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 날씨도 춥고 해서 실내에서 만났어요. Meaning or register error: 추위만이 유일한 이유였어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 날씨도 춥고 해서 실내에서 만났어요. Fehler bei Bedeutung oder Register: 추위만이 유일한 이유였어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 날씨도 춥고 해서 실내에서 만났어요. 뜻이나 말투가 달라진 예: 추위만이 유일한 이유였어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 날씨도 춥고 해서 실내에서 만났어요. Wrong meaning or register: 추위만이 유일한 이유였어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 날씨도 춥고 해서 실내에서 만났어요. Falsch in Bedeutung oder Ton: 추위만이 유일한 이유였어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3325,15 +3360,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "자료도 부족하고 해서 결론을 미뤘어요."
+              "자료도 부족하고 해서 결론을 미뤘어요.",
+              "자료가 부족하기도 하고 해서 결론을 미뤘어요."
             ],
             "rejectedAnswers": [
               "자료와 무관하게 결론을 확정했어요."
             ],
             "explanation": {
-              "ko": "예: 자료도 부족하고 해서 결론을 미뤘어요. 의미가 다른 예: 자료와 무관하게 결론을 확정했어요. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 자료도 부족하고 해서 결론을 미뤘어요. Meaning or register error: 자료와 무관하게 결론을 확정했어요. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 자료도 부족하고 해서 결론을 미뤘어요. Fehler bei Bedeutung oder Register: 자료와 무관하게 결론을 확정했어요. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 자료도 부족하고 해서 결론을 미뤘어요. 뜻이나 말투가 달라진 예: 자료와 무관하게 결론을 확정했어요. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 자료도 부족하고 해서 결론을 미뤘어요. Wrong meaning or register: 자료와 무관하게 결론을 확정했어요. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 자료도 부족하고 해서 결론을 미뤘어요. Falsch in Bedeutung oder Ton: 자료와 무관하게 결론을 확정했어요. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3349,7 +3385,7 @@
       ],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "-는 대로 문장 만들기",
@@ -3381,15 +3417,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "확인하는 대로 연락드리겠습니다."
+              "확인하는 대로 연락드리겠습니다.",
+              "확인하는 대로 바로 연락드리겠습니다."
             ],
             "rejectedAnswers": [
               "확인과 연락을 이미 마쳤습니다."
             ],
             "explanation": {
-              "ko": "예: 확인하는 대로 연락드리겠습니다. 의미가 다른 예: 확인과 연락을 이미 마쳤습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 확인하는 대로 연락드리겠습니다. Meaning or register error: 확인과 연락을 이미 마쳤습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 확인하는 대로 연락드리겠습니다. Fehler bei Bedeutung oder Register: 확인과 연락을 이미 마쳤습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 확인하는 대로 연락드리겠습니다. 뜻이나 말투가 달라진 예: 확인과 연락을 이미 마쳤습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 확인하는 대로 연락드리겠습니다. Wrong meaning or register: 확인과 연락을 이미 마쳤습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 확인하는 대로 연락드리겠습니다. Falsch in Bedeutung oder Ton: 확인과 연락을 이미 마쳤습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3409,15 +3446,16 @@
             "required": true,
             "options": [],
             "acceptedAnswers": [
-              "답변이 오는 대로 전달하겠습니다."
+              "답변이 오는 대로 전달하겠습니다.",
+              "답변이 오는 대로 바로 전달하겠습니다."
             ],
             "rejectedAnswers": [
               "답변이 올 시각을 확정했습니다."
             ],
             "explanation": {
-              "ko": "예: 답변이 오는 대로 전달하겠습니다. 의미가 다른 예: 답변이 올 시각을 확정했습니다. 지정된 정보·관계·말투를 유지하세요. 다른 적절한 표현은 미채점으로 남을 수 있어요.",
-              "en": "Example: 답변이 오는 대로 전달하겠습니다. Meaning or register error: 답변이 올 시각을 확정했습니다. Preserve the given facts, relationships and register. Other valid wording may remain unscored.",
-              "de": "Beispiel: 답변이 오는 대로 전달하겠습니다. Fehler bei Bedeutung oder Register: 답변이 올 시각을 확정했습니다. Behalte Angaben, Beziehungen und Sprachstil bei. Andere passende Formulierungen können unbewertet bleiben."
+              "ko": "예: 답변이 오는 대로 전달하겠습니다. 뜻이나 말투가 달라진 예: 답변이 올 시각을 확정했습니다. 주어진 정보와 관계, 말투는 그대로 지켜 주세요. 다른 자연스러운 표현은 자동으로 채점되지 않을 수도 있어요.",
+              "en": "Example: 답변이 오는 대로 전달하겠습니다. Wrong meaning or register: 답변이 올 시각을 확정했습니다. Keep the given facts, relationship and register. Other good answers may not be scored automatically.",
+              "de": "Beispiel: 답변이 오는 대로 전달하겠습니다. Falsch in Bedeutung oder Ton: 답변이 올 시각을 확정했습니다. Behalte die Angaben, die Beziehung und den Ton bei. Andere passende Formulierungen werden eventuell nicht automatisch bewertet."
             }
           }
         ]
@@ -3431,7 +3469,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "발표의 근거와 유보 듣기",
@@ -3439,9 +3477,9 @@
         "de": "Belege und Vorbehalte im Vortrag hören"
       },
       "teaching": {
-        "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-        "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-        "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+        "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+        "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+        "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -3473,9 +3511,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3501,9 +3539,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3529,9 +3567,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3557,9 +3595,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3585,9 +3623,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3613,9 +3651,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3641,9 +3679,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           }
         ]
@@ -3675,9 +3713,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3703,9 +3741,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3731,9 +3769,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3759,9 +3797,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3787,9 +3825,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3815,9 +3853,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3843,9 +3881,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           }
         ]
@@ -3859,7 +3897,7 @@
       "requirementKeys": [],
       "skill": "reading",
       "mode": "R",
-      "contentRevision": 1,
+      "contentRevision": 3,
       "rubricVersion": 1,
       "title": {
         "ko": "기사와 논설문의 주장 범위",
@@ -3867,9 +3905,9 @@
         "de": "Aussagegrenzen in Bericht und Meinungsbeitrag"
       },
       "teaching": {
-        "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-        "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-        "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+        "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+        "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+        "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
       },
       "examplesKo": [],
       "minimumScore": 1,
@@ -3901,9 +3939,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3929,9 +3967,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3957,9 +3995,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -3985,9 +4023,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -4013,9 +4051,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -4041,9 +4079,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -4069,16 +4107,16 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           }
         ]
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "학습용 창작 기사 — 나래문화관, 온라인 행사 접수 시범 운영 후 기록 공개\n나래문화관는 온라인 행사 접수 시범 운영 전후의 이용 기록을 공개했다. 전기에는 60건, 후기에는 95건이었다. 두 기간은 같은 길이이며 집계 기준도 같지만, 같은 사람이 여러 번 이용한 경우가 포함된다. 고유 이용자 수는 조사하지 않았다. 시범 운영과 같은 시기에 지역 홍보 캠페인도 시행됐다. 어느 변화가 증가에 얼마나 기여했는지는 확인되지 않았다. 기사에 따르면 정규 창구는 잠시 닫혔고 마지막 대안인 임시 창구마저 문을 닫았다. 온라인 이용은 가능했으나 기기가 없는 사람의 상황은 조사하지 않았다. 담당자는 절차에 의하여 의견을 검토하겠다고 밝혔을 뿐, 확대 운영을 승인한 것은 아니다.\n\n별도 기고문 — 편리함만으로 충분한가\n먼저 이 글은 이용 횟수와 접근 기회의 관계만 논의한다. 비용과 고용 효과는 자료가 없으므로 결론에서 제외한다. 표에서 보시다시피 이용 기록은 늘었다. 그러나 그 이유는 제도의 편의성 향상일 수도 있고, 동시에 시행한 지역 홍보 캠페인의 효과일 수도 있다. 두 설명이 함께 성립할 가능성도 있다.\n확대를 지지하는 사람들은 기다리는 시간을 줄일 수 있거니와 이용 선택권도 넓어진다고 주장한다. 이 주장에는 타당한 기대가 있다. 다만 이 조사에서 대기 시간과 선택권 변화는 측정하지 않았다. 온라인이 유일한 경로가 되면 기기가 없는 사람은 혜택을 누리기는커녕 신청조차 못 할 수 있다는 반론도 검토해야 한다. 이는 가능성에 대한 경고이며 이미 모든 사람이 신청에 실패했다는 보고가 아니다.\n따라서 저는 전면 확대의 효과를 입증했을 따름이라고 말할 수 없다. 확인된 것은 이용 횟수 증가뿐이다. 기기 보유 여부별 접근 기회를 조사하고 대면 대안을 확보하는 조건으로 추가 시범 운영을 제안한다. 격차를 줄이고자 하는 목적과 실제 격차 감소는 구별해야 한다. 결과를 확인하는 대로 다시 판단하되, 지금 전면 확대나 전면 폐지를 확정하지는 말자.",
+        "sourceKo": "학습용 창작 기사 — 나래문화관, 온라인 행사 접수 시범 운영 후 기록 공개\n나래문화관은 온라인 행사 접수 시범 운영 전후의 이용 기록을 공개했다. 전기에는 60건, 후기에는 95건이었다. 두 기간은 같은 길이이며 집계 기준도 같지만, 같은 사람이 여러 번 이용한 경우가 포함된다. 고유 이용자 수는 조사하지 않았다. 시범 운영과 같은 시기에 지역 홍보 캠페인도 시행됐다. 어느 변화가 증가에 얼마나 기여했는지는 확인되지 않았다. 기사에 따르면 정규 창구는 잠시 닫혔고 마지막 대안인 임시 창구마저 문을 닫았다. 온라인 이용은 가능했으나 기기가 없는 사람의 상황은 조사하지 않았다. 담당자는 절차에 의하여 의견을 검토하겠다고 밝혔을 뿐, 확대 운영을 승인한 것은 아니다.\n\n별도 기고문 — 편리함만으로 충분한가\n먼저 이 글은 이용 횟수와 접근 기회의 관계만 논의한다. 비용과 고용 효과는 자료가 없으므로 결론에서 제외한다. 표에서 보시다시피 이용 기록은 늘었다. 그러나 그 이유는 제도의 편의성 향상일 수도 있고, 동시에 시행한 지역 홍보 캠페인의 효과일 수도 있다. 두 설명이 함께 성립할 가능성도 있다.\n확대를 지지하는 사람들은 기다리는 시간을 줄일 수 있거니와 이용 선택권도 넓어진다고 주장한다. 이 주장에는 타당한 기대가 있다. 다만 이 조사에서 대기 시간과 선택권 변화는 측정하지 않았다. 온라인이 유일한 경로가 되면 기기가 없는 사람은 혜택을 누리기는커녕 신청조차 못 할 수 있다는 반론도 검토해야 한다. 이는 가능성에 대한 경고이며 이미 모든 사람이 신청에 실패했다는 보고가 아니다.\n따라서 저는 전면 확대의 효과를 입증했을 따름이라고 말할 수 없다. 확인된 것은 이용 횟수 증가뿐이다. 기기 보유 여부별 접근 기회를 조사하고 대면 대안을 확보하는 조건으로 추가 시범 운영을 제안한다. 격차를 줄이고자 하는 목적과 실제 격차 감소는 구별해야 한다. 결과를 확인하는 대로 다시 판단하되, 지금 전면 확대나 전면 폐지를 확정하지는 말자.",
         "questions": [
           {
             "id": "sources",
@@ -4103,9 +4141,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -4131,9 +4169,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -4159,9 +4197,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -4187,9 +4225,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -4215,9 +4253,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -4243,9 +4281,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           },
           {
@@ -4271,9 +4309,9 @@
               "0"
             ],
             "explanation": {
-              "ko": "출처·관찰·추론·평가를 나누고 결론의 범위를 표시해요. 같은 수치에 두 해석이 가능하면 추가 자료 없이는 한 원인을 확정하지 않아요. 강조나 후회를 사실 확인으로 바꾸지 말고 반론의 타당한 부분과 남은 한계를 함께 설명하세요.",
-              "en": "Separate source, observation, inference and evaluation, and state the scope of your conclusion. If the same figures allow two interpretations, do not establish a single cause without further evidence. Emphasis and regret do not verify facts. Explain the valid part of an objection together with remaining limits.",
-              "de": "Trenne Quelle, Beobachtung, Schluss und Bewertung und begrenze dein Fazit. Lassen dieselben Zahlen zwei Deutungen zu, lege ohne weitere Belege keine einzige Ursache fest. Nachdruck und Bedauern bestätigen keine Fakten. Erkläre den berechtigten Teil eines Einwands und verbleibende Grenzen."
+              "ko": "출처, 관찰, 추론, 평가를 나누고 결론이 어디까지인지 밝혀요. 같은 수치를 두 가지로 해석할 수 있다면 자료가 더 없는 한 원인을 하나로 정하지 않아요. 강조하거나 후회한다고 사실이 확인되는 건 아니에요. 반론에서 맞는 부분과 남은 한계를 함께 설명하세요.",
+              "en": "Separate source, observation, inference and evaluation, and say how far your conclusion goes. If the same figures can be read two ways, don’t settle on one cause without more evidence. Stressing a point or expressing regret doesn’t confirm a fact. Explain what’s valid in an objection together with the limits that remain.",
+              "de": "Trenne Quelle, Beobachtung, Schlussfolgerung und Bewertung, und sag, wie weit dein Fazit reicht. Lassen dieselben Zahlen zwei Deutungen zu, legst du dich ohne weitere Belege nicht auf eine Ursache fest. Nachdruck oder Bedauern bestätigen keine Tatsachen. Erkläre, was an einem Einwand berechtigt ist und welche Grenzen bleiben."
             }
           }
         ]
@@ -4287,7 +4325,7 @@
       "requirementKeys": [],
       "skill": "writing",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "두 논거를 종합한 조건부 제안",
@@ -4327,7 +4365,7 @@
       },
       "assessment": {
         "sourceKind": "form",
-        "sourceKo": "학습용 창작 기사 — 나래문화관, 온라인 행사 접수 시범 운영 후 기록 공개\n나래문화관는 온라인 행사 접수 시범 운영 전후의 이용 기록을 공개했다. 전기에는 60건, 후기에는 95건이었다. 두 기간은 같은 길이이며 집계 기준도 같지만, 같은 사람이 여러 번 이용한 경우가 포함된다. 고유 이용자 수는 조사하지 않았다. 시범 운영과 같은 시기에 지역 홍보 캠페인도 시행됐다. 어느 변화가 증가에 얼마나 기여했는지는 확인되지 않았다. 기사에 따르면 정규 창구는 잠시 닫혔고 마지막 대안인 임시 창구마저 문을 닫았다. 온라인 이용은 가능했으나 기기가 없는 사람의 상황은 조사하지 않았다. 담당자는 절차에 의하여 의견을 검토하겠다고 밝혔을 뿐, 확대 운영을 승인한 것은 아니다.\n\n별도 기고문 — 편리함만으로 충분한가\n먼저 이 글은 이용 횟수와 접근 기회의 관계만 논의한다. 비용과 고용 효과는 자료가 없으므로 결론에서 제외한다. 표에서 보시다시피 이용 기록은 늘었다. 그러나 그 이유는 제도의 편의성 향상일 수도 있고, 동시에 시행한 지역 홍보 캠페인의 효과일 수도 있다. 두 설명이 함께 성립할 가능성도 있다.\n확대를 지지하는 사람들은 기다리는 시간을 줄일 수 있거니와 이용 선택권도 넓어진다고 주장한다. 이 주장에는 타당한 기대가 있다. 다만 이 조사에서 대기 시간과 선택권 변화는 측정하지 않았다. 온라인이 유일한 경로가 되면 기기가 없는 사람은 혜택을 누리기는커녕 신청조차 못 할 수 있다는 반론도 검토해야 한다. 이는 가능성에 대한 경고이며 이미 모든 사람이 신청에 실패했다는 보고가 아니다.\n따라서 저는 전면 확대의 효과를 입증했을 따름이라고 말할 수 없다. 확인된 것은 이용 횟수 증가뿐이다. 기기 보유 여부별 접근 기회를 조사하고 대면 대안을 확보하는 조건으로 추가 시범 운영을 제안한다. 격차를 줄이고자 하는 목적과 실제 격차 감소는 구별해야 한다. 결과를 확인하는 대로 다시 판단하되, 지금 전면 확대나 전면 폐지를 확정하지는 말자.",
+        "sourceKo": "학습용 창작 기사 — 나래문화관, 온라인 행사 접수 시범 운영 후 기록 공개\n나래문화관은 온라인 행사 접수 시범 운영 전후의 이용 기록을 공개했다. 전기에는 60건, 후기에는 95건이었다. 두 기간은 같은 길이이며 집계 기준도 같지만, 같은 사람이 여러 번 이용한 경우가 포함된다. 고유 이용자 수는 조사하지 않았다. 시범 운영과 같은 시기에 지역 홍보 캠페인도 시행됐다. 어느 변화가 증가에 얼마나 기여했는지는 확인되지 않았다. 기사에 따르면 정규 창구는 잠시 닫혔고 마지막 대안인 임시 창구마저 문을 닫았다. 온라인 이용은 가능했으나 기기가 없는 사람의 상황은 조사하지 않았다. 담당자는 절차에 의하여 의견을 검토하겠다고 밝혔을 뿐, 확대 운영을 승인한 것은 아니다.\n\n별도 기고문 — 편리함만으로 충분한가\n먼저 이 글은 이용 횟수와 접근 기회의 관계만 논의한다. 비용과 고용 효과는 자료가 없으므로 결론에서 제외한다. 표에서 보시다시피 이용 기록은 늘었다. 그러나 그 이유는 제도의 편의성 향상일 수도 있고, 동시에 시행한 지역 홍보 캠페인의 효과일 수도 있다. 두 설명이 함께 성립할 가능성도 있다.\n확대를 지지하는 사람들은 기다리는 시간을 줄일 수 있거니와 이용 선택권도 넓어진다고 주장한다. 이 주장에는 타당한 기대가 있다. 다만 이 조사에서 대기 시간과 선택권 변화는 측정하지 않았다. 온라인이 유일한 경로가 되면 기기가 없는 사람은 혜택을 누리기는커녕 신청조차 못 할 수 있다는 반론도 검토해야 한다. 이는 가능성에 대한 경고이며 이미 모든 사람이 신청에 실패했다는 보고가 아니다.\n따라서 저는 전면 확대의 효과를 입증했을 따름이라고 말할 수 없다. 확인된 것은 이용 횟수 증가뿐이다. 기기 보유 여부별 접근 기회를 조사하고 대면 대안을 확보하는 조건으로 추가 시범 운영을 제안한다. 격차를 줄이고자 하는 목적과 실제 격차 감소는 구별해야 한다. 결과를 확인하는 대로 다시 판단하되, 지금 전면 확대나 전면 폐지를 확정하지는 말자.",
         "questions": [
           {
             "id": "essay",
@@ -4357,7 +4395,7 @@
       "requirementKeys": [],
       "skill": "speaking",
       "mode": "P",
-      "contentRevision": 1,
+      "contentRevision": 2,
       "rubricVersion": 1,
       "title": {
         "ko": "반론 뒤 논거로 돌아오기",
@@ -4379,7 +4417,7 @@
       },
       "assessment": {
         "sourceKind": "text",
-        "sourceKo": "학습용 창작 기사 — 나래문화관, 온라인 행사 접수 시범 운영 후 기록 공개\n나래문화관는 온라인 행사 접수 시범 운영 전후의 이용 기록을 공개했다. 전기에는 60건, 후기에는 95건이었다. 두 기간은 같은 길이이며 집계 기준도 같지만, 같은 사람이 여러 번 이용한 경우가 포함된다. 고유 이용자 수는 조사하지 않았다. 시범 운영과 같은 시기에 지역 홍보 캠페인도 시행됐다. 어느 변화가 증가에 얼마나 기여했는지는 확인되지 않았다. 기사에 따르면 정규 창구는 잠시 닫혔고 마지막 대안인 임시 창구마저 문을 닫았다. 온라인 이용은 가능했으나 기기가 없는 사람의 상황은 조사하지 않았다. 담당자는 절차에 의하여 의견을 검토하겠다고 밝혔을 뿐, 확대 운영을 승인한 것은 아니다.\n\n별도 기고문 — 편리함만으로 충분한가\n먼저 이 글은 이용 횟수와 접근 기회의 관계만 논의한다. 비용과 고용 효과는 자료가 없으므로 결론에서 제외한다. 표에서 보시다시피 이용 기록은 늘었다. 그러나 그 이유는 제도의 편의성 향상일 수도 있고, 동시에 시행한 지역 홍보 캠페인의 효과일 수도 있다. 두 설명이 함께 성립할 가능성도 있다.\n확대를 지지하는 사람들은 기다리는 시간을 줄일 수 있거니와 이용 선택권도 넓어진다고 주장한다. 이 주장에는 타당한 기대가 있다. 다만 이 조사에서 대기 시간과 선택권 변화는 측정하지 않았다. 온라인이 유일한 경로가 되면 기기가 없는 사람은 혜택을 누리기는커녕 신청조차 못 할 수 있다는 반론도 검토해야 한다. 이는 가능성에 대한 경고이며 이미 모든 사람이 신청에 실패했다는 보고가 아니다.\n따라서 저는 전면 확대의 효과를 입증했을 따름이라고 말할 수 없다. 확인된 것은 이용 횟수 증가뿐이다. 기기 보유 여부별 접근 기회를 조사하고 대면 대안을 확보하는 조건으로 추가 시범 운영을 제안한다. 격차를 줄이고자 하는 목적과 실제 격차 감소는 구별해야 한다. 결과를 확인하는 대로 다시 판단하되, 지금 전면 확대나 전면 폐지를 확정하지는 말자.\n발표 뒤 동료의 질문: 확대를 미루면 혜택도 늦어져요.\n가상 발화자 조건: 원문을 끝까지 읽지 않았고 요약만 먼저 적었습니다.",
+        "sourceKo": "학습용 창작 기사 — 나래문화관, 온라인 행사 접수 시범 운영 후 기록 공개\n나래문화관은 온라인 행사 접수 시범 운영 전후의 이용 기록을 공개했다. 전기에는 60건, 후기에는 95건이었다. 두 기간은 같은 길이이며 집계 기준도 같지만, 같은 사람이 여러 번 이용한 경우가 포함된다. 고유 이용자 수는 조사하지 않았다. 시범 운영과 같은 시기에 지역 홍보 캠페인도 시행됐다. 어느 변화가 증가에 얼마나 기여했는지는 확인되지 않았다. 기사에 따르면 정규 창구는 잠시 닫혔고 마지막 대안인 임시 창구마저 문을 닫았다. 온라인 이용은 가능했으나 기기가 없는 사람의 상황은 조사하지 않았다. 담당자는 절차에 의하여 의견을 검토하겠다고 밝혔을 뿐, 확대 운영을 승인한 것은 아니다.\n\n별도 기고문 — 편리함만으로 충분한가\n먼저 이 글은 이용 횟수와 접근 기회의 관계만 논의한다. 비용과 고용 효과는 자료가 없으므로 결론에서 제외한다. 표에서 보시다시피 이용 기록은 늘었다. 그러나 그 이유는 제도의 편의성 향상일 수도 있고, 동시에 시행한 지역 홍보 캠페인의 효과일 수도 있다. 두 설명이 함께 성립할 가능성도 있다.\n확대를 지지하는 사람들은 기다리는 시간을 줄일 수 있거니와 이용 선택권도 넓어진다고 주장한다. 이 주장에는 타당한 기대가 있다. 다만 이 조사에서 대기 시간과 선택권 변화는 측정하지 않았다. 온라인이 유일한 경로가 되면 기기가 없는 사람은 혜택을 누리기는커녕 신청조차 못 할 수 있다는 반론도 검토해야 한다. 이는 가능성에 대한 경고이며 이미 모든 사람이 신청에 실패했다는 보고가 아니다.\n따라서 저는 전면 확대의 효과를 입증했을 따름이라고 말할 수 없다. 확인된 것은 이용 횟수 증가뿐이다. 기기 보유 여부별 접근 기회를 조사하고 대면 대안을 확보하는 조건으로 추가 시범 운영을 제안한다. 격차를 줄이고자 하는 목적과 실제 격차 감소는 구별해야 한다. 결과를 확인하는 대로 다시 판단하되, 지금 전면 확대나 전면 폐지를 확정하지는 말자.\n발표 뒤 동료의 질문: 확대를 미루면 혜택도 늦어져요.\n가상 발화자 조건: 원문을 끝까지 읽지 않았고 요약만 먼저 적었습니다.",
         "questions": []
       }
     }

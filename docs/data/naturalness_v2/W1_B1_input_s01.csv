@@ -1,0 +1,131 @@
+id,korean,nikl_grade,pos_de,pack_id,topic,german,english,example_korean,example_german,example_english
+vocab_a2_0413,관리사무소,3,Nomen,b1_apt_rules_1,Hausordnung,Hausverwaltung,management office,관리사무소에 주차 스티커를 받으러 가요.,Ich hole den Parkaufkleber in der Hausverwaltung.,I go to the management office for a parking sticker.
+vocab_a2_0414,입주민,3,Nomen,b1_apt_rules_1,Hausordnung,Bewohner,resident,입주민만 지하 주차장을 쓸 수 있어요.,Nur Bewohner dürfen die Tiefgarage nutzen.,Only residents can use the underground parking.
+vocab_a2_0415,주차스티커,2,Nomen,b1_apt_rules_1,Hausordnung,Parkaufkleber,parking sticker,주차스티커를 앞 유리에 붙여요.,Ich klebe den Parkaufkleber an die Windschutzscheibe.,I put the parking sticker on the windshield.
+vocab_a2_0416,음식물 봉투,3,Ausdruck,b1_apt_rules_1,Hausordnung,Biotüte,food-waste bag,음식물 봉투는 지정된 통에만 넣어요.,Die Biotüte kommt nur in die vorgesehene Tonne.,Food-waste bags go only in the designated bin.
+vocab_a2_0417,야간소음,4,Nomen,b1_apt_rules_1,Hausordnung,Nachtlärm,night noise,열 시 이후에는 야간소음을 피해요.,Nach zehn Uhr vermeide ich Nachtlärm.,After ten I avoid night noise.
+vocab_a2_0418,현관문,2,Nomen,b1_apt_rules_1,Hausordnung,Wohnungstür,front door,현관문이 세게 닫히지 않게 잡아요.,"Ich halte die Wohnungstür, damit sie nicht laut zufällt.",I hold the front door so it does not slam.
+vocab_a2_0419,방문증,3,Nomen,b1_apt_rules_1,Hausordnung,Besucherausweis,visitor pass,손님은 방문증을 받아 입장해요.,Gäste gehen mit einem Besucherausweis hinein.,Guests enter with a visitor pass.
+vocab_a2_0420,재활용실,3,Nomen,b1_apt_rules_1,Hausordnung,Wertstoffraum,recycling room,박스는 재활용실에서 접어서 넣어요.,Kartons falte ich im Wertstoffraum zusammen.,I fold boxes in the recycling room.
+vocab_a2_0421,대형폐기,5,Nomen,b1_apt_rules_1,Hausordnung,Sperrmüll,bulk waste,소파는 대형폐기로 신청해야 해요.,Das Sofa muss als Sperrmüll angemeldet werden.,The sofa must be booked as bulk waste.
+vocab_a2_0422,순찰,5,Nomen,b1_apt_rules_1,Hausordnung,Rundgang,patrol,밤에 경비 순찰이 두 번 돌아요.,Nachts macht der Wachdienst zwei Rundgänge.,At night security does two patrols.
+vocab_a2_0423,위반,4,Nomen,b1_apt_rules_1,Hausordnung,Verstoß,violation,흡연 위반이 반복되면 경고가 와요.,Bei wiederholtem Verstoß gegen das Rauchverbot kommt eine Warnung.,Repeated smoking violations bring a warning.
+vocab_a2_0424,입주자 회의,6,Ausdruck,b1_apt_rules_1,Hausordnung,Bewohnerversammlung,residents' meeting,입주자 회의에서 엘리베이터 수리를 정했어요.,In der Bewohnerversammlung wurde die Aufzugreparatur beschlossen.,The residents' meeting decided on the elevator repair.
+vocab_a2_0377,이체하다,3,Verb,b1_bank_counter_1,Bankschalter,überweisen,to transfer,오늘 월세를 이체하기 전에 잔고를 확인해요.,"Bevor ich heute die Miete überweise, prüfe ich meinen Kontostand.","Before I transfer the rent today, I check my balance."
+vocab_a2_0378,인증서,4,Nomen,b1_bank_counter_1,Bankschalter,Zertifikat,certificate,인터넷 뱅킹 인증서가 만료됐어요.,Das Onlinebanking-Zertifikat ist abgelaufen.,The online banking certificate expired.
+vocab_a2_0379,보안카드,4,Nomen,b1_bank_counter_1,Bankschalter,Sicherheitskarte,security card,보안카드 번호를 두 개 입력해요.,Ich gebe zwei Nummern der Sicherheitskarte ein.,I enter two numbers from the security card.
+vocab_a2_0380,대기번호,4,Nomen,b1_bank_counter_1,Bankschalter,Wartenummer,queue number,대기번호를 뽑고 앉아서 기다려요.,Ich ziehe eine Wartenummer und warte im Sitzen.,I take a queue number and wait seated.
+vocab_a2_0381,한도,6,Nomen,b1_bank_counter_1,Bankschalter,Limit,limit,하루 이체 한도를 올렸어요.,Ich habe das tägliche Überweisungslimit erhöht.,I raised the daily transfer limit.
+vocab_a2_0382,창구직원,1,Nomen,b1_bank_counter_1,Bankschalter,Schalterkraft,counter staff,창구직원이 서류를 천천히 설명해요.,Die Schalterkraft erklärt die Unterlagen langsam.,The counter staff explains the papers slowly.
+vocab_a2_0383,통장정리,2,Nomen,b1_bank_counter_1,Bankschalter,Kontoauszug,passbook update,창구에서 통장정리를 부탁했어요.,"Am Schalter habe ich darum gebeten, mein Sparbuch zu aktualisieren.",I asked for my bankbook to be updated at the counter.
+vocab_a2_0384,인감,3,Nomen,b1_bank_counter_1,Bankschalter,Namensstempel,name seal,계좌를 만들 때 인감이 필요해요.,Zum Kontoeröffnen brauche ich den Namensstempel.,I need a name seal to open an account.
+vocab_a2_0385,비밀번호 재설정,3,Ausdruck,b1_bank_counter_1,Bankschalter,Passwort zurücksetzen,password reset,비밀번호 재설정을 위해 신분증을 보여 줬어요.,Zum Passwort zurücksetzen habe ich den Ausweis gezeigt.,I showed my ID for a password reset.
+vocab_a2_0386,창구 마감,5,Ausdruck,b1_bank_counter_1,Bankschalter,Schalterschluss,counter closing,창구 마감이 네 시라서 서둘렀어요.,"Der Schalterschluss ist um vier, deshalb habe ich mich beeilt.","Counter closing is at four, so I hurried."
+vocab_a2_0387,입금 확인,2,Ausdruck,b1_bank_counter_1,Bankschalter,Eingangsbestätigung,deposit confirmation,입금 확인 문자가 아직 안 왔어요.,Die Eingangsbestätigung ist noch nicht gekommen.,The deposit confirmation text has not arrived yet.
+vocab_a2_0388,출금 한도,2,Ausdruck,b1_bank_counter_1,Bankschalter,Abhebungslimit,withdrawal limit,출금 한도를 잠시 낮춰 두었어요.,Ich habe das Abhebungslimit vorübergehend gesenkt.,I temporarily lowered the withdrawal limit.
+vocab_b1_0200,성격,2,Nomen,b1_character_feelings_1,Charakter & Gefühle,Charakter,personality,제 여동생은 성격이 밝아요.,Meine kleine Schwester hat einen fröhlichen Charakter.,My younger sister has a cheerful personality.
+vocab_b1_0201,관심,2,Nomen,b1_character_feelings_1,Charakter & Gefühle,Interesse,interest,역사에 관심이 많아요.,Ich habe großes Interesse an Geschichte.,I am very interested in history.
+vocab_b1_0202,기쁨,2,Nomen,b1_character_feelings_1,Charakter & Gefühle,Freude,joy,합격 소식은 큰 기쁨이었어요.,Die Nachricht vom Bestehen war eine große Freude.,The news of passing was a great joy.
+vocab_b1_0203,슬픔,2,Nomen,b1_character_feelings_1,Charakter & Gefühle,Trauer,sadness,슬픔은 시간이 지나면 나아져요.,Trauer wird mit der Zeit leichter.,Sadness gets better with time.
+vocab_b1_0204,외로움,4,Nomen,b1_character_feelings_1,Charakter & Gefühle,Einsamkeit,loneliness,혼자 살면 가끔 외로움을 느껴요.,Beim Alleinleben fühlt man manchmal Einsamkeit.,Living alone you sometimes feel loneliness.
+vocab_b1_0205,고민,2,Nomen,b1_character_feelings_1,Charakter & Gefühle,Sorge,worry,요즘 고민이 하나 있어요.,Zurzeit habe ich eine Sorge.,I have one worry these days.
+vocab_b1_0206,부럽다,2,Adjektiv,b1_character_feelings_1,Charakter & Gefühle,beneiden,to envy,여행 사진을 보니까 정말 부러워요.,"Wenn ich deine Reisefotos sehe, bin ich wirklich neidisch.",Your travel photos make me really envious.
+vocab_b1_0207,궁금하다,2,Adjektiv,b1_character_feelings_1,Charakter & Gefühle,neugierig sein,to be curious,결과가 정말 궁금해요.,Ich bin sehr gespannt auf das Ergebnis.,I am very curious about the result.
+vocab_b1_0208,섭섭하다,2,Adjektiv,b1_character_feelings_1,Charakter & Gefühle,enttäuscht sein,to feel hurt,연락이 없어서 조금 섭섭했어요.,Ohne deine Nachricht war ich etwas enttäuscht.,I felt a bit hurt because you did not call.
+vocab_b1_0209,심각하다,3,Adjektiv,b1_character_feelings_1,Charakter & Gefühle,ernst,serious,문제가 생각보다 심각해요.,Das Problem ist ernster als gedacht.,The problem is more serious than expected.
+vocab_b1_0210,이상하다,2,Adjektiv,b1_character_feelings_1,Charakter & Gefühle,seltsam,strange,이 소리 좀 이상해요.,Dieses Geräusch ist etwas seltsam.,This sound is a bit strange.
+vocab_b1_0211,훌륭하다,2,Adjektiv,b1_character_feelings_1,Charakter & Gefühle,ausgezeichnet,excellent,발표가 정말 훌륭했어요.,Die Präsentation war wirklich ausgezeichnet.,The presentation was truly excellent.
+vocab_b1_0116,광장,5,Nomen,b1_city_places_1,Stadt & Orte,Platz,plaza,광장에 사람이 많아요.,Auf dem Platz sind viele Menschen.,There are many people in the plaza.
+vocab_b1_0117,시청,1,Nomen,b1_city_places_1,Stadt & Orte,Rathaus,city hall,시청 앞에서 만나요.,Treffen wir uns vor dem Rathaus.,Let's meet in front of city hall.
+vocab_b1_0118,시설,3,Nomen,b1_city_places_1,Stadt & Orte,Einrichtung,facility,이 호텔은 시설이 좋아요.,Dieses Hotel hat eine gute Ausstattung.,This hotel has good facilities.
+vocab_b1_0119,상가,4,Nomen,b1_city_places_1,Stadt & Orte,Einkaufszeile,shopping street,집 근처에 상가가 있어요.,In der Nähe meiner Wohnung gibt es eine Einkaufszeile.,There is a shopping street near my home.
+vocab_b1_0120,동물원,2,Nomen,b1_city_places_1,Stadt & Orte,Zoo,zoo,아이들과 동물원에 갔어요.,Ich war mit den Kindern im Zoo.,I went to the zoo with the kids.
+vocab_b1_0121,놀이공원,3,Nomen,b1_city_places_1,Stadt & Orte,Freizeitpark,amusement park,주말에 놀이공원에 가요.,Am Wochenende gehen wir in den Freizeitpark.,We go to the amusement park on weekends.
+vocab_b1_0122,공연장,3,Nomen,b1_city_places_1,Stadt & Orte,Konzerthalle,concert hall,공연장 입구가 복잡해요.,Der Eingang der Konzerthalle ist voll.,The concert hall entrance is crowded.
+vocab_b1_0123,하숙집,1,Nomen,b1_city_places_1,Stadt & Orte,Studentenpension,boarding house,대학교 근처 하숙집에 살아요.,Ich wohne in einer Studentenpension nahe der Uni.,I live in a boarding house near the university.
+vocab_b1_0124,면세점,5,Nomen,b1_city_places_1,Stadt & Orte,Duty-free-Laden,duty-free shop,공항 면세점에서 화장품을 샀어요.,Im Duty-free-Laden am Flughafen habe ich Kosmetik gekauft.,I bought cosmetics at the airport duty-free shop.
+vocab_b1_0125,책방,2,Nomen,b1_city_places_1,Stadt & Orte,Buchladen,bookstore,동네 책방에서 책을 샀어요.,Ich habe im Buchladen im Viertel ein Buch gekauft.,I bought a book at the local bookstore.
+vocab_b1_0126,우체국,1,Nomen,b1_city_places_1,Stadt & Orte,Post,post office,우체국에서 소포를 보냈어요.,Ich habe bei der Post ein Paket verschickt.,I mailed a package at the post office.
+vocab_b1_0127,경찰서,2,Nomen,b1_city_places_1,Stadt & Orte,Polizeiwache,police station,지갑을 잃어버려서 경찰서에 갔어요.,Ich habe meinen Geldbeutel verloren und bin zur Polizeiwache gegangen.,I lost my wallet and went to the police station.
+vocab_b1_0189,어휘,3,Nomen,b1_communication_lang_1,Sprache & Ausdruck,Wortschatz,vocabulary,어휘를 늘리고 싶어요.,Ich möchte meinen Wortschatz erweitern.,I want to expand my vocabulary.
+vocab_b1_0191,뜻,1,Nomen,b1_communication_lang_1,Sprache & Ausdruck,Bedeutung,meaning,이 단어는 뜻이 두 개예요.,Dieses Wort hat zwei Bedeutungen.,This word has two meanings.
+vocab_b1_0193,번역하다,3,Verb,b1_communication_lang_1,Sprache & Ausdruck,übersetzen,to translate,이 문장을 독일어로 번역해 주세요.,Übersetzen Sie diesen Satz bitte ins Deutsche.,Please translate this sentence into German.
+vocab_b1_0194,통역,3,Nomen,b1_communication_lang_1,Sprache & Ausdruck,Dolmetschen,interpretation,친구가 통역을 해 줬어요.,Jemand aus meinem Freundeskreis hat für mich gedolmetscht.,A friend interpreted for me.
+vocab_b1_0197,소개하다,1,Verb,b1_communication_lang_1,Sprache & Ausdruck,vorstellen,to introduce,친구를 소개해 줄게요.,Ich stelle dir jemanden aus meinem Freundeskreis vor.,I will introduce a friend to you.
+vocab_b1_0198,존댓말,1,Nomen,b1_communication_lang_1,Sprache & Ausdruck,Höflichkeitssprache,honorific speech,어른에게는 존댓말을 써요.,Gegenüber Älteren benutzt man die Höflichkeitssprache.,You use honorific speech with elders.
+vocab_b1_0199,반말,1,Nomen,b1_communication_lang_1,Sprache & Ausdruck,informelle Sprache,casual speech,친한 친구와는 반말을 해요.,Mit engen Freunden spricht man informell.,You speak casually with close friends.
+vocab_a1_0405,모국어,5,Nomen,b1_communication_lang_1,자기소개,Muttersprache,first language,제 모국어는 독일어예요.,Meine Muttersprache ist Deutsch.,My first language is German.
+vocab_b1_0001,경험,2,Nomen,b1_daily_1,Alltag,Erfahrung,experience,그게 저한테는 정말 좋은 경험이었어요.,Das war für mich eine wirklich gute Erfahrung.,That was a really good experience for me.
+vocab_b1_0007,방법,2,Nomen,b1_daily_1,Alltag,Methode / Weg,method / way,혹시 더 좋은 방법 있으세요?,Haben Sie vielleicht eine bessere Methode?,Do you happen to know a better way?
+vocab_b1_0008,문제,2,Nomen,b1_daily_1,Alltag,Problem / Aufgabe,problem / question,이 문제 좀 같이 볼까요?,Sollen wir uns dieses Problem zusammen ansehen?,Shall we look at this problem together?
+vocab_b1_0009,해결,3,Nomen,b1_daily_1,Alltag,Lösung,solution,이 문제는 빨리 해결해야 해요.,Dieses Problem müssen wir schnell lösen.,We need to solve this problem quickly.
+vocab_b1_0015,스트레스,2,Nomen,b1_daily_1,Alltag,Stress,stress,요즘 스트레스가 너무 심해요.,Zurzeit habe ich echt viel Stress.,I've been really stressed lately.
+vocab_b1_0016,습관,2,Nomen,b1_daily_1,Alltag,Gewohnheit,habit,일찍 자는 습관을 들이려고 해요.,"Ich versuche, mir anzugewöhnen, früh ins Bett zu gehen.",I'm trying to get into the habit of going to bed early.
+vocab_b1_0019,상황,3,Nomen,b1_daily_1,Alltag,Situation / Lage,situation,지금 상황이 좀 애매해요.,Die Situation ist gerade etwas unklar.,The situation is a bit unclear right now.
+vocab_b1_0020,원인,3,Nomen,b1_daily_1,Alltag,Ursache / Grund,cause,원인을 정확히 알아야 해결이 되죠.,"Nur wenn man die Ursache genau kennt, kann man das Problem lösen.",You can only fix it if you know the exact cause.
+vocab_b1_0021,결과,2,Nomen,b1_daily_1,Alltag,Ergebnis / Folge,result / outcome,결과가 생각보다 잘 나왔어요.,Das Ergebnis ist besser ausgefallen als gedacht.,The results came out better than expected.
+vocab_b2_0109,경우,3,Nomen,b1_daily_1,Abstrakte Begriffe,Fall,case,비가 올 경우에는 취소돼요.,Im Fall von Regen wird es abgesagt.,In case of rain it is canceled.
+vocab_b2_0117,내용,2,Nomen,b1_daily_1,Abstrakte Begriffe,Inhalt,content,책 내용이 어려워요.,Der Inhalt des Buches ist schwierig.,The content of the book is difficult.
+vocab_b2_0116,부분,2,Nomen,b1_daily_1,Abstrakte Begriffe,Teil,part,이 부분을 다시 설명해 주세요.,Erklären Sie diesen Teil bitte noch einmal.,Please explain this part again.
+vocab_b1_0024,이유,1,Nomen,b1_daily_2,Alltag,Grund / Ursache,reason,특별한 이유가 있는 건 아니에요.,Es gibt keinen besonderen Grund.,There's no particular reason.
+vocab_b1_0025,조건,3,Nomen,b1_daily_2,Alltag,Bedingung / Voraussetzung,condition / requirement,조건이 좀 까다롭네요.,Die Bedingungen sind ganz schön anspruchsvoll.,The conditions are quite demanding.
+vocab_b1_0026,정보,3,Nomen,b1_daily_2,Alltag,Information,information,인터넷에 정보가 너무 많아서 헷갈려요.,"Im Internet gibt es so viele Informationen, dass ich durcheinanderkomme.",There's so much information online that it's confusing.
+vocab_b1_0028,결정하다,2,Verb,b1_daily_2,Alltag,entscheiden,to decide,그건 저 혼자 결정하기 어려워요.,Das kann ich schlecht alleine entscheiden.,That's hard for me to decide on my own.
+vocab_b1_0030,비교하다,2,Verb,b1_daily_2,Alltag,vergleichen,to compare,두 개를 비교해 보고 결정할게요.,Ich vergleiche die beiden und entscheide dann.,I'll compare the two and then decide.
+vocab_b1_0036,참여하다,3,Verb,b1_daily_2,Alltag,teilnehmen / mitmachen,to participate,이번 행사에 꼭 참여해 주세요.,Nehmen Sie bitte unbedingt an dieser Veranstaltung teil.,Please be sure to take part in this event.
+vocab_b1_0037,선택하다,2,Verb,b1_daily_2,Alltag,auswählen / sich entscheiden,to choose / to select,어떤 걸 선택하든 다 좋아요.,"Egal, was Sie wählen, es ist alles gut.",Whatever you choose is fine.
+vocab_b1_0043,인정하다,3,Verb,b1_daily_2,Alltag,anerkennen / zugeben,to acknowledge / to admit,제 실수를 인정할게요.,Ich gebe meinen Fehler zu.,I'll admit my mistake.
+vocab_b1_0050,결국,3,Adverb,b1_daily_2,Alltag,schließlich / letztendlich,in the end / eventually,결국 오늘도 야근이네요.,Am Ende mache ich heute also doch wieder Überstunden.,Looks like I'm working overtime again today after all.
+vocab_b2_0110,전체,2,Nomen,b1_daily_2,Abstrakte Begriffe,Gesamtheit,whole,학생 전체가 참여했어요.,Alle Lernenden haben teilgenommen.,All the students participated.
+vocab_b2_0111,정도,2,Nomen,b1_daily_2,Abstrakte Begriffe,Ausmaß,degree,삼십 분 정도 걸려요.,Es dauert etwa dreißig Minuten.,It takes about thirty minutes.
+vocab_b2_0112,종류,2,Nomen,b1_daily_2,Abstrakte Begriffe,Sorte,kind,차 종류가 정말 많네요.,Es gibt wirklich viele Teesorten.,There are so many kinds of tea.
+vocab_b1_0051,오히려,4,Adverb,b1_daily_3,Alltag,eher / vielmehr,rather / instead,말 안 했으면 오히려 좋았을 텐데요.,"Es wäre eigentlich besser gewesen, nichts zu sagen.",It would have actually been better to say nothing.
+vocab_b1_0052,게다가,4,Adverb,b1_daily_3,Alltag,außerdem / darüber hinaus,moreover / on top of that,일도 힘든데 게다가 몸까지 안 좋네요.,"Die Arbeit ist schon anstrengend, und dazu geht es mir auch noch schlecht.","Work is tough enough, and on top of that I'm not feeling well."
+vocab_b1_0053,따라서,3,Adverb,b1_daily_3,Alltag,daher / deshalb / folglich,therefore / accordingly,예산이 부족합니다. 따라서 계획을 변경해야 합니다.,Das Budget reicht nicht. Daher müssen wir den Plan anpassen.,"The budget isn't enough. Therefore, we need to adjust the plan."
+vocab_b1_0054,특히,1,Adverb,b1_daily_3,Alltag,besonders / vor allem,especially / above all,특히 매운 음식을 좋아해요.,Besonders gern mag ich scharfes Essen.,I especially like spicy food.
+vocab_b1_0055,갑자기,2,Adverb,b1_daily_3,Alltag,plötzlich,suddenly,갑자기 비가 쏟아졌어요.,Plötzlich hat es angefangen zu schütten.,Suddenly it started pouring.
+vocab_b1_0056,드디어,2,Adverb,b1_daily_3,Alltag,endlich / schließlich,finally / at last,드디어 주말이네요!,Endlich Wochenende!,It's finally the weekend!
+vocab_b1_0057,반면,3,Adverb,b1_daily_3,Alltag,andererseits / hingegen,on the other hand / whereas,가격은 비싼 반면 품질은 좋아요.,"Der Preis ist zwar hoch, dafür ist die Qualität gut.","The price is high, whereas the quality is good."
+vocab_b1_0081,휴식,3,Nomen,b1_daily_3,Alltag,Erholung / Pause,rest / break,잠깐이라도 휴식이 필요해요.,"Ich brauche eine Pause, auch wenn sie nur kurz ist.","I need a break, even just a short one."
+vocab_b1_0084,변화,3,Nomen,b1_daily_3,Alltag,Veränderung / Wandel,change,요즘 저한테 큰 변화가 좀 있었어요.,In letzter Zeit gab es bei mir ein paar große Veränderungen.,There have been some big changes in my life lately.
+vocab_b2_0113,느낌,2,Nomen,b1_daily_3,Abstrakte Begriffe,Gefühl,feeling,이 노래는 느낌이 좋아요.,Dieses Lied fühlt sich gut an.,This song has a good feeling.
+vocab_b2_0118,주제,3,Nomen,b1_daily_3,Abstrakte Begriffe,Thema,topic,오늘 회의 주제가 뭐예요?,Was ist das Thema der heutigen Sitzung?,What is the topic of today's meeting?
+vocab_b2_0094,평소,2,Nomen,b1_daily_3,Modernes Leben,gewöhnliche Zeit,usual times,평소에 일찍 일어나요.,Normalerweise stehe ich früh auf.,I usually get up early.
+vocab_a1_0211,덜,3,Adverb,b1_daily_3,Alltag,weniger,less,설탕은 덜 넣어요.,Ich gebe weniger Zucker hinein.,I put in less sugar.
+vocab_b1_0044,중요하다,2,Adjektiv,b1_descriptions_1,Beschreibung,wichtig (sein),to be important,무엇보다 건강이 제일 중요해요.,Gesundheit ist das Allerwichtigste.,"Above all, health is the most important thing."
+vocab_b1_0045,다양하다,2,Adjektiv,b1_descriptions_1,Beschreibung,vielfältig / verschieden (sein),to be diverse / various,요즘은 정말 방법이 다양해요.,Heutzutage gibt es wirklich viele verschiedene Methoden.,These days there are all kinds of methods.
+vocab_b1_0046,복잡하다,2,Adjektiv,b1_descriptions_1,Beschreibung,kompliziert sein,to be complicated,이 문제는 생각보다 복잡해요.,Dieses Problem ist komplizierter als gedacht.,This problem is more complicated than you'd think.
+vocab_b1_0047,단순하다,2,Adjektiv,b1_descriptions_1,Beschreibung,einfach / schlicht sein,to be simple,생각보다 답은 단순하더라고요.,Die Antwort war einfacher als gedacht.,The answer turned out to be simpler than I expected.
+vocab_b1_0048,정확하다,2,Adjektiv,b1_descriptions_1,Beschreibung,genau / korrekt sein,to be accurate / correct,시간 좀 정확하게 알려주세요.,Bitte sagen Sie mir die genaue Uhrzeit.,Please tell me the exact time.
+vocab_b1_0049,효율적이다,4,Adjektiv,b1_descriptions_1,Beschreibung,effizient sein,to be efficient,이 방법이 훨씬 효율적이에요.,Diese Methode ist viel effizienter.,This method is much more efficient.
+vocab_b1_0082,취향,3,Nomen,b1_descriptions_1,Beschreibung,Vorliebe / Geschmack,preference / taste,사람마다 취향이 다르잖아요.,Jeder hat doch einen anderen Geschmack.,"Everyone's got different tastes, you know."
+vocab_b1_0086,차이,3,Nomen,b1_descriptions_1,Beschreibung,Unterschied,difference,한국이랑 독일 문화 차이가 진짜 커요.,Der kulturelle Unterschied zwischen Korea und Deutschland ist echt groß.,The cultural differences between Korea and Germany are really big.
+vocab_b2_0095,인기,2,Nomen,b1_descriptions_1,Modernes Leben,Beliebtheit,popularity,이 가수는 인기가 많아요.,Diese Sängerin oder dieser Sänger ist sehr beliebt.,This singer is very popular.
+vocab_b2_0089,스스로,2,Adverb,b1_descriptions_1,Modernes Leben,selbst,by oneself,문제를 스스로 해결했어요.,Ich habe das Problem selbst gelöst.,I solved the problem by myself.
+vocab_b1_0091,솔직하다,4,Adjektiv,b1_descriptions_2,Beschreibung,ehrlich / aufrichtig sein,to be honest / frank,저는 솔직한 사람이 좋아요.,Ich mag ehrliche Menschen.,I like honest people.
+vocab_b1_0092,겸손하다,4,Adjektiv,b1_descriptions_2,Beschreibung,bescheiden sein,to be humble,그분 진짜 겸손하시더라고요.,Diese Person ist wirklich bescheiden.,That person is really humble.
+vocab_b1_0093,친절하다,1,Adjektiv,b1_descriptions_2,Beschreibung,freundlich / hilfsbereit sein,to be kind / helpful,여기 직원분들이 정말 친절하세요.,Die Mitarbeiter hier sind wirklich freundlich.,The staff here are really friendly.
+vocab_b1_0094,게으르다,2,Adjektiv,b1_descriptions_2,Beschreibung,faul sein,to be lazy,저는 주말엔 좀 게을러져요.,Am Wochenende werde ich etwas faul.,I get a little lazy on weekends.
+vocab_b1_0095,부지런하다,2,Adjektiv,b1_descriptions_2,Beschreibung,fleißig sein,to be diligent,저희 엄마는 진짜 부지런하세요.,Meine Mutter ist wirklich fleißig.,My mom is really hardworking.
+vocab_b1_0096,적극적이다,4,Adjektiv,b1_descriptions_2,Beschreibung,aktiv / engagiert sein,to be active / proactive,회의 때 좀 더 적극적으로 참여해 주세요.,Beteiligen Sie sich bitte in der Besprechung etwas aktiver.,Please participate more actively in the meeting.
+vocab_b1_0097,소극적이다,4,Adjektiv,b1_descriptions_2,Beschreibung,passiv / zurückhaltend sein,to be passive / reserved,성격이 좀 소극적인 편이에요.,Ich bin vom Charakter her eher zurückhaltend.,I'm kind of reserved by nature.
+vocab_b1_0098,책임감,4,Nomen,b1_descriptions_2,Beschreibung,Verantwortungsbewusstsein,sense of responsibility,그 사람은 책임감이 정말 강해요.,Diese Person hat ein wirklich starkes Verantwortungsbewusstsein.,That person has a really strong sense of responsibility.
+vocab_b1_0224,뚱뚱하다,2,Adjektiv,b1_descriptions_adj_1,Eigenschaften,dick,fat,우리 고양이는 조금 뚱뚱해요.,Unsere Katze ist etwas dick.,Our cat is a little fat.
+vocab_b1_0225,날씬하다,2,Adjektiv,b1_descriptions_adj_1,Eigenschaften,schlank,slim,운동해서 날씬해졌어요.,Durch Sport bin ich schlank geworden.,I got slimmer from exercising.
+vocab_b1_0226,미끄럽다,3,Adjektiv,b1_descriptions_adj_1,Eigenschaften,rutschig,slippery,겨울에는 길이 미끄러워요.,Im Winter sind die Straßen rutschig.,The roads are slippery in winter.
+vocab_b1_0227,편리하다,2,Adjektiv,b1_descriptions_adj_1,Eigenschaften,praktisch,convenient,지하철이 정말 편리해요.,Die U-Bahn ist wirklich praktisch.,The subway is really convenient.
+vocab_b1_0228,불편하다,2,Adjektiv,b1_descriptions_adj_1,Eigenschaften,unbequem,uncomfortable,이 의자는 불편해요.,Dieser Stuhl ist unbequem.,This chair is uncomfortable.
+vocab_b1_0229,심하다,2,Adjektiv,b1_descriptions_adj_1,Eigenschaften,schlimm,severe,감기가 심해요.,Die Erkältung ist schlimm.,The cold is severe.
+vocab_b1_0230,똑같다,2,Adjektiv,b1_descriptions_adj_1,Eigenschaften,genau gleich,identical,우리는 취미가 똑같아요.,Wir haben genau das gleiche Hobby.,We have exactly the same hobby.
+vocab_b1_0231,비슷하다,2,Adjektiv,b1_descriptions_adj_1,Eigenschaften,ähnlich,similar,두 단어는 뜻이 비슷해요.,Die beiden Wörter haben eine ähnliche Bedeutung.,The two words have similar meanings.
+vocab_b1_0232,세다,2,Adjektiv,b1_descriptions_adj_1,Eigenschaften,stark,strong,바람이 아주 세요.,Der Wind ist sehr stark.,The wind is very strong.
+vocab_b1_0233,굵다,2,Adjektiv,b1_descriptions_adj_1,Eigenschaften,dick (grob),thick,굵은 펜으로 써 주세요.,Schreiben Sie bitte mit einem dicken Stift.,Please write with a thick pen.
+vocab_b1_0234,밝다,2,Adjektiv,b1_descriptions_adj_1,Eigenschaften,hell,bright,이 방은 아주 밝아요.,Dieses Zimmer ist sehr hell.,This room is very bright.
+vocab_b1_0235,어둡다,2,Adjektiv,b1_descriptions_adj_1,Eigenschaften,dunkel,dark,밖이 벌써 어두워요.,Draußen ist es schon dunkel.,It is already dark outside.
+vocab_b1_0005,관계,2,Nomen,b1_emotions_relations_1,Beziehungen,Beziehung / Verhältnis,relationship,사람 관계가 제일 어려운 것 같아요.,Zwischenmenschliche Beziehungen sind wohl das Schwierigste.,I think relationships with people are the hardest thing.
+vocab_b1_0006,목표,3,Nomen,b1_emotions_relations_1,Motivation,Ziel / Vorhaben,goal / objective,올해 목표는 한국어 자격증 따는 거예요.,"Mein Ziel für dieses Jahr ist, das Koreanisch-Zertifikat zu machen.",My goal this year is to get a Korean language certificate.
+vocab_b1_0017,기회,2,Nomen,b1_emotions_relations_1,Motivation,Gelegenheit / Chance,opportunity / chance,이건 정말 좋은 기회 같아요.,Das scheint eine wirklich gute Gelegenheit zu sein.,This seems like a really good opportunity.
+vocab_b1_0022,생각,1,Nomen,b1_emotions_relations_1,Kommunikation,Gedanke / Meinung,thought / opinion,제 생각도 좀 들어보실래요?,Möchten Sie auch mal meine Meinung hören?,Would you like to hear my thoughts too?
+vocab_b1_0023,의견,3,Nomen,b1_emotions_relations_1,Kommunikation,Meinung / Standpunkt,opinion / view,다른 의견 있으신 분 계세요?,Hat jemand eine andere Meinung?,Does anyone have a different opinion?
+vocab_b1_0027,연락,2,Nomen,b1_emotions_relations_1,Kommunikation,Kontakt / Kommunikation,contact / communication,도착하면 연락 주세요.,"Melden Sie sich bitte, wenn Sie ankommen.",Please contact me when you arrive.
+vocab_b1_0029,설명하다,1,Verb,b1_emotions_relations_1,Kommunikation,erklären,to explain,좀 더 자세히 설명해 주시겠어요?,Könnten Sie das etwas genauer erklären?,Could you explain that in a bit more detail?

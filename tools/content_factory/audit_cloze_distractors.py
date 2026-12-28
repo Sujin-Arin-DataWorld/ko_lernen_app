@@ -45,18 +45,21 @@ def audit_item(it: dict, vocab: R.VocabIndex) -> dict:
     # noun/predicate in the first place, so both are skipped for a waived
     # item (D3 already special-cases this; see check_d3_pos_form).
     waived = (
-        cloze_id in R.PREDICATE_SLOT_WAIVER
-        or cloze_id in R.OPEN_SLOT_WAIVER
+        R.uses_legacy_waiver(cloze_id, distractors)
         or cloze_id in R.MIXED_TIER_IDS
     )
 
     d1_kind, d1_required = R.detect_required_class(sentence, answer)
+    # Both vowels and a final ㄹ take 로. Other final consonants take 으로.
+    def particle_form(cls):
+        return "로" if d1_kind == "roro" and cls in ("vowel", "rieul") else cls
+
     d1_bad = []
     if d1_required is not None and not waived:
         d1_bad = [
             d for d in distractors
             if R.batchim_class(d, d1_kind) is not None
-            and R.batchim_class(d, d1_kind) != d1_required
+            and particle_form(R.batchim_class(d, d1_kind)) != particle_form(d1_required)
         ]
 
     d2_bad = [] if waived else R.check_d2_particle_form(answer, distractors, vocab)
@@ -64,6 +67,10 @@ def audit_item(it: dict, vocab: R.VocabIndex) -> dict:
     d3_bad, d3_unresolved, d3_answer_pos = R.check_d3_pos_form(
         answer, distractors, vocab, cloze_id=cloze_id
     )
+
+    for option in R.dictionary_predicates_in_noun_slot(sentence, answer, distractors, vocab):
+        if option not in d3_bad:
+            d3_bad.append(option)
 
     d4_bad = R.check_d4_activity_noun(sentence, distractors, vocab)
 

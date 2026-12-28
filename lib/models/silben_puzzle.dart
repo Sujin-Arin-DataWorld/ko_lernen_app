@@ -2,12 +2,15 @@
 /// 번들은 tool/gen_silben_puzzles.py 가 생성한다(직접 편집 금지).
 library;
 
+import 'learner_level.dart';
+
 /// 퍼즐 속 단어 1개 (가로/세로 배치 + 힌트).
 class SilbenWord {
   final String dir; // 'h' | 'v'
   final int row;
   final int col;
   final String answer;
+  final String voice;
   final String german;
   final String english;
   final String exampleKo; // 정답이 ◯로 가려진 한국어 예문
@@ -19,6 +22,7 @@ class SilbenWord {
     required this.row,
     required this.col,
     required this.answer,
+    this.voice = 'auto',
     required this.german,
     this.english = '',
     required this.exampleKo,
@@ -67,6 +71,15 @@ class SilbenWord {
 
 /// 크로스워드 퍼즐 1개.
 class SilbenPuzzle {
+  static const courseIdPrefix = 'workbook.';
+
+  static String courseBestId(String level) =>
+      'skz_course_${level.toLowerCase()}';
+  static final List<String> courseBestIds = List.unmodifiable([
+    courseBestId('pre-a1'),
+    for (final level in LearnerLevel.values) courseBestId(level.code),
+  ]);
+
   final String id;
   final int rows;
   final int cols;

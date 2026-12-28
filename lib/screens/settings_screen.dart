@@ -1,4 +1,6 @@
+import '../config/hanok_release.dart';
 import '../services/haptic_service.dart';
+
 import 'dart:async';
 
 import 'package:audioplayers/audioplayers.dart';
@@ -24,6 +26,7 @@ import '../services/sound_service.dart';
 import '../services/notification_service.dart';
 import '../services/push_service.dart';
 import '../widgets/sori/privacy_choice_feedback.dart';
+import '../widgets/sori/spielprofil_contact_settings.dart';
 import '../services/word_image_service.dart';
 import '../widgets/sori/sheet.dart';
 import '../services/personalized_lesson_service.dart';
@@ -44,6 +47,7 @@ import '../services/account/cloud_write_session.dart';
 import 'app_shell.dart';
 import '../services/cloud_sync.dart';
 import '../services/content_feedback_service.dart';
+import '../services/course_study_progress.dart';
 import '../services/course_progress_service.dart';
 import '../models/scenario.dart';
 import '../l10n/generated/app_localizations.dart';
@@ -756,9 +760,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
           children: [
             Text(
               t.interestsSheetTitle,
-              style: SoriTextTheme.of(
-                context,
-              ).h3.copyWith(fontWeight: FontWeight.w700),
+              style: SoriTextTheme.of(context).h3
+                  .copyWith(fontWeight: FontWeight.w700),
             ),
             const SizedBox(height: 14),
             Wrap(
@@ -798,6 +801,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
   }
 
   String _providerLabel(AppL10n t, AuthProviderState providers) {
+    if (providers.isFacebookLinked) {
+      return [
+        if (providers.isGoogleLinked) t.authProviderGoogle,
+        if (providers.isAppleLinked) t.authProviderApple,
+        'Facebook',
+      ].join(' · ');
+    }
     if (providers.isGoogleLinked && providers.isAppleLinked) {
       return t.authProviderGoogleAndApple;
     }
@@ -1007,9 +1017,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
           title: Text(t.coursePreviewTitle),
           subtitle: Text(t.coursePreviewBody),
           trailing: const Icon(Icons.chevron_right),
-          onTap: () => Navigator.of(
-            context,
-          ).pushNamed('/course/phases', arguments: Storage.userLevelCode),
+          onTap: () => Navigator.of(context)
+              .pushNamed('/course/phases', arguments: Storage.userLevelCode),
         ),
         ListTile(
           key: _courseStartKey,
@@ -1224,9 +1233,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
             title: Text(t.settingsNotifTime),
             trailing: Text(
               _notifTimeLabel(),
-              style: SoriTextTheme.of(
-                context,
-              ).label.copyWith(color: SoriColors.primary),
+              style: SoriTextTheme.of(context).label
+                  .copyWith(color: SoriColors.primary),
             ),
             onTap: _pickNotifTime,
           ),
@@ -1236,27 +1244,30 @@ class _SettingsScreenState extends State<SettingsScreen> {
           icon: Icons.inventory_2_outlined,
           label: t.settingsGroupPrivacy,
         ),
-        _Section(label: t.hanokDownloadsSettingsSection),
-        ListTile(
-          key: const ValueKey('settings-hanok-downloads'),
-          leading: const Icon(
-            Icons.offline_pin_outlined,
-            color: SoriColors.primary,
+        if (showUnfinishedHanok) ...[
+          _Section(label: t.hanokDownloadsSettingsSection),
+          ListTile(
+            key: const ValueKey('settings-hanok-downloads'),
+            leading: const Icon(
+              Icons.offline_pin_outlined,
+              color: SoriColors.primary,
+            ),
+            title: Text(t.hanokDownloadsSettingsTitle),
+            subtitle: Text(
+              t.hanokDownloadsSettingsSubtitle,
+              style: SoriTextTheme.of(context).caption,
+            ),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.of(context).push<void>(
+              SoriTransitions.page<void>((_) => const HanokDownloadsScreen()),
+            ),
           ),
-          title: Text(t.hanokDownloadsSettingsTitle),
-          subtitle: Text(
-            t.hanokDownloadsSettingsSubtitle,
-            style: SoriTextTheme.of(context).caption,
-          ),
-          trailing: const Icon(Icons.chevron_right),
-          onTap: () => Navigator.of(context).push<void>(
-            SoriTransitions.page<void>((_) => const HanokDownloadsScreen()),
-          ),
-        ),
+        ],
 
         // ── Datenschutz: Analytics/Crashlytics Opt-in (TTDSG §25,
         //    DSGVO Art. 7 Abs. 3 — jederzeit widerrufbar) ──
         _Section(label: t.settingsPrivacySection),
+        const SpielprofilContactSettings(),
         PrivacyChoiceControl(
           purpose: PrivacyPurpose.analytics,
           title: t.settingsAnalyticsTitle,
@@ -1289,9 +1300,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     ),
                     title: Text(
                       t.settingsCloudDeleteData,
-                      style: SoriTextTheme.of(
-                        context,
-                      ).cardTitle.copyWith(color: SoriColors.danger),
+                      style: SoriTextTheme.of(context).cardTitle
+                          .copyWith(color: SoriColors.danger),
                     ),
                     subtitle: Text(t.settingsCloudDeleteDataDesc),
                     // A persisted journal resumes the exact server request
@@ -1328,9 +1338,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 ),
                 title: Text(
                   t.settingsReset,
-                  style: SoriTextTheme.of(
-                    context,
-                  ).cardTitle.copyWith(color: SoriColors.danger),
+                  style: SoriTextTheme.of(context).cardTitle
+                      .copyWith(color: SoriColors.danger),
                 ),
                 onTap: _confirmReset,
               ),
@@ -1345,9 +1354,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     ),
                     title: Text(
                       t.settingsAccountDelete,
-                      style: SoriTextTheme.of(
-                        context,
-                      ).cardTitle.copyWith(color: SoriColors.danger),
+                      style: SoriTextTheme.of(context).cardTitle
+                          .copyWith(color: SoriColors.danger),
                     ),
                     subtitle: Text(t.settingsAccountDeleteDesc),
                     onTap:
@@ -1578,9 +1586,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
             Text(
               t.settingsDataSourcesIntro,
               style: SoriTextTheme.of(ctx).bodySmall.copyWith(
-                color: Theme.of(
-                  ctx,
-                ).colorScheme.onSurface.withValues(alpha: 0.7),
+                color: Theme.of(ctx).colorScheme.onSurface
+                    .withValues(alpha: 0.7),
                 height: 1.5,
               ),
             ),
@@ -1622,8 +1629,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               name: '국립국어원 국제 통용 한국어 표준 교육과정 어휘·문법 등급 목록 (2017)',
               role: t.settingsDataSourceRoleNikl2017,
               license: 'KOGL Type 1',
-              url:
-                  'https://www.korean.go.kr/front/reportData/reportDataView.do?report_seq=932',
+              url: 'https://www.korean.go.kr/front/reportData/reportDataView.do?report_seq=932',
               attribution:
                   '국립국어원 (National Institute of Korean Language), 2017, '
                   '연구책임자 김중섭',
@@ -1632,8 +1638,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               name: '국립국어원 국어 기초 어휘 선정 및 어휘 등급화 목록 (2023)',
               role: t.settingsDataSourceRoleNikl2023,
               license: 'KOGL Type 1',
-              url:
-                  'https://www.korean.go.kr/front/reportData/reportDataView.do?report_seq=1160',
+              url: 'https://www.korean.go.kr/front/reportData/reportDataView.do?report_seq=1160',
               attribution:
                   '국립국어원 (National Institute of Korean Language), 2023, '
                   '연구책임자 김한샘 외',
@@ -1642,8 +1647,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               name: '국립국어원 온용어 · 한국전력공사 전력 용어 사전 — 러너',
               role: t.dictionaryOfflineSourceRole,
               license: 'KOGL Type 1',
-              url:
-                  'https://kli.korean.go.kr/term/trgtWord/indexTrgtWord.do?trgtWordNo=102155',
+              url: 'https://kli.korean.go.kr/term/trgtWord/indexTrgtWord.do?trgtWordNo=102155',
               attribution: '국립국어원 / 한국전력공사',
             ),
             _DataSourceCard(
@@ -1810,9 +1814,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
         children: [
           SoriButton.ghost(
             label: t.coursePreviewTitle,
-            onTap: () => Navigator.of(
-              ctx,
-            ).pushNamed('/course/phases', arguments: current.code),
+            onTap: () =>
+                Navigator.of(ctx)
+                    .pushNamed('/course/phases', arguments: current.code),
           ),
           for (final level in LearnerLevel.values)
             SimpleDialogOption(
@@ -1835,6 +1839,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
   Future<void> _showCourseStartDialog() async {
     final t = AppL10n.of(context);
+    final workbook = CourseStudyProgressStore();
     final current =
         LearnerLevel.fromCode(Storage.dedicatedCoursePlacementLevelCode) ??
         LearnerLevel.fromCode(Storage.userLevelCode) ??
@@ -1843,7 +1848,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
       title: t.settingsCourseStartTitle,
       current: current,
     );
-    if (!mounted || picked == null || picked == current) {
+    if (!mounted || picked == null) {
+      return;
+    }
+    if (picked == current && await workbook.hasChosenStartingLevel(picked)) {
+      return;
+    }
+    if (!mounted || !workbook.isCurrent) {
       return;
     }
     final confirmed = await showSoriDialog<bool>(
@@ -1866,10 +1877,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
     if (confirmed != true) {
       return;
     }
-    await CourseProgressService.shared.initializeForPlacement(
-      picked.code,
-      syncBrowseLevel: false,
-    );
+    try {
+      await workbook.changeStartingLevel(picked);
+    } catch (_) {
+      if (mounted) {
+        soriToast(context, t.profileLearningStartPointChangeFailed);
+      }
+      return;
+    }
     if (mounted) {
       HapticService.selectionClick();
       setState(() {});
@@ -1901,8 +1916,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
       SoriTransitions.page<void>(
         (_) => PlacementDiagnosticScreen(
           onChooseLevel: (levelCode) async {
-            await CourseProgressService.shared.initializeForPlacement(
-              levelCode,
+            await CourseStudyProgressStore().changeStartingLevel(
+              LearnerLevel.fromCode(levelCode)!,
               // A diagnostic result is the one Settings action that moves both
               // the sequential course and the library filter. Commit both in
               // the course writer so a rejected preference write cannot leave
@@ -2416,9 +2431,8 @@ class _Section extends StatelessWidget {
   Widget build(BuildContext context) {
     final title = Text(
       label.toUpperCase(),
-      style: SoriTextTheme.of(
-        context,
-      ).cardSubtitle.copyWith(fontWeight: FontWeight.w700, letterSpacing: 0.8),
+      style: SoriTextTheme.of(context).cardSubtitle
+          .copyWith(fontWeight: FontWeight.w700, letterSpacing: 0.8),
     );
     final divider = Container(
       height: 1.5,
@@ -2557,9 +2571,8 @@ class _DataSourceCard extends StatelessWidget {
                   Expanded(
                     child: Text(
                       url,
-                      style: SoriTextTheme.of(context).caption.copyWith(
-                        color: onSurface.withValues(alpha: 0.7),
-                      ),
+                      style: SoriTextTheme.of(context).caption
+                          .copyWith(color: onSurface.withValues(alpha: 0.7)),
                       softWrap: true,
                     ),
                   ),

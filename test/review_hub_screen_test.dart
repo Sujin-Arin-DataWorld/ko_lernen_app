@@ -245,11 +245,7 @@ void main() {
         'assets/illustrations/concept_c/lernen_20261110/brass-button.png',
         'assets/illustrations/concept_c/lernen_20261110/paper.png',
         'assets/illustrations/concept_c/lernen_20261110/jade.png',
-        'assets/icons/navigation/today.png',
-        'assets/icons/navigation/learn.png',
-        'assets/icons/navigation/games.png',
-        'assets/icons/navigation/hanok.png',
-        'assets/icons/navigation/gye.png',
+        for (var i = 0; i < 5; i++) 'assets/five_tabs/art/nav-symbol-$i.webp',
         'design_assets/hoeren/home-c-v1.png',
       ]) {
         await precacheImage(AssetImage(path), captureContext);

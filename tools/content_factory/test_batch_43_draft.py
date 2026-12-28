@@ -21,6 +21,8 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
+from tools.content_factory.validate_promoted_batch import validate as validate_promotion
+
 REPO_ROOT = Path(__file__).resolve().parents[2]
 SCRIPT_DIR = Path(__file__).resolve().parent
 for p in (SCRIPT_DIR, REPO_ROOT / "tool"):
@@ -33,6 +35,7 @@ import cloze_distractor_rules as CDR  # noqa: E402
 import scan_grammar_level as SGL  # noqa: E402
 import scan_translation_pairs as STP  # noqa: E402
 from cefr_lexicon import CefrLexicon, GrammarIndex  # noqa: E402
+from vocab_headword_continuity import frozen_source_rows
 
 DRAFTS = REPO_ROOT / "tools/content_factory/drafts"
 REVIEW = REPO_ROOT / "tools/content_factory/review"
@@ -143,19 +146,21 @@ class TestBatch43DraftState(unittest.TestCase):
                                      else load_json(REPO_ROOT / art["draft"])["items"])]
             self.assertEqual([r["id"] for r in ledger], ids)
     def test_every_headword_is_live_once_with_matching_row(self):
-        # C3-T8 (2026-11-27): Jin approved all three samples ('Approve all three'); promoted.
         live = load_rows(VOCAB_CSV)
-        counts = Counter(r["korean"] for r in live)
-        by_id = {r["id"]: r for r in live}
+        # The validator accepts only registered editorial adjustments to the frozen draft.
+        validate_promotion(MANIFEST_JSON, root=REPO_ROOT)
+        counts = Counter(row["korean"] for row in live)
+        by_id = {row["id"]: row for row in live}
         for row in load_rows(ROWS_CSV):
-            self.assertEqual(counts[row["korean"]], 1, row["id"])
-            self.assertEqual(by_id.get(row["id"]), row, row["id"])
+            self.assertIn(row["id"], by_id)
+            self.assertEqual(counts[by_id[row["id"]]["korean"]], 1, row["id"])
+
     def test_gap_arithmetic(self):
         # Post-promotion: the pre-batch live set excludes this batch's rows and
         # the Batch 44/45 rows promoted with it (some share grade-3 homographs).
         own_ids = {r["id"] for name in ("batch_43_b1_rows.csv", "batch_44_c1_rows.csv", "batch_45_a2_rows.csv")
                    for r in load_rows(ROWS_CSV.parent / name)}
-        live = {r["korean"] for r in load_rows(VOCAB_CSV) if r["id"] not in own_ids}
+        live = {r["korean"] for r in frozen_source_rows(load_rows(VOCAB_CSV)) if r["id"] not in own_ids}
         with R.NIKL_VOCAB_CSV.open(encoding="utf-8-sig", newline="") as f:
             g3 = {r["headword"] for r in csv.DictReader(f)
                   if r["grade"] == "3" and not r["headword"].startswith("-") and not r["headword"].endswith("-")}

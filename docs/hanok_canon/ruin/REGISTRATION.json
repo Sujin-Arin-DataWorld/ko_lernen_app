@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "revision": "ildu-ruin-20261226",
+  "designation": "일두고택 폐허와 복원 장면 그림체 정본",
+  "approved": true,
+  "approval": {
+    "date": "2026-12-26",
+    "source": "direct human user message in this conversation",
+    "request": "너무 마음에 들어. 그걸로 메인에 병합하고, 이 스타일로 쭉가려면 어떤 화면 더 만들어야하는지 확인해서 작업해줘"
+  },
+  "scope": "Hanok 탭과 시즌 1 배경의 그림체, 폐허 상태의 고택, 골짜기 둘레 풍경",
+  "runtimeIntegrated": false,
+  "displayOrder": {
+    "rule": "솟을대문 다음 사랑채. 아직 짓지 않은 건물은 완성된 모습으로 보이지 않는다.",
+    "standing": [
+      "솟을대문"
+    ],
+    "underConstruction": "사랑채",
+    "ruins": [
+      "창고",
+      "중문간채",
+      "아랫채",
+      "남측 측간",
+      "안채",
+      "안채곳간채",
+      "북측 측간",
+      "곳간채",
+      "안사랑채",
+      "사당"
+    ]
+  },
+  "archive": {
+    "remote": "https://github.com/Sujin-Arin-DataWorld/hangulsori-archive.git",
+    "ref": "refs/heads/archive/ildu-ruin-20261226",
+    "commit": "1815893ff2fde9d376e6dbc1cc58e5ef0c02894f",
+    "manifestSha256": "56789891622160606a99003f9baa27a742f234397ee3913ab226cfa725afb633",
+    "variants": {
+      "ruin-native": 1,
+      "ruin-gallery": 14,
+      "ruin-tools": 36
+    },
+    "freshRemoteFetch": true,
+    "restoredAndCompared": true
+  },
+  "scenes": [
+    {
+      "id": "gate-closed",
+      "title": "다시 선 솟을대문",
+      "path": "ruin/scenes/gate-closed.webp",
+      "width": 1080,
+      "height": 1680,
+      "sha256": "df15e7ecd4e67484714451b64f7eb8ad8175f39bca1db823a0a9a16970b9e0e1",
+      "sourcePng": "g0_p.png",
+      "sourceSha256": "c03fcf82e20d1d3f84dd388a29764ba9a08c13d3bd4101c736c0783e2922f6aa"
+    },
+    {
+      "id": "gate-open",
+      "title": "열린 솟을대문",
+      "path": "ruin/scenes/gate-open.webp",
+      "width": 1080,
+      "height": 1680,
+      "sha256": "6407914779b48352b1a0fcb4c37a166491b16ea200e18cdadd6ea97050e4b383",
+      "sourcePng": "g5_p.png",
+      "sourceSha256": "d2de927345a2c31e6edbecc49516ef337e9634775f64a0fe75d5646f1673f1c8"
+    },
+    {
+      "id": "gate-bolt",
+      "title": "안쪽에서 본 어긋난 빗장",
+      "path": "ruin/scenes/gate-bolt.webp",
+      "width": 900,
+      "height": 900,
+      "sha256": "55ecdc494adaa73d4f44f3a7e9136084aa9f778d31df6b036e221885b80d2275",
+      "sourcePng": "bolt_p.png",
+      "sourceSha256": "ec96980d1032008030d5503e6dae0cfa85678164d53264936ae8173d20cc2341",
+      "crop": [
+        60,
+        300,
+        960,
+        1200
+      ]
+    },
+    {
+      "id": "valley",
+      "title": "골짜기 전체",
+      "path": "ruin/scenes/valley.webp",
+      "width": 1080,
+      "height": 1440,
+      "sha256": "c0e882a2e2cfea5abeaba35b959ee8ac01a6a535dda9cd8691512b5e259bb475",
+      "sourcePng": "map_p.png",
+      "sourceSha256": "e958780d6170ffc2931a4d1a57a4fee998b2230bb8269483e68c4bc425cd09e0"
+    },
+    {
+      "id": "plots",
+      "title": "11동의 자리",
+      "path": "ruin/scenes/plots.webp",
+      "width": 1080,
+      "height": 1440,
+      "sha256": "16af800cbe3aca7e154a8977697cc6ecfdc9218a2b4d0c59eefdef03622f3dc2",
+      "sourcePng": "map2_p.png",
+      "sourceSha256": "4b0a8994a14da135f3714f7e49933e9e032e57ef1261e0ca981025ad7e2be169"
+    },
+    {
+      "id": "sarang-00-ruin",
+      "title": "사랑채 터, 짓기 전",
+      "path": "ruin/scenes/sarang-00-ruin.webp",
+      "width": 1080,
+      "height": 1680,
+      "sha256": "e0e1faef4bf87188d037ffcb9ba4623c906abe8bab946139b06a16b02d9b9c18",
+      "sourcePng": "s0_p.png",
+      "sourceSha256": "515c22f4c4d34a0996a224ae281203b095f9639ebb5b5e38892c4d4eab2656ed"
+    },
+    {
+      "id": "sarang-01-material",
+      "title": "1단계 재료: 말뚝과 새끼줄",
+      "path": "ruin/scenes/sarang-01-material.webp",
+      "width": 1080,
+      "height": 1680,
+      "sha256": "513eb4a6b9e73e76d883250fb65639392aa0d78c2c2d8922d4c0cff2be58db66",
+      "sourcePng": "s1_p.png",
+      "sourceSha256": "83ec5efd8ddff2fed3ee5e957284f6efcfe9832b24445a0d046a762061229ea5"
+    },
+    {
+      "id": "sarang-01",
+      "title": "1단계 완료: 터 닦기",
+      "path": "ruin/scenes/sarang-01.webp",
+      "width": 1080,
+      "height": 1680,
+      "sha256": "6bdc680def7cb99ffcdbb4f8d3652296807e94498557081f116e8bf1206113f1",
+      "sourcePng": "s2_p.png",
+      "sourceSha256": "686f5da5318ad1ac600cd0432d190926401664b2e72486b3cb4f50638d3d5c5a"
+    },
+    {
+      "id": "sarang-02-material",
+      "title": "2단계 재료: 기단 돌",
+      "path": "ruin/scenes/sarang-02-material.webp",
+      "width": 1080,
+      "height": 1680,
+      "sha256": "c1297225af369c3e0d8827cb0d6c6f9ef21b16687c2fdac00e921dccbff02e42",
+      "sourcePng": "s3_p.png",
+      "sourceSha256": "b850a4a8ebd66889ec973036eb6b6ce4e9ee50b757e7f4894401073bb2b64ddc"
+    },
+    {
+      "id": "sarang-02",
+      "title": "2단계 완료: 기단",
+      "path": "ruin/scenes/sarang-02.webp",
+      "width": 1080,
+      "height": 1680,
+      "sha256": "0b8cabbae680cc768e784bdfaf9bd070ef59809babf2891063df822cfec61bfe",
+      "sourcePng": "s4_p.png",
+      "sourceSha256": "452b507a3e6aa7c46c0f07ed297628ef648be9dd2bc72572bb9d6c166a377678"
+    }
+  ]
+}

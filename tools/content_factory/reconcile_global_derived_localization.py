@@ -26,7 +26,9 @@ def load_json(path: Path) -> Any:
 
 
 def write_json(path: Path, payload: Any) -> None:
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    text = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+    if not path.exists() or path.read_text(encoding="utf-8") != text:
+        path.write_text(text, encoding="utf-8", newline="\n")
 
 
 def load_vocab() -> tuple[list[str], list[dict[str, str]]]:
@@ -45,11 +47,15 @@ def write_vocab(fields: list[str], rows: list[dict[str, str]]) -> None:
 def main() -> None:
     fields, vocab_rows = load_vocab()
     vocab = {row["id"]: row for row in vocab_rows}
+    vocab_changed = False
     for ident, correction in KNOWN_OWNER_CORRECTIONS.items():
         row = vocab[ident]
-        row["example_english"] = correction["example_english"]
-        row["example_german"] = correction["example_german"]
-    write_vocab(fields, vocab_rows)
+        for field in ("example_english", "example_german"):
+            if row[field] != correction[field]:
+                row[field] = correction[field]
+                vocab_changed = True
+    if vocab_changed:
+        write_vocab(fields, vocab_rows)
 
     coverage = load_json(COVERAGE)
     owner_links = {

@@ -10,6 +10,206 @@ class AppL10nDe extends AppL10n {
   AppL10nDe([String locale = 'de']) : super(locale);
 
   @override
+  String get spielprofilAllowLookup => 'Über meine Handynummer gefunden werden';
+
+  @override
+  String get spielprofilLookupDescription =>
+      'Wer deine Nummer gespeichert hat, kann dich beim Kontaktabgleich finden.';
+
+  @override
+  String get spielprofilNoContactMatches =>
+      'Keine passenden Kontakte gefunden.';
+
+  @override
+  String get spielprofilContactsUnavailable =>
+      'Der Kontaktabgleich ist gerade nicht verfügbar.';
+
+  @override
+  String get spielprofilRetryContacts => 'Erneut versuchen';
+
+  @override
+  String get spielprofilFacebookUnavailable =>
+      'Die Facebook-Anmeldung ist derzeit nicht verfügbar. Wähle eine andere Anmeldeart oder lerne als Gast weiter.';
+
+  @override
+  String get spielprofilTitleSelect => 'Wer möchtest du sein?';
+
+  @override
+  String get spielprofilBodySelect =>
+      'Such dir einen Charakter aus, der zu dir passt.';
+
+  @override
+  String get spielprofilMore => 'Mehr entdecken';
+
+  @override
+  String get spielprofilFirstChoice => 'Zur ersten Auswahl';
+
+  @override
+  String get spielprofilChoose => 'Das bin ich';
+
+  @override
+  String get spielprofilAlready => 'Schon ein Konto?';
+
+  @override
+  String get spielprofilLogin => 'Anmelden';
+
+  @override
+  String get spielprofilTitleProfile => 'Wie dürfen wir dich nennen?';
+
+  @override
+  String get spielprofilName => 'Dein Spielname';
+
+  @override
+  String get spielprofilAge => 'Dein Alter';
+
+  @override
+  String get spielprofilYears => 'Jahre';
+
+  @override
+  String get spielprofilLegalIntro =>
+      'Mit deiner Registrierung bei Hangul Sori stimmst du den';
+
+  @override
+  String get spielprofilTerms => 'Nutzungsbedingungen';
+
+  @override
+  String get spielprofilLegalAnd => 'und der';
+
+  @override
+  String get spielprofilPrivacy => 'Datenschutzerklärung';
+
+  @override
+  String get spielprofilLegalEnd => 'zu.';
+
+  @override
+  String get spielprofilNext => 'Weiter';
+
+  @override
+  String get spielprofilTitleAccount => 'Wie möchtest du starten?';
+
+  @override
+  String get spielprofilBodyAccount =>
+      'Mit einem Konto kannst du auf mehreren Geräten weiterlernen.';
+
+  @override
+  String get spielprofilGoogle => 'Mit Google registrieren';
+
+  @override
+  String get spielprofilFacebook => 'Mit Facebook registrieren';
+
+  @override
+  String get spielprofilApple => 'Mit Apple registrieren';
+
+  @override
+  String get spielprofilGuest => 'Als Gast weiterlernen';
+
+  @override
+  String get spielprofilTitleContacts => 'Lernt gemeinsam Koreanisch';
+
+  @override
+  String get spielprofilBodyContacts =>
+      'Finde Freunde aus deinen Kontakten, die schon bei Hangul Sori lernen.';
+
+  @override
+  String get spielprofilContacts => 'Kontakte synchronisieren';
+
+  @override
+  String get spielprofilSkipContacts => 'Ohne Synchronisierung weiter';
+
+  @override
+  String get spielprofilTitlePhone => 'Wie lautet deine Handynummer?';
+
+  @override
+  String get spielprofilBodyPhone =>
+      'Du bekommst einen sechsstelligen Code per SMS.';
+
+  @override
+  String get spielprofilPhone => 'Handynummer';
+
+  @override
+  String get spielprofilCountry => 'Ländervorwahl';
+
+  @override
+  String get spielprofilSend => 'SMS-Code anfordern';
+
+  @override
+  String get spielprofilTitleCode => 'Wie lautet dein Code?';
+
+  @override
+  String get spielprofilBodyCode => 'Gib die sechs Ziffern aus der SMS ein.';
+
+  @override
+  String get spielprofilCode => 'SMS-Code';
+
+  @override
+  String get spielprofilVerify => 'Code bestätigen';
+
+  @override
+  String get spielprofilResend => 'Code erneut senden';
+
+  @override
+  String get spielprofilChangeNumber => 'Nummer ändern';
+
+  @override
+  String get spielprofilBadName => 'Gib deinen Spielnamen ein.';
+
+  @override
+  String get spielprofilBadAge =>
+      'Gib dein Alter zwischen 1 und 120 Jahren ein.';
+
+  @override
+  String get spielprofilBadCountry =>
+      'Gib eine gültige Ländervorwahl ein, etwa +49.';
+
+  @override
+  String get spielprofilBadPhone =>
+      'Prüfe deine Handynummer und die Ländervorwahl.';
+
+  @override
+  String get spielprofilBadCode => 'Gib alle sechs Ziffern aus der SMS ein.';
+
+  @override
+  String get spielprofilServiceError =>
+      'Das hat nicht geklappt. Bitte versuche es erneut.';
+
+  @override
+  String get spielprofilSmsFailed =>
+      'Der Code konnte nicht gesendet werden. Prüfe deine Nummer und versuche es erneut.';
+
+  @override
+  String get spielprofilCodeFailed =>
+      'Der Code konnte nicht bestätigt werden. Prüfe die Ziffern oder fordere einen neuen Code an.';
+
+  @override
+  String get spielprofilSmsSent => 'Ein neuer Code wurde angefordert.';
+
+  @override
+  String get spielprofilSaveError =>
+      'Dein Profil konnte nicht gespeichert werden. Versuche es erneut.';
+
+  @override
+  String get spielprofilLoginGoogle => 'Mit Google anmelden';
+
+  @override
+  String get spielprofilLoginApple => 'Mit Apple anmelden';
+
+  @override
+  String get spielprofilLoginFacebook => 'Mit Facebook anmelden';
+
+  @override
+  String get spielprofilCharacter => 'Figur';
+
+  @override
+  String get hanokTeaserTitle => 'Ein Hof wartet auf dich.';
+
+  @override
+  String get hanokTeaserBody =>
+      'Dein Hanok öffnet später. Bis dahin kannst du weiter Koreanisch lernen.';
+
+  @override
+  String get hanokTeaserContinue => 'Weiterlernen';
+
+  @override
   String get settingsHaptics => 'Vibrationsfeedback';
 
   @override
@@ -3239,7 +3439,7 @@ class AppL10nDe extends AppL10n {
   String get settingsUserLevelChange => 'Level ändern';
 
   @override
-  String get statsXpTitle => 'Szenario-Fortschritt';
+  String get statsXpTitle => 'Lernpunkte (XP)';
 
   @override
   String get statsXp => 'XP';
@@ -4340,7 +4540,16 @@ class AppL10nDe extends AppL10n {
   String get clozeDesc => 'Das fehlende Wort im Satz';
 
   @override
-  String get clozeInstruction => 'Wähle das fehlende Wort.';
+  String get clozeInstruction =>
+      'Ergänze den Satz, den du hörst. Du kannst das fehlende Wort auch mithilfe der Übersetzung wählen.';
+
+  @override
+  String get courseClozeMeaningInstruction =>
+      'Wähle das fehlende Wort, das zur Übersetzung passt.';
+
+  @override
+  String get courseUnitWordGameScope =>
+      'Diese Spiele verwenden die Wörter dieser Einheit. In der Spielhalle können Wortketten und Kreuzworträtsel auch Wörter aus früheren Einheiten enthalten.';
 
   @override
   String get clozeEmptyBody =>
@@ -4954,6 +5163,21 @@ class AppL10nDe extends AppL10n {
   String get profileTitle => 'Profil';
 
   @override
+  String get profileMenuGoal => 'Lernziel';
+
+  @override
+  String get profileMenuLevel => 'Startniveau ändern';
+
+  @override
+  String get profileMenuStats => 'Lernstatistik';
+
+  @override
+  String get profileMenuAccount => 'Konto & Gruppe';
+
+  @override
+  String get profileNavRewards => 'Belohnungen';
+
+  @override
   String get profileGuestName => 'Gast';
 
   @override
@@ -5018,7 +5242,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get profileLearningStartPointConfirmBody =>
-      'Dabei werden dein bisheriger Lernpfad-Fortschritt, abgeschlossene Einheiten, Übungsnachweise und Szenen-Checks zurückgesetzt. Gespeicherte Vokabeln und Kontodaten bleiben erhalten.';
+      'Deine nächste Lektion richtet sich nach der gewählten Stufe. Deine abgeschlossenen Lektionen, Übungsergebnisse und gespeicherten Vokabeln bleiben erhalten.';
 
   @override
   String get profileLearningStartPointConfirmCancel => 'Abbrechen';
@@ -6452,6 +6676,10 @@ class AppL10nDe extends AppL10n {
   @override
   String get coachScenariosBody =>
       'Tippe auf ein Szenario und übe echte Alltagssituationen. Alle Niveaus sind direkt verfügbar.';
+
+  @override
+  String get questRebuildRecordingInstruction =>
+      'Bilde den Satz aus der Aufnahme nach. Achte auf die Reihenfolge der Wörter.';
 
   @override
   String get questSatzBauenInstruction =>
@@ -8441,6 +8669,63 @@ class AppL10nDe extends AppL10n {
   String get soriStageNavGye => 'Gye';
 
   @override
+  String get soriStageNavRewards => 'Belohnungen';
+
+  @override
+  String get fiveTabsPrevious => 'Bisher gelernt';
+
+  @override
+  String get fiveTabsPreviousEmpty =>
+      'Dein erster geübter Ausdruck erscheint hier.';
+
+  @override
+  String get fiveTabsDailyTasks => 'Lernaufgaben';
+
+  @override
+  String get fiveTabsHanokTasks => 'Hanok-Aufgaben';
+
+  @override
+  String get fiveTabsOwned => 'In deiner Sammlung';
+
+  @override
+  String get fiveTabsExample => 'Übungsbeispiel';
+
+  @override
+  String get fiveTabsHearingQuestion => 'Was hörst du?';
+
+  @override
+  String get fiveTabsAllScenarios => 'Alle Szenarien';
+
+  @override
+  String get fiveTabsAllListening => 'Alle Hörübungen';
+
+  @override
+  String get fiveTabsFirstUnit => 'Erste neue Einheit';
+
+  @override
+  String get fiveTabsSecondUnit => 'Zweite neue Einheit';
+
+  @override
+  String get fiveTabsCredited => 'Gutgeschrieben';
+
+  @override
+  String get fiveTabsPending => 'Noch offen';
+
+  @override
+  String get fiveTabsChoosePack => 'Wortpaket wählen';
+
+  @override
+  String fiveTabsNeedWords(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'mindestens $count Wörtern',
+      one: 'mindestens einem Wort',
+    );
+    return 'Für diese Übung brauchst du ein Paket mit $_temp0.';
+  }
+
+  @override
   String get soriStageProfileTooltip => 'Profil';
 
   @override
@@ -9800,7 +10085,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get settingsCourseStartDescription =>
-      'Legt fest, wo dein fortlaufender Lernpfad beginnt. Eine neue Wahl ersetzt den aktuellen Lernpfad; frühere Einheiten gelten dadurch weder als beherrscht noch erhältst du XP oder Belohnungen.';
+      'Wähle die Stufe, auf der du weiterlernen möchtest. Deine abgeschlossenen Lektionen und Übungsergebnisse bleiben gespeichert.';
 
   @override
   String get settingsBrowseLevelTitle => 'Stufe zum Stöbern';
@@ -9839,7 +10124,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String settingsCourseStartConfirmDescription(String level) {
-    return 'Dein fortlaufender Lernpfad startet bei $level neu und ersetzt den bisherigen Lernpfad-Fortschritt. Andere Übungsdaten, XP, Belohnungen und Sammlungen bleiben erhalten; frühere Einheiten gelten nicht als abgeschlossen.';
+    return 'Möchtest du auf Stufe $level weiterlernen? Deine abgeschlossenen Lektionen, Übungsergebnisse und Belohnungen bleiben erhalten.';
   }
 
   @override
@@ -10465,7 +10750,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get phaseTaskRecordingNotice =>
-      'Die Aufnahme bleibt nur für diese Aufgabe im Speicher und wird nicht hochgeladen.';
+      'Deine Aufnahme bleibt auf deinem Gerät. Zum Abspielen kann die App vorübergehend eine Datei anlegen.';
 
   @override
   String get phaseStepDone => 'Schritt abgeschlossen';
@@ -12340,6 +12625,10 @@ class AppL10nDe extends AppL10n {
       'Wähle ein Stück für dein Zimmer. Die anderen Stücke können in einer späteren Schatztruhe wiederkommen.';
 
   @override
+  String get rewardChestCoinsSaved =>
+      'Diese Yeopjeon sind bereits sicher in deinem Guthaben.';
+
+  @override
   String get najeonChestEmptyTitle => 'Keine Schatztruhe wartet';
 
   @override
@@ -13158,4 +13447,1362 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hangulStartReplayLesson => 'Lektion wiederholen';
+
+  @override
+  String get courseStudyTitle => 'Lernpfad Koreanisch';
+
+  @override
+  String get courseScenarioToday => 'Szene des Tages';
+
+  @override
+  String get courseActivityFree => 'Frei üben';
+
+  @override
+  String get courseActivityEmpty =>
+      'Für diese Aktivität brauchst du mehr Material aus deinen Einheiten.';
+
+  @override
+  String get courseObjectivePractice => 'Übungen zum Lernziel';
+
+  @override
+  String get courseCoreWords => 'Grundwortschatz';
+
+  @override
+  String get courseAdditionalWords => 'Erweiterter Wortschatz';
+
+  @override
+  String get courseStudyBrowse => 'Alle Stufen erkunden';
+
+  @override
+  String get courseStudyFreeNote =>
+      'Hier kannst du jede Einheit ausprobieren. Wir speichern, wo du im Lernpfad aufgehört hast.';
+
+  @override
+  String get courseStudyGames => 'Mit Gelerntem üben';
+
+  @override
+  String get courseStudyGamesEmpty =>
+      'Lies zuerst die Erklärung in deiner aktuellen Einheit. Danach kannst du hier damit üben.';
+
+  @override
+  String get courseStudyLegacy => 'Bisheriger Lernpfad';
+
+  @override
+  String get courseStudyStory => 'Wie Hangeul entstand';
+
+  @override
+  String get courseStudyAssemble => 'Deine erste Silbe';
+
+  @override
+  String get courseStudyRecall => 'Aus dem Gedächtnis';
+
+  @override
+  String get courseStudyTransfer => 'Selbst anwenden';
+
+  @override
+  String get courseStudyGate => 'Stufenrückblick';
+
+  @override
+  String get courseStudyGateDone => 'Stufenrückblick abgeschlossen';
+
+  @override
+  String get courseStudyCompare => 'Mit dem Beispiel vergleichen';
+
+  @override
+  String get courseStudySpoken => 'Ich habe laut geantwortet';
+
+  @override
+  String get courseStudySelfChecked => 'Ich habe meine Antwort verglichen';
+
+  @override
+  String get courseStudySelfNote =>
+      'Vergleiche deine Antwort mit dem Beispiel und den Hinweisen. Du schätzt selbst ein, was dir schon gelingt.';
+
+  @override
+  String get courseStudyModel => 'Beispielantwort';
+
+  @override
+  String get courseStudyAnswer => 'Deine Antwort';
+
+  @override
+  String get courseStudyReview => 'Erklärung noch einmal lesen';
+
+  @override
+  String get courseStudyReturn => 'Zurück zur Aufgabe';
+
+  @override
+  String get courseStudyReviewTitle => 'Noch einmal ansehen';
+
+  @override
+  String get courseStudyStartExercise => 'Zur ersten Aufgabe';
+
+  @override
+  String get courseStudyStartNext => 'Im Lernpfad weiterlernen';
+
+  @override
+  String get courseStudyFinished => 'Du hast alle Stufen bearbeitet.';
+
+  @override
+  String get courseStudyTranscript => 'Hörtext';
+
+  @override
+  String get courseStudyListenFirst => 'Hör dir zuerst die Aufnahme an.';
+
+  @override
+  String get courseStudySpeaker => 'Am Mikrofon';
+
+  @override
+  String get courseStudyLegacyPractice => 'Schon im bisherigen Lernpfad geübt';
+
+  @override
+  String get courseStudyAssembleHint =>
+      'Tippe die beiden Buchstaben in der richtigen Reihenfolge an.';
+
+  @override
+  String get courseStudyCheckpointRetry => 'Offene Aufgaben noch einmal üben';
+
+  @override
+  String courseStudyCount(int current, int total) {
+    return 'Aufgabe $current von $total';
+  }
+
+  @override
+  String get courseStudySource => 'Koreanischer Text';
+
+  @override
+  String get courseStudySilentPlay => 'Stumme Szenen ansehen';
+
+  @override
+  String get courseStudySceneDescription => 'Szenenbeschreibungen lesen';
+
+  @override
+  String get courseStudyMotionPause => 'Pause';
+
+  @override
+  String get courseStudyMotionResume => 'Fortsetzen';
+
+  @override
+  String get courseStudyMotionUnavailable =>
+      'Die Szenen konnten nicht abgespielt werden. Ihre Beschreibungen findest du in der Aufgabe.';
+
+  @override
+  String get courseStudyExamples => 'Beispiele';
+
+  @override
+  String get courseStudySavedReview => 'Einheit bearbeitet';
+
+  @override
+  String get courseStudyRetrySound => 'Aufnahme erneut abspielen';
+
+  @override
+  String get courseStudyCompletedPractice => 'Übung beendet';
+
+  @override
+  String get courseStudyCheckpointsScope =>
+      'Offene Aufgaben vergleichst du selbst mit einem Beispiel. Dafür gibt es keine Bewertung.';
+
+  @override
+  String get courseStudyStopAudio => 'Wiedergabe stoppen';
+
+  @override
+  String get courseStudyBuildSentence => 'Sätze aus dieser Lektion bauen';
+
+  @override
+  String get courseReadFirst => 'Lies das Wort zuerst selbst laut.';
+
+  @override
+  String get courseReadModelFirst =>
+      'Hör zuerst zu. Sprich das Wort dann nach.';
+
+  @override
+  String get courseCheckReading => 'Aussprache vergleichen';
+
+  @override
+  String get fiveTabsCollected => 'Gesammelt';
+
+  @override
+  String get fiveTabsBojagiReady => 'Bojagi bereit';
+
+  @override
+  String get fiveTabsPreview => 'Vorschau';
+
+  @override
+  String get fiveTabsStillOpen => 'Noch offen';
+
+  @override
+  String get fiveTabsCollectionChest => 'Sammeltruhe · Geschenk auspacken';
+
+  @override
+  String get fiveTabsOpenGroup => 'Gruppe öffnen';
+
+  @override
+  String fiveTabsConstructionStage(int stage) {
+    return 'Baustufe $stage';
+  }
+
+  @override
+  String get hanokRuinGateTitle => 'Das Tor steht wieder';
+
+  @override
+  String get hanokRuinGateBody =>
+      'Dokkaebi hat es aufgebaut. Nur der Riegel sitzt noch schief.';
+
+  @override
+  String get hanokRuinGateNote =>
+      'Dieses Gehöft ist eine Erinnerung. Das echte Ildu Gotaek steht bis heute in Hamyang.';
+
+  @override
+  String get hanokRuinGateAction => 'Tor öffnen';
+
+  @override
+  String get hanokRuinDeskTitle => 'Das alte Buch';
+
+  @override
+  String get hanokRuinDeskBody =>
+      'Auf dem Pult liegt ein Buch. Seine Schrift ist verschwunden.';
+
+  @override
+  String get hanokRuinDeskAction => 'Buch öffnen';
+
+  @override
+  String get hanokRuinBookScene => 'Ein altes, leeres Buch';
+
+  @override
+  String get hanokRuinLettersTitle => 'Setz das erste Zeichen ein';
+
+  @override
+  String get hanokRuinLetterCircle => 'Kreis, stummer Anlaut';
+
+  @override
+  String get hanokRuinLetterVowel => 'Vokal a';
+
+  @override
+  String get hanokRuinSyllableTitle => '„아!“';
+
+  @override
+  String get hanokRuinSyllableBody =>
+      'So klingt das erste Zeichen: a, wie in „Tag“. Das Buch erinnert sich wieder.';
+
+  @override
+  String get hanokRuinSyllableAction => 'Weiter';
+
+  @override
+  String get hanokRuinStonesTitle => 'Erst wird aufgeräumt';
+
+  @override
+  String get hanokRuinStonesBody =>
+      'Dokkaebi packt mit an. Was noch etwas taugt, hebt ihr auf.';
+
+  @override
+  String get hanokRuinStonesAction => 'Steine aussuchen';
+
+  @override
+  String get hanokRuinWeedsTitle => 'Sortiert und gestapelt';
+
+  @override
+  String get hanokRuinWeedsTerm => 'Stein';
+
+  @override
+  String get hanokRuinWeedsBody =>
+      'Steine, Ziegel und Holz bleiben im Hof. Ihr braucht sie noch.';
+
+  @override
+  String get hanokRuinWeedsAction => 'Gras schneiden';
+
+  @override
+  String get hanokRuinSweepTitle => 'Der Bauplatz kommt zum Vorschein';
+
+  @override
+  String get hanokRuinSweepTerm => 'Gras, Unkraut';
+
+  @override
+  String get hanokRuinSweepBody =>
+      'Unter dem Gras lag der Platz für ein ganzes Haus.';
+
+  @override
+  String get hanokRuinSweepAction => 'Hof fegen';
+
+  @override
+  String get hanokRuinCleanTitle => 'Der Hof ist sauber';
+
+  @override
+  String get hanokRuinCleanTerm => 'Hof';
+
+  @override
+  String get hanokRuinCleanBody => 'Jetzt kann hier etwas Neues stehen.';
+
+  @override
+  String get hanokRuinCleanAction => 'Zur ersten Lektion';
+
+  @override
+  String get hanokRuinMaterial1Title => 'Pflöcke und Strohseil';
+
+  @override
+  String get hanokRuinMaterial1Body =>
+      'Damit steckst du ab, wo die Räume liegen.';
+
+  @override
+  String get hanokRuinMaterial2Title => 'Steine für den Unterbau';
+
+  @override
+  String get hanokRuinMaterial2Body => 'Sie heben das Haus über den Hof.';
+
+  @override
+  String get hanokRuinMaterial3Title => 'Steine für die Stützen';
+
+  @override
+  String get hanokRuinMaterial3Body =>
+      'Unter jeder Holzstütze liegt später einer davon.';
+
+  @override
+  String get hanokRuinMaterial4Title => 'Ein Stamm auf Böcken';
+
+  @override
+  String get hanokRuinMaterial4Body =>
+      'Sein Fuß wird Stück für Stück dem Stein angepasst.';
+
+  @override
+  String get hanokRuinMaterial5Title => 'Stämme für die Stützen';
+
+  @override
+  String get hanokRuinMaterial5Body =>
+      'Sie sind geschält und liegen trocken auf Balken.';
+
+  @override
+  String get hanokRuinMaterial6Title => 'Balken mit Zapfen';
+
+  @override
+  String get hanokRuinMaterial6Body =>
+      'Sie greifen in die Stützen und halten sie zusammen.';
+
+  @override
+  String get hanokRuinMaterial7Title => 'Der Firstbalken';
+
+  @override
+  String get hanokRuinMaterial7Body =>
+      'Mit weißem Tuch umwickelt wartet er auf seinen Platz ganz oben.';
+
+  @override
+  String get hanokRuinMaterial8Title => 'Dünne Stämme für das Dach';
+
+  @override
+  String get hanokRuinMaterial8Body => 'Sie werden zu Dachsparren.';
+
+  @override
+  String get hanokRuinMaterial9Title => 'Bretter und Matten';
+
+  @override
+  String get hanokRuinMaterial9Body => 'Sie schließen das Dach von oben.';
+
+  @override
+  String get hanokRuinMaterial10Title => 'Erde für das Dach';
+
+  @override
+  String get hanokRuinMaterial10Body => 'Sie kommt unter die Ziegel.';
+
+  @override
+  String get hanokRuinMaterial11Title => 'Neue Dachziegel';
+
+  @override
+  String get hanokRuinMaterial11Body => 'Jetzt wird das Dach dicht.';
+
+  @override
+  String get hanokRuinMaterial12Title => 'Lehm mit Stroh';
+
+  @override
+  String get hanokRuinMaterial12Body => 'Daraus werden die Wände.';
+
+  @override
+  String get hanokRuinMaterial13Title => 'Flache Steine';
+
+  @override
+  String get hanokRuinMaterial13Body =>
+      'Sie kommen unter den Boden der Zimmer.';
+
+  @override
+  String get hanokRuinMaterial14Title => 'Dielen aus Holz';
+
+  @override
+  String get hanokRuinMaterial14Body =>
+      'Sie werden zum offenen Boden, auf dem man sitzt.';
+
+  @override
+  String get hanokRuinMaterial15Title => 'Türen mit Papier';
+
+  @override
+  String get hanokRuinMaterial15Body =>
+      'Durch das Papier kommt weiches Licht ins Zimmer.';
+
+  @override
+  String get hanokRuinMaterial16Title => 'Die Namenstafel';
+
+  @override
+  String get hanokRuinMaterial16Body => 'Sie kommt als Letztes an das Haus.';
+
+  @override
+  String hanokRuinPay(int cost, String coin) {
+    return 'Für $cost $coin holen';
+  }
+
+  @override
+  String get hanokRuinCoinName => 'Yeopjeon';
+
+  @override
+  String get hanokRuinNextMaterial => 'Nächstes Material';
+
+  @override
+  String get hanokRuinStudy => 'Nächste Lektion';
+
+  @override
+  String get hanokRuinStudyHint =>
+      'Die nächste Bauphase wartet in deinem Lernbuch.';
+
+  @override
+  String get hanokRuinWallGo => 'Zur Hofmauer';
+
+  @override
+  String get hanokRuinWall1Title => 'Eine Lücke in der Mauer';
+
+  @override
+  String get hanokRuinWall1Body =>
+      'Das Haus steht. Die Mauer daneben ist noch eingestürzt.';
+
+  @override
+  String get hanokRuinWall1Action => 'Steine herbringen';
+
+  @override
+  String get hanokRuinWall2Title => 'Stein auf Stein';
+
+  @override
+  String get hanokRuinWall2Body =>
+      'Das sind die Steine vom ersten Tag. Du hast sie selbst aufgehoben.';
+
+  @override
+  String get hanokRuinWall2Action => 'Weiter mauern';
+
+  @override
+  String get hanokRuinWall3Title => 'Der Hof ist wieder ein Hof';
+
+  @override
+  String get hanokRuinWall3Term => 'Steinmauer';
+
+  @override
+  String get hanokRuinWall3Body =>
+      'Als Nächstes: 창고, der Speicher. Auch dort wird zuerst aufgeräumt.';
+
+  @override
+  String get hanokRuinEstate => 'Ganzes Gehöft';
+
+  @override
+  String get hanokRuinEstateBack => 'Zurück zum Hof';
+
+  @override
+  String get hanokRuinValleyScene =>
+      'Das Tal: Reisfelder, Strohdachhäuser und Berge um das zerstörte Gehöft';
+
+  @override
+  String get hanokRuinPlotScene =>
+      'Das Gehöft von oben: elf Plätze, nur das Tor steht von Anfang an';
+
+  @override
+  String get hanokRuinPlotGate =>
+      'Steht wieder. Nur der Riegel sitzt noch schief.';
+
+  @override
+  String get hanokRuinPlotStart => 'Hier fängst du an.';
+
+  @override
+  String get hanokRuinPlotBuilding => 'Hier baust du gerade.';
+
+  @override
+  String get hanokRuinPlotDone => 'Dein erstes Haus steht.';
+
+  @override
+  String hanokRuinPlotStages(int count, int total) {
+    return '$count von $total Bauphasen';
+  }
+
+  @override
+  String hanokRuinPlotEmpty(int number, int total) {
+    return 'Platz $number von $total. Hier liegen nur noch Steine.';
+  }
+
+  @override
+  String get hanokRuinRoom => 'Ins Studierzimmer';
+
+  @override
+  String get hanokRuinNameGate => 'Soteuldaemun';
+
+  @override
+  String get hanokRuinNameSarangchae => 'Sarangchae';
+
+  @override
+  String get hanokRuinNameChanggo => 'Changgo';
+
+  @override
+  String get hanokRuinNameJungmunganchae => 'Jungmunganchae';
+
+  @override
+  String get hanokRuinNameAraechae => 'Araechae';
+
+  @override
+  String get hanokRuinNameSouthPrivy => 'Südlicher Abort';
+
+  @override
+  String get hanokRuinNameAnchae => 'Anchae';
+
+  @override
+  String get hanokRuinNameAnchaeStore => 'Speicher der Anchae';
+
+  @override
+  String get hanokRuinNameNorthPrivy => 'Nördlicher Abort';
+
+  @override
+  String get hanokRuinNameGotganchae => 'Gotganchae';
+
+  @override
+  String get hanokRuinNameAnsarangchae => 'Ansarangchae';
+
+  @override
+  String get hanokRuinNameSadang => 'Sadang';
+
+  @override
+  String get hanokBuildLine01 =>
+      'Nach dieser Einheit steckst du die Räume deines Hauses ab.';
+
+  @override
+  String get hanokBuildLine02 =>
+      'Nach dieser Einheit baust du den steinernen Unterbau.';
+
+  @override
+  String get hanokBuildLine03 =>
+      'Nach dieser Einheit legst du die Fundamentsteine.';
+
+  @override
+  String get hanokBuildLine04 =>
+      'Nach dieser Einheit passt du die Holzstützen an die Steine an.';
+
+  @override
+  String get hanokBuildLine05 =>
+      'Nach dieser Einheit stellst du die Holzstützen auf.';
+
+  @override
+  String get hanokBuildLine06 =>
+      'Nach dieser Einheit verbindest du die Stützen mit Balken.';
+
+  @override
+  String get hanokBuildLine07 =>
+      'Nach dieser Einheit richtest du den Firstbalken auf.';
+
+  @override
+  String get hanokBuildLine08 =>
+      'Nach dieser Einheit bringst du die Dachsparren an.';
+
+  @override
+  String get hanokBuildLine09 =>
+      'Nach dieser Einheit verlegst du die Unterlage für die Dachziegel.';
+
+  @override
+  String get hanokBuildLine10 =>
+      'Nach dieser Einheit kommt die Erdschicht aufs Dach.';
+
+  @override
+  String get hanokBuildLine11 =>
+      'Nach dieser Einheit deckst du das Dach mit Ziegeln.';
+
+  @override
+  String get hanokBuildLine12 =>
+      'Nach dieser Einheit ziehst du die Lehmwände hoch.';
+
+  @override
+  String get hanokBuildLine13 =>
+      'Nach dieser Einheit bekommt dein Haus eine Fußbodenheizung.';
+
+  @override
+  String get hanokBuildLine14 =>
+      'Nach dieser Einheit bekommt dein Haus einen Platz zum Ausruhen.';
+
+  @override
+  String get hanokBuildLine15 =>
+      'Nach dieser Einheit setzt du Türen und Fenster ein.';
+
+  @override
+  String get hanokBuildLine16 =>
+      'Nach dieser Einheit stellst du dein Sarangchae fertig.';
+
+  @override
+  String get hanokMomentTitle => 'Das wartet jetzt auf dich';
+
+  @override
+  String get hanokMomentBody =>
+      'Das Material liegt im Hof bereit. In deinem Hanok baust du damit weiter.';
+
+  @override
+  String get hanokVoicePrompt =>
+      'Sprich das Wort nach oder hör einfach zu. Beides zählt.';
+
+  @override
+  String get hanokVoiceSaid => 'Ich hab’s gesagt';
+
+  @override
+  String get hanokVoiceListenOnly => 'Nur zuhören';
+
+  @override
+  String get hanokVoiceNoSound =>
+      'Der Ton ist gerade nicht verfügbar. Du kannst trotzdem weitermachen.';
+
+  @override
+  String get hanokRuinStudyFirst => 'Weiterlernen';
+
+  @override
+  String hanokRuinPayThem(int cost, String coin) {
+    return 'Für $cost $coin holen';
+  }
+
+  @override
+  String get hanokRuinWakeTitle => 'TalSunbi ist wach';
+
+  @override
+  String get hanokRuinWakeBody =>
+      'Dokkaebis alter Freund hat lange in diesem Buch geschlafen.';
+
+  @override
+  String get hanokRuinWakeAction => 'Zurück in den Hof';
+
+  @override
+  String get travelerTitle => 'Wähle deine Reisefigur';
+
+  @override
+  String get travelerWomen => 'Frauen';
+
+  @override
+  String get travelerMen => 'Männer';
+
+  @override
+  String get travelerHint => 'Wer reist für dich mit? Tippe auf ein Bild.';
+
+  @override
+  String get travelerStart => 'Reise beginnen';
+
+  @override
+  String get travelerProfileEntry => 'Reisefigur';
+
+  @override
+  String get travelerMagnolia =>
+      'Cremefarbene Jacke mit gestickten Blüten, weinroter Rock';
+
+  @override
+  String get travelerWillow => 'Helle Jacke mit grünen Bündchen, grüner Rock';
+
+  @override
+  String get travelerRiver => 'Hellblaue Jacke, dunkelvioletter Rock';
+
+  @override
+  String get travelerAzalea =>
+      'Korallenrote Jacke mit gestickten Blüten, rosa Rock';
+
+  @override
+  String get travelerPersimmon =>
+      'Ockerfarbene Jacke mit gestickten Blüten, rostroter Rock';
+
+  @override
+  String get travelerPlumBlossom =>
+      'Fliederfarbene Jacke mit gestickten Blüten, violetter Rock';
+
+  @override
+  String get travelerPine =>
+      'Dunkelgrüner Mantel mit weiten Ärmeln, helle Hose';
+
+  @override
+  String get travelerMidnight => 'Dunkelblauer Mantel, helle Hose';
+
+  @override
+  String get travelerMaple =>
+      'Rostroter Mantel, helle Hose, sitzt auf einer Holzbank';
+
+  @override
+  String get travelerHarvest =>
+      'Ockerfarbene Weste über blauer Jacke, braune Hose';
+
+  @override
+  String get travelerReed =>
+      'Sandfarbener Mantel mit weiten Ärmeln, graue Hose';
+
+  @override
+  String get travelerMoonrise =>
+      'Pflaumenfarbener Mantel und schwarzer Hut mit breiter Krempe';
+
+  @override
+  String get hanokChanggoVinesTitle => 'Hier soll der Speicher hin';
+
+  @override
+  String get hanokChanggoVinesBody =>
+      'Ranken haben alles überwuchert. Zieht alle zusammen!';
+
+  @override
+  String get hanokChanggoVinesButton => 'Kräftig ziehen';
+
+  @override
+  String get hanokChanggoStonesTitle => 'Alle auf dem Hosenboden!';
+
+  @override
+  String get hanokChanggoStonesGloss => 'Ranke';
+
+  @override
+  String get hanokChanggoStonesBody =>
+      'Die Ranken sind weg. Darunter liegen Steine.';
+
+  @override
+  String get hanokChanggoStonesButton => 'Steine umdrehen';
+
+  @override
+  String get hanokChanggoGroundTitle => 'Hier wohnt schon jemand';
+
+  @override
+  String get hanokChanggoGroundGloss => 'Kröte';
+
+  @override
+  String get hanokChanggoGroundBody =>
+      'Die Kröte will nicht weg. Sie bekommt einen Platz im Schatten.';
+
+  @override
+  String get hanokChanggoGroundButton => 'Boden feststampfen';
+
+  @override
+  String get hanokChanggoReadyTitle => 'Der Boden ist fest';
+
+  @override
+  String get hanokChanggoReadyGloss => 'Bauplatz';
+
+  @override
+  String get hanokChanggoReadyBody => 'Jetzt kann hier gebaut werden.';
+
+  @override
+  String get hanokChanggoSignsTitle => 'Die Schilder sind durcheinander';
+
+  @override
+  String get hanokChanggoSignsBody =>
+      'Dokkaebi hat sie geschrieben. Bring die Silben in die richtige Reihenfolge.';
+
+  @override
+  String hanokChanggoSignsMeaning(String gloss) {
+    return 'Auf dem Schild soll stehen: $gloss';
+  }
+
+  @override
+  String get hanokChanggoSignsAgain =>
+      'Hör noch einmal hin. Welche Silbe kommt zuerst?';
+
+  @override
+  String get hanokChanggoSignWood => 'Holz, Baum';
+
+  @override
+  String get hanokChanggoSignTool => 'Werkzeug';
+
+  @override
+  String get hanokChanggoSignFloor => 'Holzboden';
+
+  @override
+  String get hanokChanggoMaterial1Title => 'Ein Haufen Feldsteine';
+
+  @override
+  String get hanokChanggoMaterial1Body =>
+      'Jeder sieht anders aus. Sie kommen so in den Sockel, wie sie sind.';
+
+  @override
+  String get hanokChanggoResult1Title => 'Steine, wie sie sind';
+
+  @override
+  String get hanokChanggoResult1Gloss => 'unbehauener Stein';
+
+  @override
+  String get hanokChanggoResult1Body =>
+      'Unbehauene Steine fassen einen langen, niedrigen Sockel ein.';
+
+  @override
+  String get hanokChanggoMaterial2Title => 'Vierzehn Stützen';
+
+  @override
+  String get hanokChanggoMaterial2Body =>
+      'Sieben kommen nach vorn, sieben nach hinten.';
+
+  @override
+  String get hanokChanggoResult2Title => 'Stützen in zwei Reihen';
+
+  @override
+  String get hanokChanggoResult2Gloss => 'Holzstütze';
+
+  @override
+  String get hanokChanggoResult2Body =>
+      'Vierzehn Stützen teilen das Haus in sechs Felder.';
+
+  @override
+  String get hanokChanggoMaterial3Title => 'Lange und kurze Hölzer';
+
+  @override
+  String get hanokChanggoMaterial3Body =>
+      'Aus den langen werden Pfetten, aus den kurzen Balken.';
+
+  @override
+  String get hanokChanggoResult3Title => 'Alles hängt zusammen';
+
+  @override
+  String get hanokChanggoResult3Gloss => 'Pfette';
+
+  @override
+  String get hanokChanggoResult3Body =>
+      'Die Pfetten werden später das lange Dach tragen.';
+
+  @override
+  String get hanokChanggoMaterial4Title => 'Bündel von Dachsparren';
+
+  @override
+  String get hanokChanggoMaterial4Body =>
+      'Dafür taugen nur dünne, gerade Stämme.';
+
+  @override
+  String get hanokChanggoResult4Title => 'Das Dach reicht weiter';
+
+  @override
+  String get hanokChanggoResult4Gloss => 'Dachüberstand';
+
+  @override
+  String get hanokChanggoResult4Body =>
+      'Die Sparren ragen über die Wand hinaus und halten den Regen ab.';
+
+  @override
+  String get hanokChanggoMaterial5Title => 'Breite Bretter';
+
+  @override
+  String get hanokChanggoMaterial5Body =>
+      'Sie werden dicht an dicht auf die Sparren gelegt.';
+
+  @override
+  String get hanokChanggoResult5Title => 'Brett für Brett wird es dunkler';
+
+  @override
+  String get hanokChanggoResult5Gloss => 'Dachschalung';
+
+  @override
+  String get hanokChanggoResult5Body =>
+      'Die Bretter tragen später die Dachziegel.';
+
+  @override
+  String get hanokChanggoMaterial6Title => 'Neue Ziegel fürs Dach';
+
+  @override
+  String get hanokChanggoMaterial6Body =>
+      'Reihe für Reihe decken sie das lange Dach.';
+
+  @override
+  String get hanokChanggoResult6Title => 'Die höchste Linie des Dachs';
+
+  @override
+  String get hanokChanggoResult6Gloss => 'Dachfirst';
+
+  @override
+  String get hanokChanggoResult6Body =>
+      'Wo sich beide Dachflächen treffen, liegt der First.';
+
+  @override
+  String get hanokChanggoMaterial7Title => 'Bretter, Latten und Stroh';
+
+  @override
+  String get hanokChanggoMaterial7Body =>
+      'Drei Seiten werden geschlossen, vorn bleibt es offen.';
+
+  @override
+  String get hanokChanggoResult7Title => 'Drei Seiten sind zu';
+
+  @override
+  String get hanokChanggoResult7Gloss => 'Bretterwand';
+
+  @override
+  String get hanokChanggoResult7Body =>
+      'Hinten Bretter, an den Seiten Lehm und Kalkputz.';
+
+  @override
+  String get hanokChanggoMaterial8Title => 'Zwölf Türflügel';
+
+  @override
+  String get hanokChanggoMaterial8Body =>
+      'Sie sind aus Brettern gebaut und haben Griffe aus Eisen.';
+
+  @override
+  String get hanokChanggoResult8Title => 'Dein Speicher ist fertig';
+
+  @override
+  String get hanokChanggoResult8Gloss => 'Brettertür';
+
+  @override
+  String get hanokChanggoResult8Body =>
+      'Sechs Felder, zwölf Türflügel. Jetzt lässt sich alles schließen.';
+
+  @override
+  String get hanokChanggoBoxTitle => 'Da stand eben eine Kiste';
+
+  @override
+  String get hanokChanggoBoxBody =>
+      'Sie war mit einer Schnur verknotet. Wer sie hingestellt hat, weißt du nicht.';
+
+  @override
+  String get hanokChanggoBoxButton => 'Nur das notieren';
+
+  @override
+  String get hanokChanggoOpen => 'Speicher öffnen';
+
+  @override
+  String get hanokChanggoPouchTitle => 'Ein leerer Beutel';
+
+  @override
+  String get hanokChanggoPouchBody =>
+      'Dokkaebi weiß selbst nicht, warum er ihn behalten muss. Jetzt liegt er in seinem Fach.';
+
+  @override
+  String get hanokChanggoPouchButton => 'Gut aufbewahren';
+
+  @override
+  String get hanokChanggoWall1Title => 'Eine Kröte im Weg';
+
+  @override
+  String get hanokChanggoWall1Body =>
+      'Hier soll die Mauer hin. Die Kröte bleibt sitzen.';
+
+  @override
+  String get hanokChanggoWall1Button => 'Steine setzen';
+
+  @override
+  String get hanokChanggoWall2Title => 'Hier bleibt ein Loch';
+
+  @override
+  String get hanokChanggoWall2Body =>
+      'Ein flacher Stein liegt jetzt über der Kröte wie ein Dach.';
+
+  @override
+  String get hanokChanggoWall2Button => 'Lücken füllen';
+
+  @override
+  String get hanokChanggoWall3Title => 'Eine Tür für die Kröte';
+
+  @override
+  String get hanokChanggoWall3Gloss => 'Mauer';
+
+  @override
+  String get hanokChanggoWall3Body =>
+      'Als Nächstes: 중문간채, das zweite Tor auf dem Weg ins Innere.';
+
+  @override
+  String get hanokBuildLine17 =>
+      'Nach dieser Einheit setzt du den Steinsockel für den Speicher.';
+
+  @override
+  String get hanokBuildLine18 =>
+      'Nach dieser Einheit stellst du die Stützen für den Speicher auf.';
+
+  @override
+  String get hanokBuildLine19 =>
+      'Nach dieser Einheit verbindest du die Stützen mit Balken und Pfetten.';
+
+  @override
+  String get hanokBuildLine20 =>
+      'Nach dieser Einheit bringst du die Dachsparren am Speicher an.';
+
+  @override
+  String get hanokBuildLine21 =>
+      'Nach dieser Einheit legst du die Bretter aufs Speicherdach.';
+
+  @override
+  String get hanokBuildLine22 =>
+      'Nach dieser Einheit deckst du den Speicher mit Ziegeln.';
+
+  @override
+  String get hanokBuildLine23 =>
+      'Nach dieser Einheit schließt du drei Wände des Speichers.';
+
+  @override
+  String get hanokBuildLine24 =>
+      'Nach dieser Einheit hängst du die Türen ein und stellst den Speicher fertig.';
+
+  @override
+  String get hanokRuinPlotNext => 'Hier geht es weiter.';
+
+  @override
+  String get hanokRuinPlotStands => 'Dieses Haus steht wieder.';
+
+  @override
+  String get hanokJungmunTilesTitle => 'Hör dir die Ziegel an';
+
+  @override
+  String get hanokJungmunTilesBody =>
+      'Klingt ein Ziegel hell, ist er noch heil.';
+
+  @override
+  String get hanokJungmunTilesButton => 'Ziegel abklopfen';
+
+  @override
+  String get hanokJungmunBranchesTitle => 'Nur die heilen bleiben';
+
+  @override
+  String get hanokJungmunBranchesGloss => 'Klang, Laut';
+
+  @override
+  String get hanokJungmunBranchesBody =>
+      'Es sind nicht viele, aber ihr hebt sie auf. Auch die Erde braucht ihr noch, für die Wände.';
+
+  @override
+  String get hanokJungmunBranchesButton => 'Holz wegräumen';
+
+  @override
+  String get hanokJungmunPathTitle => 'Der Weg ist frei';
+
+  @override
+  String get hanokJungmunPathGloss => 'Ast, Zweig';
+
+  @override
+  String get hanokJungmunPathBody =>
+      'Nur Joy hängt mit einem langen Ast noch irgendwo fest.';
+
+  @override
+  String get hanokJungmunPathButton => 'Alten Weg suchen';
+
+  @override
+  String get hanokJungmunReadyTitle => 'Die Füße wissen es noch';
+
+  @override
+  String get hanokJungmunReadyGloss => 'Weg';
+
+  @override
+  String get hanokJungmunReadyBody =>
+      'Dokkaebi hebt immer an derselben Stelle den Fuß. Hier ging es durch.';
+
+  @override
+  String get hanokJungmunMaterial1Title => 'Wieder Pflöcke und Strohseil';
+
+  @override
+  String get hanokJungmunMaterial1Body =>
+      'Diesmal steckst du zuerst den Weg ab, dann die Zimmer.';
+
+  @override
+  String get hanokJungmunResult1Title => 'Zuerst bleibt der Weg frei';
+
+  @override
+  String get hanokJungmunResult1Gloss => 'Durchgang';
+
+  @override
+  String get hanokJungmunResult1Body =>
+      'Neben den beiden Zimmern bleibt Platz zum Durchgehen.';
+
+  @override
+  String get hanokJungmunMaterial2Title => 'Unbehauene Steine';
+
+  @override
+  String get hanokJungmunMaterial2Body =>
+      'Dieser Sockel wird viel höher als der vom Speicher.';
+
+  @override
+  String get hanokJungmunResult2Title => 'Hoch über dem Hof';
+
+  @override
+  String get hanokJungmunResult2Gloss => 'Steintreppe';
+
+  @override
+  String get hanokJungmunResult2Body =>
+      'Zu einem hohen Sockel gehört eine Treppe.';
+
+  @override
+  String get hanokJungmunMaterial3Title => 'Holz für vierzehn Stützen';
+
+  @override
+  String get hanokJungmunMaterial3Body =>
+      'Manche stehen später am Zimmer, andere am Tor.';
+
+  @override
+  String get hanokJungmunResult3Title => 'Gleiche Stützen, verschiedene Plätze';
+
+  @override
+  String get hanokJungmunResult3Gloss => 'Holzstütze';
+
+  @override
+  String get hanokJungmunResult3Body =>
+      'Vierzehn Stützen teilen Maru, Zimmer und Durchgang.';
+
+  @override
+  String get hanokJungmunMaterial4Title => 'Lange und kurze Hölzer';
+
+  @override
+  String get hanokJungmunMaterial4Body =>
+      'Oben auf den Stützen greifen sie ineinander.';
+
+  @override
+  String get hanokJungmunResult4Title => 'Man erkennt schon das Haus';
+
+  @override
+  String get hanokJungmunResult4Gloss => 'Holzgerüst';
+
+  @override
+  String get hanokJungmunResult4Body =>
+      'Lange und kurze Hölzer werden zum Gerüst.';
+
+  @override
+  String get hanokJungmunMaterial5Title => 'Bündel von Dachsparren';
+
+  @override
+  String get hanokJungmunMaterial5Body =>
+      'Vom Speicher kennst du das schon. Diesmal geht es schneller.';
+
+  @override
+  String get hanokJungmunResult5Title => 'Zwei Seiten, ein Dach';
+
+  @override
+  String get hanokJungmunResult5Gloss => 'Satteldach';
+
+  @override
+  String get hanokJungmunResult5Body =>
+      'Vorn und hinten fällt das Dach ab, oben treffen sich beide Seiten.';
+
+  @override
+  String get hanokJungmunMaterial6Title => 'Bretter für das Dach';
+
+  @override
+  String get hanokJungmunMaterial6Body =>
+      'Sie decken den Himmel zwischen den Sparren zu.';
+
+  @override
+  String get hanokJungmunResult6Title => 'Endlich ein Dach über dem Kopf';
+
+  @override
+  String get hanokJungmunResult6Gloss => 'Dach';
+
+  @override
+  String get hanokJungmunResult6Body =>
+      'Die Bretter liegen, und im Durchgang wird es schattig.';
+
+  @override
+  String get hanokJungmunMaterial7Title => 'Neue Dachziegel';
+
+  @override
+  String get hanokJungmunMaterial7Body =>
+      'Dieses Dach bekommt lauter neue Ziegel.';
+
+  @override
+  String get hanokJungmunResult7Title => 'Ein Weg für den Regen';
+
+  @override
+  String get hanokJungmunResult7Gloss => 'Rinne zwischen den Ziegelreihen';
+
+  @override
+  String get hanokJungmunResult7Body =>
+      'Zwischen den Ziegelreihen läuft der Regen ab.';
+
+  @override
+  String get hanokJungmunMaterial8Title => 'Flechtwerk, Stroh und Lehm';
+
+  @override
+  String get hanokJungmunMaterial8Body =>
+      'Bambus und Zweige werden verflochten, darauf kommt Lehm mit Stroh.';
+
+  @override
+  String get hanokJungmunResult8Title => 'Jetzt sieht man nicht mehr hinein';
+
+  @override
+  String get hanokJungmunResult8Gloss => 'weiß verputzte Wand';
+
+  @override
+  String get hanokJungmunResult8Body =>
+      'Geflecht, Lehm und Putz: Schon gibt es zwei Zimmer.';
+
+  @override
+  String get hanokJungmunMaterial9Title => 'Flache Steine für den Boden';
+
+  @override
+  String get hanokJungmunMaterial9Body =>
+      'Je flacher, desto besser. Die Wärme zieht in diese Steine.';
+
+  @override
+  String get hanokJungmunResult9Title => 'Steine, die man nicht mehr sieht';
+
+  @override
+  String get hanokJungmunResult9Gloss => 'Steinplatte unter dem warmen Boden';
+
+  @override
+  String get hanokJungmunResult9Body =>
+      'Flache Steine tragen den Boden der beiden Zimmer. Vom ersten Probefeuer steigt Rauch auf.';
+
+  @override
+  String get hanokJungmunMaterial10Title => 'Dielenbretter';
+
+  @override
+  String get hanokJungmunMaterial10Body =>
+      'Sie kommen ans südliche Ende. Dort bleibt es ohne Wände.';
+
+  @override
+  String get hanokJungmunResult10Title => 'Ein guter Platz zum Warten';
+
+  @override
+  String get hanokJungmunResult10Gloss => 'Dielenbrett';
+
+  @override
+  String get hanokJungmunResult10Body => 'Über die offene Diele weht der Wind.';
+
+  @override
+  String get hanokJungmunMaterial11Title => 'Türen aus Holz und Papier';
+
+  @override
+  String get hanokJungmunMaterial11Body =>
+      'Sie sind für die Zimmer. Der Durchgang bekommt zwei Flügel aus Holz.';
+
+  @override
+  String get hanokJungmunResult11Title => 'Ein Schritt darüber';
+
+  @override
+  String get hanokJungmunResult11Gloss => 'Türschwelle';
+
+  @override
+  String get hanokJungmunResult11Body =>
+      'Über der geschwungenen Schwelle schließen sich zwei Torflügel.';
+
+  @override
+  String get hanokJungmunMaterial12Title => 'Besen und ein paar Ziegel';
+
+  @override
+  String get hanokJungmunMaterial12Body =>
+      'Noch fegen und die Ziegel stapeln, dann ist es geschafft.';
+
+  @override
+  String get hanokJungmunResult12Title => 'Dein Jungmunganchae ist fertig';
+
+  @override
+  String get hanokJungmunResult12Gloss => 'Haus mit dem mittleren Tor';
+
+  @override
+  String get hanokJungmunResult12Body =>
+      'Maru, Zimmer und Tor liegen unter einem Dach.';
+
+  @override
+  String get hanokJungmunTagsGo => 'Schilder aufhängen';
+
+  @override
+  String get hanokJungmunTagsTitle => 'Was ist was?';
+
+  @override
+  String get hanokJungmunTagsBody =>
+      'Häng jedes Schild an seinen Platz. Dann verläuft sich niemand mehr.';
+
+  @override
+  String get hanokJungmunTagsRetry =>
+      'Hör noch einmal hin. Welches Schild passt?';
+
+  @override
+  String get hanokJungmunTagGate => 'Tor, Tür';
+
+  @override
+  String get hanokJungmunTagRoom => 'Zimmer';
+
+  @override
+  String get hanokJungmunTagYard => 'Hof';
+
+  @override
+  String get hanokJungmunGatekeeperGo => 'Zum Durchgang';
+
+  @override
+  String get hanokJungmunGatekeeperTitle => 'Heute bewacht Dokkaebi das Tor';
+
+  @override
+  String get hanokJungmunGatekeeperBody =>
+      'Sag ihm, wie du heißt. Wenn du etwas nicht verstehst, frag einfach nach.';
+
+  @override
+  String get hanokJungmunGatekeeperButton => 'Antworten';
+
+  @override
+  String get hanokJungmunGatekeeperWho => 'Wer bist du?';
+
+  @override
+  String get hanokJungmunGatekeeperAgain => 'Sag das bitte noch einmal.';
+
+  @override
+  String get hanokJungmunGatekeeperWind =>
+      'Der Wind verschluckt, was Dokkaebi sagt.';
+
+  @override
+  String get hanokJungmunAskGo => 'Vor das Tor treten';
+
+  @override
+  String get hanokJungmunAskTitle => 'Darf ich hereinkommen?';
+
+  @override
+  String get hanokJungmunAskBody =>
+      'Am Tor fragt man zuerst. Drinnen wartet Dokkaebi.';
+
+  @override
+  String get hanokJungmunAskButton => 'Über die Schwelle';
+
+  @override
+  String get hanokJungmunMemoryTitle => 'Jemand ist vorbeigelaufen';
+
+  @override
+  String get hanokJungmunMemoryBody =>
+      'Du hast Regen und Schritte gehört und ein Tuch mit Büchern gesehen. Wer es war, weißt du nicht.';
+
+  @override
+  String get hanokJungmunRestTitle => 'Die Sonne ist zurück';
+
+  @override
+  String get hanokJungmunRestBody =>
+      'Joy und Taego setzen sich zu Dokkaebi. Niemand sagt etwas.';
+
+  @override
+  String get hanokJungmunNextTitle => 'Dokkaebi zeigt schon weiter';
+
+  @override
+  String get hanokJungmunNextBody =>
+      'Als Nächstes: 아랫채. Dokkaebi hat angeblich schon einen Zeitplan.';
+
+  @override
+  String get hanokBuildLine25 =>
+      'Nach dieser Einheit steckst du den Weg am mittleren Tor ab.';
+
+  @override
+  String get hanokBuildLine26 =>
+      'Nach dieser Einheit setzt du den hohen Steinsockel am mittleren Tor.';
+
+  @override
+  String get hanokBuildLine27 =>
+      'Nach dieser Einheit stellst du vierzehn Stützen auf den hohen Sockel.';
+
+  @override
+  String get hanokBuildLine28 =>
+      'Nach dieser Einheit verbindest du die Stützen am mittleren Tor zu einem Gerüst.';
+
+  @override
+  String get hanokBuildLine29 =>
+      'Nach dieser Einheit bringst du die Dachsparren am mittleren Tor an.';
+
+  @override
+  String get hanokBuildLine30 =>
+      'Nach dieser Einheit legst du die Bretter aufs Dach am mittleren Tor.';
+
+  @override
+  String get hanokBuildLine31 =>
+      'Nach dieser Einheit deckst du das Dach am mittleren Tor mit Ziegeln.';
+
+  @override
+  String get hanokBuildLine32 =>
+      'Nach dieser Einheit bekommen die beiden Zimmer am mittleren Tor ihre Wände.';
+
+  @override
+  String get hanokBuildLine33 =>
+      'Nach dieser Einheit legst du flache Steine unter den warmen Boden der beiden Zimmer.';
+
+  @override
+  String get hanokBuildLine34 =>
+      'Nach dieser Einheit verlegst du die Bretter für die offene Maru.';
+
+  @override
+  String get hanokBuildLine35 =>
+      'Nach dieser Einheit hängst du die Torflügel und die Papiertüren ein.';
+
+  @override
+  String get hanokBuildLine36 =>
+      'Nach dieser Einheit stellst du das Haus mit dem mittleren Tor fertig.';
 }

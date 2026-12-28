@@ -1,4 +1,5 @@
 import '../../services/haptic_service.dart';
+
 import 'package:flutter/material.dart';
 
 import '../../l10n/generated/app_localizations.dart';
@@ -10,6 +11,7 @@ import 'quest_content.dart';
 import 'quest_flow.dart';
 import 'quest_layout.dart';
 import 'quest_models.dart';
+import 'quest_text.dart';
 
 /// Listening quest with immediate judgment after selecting an answer.
 class HoerverstehenQuest extends StatefulWidget {
@@ -152,6 +154,7 @@ class _HoerverstehenQuestState extends State<HoerverstehenQuest> {
     final t = AppL10n.of(context);
     final languageCode = Localizations.localeOf(context).languageCode;
     final surfaces = SoriSurfaces.of(context);
+    final orderedOptions = questDisplayOrder(_options.length, _audioKo);
     final question = _localizedDataText('question', languageCode);
     final instruction = _localizedDataText('instruction', languageCode);
     final explanation = _localizedDataText('explanation', languageCode).trim();
@@ -194,22 +197,21 @@ class _HoerverstehenQuestState extends State<HoerverstehenQuest> {
             const SizedBox(height: Spacing.xs),
             Text(
               instruction,
-              style: SoriTextTheme.of(
-                context,
-              ).bodySmall.copyWith(color: surfaces.textMuted),
+              style: SoriTextTheme.of(context).bodySmall
+                  .copyWith(color: surfaces.textMuted),
             ),
           ],
           const SizedBox(height: SoriGaps.questionToOptions),
-          for (final entry in _options.asMap().entries) ...[
+          for (final (position, index) in orderedOptions.indexed) ...[
             SoriAnswerTile(
-              key: ValueKey('answer-${entry.key}'),
+              key: ValueKey('answer-$index'),
               label: languageCode == 'en'
-                  ? (entry.value['en'] as String? ?? '')
-                  : (entry.value['de'] as String? ?? ''),
-              index: entry.key,
-              state: _stateFor(entry.key),
-              selected: _selected == entry.key,
-              onTap: _resolved == null ? () => _select(entry.key) : null,
+                  ? (_options[index]['en'] as String? ?? '')
+                  : (_options[index]['de'] as String? ?? ''),
+              index: position,
+              state: _stateFor(index),
+              selected: _selected == index,
+              onTap: _resolved == null ? () => _select(index) : null,
             ),
             const SizedBox(height: SoriGaps.optionGap),
           ],

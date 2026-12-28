@@ -1,0 +1,651 @@
+id,korean,reviewer_verdict,final,changed_fields,reason
+vocab_a2_0413,관리사무소,KEEP,KEEP,{},자연·레벨 적합
+vocab_a2_0414,입주민,KEEP,KEEP,{},자연·레벨 적합
+vocab_a2_0415,주차스티커,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""주차스티커를 안 붙이면 지하 주차장에 들어갈 수 없어요."", ""example_german"": ""Wenn man den Parkaufkleber nicht anklebt, kommt man nicht in die Tiefgarage."", ""example_english"": ""If you don't put on the parking sticker, you can't get into the underground garage.""}",4어절 단순문을 조건절로 재작성
+vocab_a2_0416,음식물 봉투,KEEP,KEEP,{},자연·레벨 적합
+vocab_a2_0417,야간소음,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""열 시 이후에는 야간소음이 나지 않게 조심해요."", ""example_german"": ""Nach zehn Uhr passe ich auf, dass kein Nachtlärm entsteht."", ""example_english"": ""After ten I make sure not to make any late-night noise.""}",'소음을 피하다'는 피해자 시점 연어; 내지 않게 조심으로 교정
+vocab_a2_0418,현관문,KEEP,KEEP,{},자연·레벨 적합
+vocab_a2_0419,방문증,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""손님은 방문증을 받아야 들어갈 수 있어요."", ""example_german"": ""Gäste kommen nur mit einem Besucherausweis hinein."", ""example_english"": ""Guests can only go in after getting a visitor pass.""}","입장(등급 불확실) 제거, -아야 -(으)ㄹ 수 있다로 정리"
+vocab_a2_0420,재활용실,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Kartons falte ich im Wertstoffraum zusammen und werfe sie ein."", ""example_english"": ""I fold boxes in the recycling room and bin them.""}",넣어요 누락 보완 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_a2_0421,대형폐기,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장. 예문 자체는 자연스러움
+vocab_a2_0422,순찰,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장. 예문 '순찰이 돌아요'는 '순찰을 돌아요'가 자연스러우니 이동 시 교정
+vocab_a2_0423,위반,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""금연 규칙 위반이 반복되면 경고를 받아요."", ""example_german"": ""Bei wiederholtem Verstoß gegen das Rauchverbot bekommt man eine Verwarnung."", ""example_english"": ""Repeated violations of the no-smoking rule get you a warning.""}","'흡연 위반' 어색, '경고가 오다'를 '경고를 받다'로"
+vocab_a2_0424,입주자 회의,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 6급: B2 이상 권장
+vocab_a2_0377,이체하다,KEEP,KEEP,{},자연스러움
+vocab_a2_0378,인증서,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""인증서를 새로 받아야 인터넷 뱅킹을 쓸 수 있어요."", ""example_german"": ""Ich muss ein neues Zertifikat holen, um Onlinebanking nutzen zu können."", ""example_english"": ""I need to get a new certificate to use online banking.""}","만료(상위등급) 회피, 4어절 문장을 B1 문형으로"
+vocab_a2_0379,보안카드,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""이체할 때 보안카드 번호를 두 개 입력해야 해요."", ""example_german"": ""Bei der Überweisung muss ich zwei Nummern der Sicherheitskarte eingeben."", ""example_english"": ""When transferring money, I have to enter two numbers from the security card.""}","-(으)ㄹ 때, -아야 하다로 재작성"
+vocab_a2_0380,대기번호,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Ich ziehe eine Wartenummer, setze mich und warte."", ""example_english"": ""I take a number, sit down, and wait.""}",'im Sitzen' 직역투
+vocab_a2_0381,한도,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 6급: B2 권장
+vocab_a2_0382,창구직원,FIX_DE+FIX_EN,OPUS_FIX,"{""example_german"": ""Der Mitarbeiter am Schalter erklärt die Unterlagen langsam."", ""example_english"": ""The teller explains the documents slowly.""}","Opus 직접 수정 / 'Schalterkraft' 비자연, 성별 우회 없이 비인칭; 표제어 gloss 'Schalterkraft'는 부자연(참고), nikl 1급 표기는 합성어 오류 의심"
+vocab_a2_0383,통장정리,KEEP,KEEP,{},"예문 자연. gloss 'Kontoauszug'는 오역(통장정리=Sparbuch aktualisieren), 예문 DE는 정확"
+vocab_a2_0384,인감,KEEP,KEEP,{},자연·레벨 적합
+vocab_a2_0385,비밀번호 재설정,FIX_DE,ACCEPT,"{""example_german"": ""Um das Passwort zurückzusetzen, habe ich meinen Ausweis gezeigt.""}",명사화 부정사 어색
+vocab_a2_0386,창구 마감,FIX_EN,ACCEPT,"{""example_english"": ""The counter closes at four, so I hurried.""}",EN 직역 'Counter closing is'
+vocab_a2_0387,입금 확인,FIX_DE,ACCEPT,"{""example_german"": ""Die SMS mit der Eingangsbestätigung ist noch nicht gekommen.""}",문자 누락
+vocab_a2_0388,출금 한도,KEEP,KEEP,{},자연. 한도는 6급이나 행 등급 2로 표기됨: 등급 데이터 확인 필요
+vocab_b1_0200,성격,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""제 여동생은 성격이 밝아서 친구가 많아요."", ""example_german"": ""Meine kleine Schwester hat einen fröhlichen Charakter, deshalb hat sie viele Freunde."", ""example_english"": ""My younger sister has a cheerful personality, so she has lots of friends.""}",-아서 인과로 재작성
+vocab_b1_0201,관심,REWRITE_TO_LEVEL,OPUS_FIX,"{""example_korean"": ""역사에 관심이 많아서 박물관에 자주 가요."", ""example_german"": ""Ich interessiere mich sehr für Geschichte, deshalb gehe ich oft ins Museum."", ""example_english"": ""I'm very interested in history, so I often go to museums.""}",Opus 직접 수정 / 3어절 → 관심이 생기다 + -기 시작하다
+vocab_b1_0202,기쁨,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0203,슬픔,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0204,외로움,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0205,고민,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""요즘 일 때문에 고민이 많아서 잠을 못 자요."", ""example_german"": ""Zurzeit mache ich mir wegen der Arbeit so viele Sorgen, dass ich nicht schlafen kann."", ""example_english"": ""I've been so worried about work lately that I can't sleep.""}","-때문에, -아서로 재작성"
+vocab_b1_0206,부럽다,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Wenn ich die Reisefotos sehe, bin ich wirklich neidisch."", ""example_english"": ""Looking at the travel photos makes me really envious.""}",KO에 없는 deine/Your 삭제. gloss 'beneiden'은 형용사 부럽다에 부정확(참고)
+vocab_b1_0207,궁금하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""시험 결과가 어떻게 나올지 정말 궁금해요."", ""example_german"": ""Ich bin wirklich gespannt, wie das Prüfungsergebnis ausfällt."", ""example_english"": ""I'm really curious how the exam results will turn out.""}",3어절 → -(으)ㄹ지 의문절
+vocab_b1_0208,섭섭하다,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Weil sich niemand gemeldet hat, war ich ein bisschen enttäuscht."", ""example_english"": ""I felt a little hurt because nobody got in touch.""}",KO에 없는 '너' 삭제 (deine Nachricht/you) 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_b1_0209,심각하다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0210,이상하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""차에서 이상한 소리가 나는데 한번 봐 주세요."", ""example_german"": ""Das Auto macht ein komisches Geräusch, schauen Sie bitte mal nach."", ""example_english"": ""The car is making a weird noise. Please take a look.""}",4어절 단문 → 정비 상황 문장 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_b1_0211,훌륭하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""발표가 훌륭해서 모두 박수를 쳤어요."", ""example_german"": ""Die Präsentation war ausgezeichnet, alle haben applaudiert."", ""example_english"": ""The presentation was so excellent that everyone applauded.""}",-아서 결과절 추가
+vocab_b1_0116,광장,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0117,시청,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""시청에서 서류를 받은 후에 은행에 갈 거예요."", ""example_german"": ""Nachdem ich im Rathaus die Unterlagen bekommen habe, gehe ich zur Bank."", ""example_english"": ""After I get the documents at city hall, I'm going to the bank.""}",3어절 → -(으)ㄴ 후에
+vocab_b1_0118,시설,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""시설이 좋은 호텔을 찾고 있어요."", ""example_german"": ""Ich suche ein Hotel mit guter Ausstattung."", ""example_english"": ""I'm looking for a hotel with good facilities.""}",관형절 + -고 있다
+vocab_b1_0119,상가,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""상가에서 필요한 물건을 대부분 살 수 있어요."", ""example_german"": ""In der Einkaufszeile bekommt man das meiste, was man braucht."", ""example_english"": ""You can buy most of what you need on the shopping street.""}","gloss 'Einkaufszeile'는 독일어에서 드묾(상가=단지 내 상가건물, Ladenzeile/Geschäftshaus 권장)"
+vocab_b1_0120,동물원,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""주말에 아이들과 동물원에 가려고 표를 예약했어요."", ""example_german"": ""Ich habe Tickets reserviert, um am Wochenende mit den Kindern in den Zoo zu gehen."", ""example_english"": ""I booked tickets to go to the zoo with the kids this weekend.""}",3어절 → -(으)려고
+vocab_b1_0121,놀이공원,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""놀이공원에 사람이 너무 많아서 줄을 오래 섰어요."", ""example_german"": ""Im Freizeitpark waren so viele Leute, dass ich lange angestanden habe."", ""example_english"": ""There were so many people at the amusement park that I stood in line for a long time.""}",3어절 + DE의 임의 wir 삭제
+vocab_b1_0122,공연장,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""공연장 입구에 사람이 많아서 들어가기 힘들었어요."", ""example_german"": ""Am Eingang der Konzerthalle waren so viele Leute, dass es schwer war hineinzukommen."", ""example_english"": ""The concert hall entrance was so crowded that it was hard to get in.""}",'입구가 복잡하다'보다 자연스러운 서술로 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_b1_0123,하숙집,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""하숙집에서 지내면 식사 걱정을 안 해도 돼요."", ""example_german"": ""Wenn man in einer Studentenpension wohnt, muss man sich keine Gedanken ums Essen machen."", ""example_english"": ""If you stay in a boarding house, you don't have to worry about meals.""}",하숙은 식사 포함이라는 문화 맥락을 살림
+vocab_b1_0124,면세점,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0125,책방,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""동네 책방에서 산 책을 아직 다 못 읽었어요."", ""example_german"": ""Das Buch aus dem Buchladen im Viertel habe ich noch nicht ganz gelesen."", ""example_english"": ""I haven't finished the book I bought at the local bookstore yet.""}",관형절 -(으)ㄴ + 못
+vocab_b1_0126,우체국,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""우체국에 가서 소포를 보내야 하는데 시간이 없어요."", ""example_german"": ""Ich muss bei der Post ein Paket aufgeben, habe aber keine Zeit."", ""example_english"": ""I have to go to the post office and send a package, but I don't have time.""}",3어절 → -아야 하는데
+vocab_b1_0127,경찰서,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0189,어휘,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""어휘를 늘리려면 매일 조금씩 공부하는 게 좋아요."", ""example_german"": ""Um den Wortschatz zu erweitern, ist es gut, jeden Tag ein bisschen zu lernen."", ""example_english"": ""To expand your vocabulary, it's good to study a little every day.""}",3어절 → -(으)려면 -는 게 좋다
+vocab_b1_0191,뜻,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0193,번역하다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0194,통역,FIX_DE,ACCEPT,"{""example_german"": ""Ein Freund hat für mich gedolmetscht.""}",'Jemand aus meinem Freundeskreis' 우회 표현 제거
+vocab_b1_0197,소개하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""친구가 소개해 준 분을 오늘 처음 만났어요."", ""example_german"": ""Heute habe ich zum ersten Mal jemanden getroffen, den mir ein Freund vorgestellt hat."", ""example_english"": ""Today I met for the first time someone my friend introduced me to.""}",3어절 → 관형절; DE 우회('aus meinem Freundeskreis') 제거
+vocab_b1_0198,존댓말,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0199,반말,KEEP,KEEP,{},자연·레벨 적합
+vocab_a1_0405,모국어,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장 (자기소개 팩에서는 A1 서바이벌 예외 검토 가능)
+vocab_b1_0001,경험,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0007,방법,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0008,문제,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0009,해결,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0015,스트레스,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0016,습관,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0019,상황,KEEP,KEEP,{},자연. 애매하다 등급은 이동 전 확인 권장
+vocab_b1_0020,원인,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0021,결과,KEEP,KEEP,{},자연·레벨 적합
+vocab_b2_0109,경우,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Falls es regnet, wird es abgesagt."", ""example_english"": ""If it rains, it gets canceled.""}",'Im Fall von'/'In case of' 직역
+vocab_b2_0117,내용,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""책 내용이 어려워서 사전을 찾으면서 읽어요."", ""example_german"": ""Der Inhalt des Buches ist schwer, deshalb schlage ich beim Lesen im Wörterbuch nach."", ""example_english"": ""The book's content is hard, so I use a dictionary while reading.""}","3어절 → -아서, -(으)면서 최종 본문에 검증 중 조정한 문구를 반영."
+vocab_b2_0116,부분,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0024,이유,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0025,조건,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0026,정보,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0028,결정하다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0030,비교하다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0036,참여하다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0037,선택하다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0043,인정하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""제 실수를 인정하고 다시는 안 그럴게요."", ""example_german"": ""Ich gebe meinen Fehler zu und werde das nicht wieder tun."", ""example_english"": ""I admit my mistake and won't do it again.""}",3어절 → -고 + 약속
+vocab_b1_0050,결국,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""일찍 가려고 했는데 결국 오늘도 야근이에요."", ""example_german"": ""Ich wollte früh gehen, aber am Ende mache ich heute auch wieder Überstunden."", ""example_english"": ""I was trying to leave early, but I'm working overtime again today after all.""}",3어절 → -(으)려고 했는데
+vocab_b2_0110,전체,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""우리 반 학생 전체가 소풍에 참여해서 즐거웠어요."", ""example_german"": ""Alle Schüler unserer Klasse haben am Ausflug teilgenommen, das war schön."", ""example_english"": ""All the students in our class joined the field trip, which was fun.""}",3어절 + DE 'Lernende' 부자연
+vocab_b2_0111,정도,KEEP,KEEP,{},자연·레벨 적합
+vocab_b2_0112,종류,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""이 가게에는 커피 종류가 정말 많네요."", ""example_german"": ""In diesem Laden gibt es wirklich viele Kaffeesorten."", ""example_english"": ""This store has so many kinds of coffee.""}",'차 종류'는 차(茶)/차(車) 모호
+vocab_b1_0051,오히려,FIX_DE,ACCEPT,"{""example_german"": ""Es wäre sogar besser gewesen, nichts zu sagen.""}",오히려 → sogar가 더 정확
+vocab_b1_0052,게다가,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0053,따라서,KEEP,KEEP,{},문어체 합쇼가 따라서에 적합
+vocab_b1_0054,특히,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""한국 음식은 다 좋은데 특히 매운 게 좋아요."", ""example_german"": ""Koreanisches Essen mag ich ganz allgemein, aber besonders das scharfe."", ""example_english"": ""I like all Korean food, but especially the spicy kind.""}",4어절 단문 → 대비 -는데
+vocab_b1_0055,갑자기,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""우산이 없는데 갑자기 비가 쏟아졌어요."", ""example_german"": ""Ich hatte keinen Schirm, als es plötzlich zu schütten anfing."", ""example_english"": ""I didn't have an umbrella, and suddenly it started pouring.""}",3어절 → -는데
+vocab_b1_0056,드디어,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""일주일 동안 바빴는데 드디어 주말이네요!"", ""example_german"": ""Eine Woche lang war ich beschäftigt, aber endlich ist Wochenende!"", ""example_english"": ""It's been a busy week, but it's finally the weekend!""}",2어절(3 미만) → 5어절
+vocab_b1_0057,반면,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0081,휴식,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0084,변화,KEEP,KEEP,{},자연·레벨 적합
+vocab_b2_0113,느낌,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""이 노래는 가사는 몰라도 느낌이 좋아요."", ""example_german"": ""Bei diesem Lied ist die Stimmung gut, auch wenn ich den Text nicht kenne."", ""example_english"": ""This song has a good feel even though I don't know the lyrics.""}",-아/어도 양보
+vocab_b2_0118,주제,KEEP,KEEP,{},자연·레벨 적합
+vocab_b2_0094,평소,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""평소에는 일찍 일어나는데 오늘은 늦잠을 잤어요."", ""example_german"": ""Normalerweise stehe ich früh auf, aber heute habe ich verschlafen."", ""example_english"": ""I usually get up early, but today I overslept.""}",3어절 → 대비
+vocab_a1_0211,덜,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""설탕을 덜 넣으면 건강에 더 좋아요."", ""example_german"": ""Wenn man weniger Zucker hineingibt, ist es gesünder."", ""example_english"": ""If you put in less sugar, it's better for your health.""}",3어절 → -(으)면
+vocab_b1_0044,중요하다,FIX_DE,ACCEPT,"{""example_german"": ""Die Gesundheit ist wichtiger als alles andere.""}",무엇보다 누락 보완
+vocab_b1_0045,다양하다,FIX_KO,ACCEPT,"{""example_korean"": ""요즘은 방법이 정말 다양해요.""}",어순 교정
+vocab_b1_0046,복잡하다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0047,단순하다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0048,정확하다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0049,효율적이다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0082,취향,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0086,차이,KEEP,KEEP,{},자연·레벨 적합
+vocab_b2_0095,인기,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""이 가수는 젊은 사람들에게 인기가 많아요."", ""example_german"": ""Dieser Sänger ist bei jungen Leuten sehr beliebt."", ""example_english"": ""This singer is very popular with young people.""}",DE 'Sängerin oder Sänger' 이중형 제거
+vocab_b2_0089,스스로,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""어렸을 때부터 모든 일을 스스로 결정했어요."", ""example_german"": ""Schon als Kind habe ich alles selbst entschieden."", ""example_english"": ""I've decided everything for myself since I was little.""}",3어절 → -ㄹ 때부터
+vocab_b1_0091,솔직하다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0092,겸손하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""그분은 유명한데도 진짜 겸손하시더라고요."", ""example_german"": ""Diese Person ist berühmt, aber ich fand sie wirklich bescheiden."", ""example_english"": ""That person is famous, yet I found them really humble.""}",3어절 → -ㄴ데도
+vocab_b1_0093,친절하다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0094,게으르다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0095,부지런하다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0096,적극적이다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0097,소극적이다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0098,책임감,KEEP,KEEP,{},자연
+vocab_b1_0224,뚱뚱하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""우리 고양이가 뚱뚱해서 동물병원에서 살을 빼라고 했어요."", ""example_german"": ""Unsere Katze ist dick, deshalb hat der Tierarzt gesagt, sie soll abnehmen."", ""example_english"": ""Our cat is fat, so the vet said she needs to lose weight.""}",간접명령 -(으)라고 하다 (B1 간접화법)
+vocab_b1_0225,날씬하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""매일 운동을 해서 날씬해졌어요."", ""example_german"": ""Ich bin schlank geworden, weil ich jeden Tag Sport gemacht habe."", ""example_english"": ""I got slimmer because I exercised every day.""}",2어절(3 미만) → 4어절
+vocab_b1_0226,미끄럽다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0227,편리하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""서울은 지하철이 잘 되어 있어서 정말 편리해요."", ""example_german"": ""In Seoul ist die U-Bahn so gut ausgebaut, dass es wirklich praktisch ist."", ""example_english"": ""Seoul's subway system is so well developed that it's really convenient.""}",3어절 → -아/어 있다 + -아서
+vocab_b1_0228,불편하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""의자가 너무 낮아서 오래 앉으면 불편해요."", ""example_german"": ""Der Stuhl ist so niedrig, dass es unbequem wird, wenn man lange sitzt."", ""example_english"": ""The chair is so low that it's uncomfortable to sit in for long.""}",3어절 → 복문
+vocab_b1_0229,심하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""감기가 심해서 오늘은 회사에 못 가요."", ""example_german"": ""Meine Erkältung ist so schlimm, dass ich heute nicht zur Arbeit kann."", ""example_english"": ""My cold is so bad that I can't go to work today.""}",2어절(3 미만) → 6어절
+vocab_b1_0230,똑같다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""우리는 취미가 똑같아서 이야기가 잘 통해요."", ""example_german"": ""Wir haben genau dasselbe Hobby, deshalb verstehen wir uns gut."", ""example_english"": ""We have exactly the same hobby, so we get along well.""}",-아서 인과
+vocab_b1_0231,비슷하다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0232,세다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""바람이 너무 세서 우산을 쓸 수 없어요."", ""example_german"": ""Der Wind ist so stark, dass man keinen Regenschirm benutzen kann."", ""example_english"": ""The wind is so strong that you can't use an umbrella.""}",3어절 → -아서 + -(으)ㄹ 수 없다
+vocab_b1_0233,굵다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0234,밝다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""이 방은 창문이 커서 낮에 아주 밝아요."", ""example_german"": ""Dieses Zimmer hat große Fenster und ist tagsüber sehr hell."", ""example_english"": ""This room has big windows, so it's very bright during the day.""}",4어절 단문 → 인과
+vocab_b1_0235,어둡다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""겨울에는 다섯 시만 돼도 밖이 어두워요."", ""example_german"": ""Im Winter ist es draußen schon um fünf dunkel."", ""example_english"": ""In winter it's already dark outside by five.""}",3어절 → -아/어도
+vocab_b1_0005,관계,FIX_KO+FIX_DE,ACCEPT,"{""example_korean"": ""사람들과의 관계가 제일 어려운 것 같아요."", ""example_german"": ""Die Beziehungen zu anderen Menschen sind wohl das Schwierigste.""}",'사람 관계'는 어색 (인간관계/사람들과의 관계)
+vocab_b1_0006,목표,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0017,기회,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0022,생각,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0023,의견,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0027,연락,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""공항에 도착하면 저한테 꼭 연락 주세요."", ""example_german"": ""Melden Sie sich bitte bei mir, wenn Sie am Flughafen ankommen."", ""example_english"": ""Please be sure to get in touch with me when you arrive at the airport.""}","3어절 → 4 이상, EN 'contact me' 경직"
+vocab_b1_0029,설명하다,KEEP,KEEP,{},자연·레벨 적합
+vocab_b1_0032,포기하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b2_0145,부부,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b2_0146,친척,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""명절이 되면 멀리 사는 친척들도 다 모여요."", ""example_german"": ""Zu den Feiertagen kommen auch die Verwandten, die weit weg wohnen, alle zusammen."", ""example_english"": ""On holidays, even relatives who live far away all get together.""}",3어절 A1 틀을 -(으)면과 관형절로 B1화
+vocab_b1_0033,도전하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0035,노력하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0038,실패하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0039,성공하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""포기하지 않으면 결국 성공하실 거예요."", ""example_german"": ""Wenn Sie nicht aufgeben, werden Sie am Ende Erfolg haben."", ""example_english"": ""If you don't give up, you'll succeed in the end.""}",3어절 단문을 조건절로 B1화
+vocab_b1_0040,극복하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0041,표현하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0076,동의하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0484,격려하다,FIX_DE,ACCEPT,"{""example_german"": ""Immer wenn es schwer war, hat mein Freund mich ermutigt.""}","Freundeskreis 우회형 제거, 자연스러운 한 형태"
+vocab_b1_0485,위로하다,FIX_DE,ACCEPT,"{""example_german"": ""Ich habe einen traurigen Freund getröstet.""}",Person aus meinem Freundeskreis 우회 제거
+vocab_b1_0486,존중하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0083,의미,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0087,공통점,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0099,신경 쓰다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0100,마음에 들다,KEEP,KEEP,{},R3 스캐너 오탐 가능(드네요는 ㄹ탈락); 문장은 자연스러움
+vocab_b1_0101,약속하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0102,후회하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0103,기대하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0487,감정,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0488,오해,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0489,화해하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0449,축제,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0450,부스,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""전통차 부스는 입구 옆에 있어서 찾기 쉬워요."", ""example_german"": ""Der Stand mit traditionellem Tee ist neben dem Eingang und deshalb leicht zu finden."", ""example_english"": ""The traditional-tea booth is next to the entrance, so it's easy to find.""}",A1 위치 틀을 -아서 -기 쉽다로 B1화
+vocab_a2_0451,체험하다,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""한지 만들기를 체험하려면 먼저 줄을 서야 해요."", ""example_german"": ""Wenn man Hanji-Papierherstellung ausprobieren will, muss man sich zuerst anstellen."", ""example_english"": ""To try making hanji paper, you have to line up first.""}","'체험하기 전에 줄을 서요'는 어색, 조건 구문으로 교정"
+vocab_a2_0452,줄서다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0453,안내원,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""안내원에게 물어보면 스탬프 위치를 알려 줘요."", ""example_german"": ""Wenn man den Guide fragt, sagt er einem, wo es den Stempel gibt."", ""example_english"": ""If you ask the guide, they'll tell you where to get the stamp.""}","gloss Betreuer는 부정확(Guide/Infoperson 권장, gloss 변경 제외); 예문은 조건절로 B1화"
+vocab_a2_0454,무료시식,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""무료시식은 한 사람당 한 개만 드릴 수 있어요."", ""example_german"": ""Pro Person können wir nur eine Kostprobe geben."", ""example_english"": ""We can only give one free sample per person.""}",A1 N은 N이에요 틀 + DE 어색 교정
+vocab_a2_0455,홍보물,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상 재배치; 예문 KO 해요체 vs DE Sie 명령 어긋남"
+vocab_a2_0456,스탬프,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0457,운영시간,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""부스 운영시간이 여섯 시까지라서 서둘러야 해요."", ""example_german"": ""Die Öffnungszeit des Stands geht bis sechs Uhr, deshalb müssen wir uns beeilen."", ""example_english"": ""The booth's opening hours run until six, so we need to hurry.""}",이유+의무 표현으로 B1화
+vocab_a2_0458,현장접수,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0459,자원봉사자,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0460,체험권,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0004,환경,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0018,과정,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0031,준비하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0034,발전하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0042,집중하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0077,다이어트,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0078,명상,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0079,식단,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 6급 어휘, C1 이상 후보(실용어면 C1)"
+vocab_b1_0088,가능성,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0089,한계,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0152,환자,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""감기가 유행이라서 병원에 환자가 많아요."", ""example_german"": ""Gerade geht eine Erkältungswelle um, deshalb sind im Krankenhaus viele Patienten."", ""example_english"": ""Colds are going around, so the hospital has lots of patients.""}","3어절 단문 B1화, DE 이중형 제거"
+vocab_b1_0153,주사,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""감기가 심해서 병원에서 주사를 맞았어요."", ""example_german"": ""Meine Erkältung war schlimm, deshalb bekam ich beim Arzt eine Spritze."", ""example_english"": ""My cold was bad, so I got a shot at the doctor's.""}","2어절은 최소 3어절 미달, 이유절 추가"
+vocab_b1_0154,처방전,REWRITE_TO_LEVEL+FIX_DE,ACCEPT,"{""example_korean"": ""진찰을 받은 후에 의사가 처방전을 써 줬어요."", ""example_german"": ""Nach der Untersuchung hat mir der Arzt ein Rezept ausgestellt."", ""example_english"": ""After the exam, the doctor wrote me a prescription.""}",DE 이중형 제거 + -(으)ㄴ 후에로 B1화
+vocab_b1_0155,치료하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""이가 너무 아파서 빨리 치료해야 해요."", ""example_german"": ""Mein Zahn tut so weh, dass er schnell behandelt werden muss."", ""example_english"": ""My tooth hurts so much that I need to get it treated soon.""}",3어절 단문 B1화
+vocab_b1_0156,입원하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0157,퇴원하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""의사 선생님이 허락해서 내일 퇴원할 수 있어요."", ""example_german"": ""Weil der Arzt grünes Licht gegeben hat, kann ich morgen entlassen werden."", ""example_english"": ""The doctor gave the okay, so I can be discharged tomorrow.""}",간접화법 -다고 해서로 B1화 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_b1_0158,감기약,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""열이 나서 약국에서 감기약을 샀어요."", ""example_german"": ""Ich hatte Fieber und habe in der Apotheke Erkältungsmittel gekauft."", ""example_english"": ""I had a fever, so I bought cold medicine at the pharmacy.""}",3어절 단문 B1화; DE는 Erkältungsmittel이 자연스러움
+vocab_b1_0159,두통약,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""머리가 너무 아픈데 두통약 있어요?"", ""example_german"": ""Mein Kopf tut so weh. Haben Sie Kopfschmerztabletten?"", ""example_english"": ""My head hurts so much. Do you have any headache medicine?""}",2어절 질문을 -는데 문장으로 B1화
+vocab_b1_0160,진통제,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0161,소화제,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Weil mein Magen verstimmt war, habe ich ein Verdauungsmittel genommen."", ""example_english"": ""My stomach was upset, so I took some digestive medicine.""}","속이 안 좋다=배탈, 인과 -아서 반영"
+vocab_b1_0162,안약,FIX_DE,ACCEPT,"{""example_german"": ""Weil meine Augen trocken sind, nehme ich Augentropfen.""}",-아서 인과 반영
+vocab_b1_0163,다치다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a1_0325,체온계,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0248,관리비,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0249,계약서,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0250,세입자,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 6급 어휘, C1 후보; 재배치 시 예문 DE 이중형(Mieter oder Mieterin)도 손볼 것"
+vocab_b1_0251,입주하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0252,퇴거하다,FIX_DE,ACCEPT,"{""example_german"": ""Ich habe mit dem Vermieter vereinbart, am Tag des Vertragsendes auszuziehen.""}","vermietende Person 우회 제거, '끝나는 날' 반영"
+vocab_b1_0253,연장하다,FIX_DE,ACCEPT,"{""example_german"": ""Nach Rücksprache mit dem Vermieter habe ich die Vertragslaufzeit um ein Jahr verlängert.""}",Vermieterseite 우회 제거
+vocab_b1_0254,수리비,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0255,누수,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 6급 어휘, C1 후보"
+vocab_b1_0256,난방,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0257,부동산,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0258,중개인,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상 재배치; DE gloss 이중형 주의"
+vocab_b1_0259,이삿짐,FIX_EN,ACCEPT,"{""example_english"": ""I sent my moving stuff ahead to the new home in the morning.""}",'first thing in the morning'은 '오전에 먼저'와 의미 어긋남
+vocab_a2_0149,보증금,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0465,선납금,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0466,납부일,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0467,관리비 내역,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0468,계약서 사본,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0469,임대인,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0470,부동산 중개,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0471,공과금 내역,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0472,이사 날짜,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0473,방을 구하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0474,방을 보다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""퇴근한 후에 방을 보러 가기로 했어요."", ""example_german"": ""Ich habe mir vorgenommen, nach Feierabend ein Zimmer zu besichtigen."", ""example_english"": ""I decided to go look at a room after work.""}","A2 -(으)러 가요를 -(으)ㄴ 후에, -기로 하다로 B1화"
+vocab_a2_0475,옵션,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0476,반려동물,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0392,사고 접수,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0393,보장 범위,KEEP,KEEP,{},gloss Leistungsrahmen보다 Leistungsumfang가 자연스러움(gloss 변경 제외)
+vocab_b1_0394,내가 내는 금액,NEEDS_JIN,KEEP,{},표제어가 비원어민 조어(자기부담금/본인 부담금이 자연); 예문은 무난
+vocab_b1_0395,진단서,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0396,보험금,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0397,보험이 안 되는 경우,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0398,청구 서류,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0399,보험 회사 직원,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0400,보상 심사,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0401,사고 경위,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0402,보험에 더 넣은 내용,NEEDS_JIN,KEEP,{},표제어가 어색한 풀이(특약/추가 보장이 자연); 대체 여부 결정 필요
+vocab_b1_0403,돈을 늦게 받다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0437,분실물,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Im Stationsbüro habe ich nach Fundsachen aus der U-Bahn gefragt."", ""example_english"": ""I asked the station office about lost items on the subway.""}","'지하철' 누락 보완, 복수 처리"
+vocab_a2_0438,습득하다,KEEP,KEEP,{},gloss finden은 '주워서 보관'과 차이(gloss 변경 제외)
+vocab_a2_0439,보관함,KEEP,KEEP,{},gloss Aufbewahrung/holding desk보다 보관함=Fach/locker가 정확(gloss 변경 제외)
+vocab_a2_0440,신분증,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0441,찾아가다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0442,신고하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0443,안내데스크,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0444,소지품,FIX_DE,ACCEPT,"{""example_german"": ""Wenn man seinen Namen auf die persönlichen Sachen schreibt, findet man sie leichter.""}",Habseligkeiten은 고어투
+vocab_a2_0445,라벨,FIX_DE,ACCEPT,"{""example_german"": ""Ich habe meine Telefonnummer auf das Etikett innen in der Tasche geschrieben.""}","썼어요(행위) 반영, 전화번호 누락 보완"
+vocab_a2_0446,수령인,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_a2_0447,보관기간,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Nach der Aufbewahrungsfrist wird der Gegenstand weitergegeben, heißt es."", ""example_english"": ""They say the item gets moved after the holding period.""}",-ㄴ대요 전언 누락 보완
+vocab_a2_0448,확인서,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 어휘, B2 이상으로 재배치 검토(일상어라 B2 후보)"
+vocab_b1_0104,광고,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0105,방송,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0106,뉴스,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""아침마다 뉴스를 보면서 커피를 마셔요."", ""example_german"": ""Jeden Morgen schaue ich Nachrichten und trinke dabei Kaffee."", ""example_english"": ""Every morning I watch the news while drinking coffee.""}",3어절 단문을 -(으)면서로 B1화
+vocab_b1_0107,배우,REWRITE_TO_LEVEL+FIX_DE,ACCEPT,"{""example_korean"": ""제가 좋아하는 배우가 나와서 그 드라마를 봐요."", ""example_german"": ""Ich schaue die Serie, weil mein Lieblingsschauspieler mitspielt."", ""example_english"": ""I watch that drama because my favorite actor is in it.""}","맥락 보완, DE 이중형 제거"
+vocab_b1_0108,공연,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""친구가 표를 구해 줘서 주말에 공연을 보러 가요."", ""example_german"": ""Ein Freund hat Karten besorgt, deshalb gehe ich am Wochenende zu einer Aufführung."", ""example_english"": ""A friend got me tickets, so I'm going to see a show this weekend.""}",-아서 이유절로 B1화
+vocab_b1_0109,무대,REWRITE_TO_LEVEL+FIX_DE,ACCEPT,"{""example_korean"": ""불이 꺼지고 나서 가수가 무대에 올라갔어요."", ""example_german"": ""Nachdem das Licht ausgegangen war, ging der Sänger auf die Bühne."", ""example_english"": ""After the lights went out, the singer went up on stage.""}","3어절 단문을 -고 나서로 B1화, DE 이중형 제거"
+vocab_b1_0110,문학,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""한국 문학에 관심이 생겨서 책을 읽기 시작했어요."", ""example_german"": ""Ich habe Interesse an koreanischer Literatur bekommen und angefangen, Bücher zu lesen."", ""example_english"": ""I got interested in Korean literature and started reading books.""}",A2 관심이 있다를 B1 변화 표현으로
+vocab_b1_0111,전통,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""이 마을은 오랫동안 전통을 지켜 왔어요."", ""example_german"": ""Dieses Dorf bewahrt seine Tradition seit langer Zeit."", ""example_english"": ""This village has kept its traditions for a long time.""}",-아/어 오다로 B1화
+vocab_b1_0112,유행,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""이 노래가 유행하면서 가수도 유명해졌어요."", ""example_german"": ""Seit dieses Lied angesagt ist, ist auch der Sänger bekannt geworden."", ""example_english"": ""As this song caught on, the singer became famous too.""}","-(으)면서, -아/어지다로 B1화"
+vocab_b1_0113,미술관,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""미술관에 가려면 어느 역에서 내려야 해요?"", ""example_german"": ""An welcher Station muss ich aussteigen, um zum Kunstmuseum zu kommen?"", ""example_english"": ""Which station should I get off at to go to the art museum?""}",3어절 A1 질문을 -(으)려면 -아/어야 하다로 B1화
+vocab_b1_0114,박물관,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""박물관은 월요일에 쉬는데 화요일에 같이 갈까요?"", ""example_german"": ""Das Museum ist montags zu. Wollen wir am Dienstag zusammen hingehen?"", ""example_english"": ""The museum is closed on Mondays, so should we go together on Tuesday?""}",3어절 단문을 -는데로 B1화
+vocab_b1_0115,기념품,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""여행 기념품을 사려는데 어디에서 팔아요?"", ""example_german"": ""Ich möchte Reisesouvenirs kaufen. Wo werden die verkauft?"", ""example_english"": ""I'd like to buy a travel souvenir. Where do they sell them?""}",3어절 질문을 -(으)려는데로 B1화
+vocab_b1_0128,지폐,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""자판기를 쓰려고 지폐를 동전으로 바꿨어요."", ""example_german"": ""Für den Automaten habe ich den Geldschein in Münzen gewechselt."", ""example_english"": ""I changed the bill into coins to use the vending machine.""}",3어절 단문에 목적 -(으)려고 추가
+vocab_b1_0129,동전,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""주차비를 내려는데 동전이 하나도 없어요."", ""example_german"": ""Ich will die Parkgebühr bezahlen, habe aber keine einzige Münze."", ""example_english"": ""I am paying for parking, but I have no coins at all.""}",3어절 단문을 -(으)려는데로 B1화
+vocab_b1_0130,환율,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0131,공과금,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""월급을 받으면 먼저 공과금을 내요."", ""example_german"": ""Wenn ich mein Gehalt bekomme, bezahle ich zuerst die Nebenkosten."", ""example_english"": ""When I get paid, I pay the utility bills first.""}",3어절 단문을 -(으)면으로 B1화
+vocab_b1_0132,벌금,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""아무 데나 주차했다가 벌금을 냈어요."", ""example_german"": ""Ich habe irgendwo geparkt und musste dafür ein Bußgeld zahlen."", ""example_english"": ""I parked just anywhere and ended up paying a fine.""}",-았/었다가로 B1화
+vocab_b1_0133,예금,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""여행을 가려고 매달 조금씩 예금하고 있어요."", ""example_german"": ""Für eine Reise lege ich jeden Monat etwas Geld auf mein Sparkonto."", ""example_english"": ""I'm putting a little money into savings every month for a trip.""}",A2 존재문을 목적절로 B1화
+vocab_b1_0134,생활비,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""서울은 생활비가 많이 들어서 아껴 써야 해요."", ""example_german"": ""In Seoul sind die Lebenshaltungskosten hoch, deshalb muss man sparsam sein."", ""example_english"": ""Living costs in Seoul are high, so you have to be thrifty.""}",이유+의무로 B1화
+vocab_b1_0135,식비,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0136,입장료,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""입장료에 음성 안내도 포함되어 있나요?"", ""example_german"": ""Ist im Eintrittspreis auch ein Audioguide enthalten?"", ""example_english"": ""Does the admission fee include an audio guide?""}","2어절 질문은 최소 어절 미달, 포함 표현으로 B1화"
+vocab_b1_0137,지불,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""현금 말고 카드로 지불해도 괜찮을까요?"", ""example_german"": ""Kann ich statt bar auch mit Karte bezahlen?"", ""example_english"": ""Would it be okay to pay by card instead of cash?""}",3어절 질문을 완곡 허락 요청으로 B1화
+vocab_b1_0138,거스름돈,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""거스름돈을 받고 나서 금액이 맞는지 확인했어요."", ""example_german"": ""Nachdem ich das Wechselgeld bekommen hatte, habe ich geprüft, ob der Betrag stimmt."", ""example_english"": ""After getting my change, I checked that the amount was right.""}","2어절은 최소 어절 미달, -고 나서/-는지로 B1화"
+vocab_b1_0139,신용카드,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""지금 현금이 없어서 신용카드로 계산할게요."", ""example_german"": ""Ich habe kein Bargeld, also zahle ich mit Kreditkarte."", ""example_english"": ""I have no cash, so I'll pay by credit card.""}",2어절 단문을 -아서 복문으로
+vocab_a1_0344,초인종,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_a1_0345,복도,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""복도에 신발을 두면 다른 사람이 지나가기 불편해요."", ""example_german"": ""Wenn Schuhe im Flur stehen, können andere schlecht vorbei."", ""example_english"": ""If shoes are left in the hallway, it's hard for others to get by.""}",3어절 금지문을 -(으)면 조건문으로
+vocab_a1_0346,이웃집,KEEP,KEEP,{},
+vocab_a1_0347,층수,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급: B2 이동 권장. 예문 '층수는 다섯 층'도 어색하니 이동 시 재작성
+vocab_a1_0348,분리배출,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_a1_0349,문패,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_a1_0350,공동현관,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""공동현관 비밀번호가 바뀌어서 이웃에게 물어봤어요."", ""example_german"": ""Das Passwort am Hauseingang hat sich geändert, also fragte ich die Nachbarn."", ""example_english"": ""The entrance password changed, so I asked a neighbor.""}",3어절 단문을 -아서 복문으로
+vocab_a1_0351,층간소음,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 6급: B2~C1 이동 권장
+vocab_a1_0352,택배함,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""택배함에 비밀번호를 넣으면 문이 열려요."", ""example_german"": ""Wenn man das Passwort in den Paketkasten eingibt, geht die Tür auf."", ""example_english"": ""When you enter the password in the parcel locker, the door opens.""}",3어절 단문을 -(으)면 복문으로. EN 전치사 on 오류도 해소
+vocab_a1_0353,공지문,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""공지문을 읽어 보니 내일 엘리베이터를 고쳐요."", ""example_german"": ""Ich habe den Aushang gelesen, morgen wird der Aufzug repariert."", ""example_english"": ""I read the notice, and the elevator is getting fixed tomorrow.""}",3어절 존재문을 -아 보니·-ㄴ대요(간접화법) 복문으로 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_a1_0354,무단주차,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_a1_0355,이웃 인사,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""엘리베이터에서 이웃 인사를 나누면 기분이 좋아져요."", ""example_german"": ""Ein Gruß an die Nachbarn im Aufzug macht gute Laune."", ""example_english"": ""Exchanging greetings with neighbors in the elevator puts me in a good mood.""}",'이웃 인사를 했어요' 어색 + 단문; 연어 '인사를 나누다'와 -(으)면으로
+vocab_b1_0428,학부모 면담,KEEP,KEEP,{},
+vocab_b1_0429,알림장,FIX_EN,ACCEPT,"{""example_english"": ""I list what to bring in the home note.""}",EN이 KO 4어절 대비 15단어로 R4 초과; 간결화
+vocab_b1_0430,상담 시간,KEEP,KEEP,{},
+vocab_b1_0431,학습 태도,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 6급: B2~C1 이동 권장
+vocab_b1_0432,보충 수업,KEEP,KEEP,{},
+vocab_b1_0433,가정 통신,KEEP,KEEP,{},
+vocab_b1_0434,참관 수업,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 6급: B2~C1 이동 권장
+vocab_b1_0435,생활 기록,KEEP,KEEP,{},
+vocab_b1_0436,준비물 분담,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 6급: B2~C1 이동 권장
+vocab_b1_0437,하원 시간,KEEP,KEEP,{},
+vocab_b1_0438,담임 선생님,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""담임 선생님께 상담 연기를 부탁드렸어요."", ""example_german"": ""Ich habe die Klassenleitung um Verschiebung des Gesprächs gebeten."", ""example_english"": ""I asked the homeroom teacher to postpone the meeting.""}",정중히(NIKL 5급) 제거; 연기 대상(상담) 누락 보완
+vocab_b1_0439,동의서,KEEP,KEEP,{},
+vocab_a2_0425,시급,KEEP,KEEP,{},
+vocab_a2_0426,근무표,KEEP,KEEP,{},
+vocab_a2_0427,야간수당,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_a2_0428,휴게시간,KEEP,KEEP,{},
+vocab_a2_0429,인수인계,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 6급: B2~C1 이동 권장
+vocab_a2_0430,알바생,KEEP,KEEP,{},
+vocab_a2_0431,주휴수당,KEEP,KEEP,{},
+vocab_a2_0432,근로계약,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_a2_0433,교대,KEEP,KEEP,{},
+vocab_a2_0434,점장,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""점장님께 휴가를 미리 말씀드렸어요."", ""example_german"": ""Ich habe der Filialleitung vorab wegen meines Urlaubs Bescheid gesagt."", ""example_english"": ""I told the store manager about my leave beforehand.""}",윗사람에게는 '말씀드리다'
+vocab_a2_0435,마감하다,KEEP,KEEP,{},
+vocab_a2_0436,시급 명세서,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_b1_0332,방문 후기,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_b1_0333,실수 목록,FIX_KO+FIX_EN,ACCEPT,"{""example_korean"": ""실수 목록을 적어 보니 생각보다 짧아서 마음이 놓였어요."", ""example_english"": ""My list of slips was shorter than I thought, which was a relief.""}",안도(NIKL 5급) 제거; EN 'so I exhaled' 부자연
+vocab_b1_0334,감사 메시지,FIX_KO+FIX_EN,ACCEPT,"{""example_korean"": ""감사 메시지는 현우 어머님께 먼저 보냈어요."", ""example_english"": ""I sent the thank-you message to Hyunwoo's mother first.""}",상대 부모님께는 '어머님'
+vocab_b1_0335,오해 풀기,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 6급: B2~C1 이동 권장
+vocab_b1_0336,다음 방문,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Hyunwoo hat als Erster vorgeschlagen, den nächsten Besuch kürzer zu halten."", ""example_english"": ""Hyunwoo was the first to suggest keeping the next visit shorter.""}","DE 어순 부자연, EN 가정법 어색"
+vocab_b1_0337,감정 정리,KEEP,KEEP,{},
+vocab_b1_0338,가족 단톡,KEEP,KEEP,{},
+vocab_b1_0339,잔소리 해석,KEEP,KEEP,{},
+vocab_b1_0340,칭찬 기억,KEEP,KEEP,{},
+vocab_b1_0341,경계 다시 정하다,KEEP,KEEP,{},
+vocab_b1_0342,선물 감사,KEEP,KEEP,{},
+vocab_b1_0343,다음엔 내가,KEEP,KEEP,{},
+vocab_a1_0216,시아버지,FIX_KO+FIX_DE+FIX_EN,REJECT,{},기존 고정 문장 보존. KR·DE·EN 모두 기준 문장 유지.
+vocab_b1_0272,결혼 계획,FIX_DE,ACCEPT,"{""example_german"": ""Als man mich nach unseren Heiratsplänen fragte, sagte ich, wir lernen uns noch in Ruhe kennen.""}",DE 분사구문 쉼표 누락·어색
+vocab_b1_0273,아이 가지다,FIX_KO,ACCEPT,"{""example_korean"": ""아이를 가질 계획을 묻길래 아직 정하지 않았다고 했어요.""}",9어절→8어절
+vocab_b1_0274,월급 이야기,FIX_KO,ACCEPT,"{""example_korean"": ""월급 이야기가 나오자 정확한 금액은 말하기 어렵다고 했어요.""}",9어절→8어절; '말하기 어렵다'가 완곡
+vocab_b1_0275,종교 질문,KEEP,KEEP,{},
+vocab_b1_0276,언제 결혼해요,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""“언제 결혼해요?”라는 질문은 농담처럼 들려도 답이 필요했어요."", ""example_german"": ""„Wann heiratet ihr?“ klang wie ein Scherz, brauchte aber eine Antwort."", ""example_english"": ""“When are you getting married?” sounded like a joke but still needed an answer.""}",인용 표시 없이 문장에 박힘; EN 'When will you marry' 부자연
+vocab_b1_0277,국적 문제,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Wir beschlossen, uns erst die Entscheidungen des anderen anzuhören und dann über die Staatsangehörigkeit zu sprechen."", ""example_english"": ""We agreed to hear each other's choices first and then talk about the citizenship issue.""}",서로의 '선택'; 'Wünsche aller Beteiligten'은 의미 추가
+vocab_b1_0278,부모 허락,FIX_KO,ACCEPT,"{""example_korean"": ""결혼에 부모 허락이 필요한지는 사람마다 생각이 달라요.""}",9어절→7어절
+vocab_b1_0279,돌려 말하기,FIX_DE,ACCEPT,"{""example_german"": ""Statt direkt abzulehnen, hat Hyunwoo es zuerst durch die Blume gesagt.""}",'umschrieb'는 부자연; 관용구 durch die Blume
+vocab_b1_0280,화제 돌리기,KEEP,KEEP,{},
+vocab_b1_0281,웃고 넘기다,FIX_EN,ACCEPT,"{""example_english"": ""Laughing off the age joke went over well with Grandma.""}",관사 없는 'grandmother'
+vocab_b1_0282,솔직한 선,KEEP,KEEP,{},
+vocab_b1_0283,다음에 말씀드릴게요,KEEP,KEEP,{},
+vocab_a2_0280,분위기 파악,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_a2_0353,반말 전환,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_a2_0354,존댓말 유지,KEEP,KEEP,{},
+vocab_a2_0355,말실수,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 6급: B2~C1 이동 권장
+vocab_a2_0356,호칭 연습,KEEP,KEEP,{},
+vocab_a2_0357,편하게 말해요,FIX_KO,ACCEPT,"{""example_korean"": ""“편하게 말해요”라고 하셔도 처음엔 존댓말이 나왔어요.""}",인용 표지 누락
+vocab_a2_0358,아직 어색해요,FIX_KO,ACCEPT,"{""example_korean"": ""“아직 어색해요”라고 하니 동생이 천천히 해 줬어요.""}",'해요라고' 비문. DE는 동생 주어 누락(성별 불명이라 둠)
+vocab_a2_0359,존댓말 버릇,KEEP,KEEP,{},
+vocab_a2_0360,나이 확인,FIX_DE,ACCEPT,"{""example_german"": ""Bevor geklärt war, wer älter ist, habe ich niemanden beim Vornamen genannt.""}",'Altersabgleich' 부자연
+vocab_a2_0361,서로 존댓말,FIX_DE,ACCEPT,"{""example_german"": ""Dass wir am Anfang beide höflich miteinander sprachen, beruhigte mich.""}",DE 추상어 직역
+vocab_a2_0362,말투 맞추기,KEEP,KEEP,{},
+vocab_a2_0363,존댓말 실수,FIX_EN,OPUS_FIX,"{""example_english"": ""When I apologized for the honorific mistake, his father said it was fine.""}",Opus 직접 수정 / 관사 없는 'father'
+vocab_a2_0364,반말 연습,KEEP,KEEP,{},
+vocab_b1_0308,잔을 받다,FIX_EN,OPUS_FIX,"{""example_english"": ""I took the glass with both hands, and his uncle nodded.""}",Opus 직접 수정 / 관사 없는 'uncle'
+vocab_b1_0309,잔을 따르다,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""잔을 따르니 현우가 두 손으로 하라고 알려 줬어요."", ""example_german"": ""Beim Einschenken sagte mir Hyunwoo, ich solle es mit beiden Händen machen."", ""example_english"": ""When I poured the drink, Hyunwoo told me to use both hands.""}",병목 가리기는 관습 불확실; 두 손 예절로 교체. 따르- 어간 유지(R3)
+vocab_b1_0310,건배,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 6급: B2~C1 이동 권장
+vocab_b1_0311,폭음,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 6급: B2~C1 이동 권장
+vocab_b1_0312,대리 운전,FIX_DE,ACCEPT,"{""example_german"": ""Als ich einen Fahrdienst bestellte, hieß es, wir sollten uns keine Sorgen machen.""}",'Ersatzfahrer' 부자연; 글로스는 Fahrdienst
+vocab_b1_0313,술잔 돌리기,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""술잔 돌리기는 깨끗하지 않은 것 같아서 웃으며 거절했어요."", ""example_german"": ""Das Weiterreichen der Gläser lehnte ich lächelnd ab, weil es mir nicht sauber vorkam."", ""example_english"": ""I smiled and declined passing glasses around because it didn't seem clean.""}",위생(NIKL 5급) 제거
+vocab_b1_0314,취하다,KEEP,KEEP,{},
+vocab_b1_0315,분위기 맞추다,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Der Stimmung zuliebe nahm ich nur noch einen Schluck."", ""example_english"": ""To go along with the mood, I had just one more sip.""}",'die Stimmung mitgehen' 비문
+vocab_b1_0316,먼저 따르다,KEEP,KEEP,{},
+vocab_b1_0317,취중진담,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 6급: B2~C1 이동 권장
+vocab_b1_0318,물로 받다,KEEP,KEEP,{},
+vocab_b1_0319,자리 피하다,KEEP,KEEP,{},
+vocab_a1_0224,과일 바구니,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""과일 바구니를 들고 현우 부모님께 인사하러 갔어요."", ""example_german"": ""Mit einem Obstkorb in der Hand ging ich, um Hyunwoos Eltern zu begrüßen."", ""example_english"": ""I went to greet Hyunwoo's parents with a fruit basket in my hands.""}",초인종(NIKL 5급) 제거
+vocab_a1_0225,건강식품,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_a1_0226,과한 선물,KEEP,KEEP,{},
+vocab_a1_0227,작은 정성,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 6급: B2~C1 이동 권장
+vocab_a1_0228,포장,KEEP,KEEP,{},
+vocab_a1_0229,받아 주세요,KEEP,KEEP,{},
+vocab_a1_0230,사양하다,FIX_DE,ACCEPT,"{""example_german"": ""Erst lehnten sie höflich ab, nahmen es aber an.""}",R4: DE가 KO 4어절 대비 길어 간결화
+vocab_a1_0231,빈손,KEEP,KEEP,{},
+vocab_a1_0232,백화점 상품권,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_a1_0233,꽃다발,KEEP,KEEP,{},
+vocab_a1_0234,답례,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 6급: B2~C1 이동 권장
+vocab_a1_0235,감사 인사,KEEP,KEEP,{},
+vocab_b1_0344,단톡 입장,FIX_DE,ACCEPT,"{""example_german"": ""Bei meiner Begrüßung im neuen Gruppenchat habe ich zu viele Sticker geschickt.""}",DE 어순 꼬임
+vocab_b1_0345,읽씹,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Ich antwortete wenigstens kurz, damit es nicht ewig bei „gelesen“ blieb."", ""example_english"": ""I replied briefly so it wouldn't sit on read too long.""}",R4: DE·EN이 KO 5어절 대비 과장
+vocab_b1_0346,공지 확인,FIX_KO,ACCEPT,"{""example_korean"": ""공지 확인을 안 해서 모임 시간을 잘못 알았어요.""}",헷갈리다(NIKL 5급) 제거
+vocab_b1_0347,사진 올리기,KEEP,KEEP,{},
+vocab_b1_0348,읽음 표시,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""읽음 표시가 있어도 바로 답하기 어려울 때가 있어요."", ""example_german"": ""Auch wenn der Gelesen-Haken da ist, kann ich nicht immer sofort antworten."", ""example_english"": ""Even with a read receipt, sometimes I can't reply right away.""}",10어절→8어절. 글로스 Gelesen-Haken 반영
+vocab_b1_0349,전체 알림,KEEP,KEEP,{},
+vocab_b1_0350,이모티콘을 너무 많이 쓰다,KEEP,KEEP,{},
+vocab_b1_0351,존댓말 채팅,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_b1_0352,새벽 메시지,KEEP,KEEP,{},
+vocab_b1_0353,답장을 미루다,KEEP,KEEP,{},
+vocab_b1_0354,나가기 금지,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""단톡에서 나가기 금지라는 농담이 나왔지만 알림은 꺼 뒀어요."", ""example_german"": ""Im Chat scherzte jemand, man dürfe nicht austreten, aber ich schaltete die Benachrichtigungen stumm."", ""example_english"": ""Someone joked that leaving the chat was forbidden, but I muted it.""}","10어절→8어절, 불필요한 '저는' 제거"
+vocab_b1_0355,읽은 척,KEEP,KEEP,{},
+vocab_b1_0356,양쪽 집,FIX_EN,ACCEPT,"{""example_english"": ""We needed a chart dividing the days between both families' homes.""}",EN 어색
+vocab_b1_0357,명절 당번,FIX_DE,ACCEPT,"{""example_german"": ""Beim Feiertagsdienst haben wir diesmal zuerst gemeinsam festgelegt, wer einkaufen geht.""}",'Feiertagsfest' 부자연
+vocab_b1_0358,연휴 근무,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Arbeit an den Feiertagen kam dazwischen, deshalb haben wir die Zugtickets neu gekauft."", ""example_english"": ""Work over the holiday came up, so we bought new train tickets.""}",'끼어서'를 반영; 'Feiertagsarbeit zwang uns'는 의미 추가
+vocab_b1_0359,방문 순서,KEEP,KEEP,{},
+vocab_b1_0360,의견 충돌,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""명절 계획으로 의견 충돌이 생겨 현우가 어머니께 전화드렸어요."", ""example_german"": ""Beim Feiertagsplan gab es eine Meinungsverschiedenheit, deshalb rief Hyunwoo seine Mutter an."", ""example_english"": ""We had a disagreement over the holiday plans, so Hyunwoo called his mother.""}",10어절→8어절
+vocab_b1_0361,하루만 가다,KEEP,KEEP,{},
+vocab_b1_0362,영상 인사,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Bei der Familie, die wir nicht besuchen konnten, ersetzte ein Videogruß die Verbeugung."", ""example_english"": ""For the family we couldn't visit, a video greeting replaced the New Year bow.""}",DE 'Beim Haus' 직역
+vocab_b1_0363,선물 분배,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 6급: B2~C1 이동 권장
+vocab_b1_0364,명절 예산,KEEP,KEEP,{},
+vocab_b1_0365,교통 대란,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_b1_0366,일정표 공유,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_b1_0367,올해는 못 가요,FIX_KO,ACCEPT,"{""example_korean"": ""“올해는 못 가요”라고 미리 말하니 실망이 덜했어요.""}",인용 표지 누락
+vocab_a2_0284,한복 대여,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_b1_0284,취업 비자,FIX_KO,ACCEPT,"{""example_korean"": ""취업 비자가 끝나는 날을 먼저 말해 오해가 줄었어요.""}",만료(고급어) 제거
+vocab_b1_0285,계약직,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_b1_0286,원격 근무,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 6급: B2~C1 이동 권장
+vocab_b1_0287,이직 생각,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_b1_0288,체류 기간,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / NIKL 5급 이상: B2 이동 권장
+vocab_b1_0289,한국어 능력,FIX_KO,ACCEPT,"{""example_korean"": ""한국어 능력을 시험받는 기분은 회사보다 가족 식탁에서 컸어요.""}",9어절→8어절
+vocab_b1_0290,야근,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0291,퇴사,RELEVEL+FIX_DE,ACCEPT,"{""example_german"": ""Als ich sagte, dass ich keine Kündigung vorhabe, hellte sich seine Miene auf.""}",레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 6급: B2 권장. DE 표정 표현 수정
+vocab_b1_0292,연봉 공개,FIX_DE,ACCEPT,"{""example_german"": ""Ich habe mein Gehalt nicht offengelegt, sondern nur eine Spanne genannt.""}",DE 명사화 어색
+vocab_b1_0293,직장 분위기,FIX_DE,ACCEPT,"{""example_german"": ""Als sie nach dem Betriebsklima fragten, sagte ich, meine Kollegen seien nett.""}",성별 이중형 제거
+vocab_b1_0294,통역 없이,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0295,안정적으로,RELEVEL,KEEP,{},"레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장. gloss geregelt는 부정확, stabil/dauerhaft 권장"
+vocab_a2_0329,싸 주다,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Als wir gehen wollten, haben sie uns Beilagen eingepackt, und meine Tasche wurde schwer."", ""example_english"": ""As we were leaving, they packed us some side dishes, and my bag got heavy.""}",가려는데·우리에게 누락 보완
+vocab_a2_0330,밀폐 용기,RELEVEL+FIX_DE,ACCEPT,"{""example_german"": ""Ich hatte drei Frischhaltedosen dabei und war im Bus vorsichtig.""}",레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장. DE 문장 깨짐
+vocab_a2_0331,김치 국물,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Damit der Kimchi-Saft nicht ausläuft, habe ich die Tüte doppelt genommen."", ""example_english"": ""I double-bagged it in case the kimchi juice leaked.""}",DE는 샐까 봐를 오역(Angst vor Saft)
+vocab_a2_0332,냉동실,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0333,보자기,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0334,비닐봉지,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0335,양손,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장
+vocab_a2_0336,냉동 보관,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Ich klebte einen Zettel mit der Aufschrift „Tiefkühllagerung“ auf den Deckel."", ""example_english"": ""I stuck a note reading \""freezer storage\"" on the lid.""}",DE 문장 구조 부자연
+vocab_a2_0337,집까지,FIX_KO,ACCEPT,"{""example_korean"": ""집까지 국물 냄새가 나서 현우가 창문을 열었어요."", ""example_german"": ""Bis nach Hause roch es nach Suppe, deshalb hat Hyunwoo das Fenster geöffnet."", ""example_english"": ""The broth smell followed us all the way home, so Hyunwoo opened the window.""}",냄새를 들고 가다는 비문
+vocab_a2_0338,가방이 무겁다,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Als ich sagte, die Tasche sei schwer, trug mein Vater sie bis zum Auto."", ""example_english"": ""When I said the bag was heavy, my father carried it to the car.""}",관사·소유 보완
+vocab_a2_0339,국물 새다,FIX_KO,ACCEPT,"{""example_korean"": ""국물 새지 않게 뚜껑을 두 번 확인했어요."", ""example_german"": ""Damit keine Brühe ausläuft, habe ich den Deckel zweimal geprüft."", ""example_english"": ""I checked the lid twice so the broth wouldn't leak.""}",표제어 형태 유지. gloss Saft auslaufen 부정확(Brühe)
+vocab_a2_0340,반찬 봉투,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0305,놀리다,FIX_KO,ACCEPT,"{""example_korean"": ""누가 내 발음을 놀리면 그냥 웃고 넘기면 돼요."", ""example_german"": ""Wenn mich jemand wegen meiner Aussprache aufzieht, kann ich einfach darüber lachen."", ""example_english"": ""If someone teases me about my pronunciation, I can just laugh it off.""}",표제어 stem(놀리) 포함하도록 수정
+vocab_a2_0306,편들다,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 6급: B2 이상 권장. 예문도 표제어 형태(편을 들다)와 분리됨
+vocab_a2_0307,별명,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0308,게임 한 판,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장
+vocab_a2_0309,비밀 보장,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0310,맞장구,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 6급: B2 권장
+vocab_a2_0311,통역 눈짓,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급 조어(비관용): B2 권장 또는 삭제 검토
+vocab_a2_0312,같이 웃다,FIX_DE,ACCEPT,"{""example_german"": ""Wenn man zusammen lacht, sind Fehler bei der Höflichkeitsform bald vergessen.""}",Höflichkeitsfehler는 조어
+vocab_a2_0313,동생 편,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Wenn ich zu meinem jüngeren Geschwister halte, wirft Hyunwoo mir einen schiefen Blick zu."", ""example_english"": ""If I take the younger one's side, Hyunwoo gives me the side-eye.""}",schielen 오역(눈을 흘기다). EN 문법 오류 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_a2_0314,단톡방,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Kaum war ich im Gruppenchat, regnete es Sticker."", ""example_english"": ""As soon as I joined the group chat, stickers poured in.""}",KO에 가족 없음. gloss Familienchat 부정확(Gruppenchat)
+vocab_a2_0315,남은 반찬,FIX_KO,ACCEPT,"{""example_korean"": ""남은 반찬을 두 봉투에 나눠 담아서 들고 왔어요."", ""example_german"": ""Ich habe die übrig gebliebenen Beilagen auf zwei Tüten verteilt und mitgebracht."", ""example_english"": ""I split the leftover side dishes into two bags and brought them along.""}",양손(5급) 제거
+vocab_a2_0316,반말 실수,FIX_DE+FIX_EN,OPUS_FIX,"{""example_german"": ""Als mir versehentlich ein Du herausrutschte, freute sich meine kleine Schwester noch mehr."", ""example_english"": ""After I slipped into casual speech, my younger sister was even happier about it.""}",Opus 직접 수정 / 좋아했어요의 대상은 나가 아니라 상황
+vocab_a1_0284,처남,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""처남이 엘리베이터에서 먼저 손을 흔들어 줘서 마음이 편해졌어요."", ""example_german"": ""Mein Schwager hat mir im Aufzug zuerst zugewinkt, das hat mich beruhigt."", ""example_english"": ""My wife's brother waved at me first in the elevator, which put me at ease.""}",기본 N이 V 틀을 -아서로 확장
+vocab_a1_0285,처제,FIX_DE,ACCEPT,"{""example_german"": ""Meine Schwägerin sagte ein Wort auf Deutsch, und die Stimmung lockerte sich.""}",jüngere Schwägerin 어색
+vocab_a1_0286,시누이,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 6급: B2 권장
+vocab_a1_0287,시동생,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 6급: B2 권장
+vocab_a1_0288,형부,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장
+vocab_a1_0289,올케,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Meine Schwägerin deutete in der Küche mit einem Blick auf das Wasserglas.""}",눈짓 표현 자연화 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_a1_0290,막내,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a1_0291,맏이,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장
+vocab_a1_0292,동생이에요,FIX_KO,ACCEPT,"{""example_korean"": ""저분은 남편의 동생이에요. 악수를 해도 될까요?"", ""example_german"": ""Das ist der jüngere Bruder meines Mannes. Darf ich ihm die Hand geben?"", ""example_english"": ""That is my husband's younger brother. Is it okay to shake his hand?""}",표제어(동생이에요) 미포함 수정. gloss의 oder 이중형 부적절
+vocab_a1_0293,친해지다,FIX_KO,OPUS_FIX,"{""example_korean"": ""같이 게임을 하다 보니 금방 친해졌어요."", ""example_german"": ""Beim gemeinsamen Spielen haben wir uns schnell angefreundet."", ""example_english"": ""Playing a game together, we quickly became friends.""}","Opus 직접 수정 / 표제어 stem 포함, 판(5급) 회피"
+vocab_a1_0294,장난,FIX_EN,ACCEPT,"{""example_english"": ""They imitated my pronunciation as a joke, and we laughed together.""}",EN이 따라 해서 누락
+vocab_a1_0295,단체 사진,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0320,방 배정,FIX_KO,ACCEPT,"{""example_korean"": ""방 배정이 따로라서 마음이 놓이면서도 서운했어요."", ""example_german"": ""Dass wir getrennte Zimmer bekamen, war eine Erleichterung und machte mich zugleich ein bisschen traurig.""}",안도(고등급) 회피
+vocab_b1_0321,이성 친구,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""이성 친구와 여행을 간다니까 친구가 숙소부터 물었어요."", ""example_german"": ""Als ich erzählte, dass ich mit einem Freund verreise, fragte meine Freundin sofort nach der Unterkunft."", ""example_english"": ""I mentioned traveling with a friend of the opposite sex, and my friend asked about lodging first.""}","9어절 초과 축소. DE는 이성 뉘앙스 불가, gloss 서술형 부적절(Jin 확인 권장) 최종 본문에 검증 중 조정한 문구를 반영."
+vocab_b1_0322,문 열어 두다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0323,잠자리 예절,FIX_KO,ACCEPT,"{""example_korean"": ""밤에 통화 소리를 낮추는 것이 잠자리 예절이에요."", ""example_german"": ""Nachts beim Telefonieren leiser zu sprechen, gehört zum guten Ton bei der Nachtruhe."", ""example_english"": ""Lowering your voice on phone calls at night is part of bedtime etiquette.""}",9어절 초과. gloss Schlafmanieren 부자연
+vocab_b1_0324,이불 개다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0325,코골이 사과,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0326,발소리를 죽이다,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Aus Sorge, die Familie zu wecken, bin ich ganz leise gegangen."", ""example_english"": ""Afraid of waking the family, I walked as quietly as I could.""}",번역투 완화
+vocab_b1_0327,불 끄기,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0328,다용도 공간,FIX_KO,ACCEPT,"{""example_korean"": ""다용도 공간이라서 낮에는 거실로, 밤에는 침실로 써요."", ""example_german"": ""Weil es ein Mehrzweckraum ist, nutze ich ihn tagsüber als Wohnzimmer und nachts als Schlafzimmer."", ""example_english"": ""It's a multi-purpose space, a living room by day and a bedroom at night.""}",표제어 미포함 수정 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_b1_0329,잠옷 대신,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0330,방문 두드리다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0331,같이 자면,FIX_KO,ACCEPT,"{""example_korean"": ""같이 자면 불편할 것 같아서 방을 따로 잡았어요."", ""example_german"": ""Zusammen zu schlafen wäre uns unangenehm gewesen, deshalb haben wir getrennte Zimmer genommen."", ""example_english"": ""We got separate rooms because sharing one seemed uncomfortable.""}","9어절 초과 축소. 등급 공란, 표제어가 절 형태라 점검 필요"
+vocab_b1_0296,통역을 맡다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0297,요약해서 전하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0298,그대로 옮기다,FIX_KO,ACCEPT,"{""example_korean"": ""농담을 그대로 옮기면 분위기가 깨질 수 있어요."", ""example_german"": ""Wenn man einen Witz wörtlich überträgt, kann die Stimmung kippen."", ""example_english"": ""If you translate a joke word for word, the mood can fall flat.""}",-면 ~뻔했어요 시제 비문 수정
+vocab_b1_0299,뉘앙스,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장
+vocab_b1_0300,빠뜨리다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0301,끼어들다,FIX_DE,ACCEPT,"{""example_german"": ""Als ich mich ins Gespräch einschaltete und selbst einen Satz sagte, klatschten sie.""}",einmischen은 부정적 뉘앙스 과함(gloss도 동일)
+vocab_b1_0302,천천히 말해 주세요,FIX_KO,OPUS_FIX,"{""example_korean"": ""“천천히 말해 주세요”라고 하니까 말이 느려졌어요."", ""example_german"": ""Als ich sagte: „Bitte sprechen Sie langsam“, wurde langsamer gesprochen."", ""example_english"": ""When I said, “Please speak slowly,” they slowed down.""}",Opus 직접 수정 / 9어절 초과·인용 불명확. 표제어 그대로 사용
+vocab_b1_0303,다시 확인하다,FIX_KO,ACCEPT,"{""example_korean"": ""숫자와 날짜는 다시 확인하고 나서 전했어요.""}",표제어 stem 포함
+vocab_b1_0304,오역,FIX_EN,OPUS_FIX,"{""example_english"": ""When I corrected the mistranslation, his father actually thanked me.""}",Opus 직접 수정 / EN 관사
+vocab_b1_0305,눈치 보다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0306,대충 하다,FIX_KO,ACCEPT,"{""example_korean"": ""대충 하지 말라고 현우가 작은 소리로 말했어요."", ""example_german"": ""Hyunwoo sagte mir leise, ich solle es nicht so oberflächlich machen."", ""example_english"": ""Hyunwoo told me quietly not to do it halfheartedly.""}","귓속말로 했어요 비문, 귓속말 고등급"
+vocab_b1_0307,직접 대답하다,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0275,유창하다,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Auch wenn man nicht fließend spricht, kommt man mit langsamem Sprechen weiter."", ""example_english"": ""Even if you're not fluent, speaking slowly gets your point across.""}",DE 직역투 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_a2_0365,요금제,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 6급: B2 권장
+vocab_a2_0366,데이터량,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""이번 달 데이터량을 다 써서 인터넷이 느려졌어요."", ""example_german"": ""Ich habe mein Datenvolumen für diesen Monat aufgebraucht, deshalb ist das Internet langsam geworden."", ""example_english"": ""I used up this month's data allowance, so the internet got slow.""}","끝났어요는 부자연, 인과 문장으로"
+vocab_a2_0367,무제한,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""주말에는 데이터가 무제한이라서 걱정 없이 영상을 봐요."", ""example_german"": ""Am Wochenende ist das Datenvolumen unbegrenzt, also schaue ich ohne Sorge Videos."", ""example_english"": ""Data is unlimited on weekends, so I watch videos without worrying.""}",A2 단문을 -아서로 확장
+vocab_a2_0368,약정,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""약정이 십이월에 끝나면 다른 곳으로 바꿀까 해요."", ""example_german"": ""Wenn meine Vertragslaufzeit im Dezember endet, überlege ich, zu einem anderen Anbieter zu wechseln."", ""example_english"": ""When my contract term ends in December, I am thinking of switching to another provider.""}","-(으)면, -(으)ㄹ까 하다"
+vocab_a2_0369,위약금,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 6급: B2 권장
+vocab_a2_0370,로밍,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_a2_0371,부가서비스,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 6급: B2 권장
+vocab_a2_0372,청구서,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장
+vocab_a2_0373,자동이체,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 6급: B2 권장
+vocab_a2_0374,고객센터,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""고객센터에 전화했더니 직원이 요금을 확인해 줬어요."", ""example_german"": ""Als ich beim Kundenservice anrief, hat ein Mitarbeiter die Gebühren für mich geprüft."", ""example_english"": ""When I called customer service, a staff member checked the charges for me.""}",3어절 단문을 -았더니로 확장
+vocab_a2_0375,개통하다,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장
+vocab_a2_0376,데이터 충전,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장
+vocab_b1_0440,고장 부위,FIX_EN,ACCEPT,"{""example_english"": ""I took three photos of the faulty part.""}",EN 직역
+vocab_b1_0441,부품 교체,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0442,출장 수리,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0443,무상 기간,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장
+vocab_b1_0444,점검 결과,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 6급: B2 권장
+vocab_b1_0445,재방문,FIX_DE,ACCEPT,"{""example_german"": ""Weil das Teil fehlt, habe ich einen zweiten Termin vereinbart.""}",Zweitbesuch 부자연
+vocab_b1_0446,임시 조치,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 6급: B2 권장
+vocab_b1_0447,견적 변경,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장. gloss Kostenvoranschlagsänderung 부자연
+vocab_b1_0448,설치 오류,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장
+vocab_b1_0449,A/S 센터,NEEDS_JIN,KEEP,{},"표제어에 로마자(A/S) 포함: TTS·규칙 위반, 서비스센터 등 교체 여부 결정 필요"
+vocab_b1_0450,수리 완료증,FIX_KO,ACCEPT,"{""example_korean"": ""수리 완료증에 교체한 부품이 적혀 있는지 확인했어요."", ""example_german"": ""Ich habe geprüft, ob auf dem Reparaturbeleg das ausgetauschte Teil aufgeführt ist."", ""example_english"": ""I checked whether the repair receipt listed the replaced part.""}",9어절 초과 축소. gloss Fertigstellungsbeleg 부자연
+vocab_b1_0451,재발 방지,FIX_KO,ACCEPT,"{""example_korean"": ""재발 방지를 위해 확인하는 방법을 다시 배웠어요."", ""example_german"": ""Um zu verhindern, dass der Fehler wiederkommt, habe ich die Prüfmethode noch einmal gelernt."", ""example_english"": ""To keep it from happening again, I learned how to check for it once more.""}",9어절 초과. gloss Rückfallschutz 오역
+vocab_b1_0380,공용 선반,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장
+vocab_b1_0381,청소 당번,FIX_EN,ACCEPT,"{""example_english"": ""I am on cleaning duty this week.""}",EN 어색
+vocab_b1_0382,공과금 정산,FIX_EN,ACCEPT,"{""example_english"": ""We settle the utility bills together on Sunday.""}",EN utility split 어색
+vocab_b1_0383,조용한 시간,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0384,손님 사전 알림,NEEDS_JIN,KEEP,{},표제어 자체가 비관용 조어(Gästeankündigung도 부자연). 교체/삭제 검토
+vocab_b1_0385,냉장고 칸,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Ich lege nur Medikamente in mein Fach im Kühlschrank."", ""example_english"": ""I keep only medicine in my section of the fridge.""}",약=Medikamente. on the shelf 오류
+vocab_b1_0386,빨래 순서,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Die Reihenfolge fürs Wäschewaschen habe ich als Tabelle aufgehängt."", ""example_english"": ""I put up a chart of the laundry order.""}",Waschreihenfolge 조어
+vocab_b1_0387,공용 세제,FIX_DE,ACCEPT,"{""example_german"": ""Wenn das gemeinsame Waschmittel leer ist, kaufen wir es zusammen.""}",Gemeinschaftsreiniger 부자연. gloss도 Waschmittel 권장
+vocab_b1_0388,문 닫힘,NEEDS_JIN,KEEP,{},표제어가 안내방송식 명사형이라 자연스러운 문장 불가(문을 닫다로 교체 검토)
+vocab_b1_0389,생활 리듬,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0390,공동 구매,FIX_DE,ACCEPT,"{""example_german"": ""Wir haben das Toilettenpapier gemeinsam eingekauft und so günstiger bekommen.""}",Sammelkauf 부자연
+vocab_b1_0391,서운한 점,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Wenn mich etwas gekränkt hat, sage ich es nicht sofort, sondern erst abends."", ""example_english"": ""If something hurt my feelings, I don't bring it up right away, but in the evening.""}",Kränkung 과함. gloss도 완화 권장
+vocab_b1_0176,모임,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""오늘 저녁에 모임이 있어서 일찍 퇴근해야 해요."", ""example_german"": ""Heute Abend habe ich ein Treffen, deshalb muss ich früher Feierabend machen."", ""example_english"": ""I have a get-together this evening, so I need to leave work early.""}",4어절 단문 확장
+vocab_b1_0177,초대하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""친구를 집에 초대하려고 음식을 미리 준비했어요."", ""example_german"": ""Ich habe schon etwas zu essen vorbereitet, weil ich einen Freund zu mir einladen wollte."", ""example_english"": ""I prepared food in advance because I wanted to invite a friend over.""}","3어절 단문 확장, 우회 표현 제거"
+vocab_b1_0178,집들이,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""새집으로 이사해서 토요일에 집들이를 해요."", ""example_german"": ""Wir sind umgezogen und machen am Samstag eine Einweihungsfeier."", ""example_english"": ""We moved, so we are having a housewarming party on Saturday.""}",3어절 단문 확장
+vocab_b1_0179,돌잔치,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""조카 돌잔치에 갔는데 사람이 정말 많았어요."", ""example_german"": ""Ich war auf dem ersten Geburtstagsfest meiner Nichte, da waren wirklich viele Leute."", ""example_english"": ""I went to my niece's first birthday party, and there were a lot of people.""}","3어절 단문, -는데로 확장"
+vocab_b1_0180,송별회,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""부장님 송별회가 금요일이라서 모두 선물을 준비했어요."", ""example_german"": ""Die Abschiedsfeier für unseren Abteilungsleiter ist am Freitag, deshalb haben alle ein Geschenk vorbereitet."", ""example_english"": ""Since the department head's farewell party is on Friday, everyone prepared a gift.""}","3어절 단문, 우회 표현 제거"
+vocab_b1_0181,결혼식,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""주말에 친구 결혼식에 가려고 새 옷을 샀어요."", ""example_german"": ""Ich habe mir etwas Neues zum Anziehen gekauft, weil ich am Wochenende zur Hochzeit eines Freundes gehe."", ""example_english"": ""I bought new clothes because I am going to a friend's wedding this weekend.""}",3어절 단문 확장
+vocab_b1_0182,결혼기념일,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""오늘이 부모님 결혼기념일이라서 케이크를 사 가요."", ""example_german"": ""Heute ist der Hochzeitstag meiner Eltern, deshalb bringe ich einen Kuchen mit."", ""example_english"": ""Today is my parents' wedding anniversary, so I am bringing a cake.""}",A1형 틀 확장
+vocab_b1_0183,신혼여행,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""신혼여행은 제주도로 가는데 비행기 표를 벌써 샀어요."", ""example_german"": ""Wir fahren in den Flitterwochen nach Jeju und haben die Flugtickets schon gekauft."", ""example_english"": ""We are going to Jeju for our honeymoon, and we have already bought the plane tickets.""}",3어절 단문 확장
+vocab_b1_0184,선물하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""부모님께 꽃을 선물하니 정말 좋아하셨어요."", ""example_german"": ""Als ich meinen Eltern Blumen geschenkt habe, haben sie sich sehr gefreut."", ""example_english"": ""When I gave my parents flowers, they were really happy.""}",3어절 단문. 표제어 stem 포함
+vocab_b1_0185,참석하다,FIX_KO,ACCEPT,"{""example_korean"": ""회의에는 꼭 참석하셔야 해요."", ""example_german"": ""An der Sitzung müssen Sie unbedingt teilnehmen."", ""example_english"": ""You must be sure to attend the meeting.""}",표제어 stem 미포함 수정(참석해 -> 참석하셔야)
+vocab_b1_0186,회비,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""모임 회비는 만 원인데 현금으로 내야 해요."", ""example_german"": ""Der Beitrag für das Treffen beträgt 10.000 Won, und man muss bar zahlen."", ""example_english"": ""The group fee is 10,000 won, and you have to pay in cash.""}",4어절 단문 확장. EN 천 단위 쉼표
+vocab_b1_0187,외식,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""오늘은 가족과 외식하기로 해서 식당을 예약했어요."", ""example_german"": ""Heute gehen wir mit der Familie essen, deshalb habe ich ein Restaurant reserviert."", ""example_english"": ""We decided to eat out with the family today, so I booked a restaurant.""}",4어절 단문 확장
+vocab_b1_0002,문화,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0003,사회,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0010,정치,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0011,경제,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0012,교육,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0014,기술,FIX_DE,ACCEPT,"{""example_german"": ""Die Technologie entwickelt sich echt schnell.""}",Technik -> Technologie
+vocab_b1_0058,영상,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0059,댓글,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장. 답장 -> 답글 연어 점검
+vocab_b1_0060,좋아요,FIX_KO+FIX_DE+FIX_EN,ACCEPT,"{""example_korean"": ""제 사진에 좋아요 좀 눌러 주세요."", ""example_german"": ""Bitte klicken Sie bei meinem Foto auf „Gefällt mir“."", ""example_english"": ""Please give my photo a like.""}","게시물(5급) 회피, DE Like -> Gefällt mir(R1)"
+vocab_b1_0061,팔로워,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0062,게시물,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / 5급: B2 권장
+vocab_b1_0063,업로드하다,FIX_KO,ACCEPT,"{""example_korean"": ""여행 사진을 업로드하려는데 파일이 너무 커요."", ""example_german"": ""Ich will die Reisefotos hochladen, aber die Datei ist zu groß."", ""example_english"": ""I am trying to upload my travel photos, but the file is too big.""}","표제어 stem 포함, -려는데"
+vocab_b1_0064,검색하다,FIX_KO,ACCEPT,"{""example_korean"": ""그건 인터넷에서 검색하면 바로 나와요."", ""example_german"": ""Das finden Sie sofort, wenn Sie im Internet danach suchen."", ""example_english"": ""You will find that right away if you search for it online.""}",표제어 stem 포함
+vocab_b1_0065,다운로드,KEEP,KEEP,{},자연스럽고 레벨 적합
+vocab_b1_0066,공유하다,FIX_KO,REJECT,{},원래 '공유해 주실 수 있어요?'가 부탁 표현으로 더 자연스러움 — 원문 유지
+vocab_b1_0080,균형,KEEP,KEEP,{},
+vocab_b1_0085,영향,KEEP,KEEP,{},
+vocab_b1_0236,기간,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""시험 기간이라서 요즘 도서관에서 늦게까지 공부해요."", ""example_german"": ""Es ist Prüfungszeit, deshalb lerne ich in letzter Zeit bis spät in der Bibliothek."", ""example_english"": ""It's exam period, so lately I've been studying at the library until late.""}",B1 용법으로 재작성
+vocab_b1_0237,순간,KEEP,KEEP,{},
+vocab_b1_0238,평일,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""평일에는 회사에서 일하는데 주말에는 쉬어요."", ""example_german"": ""Werktags arbeite ich in einer Firma, am Wochenende habe ich frei."", ""example_english"": ""I work at a company on weekdays, but I rest on weekends.""}",B1 용법으로 재작성 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_b1_0239,연휴,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""이번 연휴에 여행을 가려고 하는데 같이 갈래요?"", ""example_german"": ""Ich will über die langen Feiertage verreisen, kommst du mit?"", ""example_english"": ""I'm planning a trip over this long holiday. Do you want to come along?""}",B1 용법으로 재작성
+vocab_b1_0240,세월,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""세월이 지나면서 부모님도 나이가 많이 드셨어요."", ""example_german"": ""Mit den Jahren sind meine Eltern viel älter geworden."", ""example_english"": ""As the years have passed, my parents have gotten a lot older.""}",B1 용법으로 재작성
+vocab_b1_0241,태어나다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""저는 서울에서 태어났지만 부산에서 자랐어요."", ""example_german"": ""Ich bin in Seoul geboren, aber in Busan aufgewachsen."", ""example_english"": ""I was born in Seoul, but I grew up in Busan.""}",B1 용법으로 재작성
+vocab_b1_0243,입학하다,KEEP,KEEP,{},
+vocab_b1_0244,어른,KEEP,KEEP,{},
+vocab_b1_0245,노인,KEEP,KEEP,{},
+vocab_b1_0246,미래,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""미래를 위해 매달 월급의 일부를 저축하고 있어요."", ""example_german"": ""Für die Zukunft spare ich jeden Monat einen Teil meines Gehalts."", ""example_english"": ""I'm saving part of my salary every month for the future.""}",B1 용법으로 재작성
+vocab_b1_0247,옛날,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""옛날에는 여기가 시장이었는데 지금은 공원이 됐어요."", ""example_german"": ""Früher war hier ein Markt, aber jetzt ist es ein Park geworden."", ""example_english"": ""This used to be a market, but now it's turned into a park.""}",B1 용법으로 재작성
+vocab_b1_0452,일정 변경,KEEP,KEEP,{},
+vocab_b1_0453,환불 규정,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Ich lese die Regeln zur Rückerstattung in der Buchungsbestätigung noch einmal nach."", ""example_english"": ""I'm rereading the refund policy in the booking confirmation.""}",DE Erstattungsregel 직역투; EN 'on the' 수정
+vocab_b1_0454,수수료 면제,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0455,대체 열차,KEEP,KEEP,{},
+vocab_b1_0456,숙소 이월,FIX_KO,ACCEPT,"{""example_korean"": ""숙소 이월이 되는지 저녁에 답변을 줄 거예요.""}",'답변 달래요'는 '답을 해 달라'는 뜻이라 오역; 표제어 숙소 이월 자체가 부자연스러움 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_b1_0457,탑승 마감,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장; gloss Check-in-Schluss는 탑승 마감과 어긋남(Boarding-Ende)
+vocab_b1_0458,연결편,KEEP,KEEP,{},
+vocab_b1_0459,좌석 재배정,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Die Nachricht zur Neuzuweisung der Sitzplätze kam eine Stunde vor der Abfahrt."", ""example_english"": ""The seat reassignment text arrived an hour before departure.""}",'reseating text' 부자연스러움
+vocab_b1_0460,여행자 보험,KEEP,KEEP,{},
+vocab_b1_0461,출발 지연,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0462,변경 수수료,KEEP,KEEP,{},
+vocab_b1_0463,좌석 확인을 기다리다,KEEP,KEEP,{},표제어가 연어 덩어리지만 예문은 자연스러움
+vocab_a2_0344,좌석 배정,FIX_KO,ACCEPT,"{""example_korean"": ""좌석 배정 때문에 자리가 멀어서 현우와 쪽지로 이야기했어요."", ""example_german"": ""Wegen der Sitzzuweisung saßen wir weit auseinander, also schrieben Hyunwoo und ich Zettel."", ""example_english"": ""Because of the seat assignment we were seated far apart, so Hyunwoo and I passed notes.""}",'배정이 떨어져서' 모호; topic이 Partnerschaft로 잘못 붙음
+vocab_b1_0140,열차,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""열차가 곧 출발하니까 서둘러 타세요."", ""example_german"": ""Der Zug fährt gleich ab, steigen Sie bitte schnell ein."", ""example_english"": ""The train is about to leave, so please hurry and get on.""}",B1 용법으로 재작성
+vocab_b1_0141,대중교통,KEEP,KEEP,{},
+vocab_b1_0142,교통카드,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""교통카드를 충전하려고 편의점에 들렀어요."", ""example_german"": ""Ich bin zum Convenience-Store gegangen, um meine Verkehrskarte aufzuladen."", ""example_english"": ""I topped up my transit card at a convenience store.""}",B1 용법으로 재작성 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_b1_0143,갈아타다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""공항철도로 갈아타려면 다음 역에서 내리세요."", ""example_german"": ""Zum Umsteigen auf die Flughafenlinie steigen Sie an der nächsten Station aus."", ""example_english"": ""To transfer to the airport line, get off at the next station.""}",B1 용법으로 재작성 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_b1_0144,좌회전,KEEP,KEEP,{},
+vocab_b1_0145,우회전,KEEP,KEEP,{},
+vocab_b1_0146,직진,KEEP,KEEP,{},
+vocab_b1_0147,정차하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""버스가 완전히 정차한 후에 내려 주세요."", ""example_german"": ""Bitte steigen Sie erst aus, wenn der Bus vollständig angehalten hat."", ""example_english"": ""Please get off after the bus has come to a complete stop.""}",B1 용법으로 재작성
+vocab_b1_0148,관광,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""부산은 관광으로 유명해서 주말마다 사람이 많아요."", ""example_german"": ""Busan ist für den Tourismus bekannt, deshalb ist dort jedes Wochenende viel los."", ""example_english"": ""Busan is famous for tourism, so it's crowded every weekend.""}",B1 용법으로 재작성
+vocab_b1_0149,비상구,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""비상구가 어디에 있는지 미리 확인해 두세요."", ""example_german"": ""Prüfen Sie bitte vorher, wo sich der Notausgang befindet."", ""example_english"": ""Please check ahead of time where the emergency exit is.""}",B1 용법으로 재작성
+vocab_b1_0150,입장권,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""입장권을 미리 예매하면 줄을 서지 않아도 돼요."", ""example_german"": ""Wenn man die Eintrittskarte vorher bucht, muss man nicht anstehen."", ""example_english"": ""If you book admission tickets in advance, you don't have to wait in line.""}",B1 용법으로 재작성
+vocab_b1_0151,안내문,FIX_DE,ACCEPT,"{""example_german"": ""Am Eingang hängt ein Aushang.""}",gloss Hinweisblatt는 부자연스러움(Aushang 권장)
+vocab_a2_0109,교차로,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""다음 교차로를 지나서 편의점 앞에서 내려 주세요."", ""example_german"": ""Lassen Sie mich bitte nach der nächsten Kreuzung vor dem Convenience-Store raus."", ""example_english"": ""After the next intersection, please drop me off in front of the convenience store.""}",B1 용법으로 재작성
+vocab_b1_0212,맡기다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""체크아웃한 뒤에 가방을 호텔에 맡기고 시내를 구경했어요."", ""example_german"": ""Nach dem Check-out habe ich die Tasche im Hotel abgegeben und die Stadt besichtigt."", ""example_english"": ""After checking out, I left my bag at the hotel and looked around the city.""}",B1 용법으로 재작성
+vocab_b1_0213,치우다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""손님이 오시기 전에 거실을 치워야 해요."", ""example_german"": ""Bevor die Gäste kommen, muss ich das Wohnzimmer aufräumen."", ""example_english"": ""I have to tidy up the living room before the guests arrive.""}",B1 용법으로 재작성
+vocab_b1_0215,줍다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""길에서 지갑을 주워서 경찰서에 가져다줬어요."", ""example_german"": ""Ich habe auf der Straße eine Geldbörse aufgehoben und sie zur Polizei gebracht."", ""example_english"": ""I picked up a wallet on the street and took it to the police station.""}",B1 용법으로 재작성
+vocab_b1_0216,키우다,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Ich habe eine Katze."", ""example_english"": ""I have a cat.""}",'Ich halte'·'I am raising'은 부자연스러움
+vocab_b1_0217,모으다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""우표를 모으면서 세계 여러 나라에 대해 알게 됐어요."", ""example_german"": ""Beim Briefmarkensammeln habe ich viel über verschiedene Länder erfahren."", ""example_english"": ""Collecting stamps taught me about many countries around the world.""}",B1 용법으로 재작성
+vocab_b1_0218,벌다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""방학 동안 아르바이트로 돈을 벌어서 여행을 갔어요."", ""example_german"": ""In den Semesterferien habe ich mit einem Nebenjob Geld verdient und bin verreist."", ""example_english"": ""I earned money from a part-time job during break and went on a trip.""}",B1 용법으로 재작성
+vocab_b1_0219,깎다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""할머니가 사과를 깎아 주셔서 맛있게 먹었어요."", ""example_german"": ""Meine Oma hat mir einen Apfel geschält, den ich mit Appetit gegessen habe."", ""example_english"": ""My grandma peeled an apple for me, and I enjoyed eating it.""}",B1 용법으로 재작성
+vocab_b1_0220,헤어지다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""삼 년 사귄 남자친구와 지난달에 헤어졌어요."", ""example_german"": ""Letzten Monat habe ich mich von meinem Freund getrennt, mit dem ich drei Jahre zusammen war."", ""example_english"": ""Last month I broke up with my boyfriend of three years.""}",2어절 → B1 용법으로 재작성
+vocab_b1_0221,잊어버리다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""바빠서 친구와의 약속을 깜빡 잊어버렸어요."", ""example_german"": ""Ich war beschäftigt und habe die Verabredung mit meinem Freund völlig vergessen."", ""example_english"": ""I was busy and completely forgot my plans with a friend.""}",B1 용법으로 재작성 최종 본문에 검증 중 조정한 문구를 반영.
+vocab_b1_0222,고치다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""컴퓨터가 고장 나서 서비스 센터에서 고쳐야 해요."", ""example_german"": ""Mein Computer ist kaputtgegangen, deshalb muss ich ihn im Service-Center reparieren lassen."", ""example_english"": ""My computer broke down, so I need to get it fixed at the service center.""}",B1 용법으로 재작성
+vocab_b1_0223,던지다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""강아지가 좋아하니까 공을 멀리 던져 주세요."", ""example_german"": ""Der Welpe mag das, also wirf den Ball bitte weit."", ""example_english"": ""The puppy likes it, so please throw the ball far.""}",B1 용법으로 재작성
+vocab_b1_0416,봉사 시간,KEEP,KEEP,{},
+vocab_b1_0417,배정표,KEEP,KEEP,{},
+vocab_b1_0418,사전 교육,KEEP,KEEP,{},
+vocab_b1_0419,안전 조끼,FIX_DE+FIX_EN,ACCEPT,"{""example_german"": ""Beim Einweisen auf der Straße trage ich eine Warnweste."", ""example_english"": ""I wear a safety vest when I guide people on the road.""}",Wegweisung·'street guidance' 부자연스러움
+vocab_b1_0420,인수 메모,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0421,인원 부족,KEEP,KEEP,{},
+vocab_b1_0422,명찰,FIX_DE,ACCEPT,"{""example_german"": ""Ich habe die Rolle groß auf das Namensschild geschrieben.""}",원문이 '썼어요'와 동사 불일치(steht)
+vocab_b1_0423,비상 연락망,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장; EN 'emergency chain' 어색
+vocab_b1_0424,물품 점검,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0425,교대 시간,KEEP,KEEP,{},gloss Ablösezeit보다 Schichtwechsel이 흔함
+vocab_b1_0426,현장 책임자,KEEP,KEEP,{},
+vocab_b1_0427,봉사 확인서,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0067,협력하다,KEEP,KEEP,{},
+vocab_b1_0068,책임지다,KEEP,KEEP,{},
+vocab_b1_0069,보고하다,KEEP,KEEP,{},
+vocab_b1_0070,진행하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""큰 문제 없이 일정대로 진행하고 있어요."", ""example_german"": ""Alles läuft ohne größere Probleme nach Zeitplan."", ""example_english"": ""Everything is going according to schedule without any big problems.""}",3어절·단순 문형 보강
+vocab_b1_0071,마감,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0072,일정,KEEP,KEEP,{},
+vocab_b1_0073,회의록,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0074,제안하다,KEEP,KEEP,{},
+vocab_b1_0075,거절하다,KEEP,KEEP,{},
+vocab_b1_0090,책임,KEEP,KEEP,{},
+vocab_a2_0123,상사,FIX_DE,ACCEPT,"{""example_german"": ""Unser Chef ist ein bisschen pingelig.""}",anspruchsvoll은 긍정 뉘앙스라 까다롭다와 어긋남
+vocab_a2_0237,사원,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장; gloss 남성 단일형
+vocab_b1_0164,출장,FIX_EN,ACCEPT,"{""example_english"": ""I'm going on a business trip to Busan next week.""}",현재형 'I go'는 부자연스러움
+vocab_b1_0165,승진,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""형이 이번에 승진했다는 소식을 듣고 바로 전화했어요."", ""example_german"": ""Als ich erfuhr, dass mein großer Bruder befördert wurde, habe ich ihn sofort angerufen."", ""example_english"": ""When I heard my older brother got promoted, I called him right away.""}",2어절 → B1 용법으로 재작성
+vocab_b1_0166,취직하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""형이 대학을 졸업한 후에 은행에 취직했어요."", ""example_german"": ""Nach dem Studium hat mein großer Bruder eine Stelle bei einer Bank gefunden."", ""example_english"": ""After graduating from college, my older brother got a job at a bank.""}",B1 용법으로 재작성
+vocab_b1_0167,신입사원,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장; DE gloss 이중형 정리 필요
+vocab_b1_0168,업무,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""오늘은 업무가 많아서 점심도 못 먹었어요."", ""example_german"": ""Heute hatte ich so viel zu tun, dass ich nicht einmal zu Mittag essen konnte."", ""example_english"": ""I had so much work today that I couldn't even eat lunch.""}",B1 용법으로 재작성
+vocab_b1_0169,근무하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""저는 주말에도 근무하기 때문에 쉬는 날이 평일이에요."", ""example_german"": ""Weil ich auch am Wochenende arbeite, habe ich unter der Woche frei."", ""example_english"": ""Since I work on weekends too, my days off are on weekdays.""}",B1 용법으로 재작성
+vocab_b1_0170,서류,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""비자를 신청하려면 서류를 미리 준비해 주세요."", ""example_german"": ""Wenn Sie ein Visum beantragen wollen, bereiten Sie bitte vorher die Unterlagen vor."", ""example_english"": ""If you want to apply for a visa, please prepare the documents in advance.""}",B1 용법으로 재작성
+vocab_b1_0171,보고서,KEEP,KEEP,{},
+vocab_b1_0172,서명하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""계약서를 읽어 보신 후에 여기에 서명해 주세요."", ""example_german"": ""Bitte unterschreiben Sie hier, nachdem Sie den Vertrag gelesen haben."", ""example_english"": ""Please sign here after you've read the contract.""}",B1 용법으로 재작성
+vocab_b1_0173,합격하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""열심히 준비한 덕분에 시험에 합격했어요!"", ""example_german"": ""Dank der intensiven Vorbereitung habe ich die Prüfung bestanden!"", ""example_english"": ""Thanks to all my hard preparation, I passed the exam!""}",2어절 → B1 용법으로 재작성
+vocab_b1_0174,모집하다,FIX_DE,ACCEPT,"{""example_german"": ""Die Firma sucht neue Mitarbeiter.""}",Mitarbeitende 우회형 제거
+vocab_b1_0175,지각하다,REWRITE_TO_LEVEL,ACCEPT,"{""example_korean"": ""버스가 늦게 와서 오늘 회사에 지각했어요."", ""example_german"": ""Der Bus kam spät, deshalb bin ich heute zu spät zur Arbeit gekommen."", ""example_english"": ""The bus came late, so I was late for work today.""}",B1 용법으로 재작성
+vocab_b1_0260,조율하다,KEEP,KEEP,{},
+vocab_b1_0261,참석 여부,KEEP,KEEP,{},gloss 'Teilnahme oder Absage'는 어색하나 변경 불가
+vocab_b1_0262,우선순위,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 6급: C1 권장
+vocab_b1_0263,회의실,FIX_DE,OPUS_FIX,"{""example_german"": ""Für die Besprechung am Nachmittag habe ich einen Besprechungsraum im zweiten Stock reserviert.""}",Opus 직접 수정 / 회의실 의미 누락
+vocab_b1_0264,대신하다,KEEP,KEEP,{},
+vocab_b1_0265,지연되다,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0266,업무 분담,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 6급: C1 권장
+vocab_b1_0267,마감일,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0268,미루다,KEEP,KEEP,{},
+vocab_b1_0269,확정하다,FIX_DE,ACCEPT,"{""example_german"": ""Nachdem ich die Teilnehmerzahl geprüft habe, lege ich den endgültigen Termin fest.""}",Teilnehmenden 우회형 제거
+vocab_b1_0270,부재중,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0271,협조하다,FIX_DE,ACCEPT,"{""example_german"": ""Vielen Dank für Ihr Entgegenkommen bei der Terminänderung.""}",'mitgewirkt' 부자연스러움
+vocab_b1_0468,채용 공고,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0469,지원 자격,KEEP,KEEP,{},
+vocab_b1_0470,관련 경력,KEEP,KEEP,{},
+vocab_b1_0471,면접 일정,KEEP,KEEP,{},Termin des Vorstellungsgesprächs가 더 흔하나 허용
+vocab_b1_0472,근무 조건,KEEP,KEEP,{},
+vocab_b1_0473,수습 기간,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0474,체류 자격,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0475,서류를 제출하다,KEEP,KEEP,{},
+vocab_b1_0476,교육을 이수하다,KEEP,KEEP,{},
+vocab_b1_0477,업무 인수인계,KEEP,KEEP,{},
+vocab_b1_0478,유연 근무,KEEP,KEEP,{},
+vocab_b1_0479,돌봄 시간,KEEP,KEEP,{},
+vocab_b1_0464,사정을 설명하다,KEEP,KEEP,{},
+vocab_b1_0465,의견을 조율하다,KEEP,KEEP,{},
+vocab_b1_0466,대안을 찾다,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0467,미리 알리다,KEEP,KEEP,{},
+vocab_b1_0480,부담,KEEP,KEEP,{},
+vocab_b1_0481,협조,FIX_DE,ACCEPT,"{""example_german"": ""Vielen Dank für Ihr Entgegenkommen bei der Terminanpassung.""}",'mitgeholfen' 어색; 0271과 EN 중복
+vocab_b1_0482,출근,KEEP,KEEP,{},
+vocab_b1_0483,퇴근,KEEP,KEEP,{},
+vocab_b1_0368,참조,KEEP,KEEP,{},
+vocab_b1_0369,숨은참조,KEEP,KEEP,{},
+vocab_b1_0370,회신 기한,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 6급: C1 권장
+vocab_b1_0371,첨부 누락,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 6급: C1 권장
+vocab_b1_0372,전달하다,KEEP,KEEP,{},
+vocab_b1_0373,정정 메일,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 5급: B2 권장
+vocab_b1_0374,읽음 확인,KEEP,KEEP,{},
+vocab_b1_0375,제목을 고치다,KEEP,KEEP,{},EN gloss 'fix the subject'는 'edit the subject'가 자연스러움
+vocab_b1_0376,후속 메일,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 6급: C1 권장; DE 'Folgmail' 오타(Folgemail)
+vocab_b1_0377,내부망,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 6급: C1 권장
+vocab_b1_0378,공손한 맺음,NEEDS_JIN,KEEP,{},표제어 '공손한 맺음'은 원어민 표현이 아님(맺음말 권장); 등급 없음; 교체 여부 결정 필요
+vocab_b1_0379,수신 확인,RELEVEL,KEEP,{},레벨 이동은 이번 PR 밖(재분류 도구·게이트 필요) / nikl 6급: C1 권장

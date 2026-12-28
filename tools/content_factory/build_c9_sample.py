@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the fixed C9-1 10% sample from current canonical notes. No approvals."""
+"""Build the fixed C9 review packets from current canonical notes."""
 import argparse
 import csv
 import json
@@ -7,6 +7,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 OUTPUT = ROOT / 'docs/data/review_packets/c9_1_usage_notes_jin_sample.md'
+PILOT_OUTPUT = OUTPUT.with_name('c9_pilot_usage_notes_jin_sample.md')
+PILOT_IDS = '''vocab_b1_0006 vocab_b1_0050 vocab_b1_0056 vocab_b1_0072
+vocab_b1_0137 vocab_b1_0180 vocab_b1_0230 vocab_b1_0252 vocab_b1_0296
+vocab_b1_0382 vocab_b1_0438 vocab_b1_0481 vocab_a1_0211 vocab_b1_0094
+vocab_b1_0207 vocab_b1_0268 vocab_b1_0222 vocab_b1_0197 vocab_b1_0074
+vocab_b1_0101'''.split()
 # Fixed batch membership, independent of order or future additions.
 BATCH_IDS = '''vocab_a2_0237 vocab_a2_0449 vocab_a2_0367 vocab_a2_0435
 vocab_b1_0003 vocab_b1_0009 vocab_b1_0010 vocab_b1_0011 vocab_b1_0018
@@ -37,18 +43,22 @@ def sample_ids():
     return sorted(BATCH_IDS)[::10]
 
 
-def render(notes, vocab):
+def render(notes, vocab, *, pilot=False):
     by_id = {note['id']: note for note in notes}
     if len(by_id) != len(notes):
         raise ValueError('Duplicate note IDs')
-    missing = set(BATCH_IDS) - (by_id.keys() & vocab.keys())
+    membership = PILOT_IDS if pilot else BATCH_IDS
+    missing = set(membership) - (by_id.keys() & vocab.keys())
     if missing:
         raise ValueError(f'Missing batch IDs: {sorted(missing)}')
     lines = ['# C9-1 B1 100단어 배치 1 -- Jin 10% 표본 검수 패킷', '',
         '> 자동 생성: `python tools/content_factory/build_c9_sample.py`. 고정 배치 100 IDs를 정렬하여 인덱스 0, 10, ..., 90의 10건을 수록합니다.',
         '> 현재 JSON의 전문을 옮긴 미승인 검수 자료입니다. 자동 검사나 모델 검수는 Jin의 승인 또는 언어 품질 승인을 대신하지 않습니다.',
         '> 검수: KO 의미와 상황, DE/EN의 같은 사건, 대조어 정확성, 앞면과 다른 두 예문, 실제 격식 차이, B1 적합성.', '']
-    for ident in sample_ids():
+    if pilot:
+        lines[0] = '# C9-T0 B1 파일럿 20단어 전체 검수 패킷'
+        lines[2] = '> 자동 생성: `python tools/content_factory/build_c9_sample.py --pilot`. 기존 파일럿의 20개 ID를 원래 순서로 수록합니다.'
+    for ident in (PILOT_IDS if pilot else sample_ids()):
         note=by_id[ident]; word=vocab[ident]
         lines.extend([f"## `{ident}` -- {word['korean']} ({word['german']})", '',
                       f"- 레벨: {note['level']} / register: {note['register']}"])
@@ -66,25 +76,28 @@ def render(notes, vocab):
     return '\n'.join(lines)
 
 
-def build():
+def build(*, pilot=False):
     notes=json.loads((ROOT/'assets/data/usage_notes.json').read_text(encoding='utf-8'))['notes']
     with (ROOT/'assets/data/korean_vocab.csv').open(encoding='utf-8-sig', newline='') as handle:
         vocab={row['id']:row for row in csv.DictReader(handle)}
-    return render(notes,vocab)
+    return render(notes,vocab,pilot=pilot)
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
+    parser.add_argument('--pilot', action='store_true', help='use the original 20-note pilot')
     args=parser.parse_args()
-    expected=build()
+    expected=build(pilot=args.pilot)
+    output = PILOT_OUTPUT if args.pilot else OUTPUT
+    packet = 'C9-T0 pilot (20 unapproved notes)' if args.pilot else 'C9-1 sample (10 unapproved notes)'
     if args.check:
-        if not OUTPUT.exists() or OUTPUT.read_text(encoding='utf-8') != expected:
-            raise SystemExit('C9-1 sample packet is stale')
-        print('C9-1 sample packet: verified (10 unapproved notes)')
+        if not output.exists() or output.read_text(encoding='utf-8') != expected:
+            raise SystemExit(f'{packet} is stale')
+        print(f'{packet} verified')
     else:
-        OUTPUT.write_text(expected, encoding='utf-8', newline='\n')
-        print('C9-1 sample packet: generated (10 unapproved notes)')
+        output.write_text(expected, encoding='utf-8', newline='\n')
+        print(f'{packet} generated')
 
 
 if __name__=='__main__': main()

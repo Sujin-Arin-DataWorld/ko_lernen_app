@@ -1,6 +1,9 @@
+import 'dart:convert';
 import 'dart:io';
 
+import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:ko_lernen_app/models/course_study_catalog.dart';
 
 /// 번들에 들어가는데 아무도 안 부르는 에셋을 잡는 **전 폴더** 가드.
 /// (2026-08-07 신설 — docs/ASSET_INVENTORY_2026-08-06.md §"가드 사각지대")
@@ -23,6 +26,13 @@ void main() {
   /// 하고, 없으면 그 폴더를 렌더하는 코드가 사라졌다는 뜻이라 테스트가 깨진다.
   /// 면제 폴더를 늘릴 때는 반드시 근거 문자열을 함께 적을 것.
   const dynamicDirs = <String, String>{
+    // QuestWordmark selects the locale, live label and light/dark substrate.
+    // The reward and ledger tests decode these independent lettering originals.
+    'assets/quests/lettering/de/': r'assets/quests/lettering/$language/',
+    'assets/quests/lettering/en/': r'assets/quests/lettering/$language/',
+    // Both seal levels and languages load their actual atlases and titles in
+    // level_seal_celebration_test, which checks the whole directory for orphans.
+    'assets/illustrations/milestones/': r"'seal-$level-$i'",
     // IlDuR16ArtCatalog validates the content-addressed paths; ildu_r16_art_test
     // verifies every referenced image's SHA and the complete file set.
     'assets/illustrations/ildu_r16/': 'assets/illustrations/ildu_r16/',
@@ -30,6 +40,12 @@ void main() {
     // layer source test verifies exact folder coverage, provenance and bytes.
     'assets/illustrations/ildu_r16_layers/':
         'assets/illustrations/ildu_r16_layers/',
+    // HanokRuinArt assembles m/p/s/w scene names; hanok_ruin_art_test compares
+    // the whole folder with the reviewed manifest and its SHA-256 values.
+    'assets/illustrations/hanok_ruin/': 'assets/illustrations/hanok_ruin/',
+    // Traveler assembles figure-/portrait-/hand- names; traveler_test compares
+    // the folder with its reviewed manifest, including the spare sleeves.
+    'assets/illustrations/travelers/': 'assets/illustrations/travelers/',
     // ApprovedFigmaScene loads these five scene exports and their atlas map.
     'assets/illustrations/concept_c/approved_20261018/':
         'assets/illustrations/concept_c/approved_20261018/',
@@ -94,7 +110,11 @@ void main() {
   // assets/data/ 밖 tools/content_factory/ 로 옮겨 이 목록에서 뺐다 —
   // 이제 pubspec 에 등록된 assets/data/ 폴더 자체에 없으니 이 가드가 애초에
   // 훑지 않는다.
-  const testOnlyAssets = <String, String>{};
+  const testOnlyAssets = <String, String>{
+    // R1 packages the proposed curriculum for validation before navigation switches.
+    'assets/data/course_levels.json': 'test/course_levels_review_assets_test.dart',
+    'assets/data/hangul_l00.json': 'test/course_levels_review_assets_test.dart',
+  };
 
   late final String libSource;
   late final List<String> assetDirs;
@@ -106,6 +126,9 @@ void main() {
           .whereType<File>()
           .where((f) => f.path.endsWith('.dart'))
           .map((f) => f.readAsStringSync()),
+      File('assets/spielprofil/layout.json').readAsStringSync(),
+      File('assets/five_tabs/scenes.json').readAsStringSync(),
+      File('assets/five_tabs/globe/atlas.json').readAsStringSync(),
       File(
         'assets/illustrations/concept_c/approved_20261018/figma-assets.json',
       ).readAsStringSync(),
@@ -118,6 +141,54 @@ void main() {
         .map((m) => m.group(1)!)
         .toList();
   });
+
+  test(
+    'approved profile images match both the runtime layers and the bundle',
+    () {
+      const manifest = 'assets/spielprofil/layout.json';
+      expect(libSource, contains(manifest));
+      final data = jsonDecode(File(manifest).readAsStringSync()) as Map;
+      final referenced = <String>{
+        for (final screen in data['screens'] as List)
+          for (final layer in screen['layers'] as List)
+            for (final key in ['asset', 'visualAsset'])
+              if (layer[key] is String) layer[key] as String,
+      };
+      final files = Directory('assets/spielprofil')
+          .listSync()
+          .whereType<File>()
+          .where((f) => f.path.endsWith('.webp'))
+          .map((f) => f.path.replaceAll('\\', '/'))
+          .toSet();
+      expect(referenced, files);
+      final approved = jsonDecode(
+        File('tool/spielprofil_approved_assets.json').readAsStringSync(),
+      ) as Map;
+      final artwork = approved['assets'] as Map;
+      expect(
+        artwork.keys
+            .whereType<String>()
+            .where((s) => s.startsWith('assets/spielprofil/'))
+            .toSet(),
+        files,
+      );
+      for (final entry in artwork.entries) {
+        final image = File(entry.key as String);
+        expect(
+          sha256.convert(image.readAsBytesSync()).toString(),
+          entry.value['sha256'],
+          reason: image.path,
+        );
+        if (entry.value['source'] case final String source) {
+          expect(
+            sha256.convert(File(source).readAsBytesSync()).toString(),
+            entry.value['sourceSha256'],
+            reason: source,
+          );
+        }
+      }
+    },
+  );
 
   test('pubspec 에 등록된 에셋 폴더를 실제로 찾았다', () {
     // 이 가드가 조용히 0 개를 훑고 통과하는 사고를 막는다.
@@ -154,6 +225,30 @@ void main() {
   });
 
   test('번들에 들어가는 모든 에셋을 lib/ 가 부른다', () {
+    final catalog = CourseStudyCatalog.fromJson(
+      jsonDecode(File(CourseStudyCatalog.assetPath).readAsStringSync())
+          as Map<String, dynamic>,
+      (jsonDecode(File(CourseStudyCatalog.storyPath).readAsStringSync())
+              as Map<String, dynamic>)['introduction']
+          as Map<String, dynamic>,
+    );
+    final courseVisuals = {
+      for (final level in catalog.levels)
+        for (final item in [
+          ...level.gate.items,
+          for (final unit in level.units) ...[
+            ...unit.items,
+            ...unit.objectivePractice,
+          ],
+        ])
+          ...[item.sourceImage, item.sourceAnimation].whereType<String>(),
+    };
+    expect(libSource, contains(CourseStudyCatalog.assetPath));
+    for (final path in courseVisuals) {
+      expect(File(path).existsSync(), isTrue, reason: path);
+      expect(assetDirs, contains(path.substring(0, path.lastIndexOf('/') + 1)));
+    }
+
     final orphans = <String>[];
 
     for (final dir in assetDirs) {
@@ -166,6 +261,7 @@ void main() {
         if (name.startsWith('.')) continue; // .gitkeep 등
         if (testOnlyAssets.containsKey('$dir$name')) continue;
         if (dynamicAssets.containsKey('$dir$name')) continue;
+        if (courseVisuals.contains('$dir$name')) continue;
 
         final stem = name.contains('.')
             ? name.substring(0, name.lastIndexOf('.'))

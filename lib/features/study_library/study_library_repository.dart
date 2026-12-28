@@ -1,3 +1,4 @@
+import '../../data/vocab_headword_aliases.dart';
 import 'study_library_models.dart';
 
 /// One normalized contribution from an existing source repository.
@@ -195,17 +196,29 @@ final class StudyLibraryRepository {
       (merged[record.key] ??= _EntryAccumulator(record.key)).add(record);
     }
 
+    // The saved item keeps its owning source key and presentation. Join SRS
+    // with the historical vocabulary identity used by both app versions.
+    StudyItemKey progressKey(StudyItemKey key) =>
+        key.type == StudyLibraryItemType.word
+        ? StudyItemKey(
+            type: key.type,
+            id: VocabHeadwordAliases.storageKey(key.id),
+          )
+        : key;
+
+    final savedProgressKeys = merged.keys.map(progressKey).toSet();
     final srsByKey = <StudyItemKey, _SrsAccumulator>{};
     for (final record in srs) {
       // SRS is annotation, not ownership. An SRS-only card must not silently
       // become a saved library item.
-      if (!merged.containsKey(record.key)) continue;
-      (srsByKey[record.key] ??= _SrsAccumulator()).add(record);
+      final key = progressKey(record.key);
+      if (!savedProgressKeys.contains(key)) continue;
+      (srsByKey[key] ??= _SrsAccumulator()).add(record);
     }
 
     final entries = <StudyLibraryEntry>[];
     for (final accumulator in merged.values) {
-      final srsState = srsByKey[accumulator.key];
+      final srsState = srsByKey[progressKey(accumulator.key)];
       entries.add(accumulator.build(srsState));
     }
     entries.sort((a, b) => a.key.compareTo(b.key));

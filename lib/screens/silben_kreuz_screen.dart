@@ -1,3 +1,4 @@
+import '../config/hanok_release.dart';
 import '../widgets/sori/approved_games/approved_game_metrics.dart';
 import '../widgets/sori/intro_tokens.dart';
 import '../models/practice_history.dart';
@@ -26,6 +27,7 @@ import '../models/silben_puzzle.dart';
 import '../services/analytics_service.dart';
 import '../services/learner_level_selection.dart';
 import '../services/silben_puzzle_loader.dart';
+import '../services/course_crosswords.dart';
 import '../services/sound_service.dart';
 import '../services/storage_service.dart';
 import '../widgets/app_error.dart';
@@ -62,7 +64,15 @@ import '../widgets/sori/tokens.dart';
 const _pagedHintHeight = 64.0;
 
 class SilbenKreuzScreen extends StatefulWidget {
-  const SilbenKreuzScreen({super.key, this.puzzleLoader, this.review});
+  const SilbenKreuzScreen({
+    super.key,
+    this.puzzleLoader,
+    this.review,
+    this.courseWordPractice = false,
+    this.courseArcade = false,
+  }) : assert(!courseWordPractice || puzzleLoader != null);
+  final bool courseWordPractice;
+  final bool courseArcade;
   final SilbenReviewRequest? review;
 
   /// Optional deterministic seam. Production keeps [SilbenPuzzleLoader.load].
@@ -155,6 +165,7 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
   bool _rewardPersisted = false;
   int _presentation = 0;
   final _practiceSession = PracticeHistoryStore.session();
+  var _courseHistory = PracticeHistory();
   SilbenHelpState _helpState = SilbenHelpState();
   final _helpAnchor = GlobalKey();
   int _hintGesture = 0, _hintPulse = 0;
@@ -211,9 +222,24 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
 
   List<SilbenPuzzle> get _puzzles => _byLevel[_level] ?? const [];
 
-  int _solvedCount(String level) =>
-      Storage.gameBest(_progressKey(level))
-          .clamp(0, (_byLevel[level] ?? const []).length);
+  bool _completedCoursePuzzle(
+    PracticeHistory history,
+    SilbenPuzzle puzzle,
+    String level,
+  ) {
+    final item = history.forSource(silbenPracticeSource(puzzle, level));
+    return item?.independent != null || item?.assisted != null;
+  }
+
+  int _solvedCount(String level) {
+    final puzzles = _byLevel[level] ?? const [];
+    if (widget.courseArcade) {
+      return puzzles
+          .where((p) => _completedCoursePuzzle(_courseHistory, p, level))
+          .length;
+    }
+    return Storage.gameBest(_progressKey(level)).clamp(0, puzzles.length);
+  }
 
   @override
   void initState() {
@@ -244,7 +270,17 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
     }
     late final Map<String, List<SilbenPuzzle>> data;
     try {
-      data = await (widget.puzzleLoader ?? SilbenPuzzleLoader.load)();
+      if (widget.courseArcade) {
+        await PracticeHistoryStore.refresh();
+        _courseHistory = PracticeHistoryStore.load();
+      }
+      final review = widget.review;
+      if (review != null && isCourseCrossword(review.puzzleId)) {
+        final saved = await loadCourseCrosswordHistory([review.puzzleId]);
+        data = {review.level.toUpperCase(): saved.values.toList()};
+      } else {
+        data = await (widget.puzzleLoader ?? SilbenPuzzleLoader.load)();
+      }
     } catch (_) {
       if (!gameResultAcceptsInput || generation != _loadGeneration) {
         return;
@@ -277,7 +313,10 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
         return;
       }
     }
-    final resolvedLevel = (_byLevel[_level]?.isNotEmpty ?? false)
+    final resolvedLevel =
+        (widget.courseArcade || widget.courseWordPractice) && data.isNotEmpty
+        ? data.keys.first
+        : (_byLevel[_level]?.isNotEmpty ?? false)
         ? _level
         : _levels.reversed.firstWhere(
             (candidate) => _byLevel[candidate]?.isNotEmpty ?? false,
@@ -311,9 +350,18 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
     }
     setState(() {
       _level = level;
-      _index = widget.review == null
-          ? math.min(_solvedCount(level), list.length - 1)
-          : list.indexWhere((p) => p.id == widget.review!.puzzleId);
+      if (widget.review != null) {
+        _index = list.indexWhere((p) => p.id == widget.review!.puzzleId);
+      } else if (widget.courseArcade) {
+        _index = math.max(
+          0,
+          list.indexWhere(
+            (p) => !_completedCoursePuzzle(_courseHistory, p, level),
+          ),
+        );
+      } else {
+        _index = math.min(_solvedCount(level), list.length - 1);
+      }
     });
     _openPuzzle();
   }
@@ -450,7 +498,8 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
   }
 
   Future<void> _saveViewed(int presentation) async {
-    if (!mounted ||
+    if (widget.courseWordPractice ||
+        !mounted ||
         presentation != _presentation ||
         !_practiceSession.isCurrent) {
       return;
@@ -604,7 +653,7 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
           _spoken.add(w.answer);
           _lastCompletedWord = w;
           SoundService.correct();
-          SoriSpeech.speak(_speechFor(w));
+          SoriSpeech.speak(_speechFor(w), voice: w.voice);
         }
       }
       if (_locked.length == _solution.length) {
@@ -642,6 +691,10 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
         !_practiceSession.isCurrent) {
       return;
     }
+    if (widget.courseWordPractice) {
+      setState(() => _solved = true);
+      return;
+    }
     _finishing = true;
     final presentation = _presentation;
     final at = DateTime.now().toUtc();
@@ -669,6 +722,9 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
           !_practiceSession.isCurrent) {
         return;
       }
+      if (widget.courseArcade) {
+        _courseHistory = PracticeHistoryStore.load();
+      }
       setState(() => _practiceFailed = false);
     } catch (_) {
       if (mounted && presentation == _presentation) {
@@ -681,9 +737,11 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
     }
     if (widget.review == null) {
       final outcome = await saveGameResult(
-        gameId: _progressKey(_level),
+        gameId: widget.courseArcade
+            ? SilbenPuzzle.courseBestId(_level)
+            : _progressKey(_level),
         xp: _xpPerPuzzle,
-        score: _index + 1,
+        score: widget.courseArcade ? _solvedCount(_level) : _index + 1,
       );
       if (!mounted ||
           outcome == null ||
@@ -1107,7 +1165,7 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
         _openPuzzle();
       };
     }
-    for (final l in _levels) {
+    for (final l in widget.courseArcade ? _byLevel.keys : _levels) {
       final list = _byLevel[l] ?? const [];
       if (list.isNotEmpty && _solvedCount(l) < list.length) {
         return () {
@@ -1213,7 +1271,10 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
                   SilbenHeader(
                     close: close,
                     controls: SoriChromeRow.compact(
-                      filterControl: _levelControl(t),
+                      filterControl:
+                          widget.courseWordPractice || widget.courseArcade
+                          ? const SizedBox.shrink()
+                          : _levelControl(t),
                       trailing: _speedControl(t),
                     ),
                   ),
@@ -1768,6 +1829,7 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
               child: SoriSpeechIndicator(
                 key: const Key('silben-clue-speak'),
                 text: _speechFor(completed),
+                voice: completed.voice,
               ),
             ),
           for (final (index, word) in words.indexed) _clueRow(word, index, s),
@@ -1799,6 +1861,7 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
           child: SoriSpeechIndicator(
             key: const Key('silben-clue-speak'),
             text: _speechFor(lastCompleted),
+            voice: lastCompleted.voice,
           ),
         ),
       ],
@@ -1926,6 +1989,19 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
   String get _hintLanguage => Localizations.localeOf(context).languageCode;
 
   Widget _solvedCard(AppL10n t) {
+    if (widget.courseWordPractice) {
+      return SoriCard(
+        child: Column(
+          children: [
+            Text(t.wordleResultWin, style: SoriTextTheme.of(context).h2),
+            SoriButton.outlined(
+              label: t.btnClose,
+              onTap: () => Navigator.pop(context),
+            ),
+          ],
+        ),
+      );
+    }
     if (widget.review != null) {
       return SoriCard(
         child: Column(
@@ -2003,14 +2079,16 @@ class _SilbenKreuzScreenState extends State<SilbenKreuzScreen>
               )
             else
               const Text('🎉', style: TextStyle(fontSize: 28)),
-            const SizedBox(height: Spacing.md),
-            PracticeRaisedAction(
-              child: SoriButton.outlined(
-                label: t.practiceToSarangbang,
-                fullWidth: true,
-                onTap: () => Navigator.of(context).pushNamed('/sarangbang'),
+            if (showUnfinishedHanok) ...[
+              const SizedBox(height: Spacing.md),
+              PracticeRaisedAction(
+                child: SoriButton.outlined(
+                  label: t.practiceToSarangbang,
+                  fullWidth: true,
+                  onTap: () => Navigator.of(context).pushNamed('/sarangbang'),
+                ),
               ),
-            ),
+            ],
           ],
         ),
       ),

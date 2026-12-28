@@ -21,6 +21,8 @@ Future<DurableProviderLinkOutcome> linkAdditionalDurableProvider<C>({
   acquireCredential,
   required Future<void> Function(C) reauthenticate,
   required Future<String?> Function(C) linkCredential,
+  Future<void> Function()? reauthenticateFacebookPopup,
+  Future<String?> Function()? linkFacebookPopup,
   required Future<void> Function() reload,
 }) async {
   final session = sessions.current;
@@ -38,25 +40,34 @@ Future<DurableProviderLinkOutcome> linkAdditionalDurableProvider<C>({
   assertCurrent();
   final providerId = '${provider.name}.com';
   final ids = currentProviderIds().toSet();
-  if (!ids.contains('google.com') && !ids.contains('apple.com')) {
+  final existing = AccountLinkProvider.values
+      .where((p) => ids.contains('${p.name}.com'))
+      .firstOrNull;
+  if (existing == null) {
     throw const AccountLinkSafetyFailure();
   }
   if (ids.contains(providerId)) {
     return DurableProviderLinkOutcome.alreadyLinked;
   }
-  final existing = ids.contains('google.com')
-      ? AccountLinkProvider.google
-      : AccountLinkProvider.apple;
   try {
-    final proof = await acquireCredential(existing, assertCurrent);
+    if (existing == AccountLinkProvider.facebook &&
+        reauthenticateFacebookPopup != null) {
+      await reauthenticateFacebookPopup();
+    } else {
+      final proof = await acquireCredential(existing, assertCurrent);
+      assertCurrent();
+      await reauthenticate(proof);
+    }
     assertCurrent();
-    await reauthenticate(proof);
-    assertCurrent();
-    final target = await acquireCredential(provider, assertCurrent);
-    assertCurrent();
+    final popup = provider == AccountLinkProvider.facebook ? linkFacebookPopup : null;
+    late final C target;
+    if (popup == null) {
+      target = await acquireCredential(provider, assertCurrent);
+      assertCurrent();
+    }
     String? linkedUid;
     try {
-      linkedUid = await linkCredential(target);
+      linkedUid = popup == null ? await linkCredential(target) : await popup();
     } on FirebaseAuthException catch (error) {
       assertCurrent();
       if (const {

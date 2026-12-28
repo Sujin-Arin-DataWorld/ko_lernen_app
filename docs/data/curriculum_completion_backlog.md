@@ -2,7 +2,7 @@
 
 > 이 목록은 W0b3의 검토용 분류 큐입니다. 완료된 교육과정, 확정된 카드 누락 수, 전체 요구 분모를 뜻하지 않습니다.
 
-- 고유 작업 항목: 808
+- 고유 작업 항목: 804
 - 고유 sampleLexis 후보: 183 (Phase×단어 맥락 299)
 - Phase C18 병합 경고 참조: 72; C11 정보성 참조: 5
 - 자동 문법 진단은 의미·원 급·기존 연결 검토 전 확정 결손이 아닙니다.
@@ -11,10 +11,10 @@
 
 SHA-256 입력은 UTF-8 바이트의 CRLF를 LF로 정규화합니다. Git 체크아웃의 줄바꿈 차이는 내용 변경으로 세지 않습니다.
 
-- `tool/curriculum_matrix_gaps.csv`: `fdb19c39155333f99943a9e5dd5109e4440e89b8e1aec0b082fe71f97b63ab7e`
+- `tool/curriculum_matrix_gaps.csv`: `905f320882c497603e5f50dfd89b881349b6aca3e5015436dd20bbeda8af269f`
 - `tool/learning_phase_findings.csv`: `34cfe20922bfcd0e8b50966489d425affa1cd443036910970f8137571dbad41b`
 - `tool/learning_phase_summary.json`: `f773367a2f014b0eca81399f71f86ae4c80d9db3e76af93cfba569647b0c2fc4`
-- `tools/content_factory/cefr_matrix/phases.json`: `b61c70b52e7f773c76336c5ab65638ca4c1af2d39fcf2f26f6793d06333a64d9`
+- `tools/content_factory/cefr_matrix/phases.json`: `cc562eb5b5b61221726c88fd432f3c33e1e3bfe2f0003870679564e85f099829`
 - `tools/content_factory/cefr_matrix/ko.json`: `c642d91721753ea990a5b7c0373b9cb1da8923ae984e0c583de2825fc26cb4cf`
 - `tools/content_factory/lexicon/nikl_kiiq_2017_grammar.csv`: `c7455e22537b8b841529a7da155510a4607ba5b8f33c1516045fa8566dd25014`
 
@@ -148,14 +148,6 @@ SHA-256 입력은 UTF-8 바이트의 CRLF를 LF로 정규화합니다. Git 체�
 - 조치: link_to_scenario_grammarIds
 - 근거: no_scenario_anchor: not in any scenario.grammarIds / media.grammar_ids
 
-### `A1|grammar_anchor|grammar_a1_motion_purpose|unassigned`
-
-- 항목: grammar.csv row never shown in a scenario or media line
-- 상태: needs_review; 확정 분류: 없음; 후보: runtime_missing
-- 안내: 현재 시나리오/미디어 앵커가 없다는 후보 진단입니다. 다른 런타임 표면까지 확인하기 전 접근 불가나 내용 결손을 확정하지 않습니다.
-- 조치: link_to_scenario_grammarIds
-- 근거: no_scenario_anchor: not in any scenario.grammarIds / media.grammar_ids
-
 ### `A1|grammar_anchor|grammar_a1_polite_present|unassigned`
 
 - 항목: grammar.csv row never shown in a scenario or media line
@@ -237,14 +229,6 @@ SHA-256 입력은 UTF-8 바이트의 CRLF를 LF로 정규화합니다. Git 체�
 - 근거: no_scenario_anchor: not in any scenario.grammarIds / media.grammar_ids
 
 ### `A1|grammar_anchor|grammar_a1_with_connector|unassigned`
-
-- 항목: grammar.csv row never shown in a scenario or media line
-- 상태: needs_review; 확정 분류: 없음; 후보: runtime_missing
-- 안내: 현재 시나리오/미디어 앵커가 없다는 후보 진단입니다. 다른 런타임 표면까지 확인하기 전 접근 불가나 내용 결손을 확정하지 않습니다.
-- 조치: link_to_scenario_grammarIds
-- 근거: no_scenario_anchor: not in any scenario.grammarIds / media.grammar_ids
-
-### `A1|grammar_anchor|grammar_a2_ability|unassigned`
 
 - 항목: grammar.csv row never shown in a scenario or media line
 - 상태: needs_review; 확정 분류: 없음; 후보: runtime_missing
@@ -869,14 +853,6 @@ SHA-256 입력은 UTF-8 바이트의 CRLF를 LF로 정규화합니다. Git 체�
 - 근거: no_scenario_anchor: not in any scenario.grammarIds / media.grammar_ids
 
 ### `A2|grammar_anchor|grammar_a2_irregular_digeut|unassigned`
-
-- 항목: grammar.csv row never shown in a scenario or media line
-- 상태: needs_review; 확정 분류: 없음; 후보: runtime_missing
-- 안내: 현재 시나리오/미디어 앵커가 없다는 후보 진단입니다. 다른 런타임 표면까지 확인하기 전 접근 불가나 내용 결손을 확정하지 않습니다.
-- 조치: link_to_scenario_grammarIds
-- 근거: no_scenario_anchor: not in any scenario.grammarIds / media.grammar_ids
-
-### `A2|grammar_anchor|grammar_a2_irregular_eu|unassigned`
 
 - 항목: grammar.csv row never shown in a scenario or media line
 - 상태: needs_review; 확정 분류: 없음; 후보: runtime_missing
@@ -1549,14 +1525,6 @@ SHA-256 입력은 UTF-8 바이트의 CRLF를 LF로 정규화합니다. Git 체�
 - 근거: no_scenario_anchor: not in any scenario.grammarIds / media.grammar_ids
 
 ### `B1|grammar_anchor|grammar_b1_expectation|unassigned`
-
-- 항목: grammar.csv row never shown in a scenario or media line
-- 상태: needs_review; 확정 분류: 없음; 후보: runtime_missing
-- 안내: 현재 시나리오/미디어 앵커가 없다는 후보 진단입니다. 다른 런타임 표면까지 확인하기 전 접근 불가나 내용 결손을 확정하지 않습니다.
-- 조치: link_to_scenario_grammarIds
-- 근거: no_scenario_anchor: not in any scenario.grammarIds / media.grammar_ids
-
-### `B1|grammar_anchor|grammar_b1_indirect_command|unassigned`
 
 - 항목: grammar.csv row never shown in a scenario or media line
 - 상태: needs_review; 확정 분류: 없음; 후보: runtime_missing
