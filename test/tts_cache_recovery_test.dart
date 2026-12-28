@@ -160,7 +160,7 @@ void main() {
   );
 
   test('a character line prefers their clip and falls back when missing', () async {
-    const text = '갑자기 취소해서 미안해.';
+    const text = '그럼 이 사진은 어때?';
     final maya = TtsCacheKey.forRequest(voice: 'maya', text: text);
     final female = TtsCacheKey.forRequest(voice: 'female', text: text);
     expect(await TtsCanonicalManifest.contains(maya), isTrue);
