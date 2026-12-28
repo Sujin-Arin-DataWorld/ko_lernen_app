@@ -20,8 +20,8 @@
     },
     {
       "asset": "assets/illustrations/hanok_ruin/changgo_c03.webp",
-      "sha256": "98751e547e2eb316709dc71686d3871a4ea60dc7e1dfd46ef31d593f3df1e5f7",
-      "bytes": 337614
+      "sha256": "3e54be50aa6b8098c8ffb2824c8abaaa9677fbef65ec0d331bdd9af790f1fadd",
+      "bytes": 333762
     },
     {
       "asset": "assets/illustrations/hanok_ruin/changgo_c04.webp",
@@ -80,8 +80,8 @@
     },
     {
       "asset": "assets/illustrations/hanok_ruin/changgo_k04.webp",
-      "sha256": "b6afc77f300f8bba5a9c5ed46a6efba48f27f3b3f331a20967ea8879c10ec782",
-      "bytes": 341324
+      "sha256": "d8c506df4211edbc929d23f3c0dc8b62e9192d6bb6d909b5c5785a1b28b50b70",
+      "bytes": 343050
     },
     {
       "asset": "assets/illustrations/hanok_ruin/changgo_k05.webp",
@@ -230,63 +230,63 @@
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_k01.webp",
-      "sha256": "5b7aa102fde3978b696dc4d9f8592aaec1723b8d46a05af861542edac6aeaa36",
-      "bytes": 247280
+      "sha256": "9e5f785e9d1726a17d0e91c88fb435f7b5ae1dcd56765b0f4911d069a4cc6c04",
+      "bytes": 245956
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_k02.webp",
-      "sha256": "41173613349a90e2b1fcc7070db00a904b71d9bb264dde2b18e73aaf8491746e",
-      "bytes": 247218
+      "sha256": "5d72c85d36fb4108f29f49a070144a4913e71f505b7f8ccff067c619c9c0160a",
+      "bytes": 246886
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_k03.webp",
-      "sha256": "140ff5bc1383daa0398f935ebeaf244c019a3b0af3408fe9142b0342293e1e97",
-      "bytes": 238762
+      "sha256": "880a1e9340d772b655f1a9460426165aa8b33fc7ea9a775b8818a55ad878b58a",
+      "bytes": 238608
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_k04.webp",
-      "sha256": "4234beb18e526aeea1fdbca783655a72c016938e4af0f7e8e01cd27dbc3261d8",
-      "bytes": 241704
+      "sha256": "fda26aaeeb59d6607f9e8cabef1761ac622c6156bd7b1818d6f97d088c39f074",
+      "bytes": 241058
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_k05.webp",
-      "sha256": "74d5f555f2b5ef00ce51a5acc2b2b524091eef2b764ae330639457c6caaadd30",
-      "bytes": 243830
+      "sha256": "213e90f9f2032d12864c36b31b9f0f227f01bffe64ec75cc8d3dc6b3fb205c4b",
+      "bytes": 246458
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_k06.webp",
-      "sha256": "cbcd5f1f29c0275dbd1432b663748faab5eddc357c5710f6ec2d684e24d5f99f",
-      "bytes": 258666
+      "sha256": "5e8e1cf7400e4287d0d0b453cb4fd8f055938afb529737d731d6b58f2424df33",
+      "bytes": 258194
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_k07.webp",
-      "sha256": "dc0c9513fa0249338a6ef025f69211a56b937e506c680d755517e369d78dcb74",
-      "bytes": 236454
+      "sha256": "8ed3619befa2a95d3ab57d9702655e7c0b7074b68c820379b9a1992e84c86f3a",
+      "bytes": 235608
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_k08.webp",
-      "sha256": "7efdd69d19892de92647fe783ce7c62d70130b5580218c546ad9afa0df38589c",
-      "bytes": 244022
+      "sha256": "28c1add108924b0ef0934950e2248d5e61714c0c1fbf7f493323a65290493d19",
+      "bytes": 243314
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_k09.webp",
-      "sha256": "5895404cb5f182ca9ea000113c5d02e04a8b83fed198edf17662d3ee45f41bf5",
-      "bytes": 231886
+      "sha256": "2147ca8cfd4e5b7d1dc0164b019d049eff96c04d5d6c20bda06c7fddfd0be9ef",
+      "bytes": 231176
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_k10.webp",
-      "sha256": "859bf0e17fc62e77e4707c9eed9fe335fa7ed6fe526f7141b5ec478fc8d2f099",
-      "bytes": 232204
+      "sha256": "d62b9609c343b6a857bf2d3c7fa486f65aa37dd1ffc33effc2324434f166b9d4",
+      "bytes": 232010
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_k11.webp",
-      "sha256": "e4f858480187059c24bd4222779152c9dbe9b32df64e8c207dcbaab82b2425c0",
-      "bytes": 235330
+      "sha256": "4fff26b90487a3c8141b644c668bebb8ccaa76c6ec67d4b932923e5c47e09bad",
+      "bytes": 234384
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_k12.webp",
-      "sha256": "1c1b76585721c81cdbed2be9a48121a55ce06c90898fc01483b0c4548ff301c2",
-      "bytes": 233178
+      "sha256": "160566a92aaff57a653c670cd41da65de1b422628d8521f6bae9b5fbc72a356f",
+      "bytes": 232018
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_n0.webp",
