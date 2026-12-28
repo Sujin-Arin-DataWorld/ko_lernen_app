@@ -20,13 +20,13 @@
     },
     {
       "asset": "assets/illustrations/hanok_ruin/changgo_c03.webp",
-      "sha256": "ec5fc9e30cad12d4b244c5e9e43df96588f289eaaa7f14344a331984c723d799",
-      "bytes": 337618
+      "sha256": "98751e547e2eb316709dc71686d3871a4ea60dc7e1dfd46ef31d593f3df1e5f7",
+      "bytes": 337614
     },
     {
       "asset": "assets/illustrations/hanok_ruin/changgo_c04.webp",
-      "sha256": "2a303008fc00214e70389bac70e23186738912377a36206f30e7adf9bafa9518",
-      "bytes": 344042
+      "sha256": "db114d9d8226c9a93ec3a0735f438fc36e0962f3a01c24642025951251da2047",
+      "bytes": 346892
     },
     {
       "asset": "assets/illustrations/hanok_ruin/changgo_c05.webp",
@@ -80,13 +80,13 @@
     },
     {
       "asset": "assets/illustrations/hanok_ruin/changgo_k04.webp",
-      "sha256": "a1c2e1676ad94573b6060c0c6e6bf97295e01e4fc5cf2bba89301b33000ffb73",
-      "bytes": 341592
+      "sha256": "b6afc77f300f8bba5a9c5ed46a6efba48f27f3b3f331a20967ea8879c10ec782",
+      "bytes": 341324
     },
     {
       "asset": "assets/illustrations/hanok_ruin/changgo_k05.webp",
-      "sha256": "4f4d4a14e35d7413e4a50f9dbc35624b648534f9e379ffab5c62d353308fb0ce",
-      "bytes": 349336
+      "sha256": "dc90bd053cb7c787e636bc32e4851d28d61f7a8558931fddff97f4b249da699c",
+      "bytes": 347274
     },
     {
       "asset": "assets/illustrations/hanok_ruin/changgo_k06.webp",
@@ -175,13 +175,13 @@
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_c04.webp",
-      "sha256": "265d01a8f13d0794f2fe0f92305d8240bc280faaa7f674937697e1b007996852",
-      "bytes": 243846
+      "sha256": "9d28e8af136f4ca1707ea24cf9948bb77f3b42e1a2364deefd3583076568576e",
+      "bytes": 242912
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_c05.webp",
-      "sha256": "4ffd86f3659ad123e83f8941d1ef3128c0353a764ee17b4d3f027c82dacf908c",
-      "bytes": 264716
+      "sha256": "1cec8243cd75a669151110335dd21e2324b5b035b9558af0f250dddc00f902a9",
+      "bytes": 256660
     },
     {
       "asset": "assets/illustrations/hanok_ruin/jungmun_c06.webp",
