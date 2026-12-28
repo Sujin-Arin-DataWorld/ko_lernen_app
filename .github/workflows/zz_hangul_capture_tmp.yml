@@ -1,0 +1,34 @@
+name: Temporary Hangul Start capture
+on:
+  push:
+    branches: [ci/hangul-506-capture-20261228]
+permissions:
+  contents: write
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2
+        with:
+          flutter-version: 3.47.8
+          channel: stable
+          cache: true
+      - run: python3 tool/prepare_fontshare_fonts.py
+      - run: flutter pub get
+      - name: Capture
+        run: |
+          set +e
+          mkdir -p capture_out
+          flutter analyze lib/screens/hangul_start_screen.dart lib/widgets/sori/hangul_start_material.dart lib/screens/daily_char_sheet.dart test/hangul_start_flow_test.dart > capture_out/analyze.txt 2>&1
+          dart format --output=none --set-exit-if-changed lib/screens/hangul_start_screen.dart lib/widgets/sori/hangul_start_material.dart test/hangul_start_flow_test.dart > capture_out/format.txt 2>&1
+          flutter test test/hangul_start_flow_test.dart --dart-define=HANGUL_START_CAPTURE_DIR=$PWD/capture_out > capture_out/test.txt 2>&1
+          exit 0
+      - name: Save
+        run: |
+          git config user.name github-actions
+          git config user.email actions@users.noreply.github.com
+          git add -f capture_out
+          git commit -m "capture output [skip ci]"
+          git push
