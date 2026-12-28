@@ -1,4 +1,4 @@
-"""ElevenLabs v4 로 앱 음성을 새로 합성한다 (로컬 저장만, 업로드 없음).
+"""ElevenLabs v4 로 앱 음성을 새로 합성하고, 따로 시키면 Storage 에 올린다.
 
 목소리(2026-12-27 Jin 청취 확정): 여성 sehee, 남성 KO Calm, 한글 글자는 전부 sehee.
 말뭉치는 generate_tts.collect() 그대로이고, 파일 경로도 앱 키 규칙과 같다.
@@ -7,6 +7,7 @@
     python tool/elevenlabs_tts.py --go --max-chars 3000   # 3,000자만 시험 합성
     python tool/elevenlabs_tts.py --scope word --go --max-chars 15000  # 단어
     python tool/elevenlabs_tts.py --scope cast --go --max-chars 50000  # 시나리오 대사
+    python tool/elevenlabs_tts.py --scope word --upload  # 녹음한 것만 앱 저장소에 올리기
 
 --scope word 는 단어, example 은 예문(둘 다 낮은 레벨부터), stable(기본)은
 단어·예문·글자, cast 는 시나리오 대사(등장인물은 각자
@@ -14,6 +15,8 @@
 CAST 의 id 가 None 인 인물(수진·크리스티안은 본인 목소리 예정)은 건너뛴다.
 등장인물 클립은 _elevenlabs/cast/{인물}/ 에 저장한다. 앱은 아직 여성·남성 키만
 알아서, 이 클립을 재생하려면 앱·함수에 인물별 키를 넣어야 한다.
+--upload 는 합성하지 않는다. check_these.csv 에 적힌 것과 인물 전용 클립은 빼고,
+이미 올린 파일은 uploaded.txt 를 보고 건너뛴다 (gcloud 로그인 사용).
 끊겨도 같은 명령으로 이어서 하며, 있는 파일은 건너뛴다.
 API 키는 환경변수 ELEVENLABS_API_KEY 또는 .env. ffmpeg 필요.
 
@@ -270,6 +273,33 @@ def api_key():
     return key
 
 
+def upload(pairs, runner=None):
+    """합성해 둔 앱 키 클립을 Storage 에 올린다. (올린 수, 듣고 정할 수)"""
+    report, log = (os.path.join(OUT, n) for n in ("check_these.csv", "uploaded.txt"))
+    odd, done = set(), set()
+    if os.path.exists(report):
+        with open(report, encoding="utf-8-sig", newline="") as fh:
+            odd = {row[0] for row in csv.reader(fh) if row}
+    if os.path.exists(log):
+        with open(log, encoding="utf-8") as fh:
+            done = set(fh.read().split())
+    ready = [p for p in pairs if p[0] in VOICES and os.path.exists(out_path(p))]
+    held = [p for p in ready if p[1] in odd]
+    items = []
+    for pair in ready:
+        key = G.cache_relative_path(*pair)
+        if pair[1] not in odd and key not in done:
+            items.append(G.UploadItem(out_path(pair), key, pair[0]))
+    sent = 0
+    for chunk in G.chunk_uploads(items):
+        G.upload_chunks([chunk], runner=runner)
+        with open(log, "a", encoding="utf-8") as fh:
+            fh.writelines(item.relative_path + "\n" for item in chunk)
+        sent += len(chunk)
+        print(f"  업로드 {sent:,}/{len(items):,}")
+    return sent, len(held)
+
+
 def main(argv=None):
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -277,11 +307,18 @@ def main(argv=None):
     parser.add_argument("--scope", choices=("word", "example", "stable", "cast", "rest", "all"), default="stable")
     parser.add_argument("--go", action="store_true", help="실제로 합성 (크레딧 사용)")
     parser.add_argument("--max-chars", type=int, help="이번에 쓸 최대 글자 수")
+    parser.add_argument("--upload", action="store_true", help="합성해 둔 클립을 앱 Storage 에 올린다")
     args = parser.parse_args(argv)
+    if args.go and args.upload:
+        parser.error("--go 와 --upload 는 따로 실행합니다")
     if args.go and not args.max_chars:
         parser.error("--go 에는 --max-chars 가 필요합니다")
 
     selected = select(args.scope)
+    if args.upload:
+        sent, held = upload(selected)
+        print(f"업로드 {sent:,}개 완료, 듣고 정할 것 {held:,}개는 올리지 않았습니다")
+        return 0
     waiting = [p for p in selected if p[0] in CAST and not CAST[p[0]]]
     skip = set(waiting)
     selected = [p for p in selected if p not in skip]

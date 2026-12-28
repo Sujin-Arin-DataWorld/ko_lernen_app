@@ -1037,7 +1037,7 @@ def collect():
     #      (satz_bauen_quest.dart:280 · batchim_drop_quest.dart:135 ·
     #       hoerverstehen_quest.dart:51)
     #    - diktat: data.audioKo 가 비면 targetKo (diktat_quest.dart:147)
-    #    - particlePop: prefix + options[correctIndex] + suffix
+    #    - particlePop: prefix + options[correctIndex 또는 acceptedIndices] + suffix
     #      (particle_pop_quest.dart:73 _fullSentence) — 답 공개 후 1회 읽기가
     #      모든 particlePop 퀘스트에 대해 canonical corpus 소속을 보장한다
     #      (particle_pop_quest.dart:134-140).
@@ -1058,12 +1058,13 @@ def collect():
             elif qtype == "particlePop":
                 options = data.get("options") or []
                 idx = int(data.get("correctIndex") or 0)
-                if 0 <= idx < len(options):
-                    add_auto(
-                        (data.get("prefix") or "")
-                        + options[idx]
-                        + (data.get("suffix") or "")
-                    )
+                for accepted in [idx, *(data.get("acceptedIndices") or [])]:
+                    if 0 <= accepted < len(options):
+                        add_auto(
+                            (data.get("prefix") or "")
+                            + options[accepted]
+                            + (data.get("suffix") or "")
+                        )
             elif qtype == "luecken":
                 sentence = data.get("sentence") or ""
                 options = data.get("options") or []
