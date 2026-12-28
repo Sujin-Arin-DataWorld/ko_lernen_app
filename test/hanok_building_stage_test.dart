@@ -37,7 +37,7 @@ HanokCompetenceProjection _competence(
   snapshot: CourseMasterySnapshot(
     completedUnitIds: [for (var i = 1; i <= completed; i++) 'a1_$i'],
   ),
-  courseUnits: [for (var i = 1; i <= 40; i++) _unit(i)],
+  courseUnits: [for (var i = 1; i <= 60; i++) _unit(i)],
   buildsEstate: buildsEstate,
 );
 

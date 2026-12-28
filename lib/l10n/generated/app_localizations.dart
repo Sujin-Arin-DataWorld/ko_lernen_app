@@ -25611,7 +25611,7 @@ abstract class AppL10n {
   /// No description provided for @hanokAraeScheduleButton.
   ///
   /// In de, this message translates to:
-  /// **'Nach der Uhrzeit fragen'**
+  /// **'Uhrzeit erfragen'**
   String get hanokAraeScheduleButton;
 
   /// No description provided for @hanokAraeScheduleTime.
@@ -25635,7 +25635,7 @@ abstract class AppL10n {
   /// No description provided for @hanokAraeMemoryGo.
   ///
   /// In de, this message translates to:
-  /// **'In den Schatten gehen'**
+  /// **'In den Schatten'**
   String get hanokAraeMemoryGo;
 
   /// No description provided for @hanokAraeMemoryTitle.
@@ -25671,7 +25671,7 @@ abstract class AppL10n {
   /// No description provided for @hanokAraeTalkButton.
   ///
   /// In de, this message translates to:
-  /// **'Bei dem bleiben, was ihr gesehen habt'**
+  /// **'Ehrlich antworten'**
   String get hanokAraeTalkButton;
 
   /// No description provided for @hanokAraeTalkGloss.

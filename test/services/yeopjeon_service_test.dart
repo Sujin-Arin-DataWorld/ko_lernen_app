@@ -689,7 +689,7 @@ void main() {
 
     test('credit stops at the last building with pictures', () async {
       await load(16);
-      final wallet = await load(40);
+      final wallet = await load(52);
       expect(wallet.estateEligibleStage, HanokEstate.readyStage);
       expect(wallet.balance, 40 * HanokEstate.readyStage);
     });

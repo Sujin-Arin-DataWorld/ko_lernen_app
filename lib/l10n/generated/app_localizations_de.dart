@@ -15053,7 +15053,7 @@ class AppL10nDe extends AppL10n {
       '„Los geht es in aller Frühe!“ Eine Uhrzeit steht nirgends.';
 
   @override
-  String get hanokAraeScheduleButton => 'Nach der Uhrzeit fragen';
+  String get hanokAraeScheduleButton => 'Uhrzeit erfragen';
 
   @override
   String get hanokAraeScheduleTime => 'Um wie viel Uhr?';
@@ -15066,7 +15066,7 @@ class AppL10nDe extends AppL10n {
       'Ihr einigt euch auf neun Uhr. Da ist es längst hell. Jetzt fehlt noch der Wochentag.';
 
   @override
-  String get hanokAraeMemoryGo => 'In den Schatten gehen';
+  String get hanokAraeMemoryGo => 'In den Schatten';
 
   @override
   String get hanokAraeMemoryTitle => 'Schwarze Tusche über den Namen';
@@ -15086,7 +15086,7 @@ class AppL10nDe extends AppL10n {
       'Dokkaebi sagt, das Mädchen habe die Bücher gestohlen. Aber sie sah ängstlich aus.';
 
   @override
-  String get hanokAraeTalkButton => 'Bei dem bleiben, was ihr gesehen habt';
+  String get hanokAraeTalkButton => 'Ehrlich antworten';
 
   @override
   String get hanokAraeTalkGloss => 'Das weiß ich noch nicht.';

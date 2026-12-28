@@ -175,7 +175,7 @@
       },
       "button": {
         "ko": "시간 묻기",
-        "de": "Nach der Uhrzeit fragen",
+        "de": "Uhrzeit erfragen",
         "en": "Ask about the time"
       },
       "term": null,
@@ -458,7 +458,7 @@
       },
       "button": {
         "ko": "그늘로 들어가기",
-        "de": "In den Schatten gehen",
+        "de": "In den Schatten",
         "en": "Step into the shade"
       },
       "term": "그늘",
@@ -836,9 +836,9 @@
         "en": "Dokkaebi says the girl stole the books. But she looked scared."
       },
       "button": {
-        "ko": "본 것만 말하기",
-        "de": "Bei dem bleiben, was ihr gesehen habt",
-        "en": "Stick to what you saw"
+        "ko": "솔직하게 말하기",
+        "de": "Ehrlich antworten",
+        "en": "Answer honestly"
       },
       "term": null,
       "gloss": null,

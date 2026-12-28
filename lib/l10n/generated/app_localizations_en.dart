@@ -15013,7 +15013,7 @@ class AppL10nEn extends AppL10n {
       'Dokkaebi says the girl stole the books. But she looked scared.';
 
   @override
-  String get hanokAraeTalkButton => 'Stick to what you saw';
+  String get hanokAraeTalkButton => 'Answer honestly';
 
   @override
   String get hanokAraeTalkGloss => 'I don’t know yet.';
