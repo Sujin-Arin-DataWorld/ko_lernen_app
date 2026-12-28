@@ -14733,4 +14733,349 @@ class AppL10nEn extends AppL10n {
   @override
   String get hanokBuildLine36 =>
       'After this unit, you’ll finish the middle-gate building.';
+
+  @override
+  String get hanokAraeWellTitle => 'The well is still here';
+
+  @override
+  String get hanokAraeWellBody =>
+      'There’s an old well in the tall grass. Try calling into it.';
+
+  @override
+  String get hanokAraeWellButton => 'Call into it';
+
+  @override
+  String get hanokAraeGrassTitle => 'Joy meets Joy';
+
+  @override
+  String get hanokAraeGrassBody =>
+      'Joy calls “누구예요?” and “누구예요?” comes back. Now for the grass.';
+
+  @override
+  String get hanokAraeGrassButton => 'Cut the grass';
+
+  @override
+  String get hanokAraeGrassGloss => 'echo';
+
+  @override
+  String get hanokAraeReadyTitle => 'Room for a house';
+
+  @override
+  String get hanokAraeReadyBody =>
+      'There’s plenty of space behind the well now. Two rooms and a wood-floored room will go here.';
+
+  @override
+  String get hanokAraeReadyGloss => 'well';
+
+  @override
+  String get hanokAraeMaterial1Title => 'Pegs and a basket of rope';
+
+  @override
+  String get hanokAraeMaterial1Body =>
+      'Stretch the first line a few steps behind the well.';
+
+  @override
+  String get hanokAraeMaterial2Title => 'Big, flat natural stones';
+
+  @override
+  String get hanokAraeMaterial2Body =>
+      'Nobody cuts them. You find the spot where each one fits.';
+
+  @override
+  String get hanokAraeMaterial3Title => 'Thick logs for the posts';
+
+  @override
+  String get hanokAraeMaterial3Body =>
+      'This time you raise the posts and build the floor frame, too.';
+
+  @override
+  String get hanokAraeMaterial4Title => 'Squared timbers';
+
+  @override
+  String get hanokAraeMaterial4Body => 'They’ll become the beams and purlins.';
+
+  @override
+  String get hanokAraeMaterial5Title => 'Round logs for the rafters';
+
+  @override
+  String get hanokAraeMaterial5Body =>
+      'Lay logs of about the same thickness side by side.';
+
+  @override
+  String get hanokAraeMaterial6Title => 'Boards and thin sticks';
+
+  @override
+  String get hanokAraeMaterial6Body =>
+      'Use them to cover the rafters without a gap.';
+
+  @override
+  String get hanokAraeMaterial7Title => 'Two kinds of tile';
+
+  @override
+  String get hanokAraeMaterial7Body =>
+      'The concave ones go down first. The round ones cover the gaps.';
+
+  @override
+  String get hanokAraeMaterial8Title => 'Wattle, earth and straw';
+
+  @override
+  String get hanokAraeMaterial8Body =>
+      'Fill in between the posts, but leave the doorways open.';
+
+  @override
+  String get hanokAraeMaterial9Title => 'Flat stone slabs';
+
+  @override
+  String get hanokAraeMaterial9Body =>
+      'They’re only for the two rooms. The third gets a wooden floor.';
+
+  @override
+  String get hanokAraeMaterial10Title => 'Boards for the porch';
+
+  @override
+  String get hanokAraeMaterial10Body =>
+      'A long, narrow wooden floor goes in front of the rooms.';
+
+  @override
+  String get hanokAraeMaterial11Title => 'Lattice doors with paper';
+
+  @override
+  String get hanokAraeMaterial11Body =>
+      'They let light in and keep the wind out.';
+
+  @override
+  String get hanokAraeMaterial12Title => 'A broom and leftover tiles';
+
+  @override
+  String get hanokAraeMaterial12Body =>
+      'Sweep the yard, clear away the tiles, and you’re done.';
+
+  @override
+  String get hanokAraeResult1Gloss => 'peg';
+
+  @override
+  String get hanokAraeResult1Title => 'Three rooms in a row';
+
+  @override
+  String get hanokAraeResult1Body =>
+      'Between the ropes you can make out two rooms and the wood-floored one.';
+
+  @override
+  String get hanokAraeResult2Gloss => 'natural stone';
+
+  @override
+  String get hanokAraeResult2Title => 'A low stone base';
+
+  @override
+  String get hanokAraeResult2Body =>
+      'Natural stones line the edge, and the earth inside is packed down.';
+
+  @override
+  String get hanokAraeResult3Gloss => 'floor frame';
+
+  @override
+  String get hanokAraeResult3Title => 'Where the floor will rest';
+
+  @override
+  String get hanokAraeResult3Body =>
+      'Timbers join the posts near the ground. They’ll carry the floor.';
+
+  @override
+  String get hanokAraeResult4Gloss => 'ridge purlin';
+
+  @override
+  String get hanokAraeResult4Title => 'The highest timber';
+
+  @override
+  String get hanokAraeResult4Body =>
+      'With the ridge purlin on top, you know how high the roof will be.';
+
+  @override
+  String get hanokAraeResult5Gloss => 'spacing';
+
+  @override
+  String get hanokAraeResult5Title => 'All in a row';
+
+  @override
+  String get hanokAraeResult5Body =>
+      'The rafters are evenly spaced. You can see the sky between them.';
+
+  @override
+  String get hanokAraeResult6Gloss => 'shade';
+
+  @override
+  String get hanokAraeResult6Title => 'Already cool under the roof';
+
+  @override
+  String get hanokAraeResult6Body =>
+      'The boards keep the sun out, and shade falls where the floor will be.';
+
+  @override
+  String get hanokAraeResult7Gloss => 'concave roof tile';
+
+  @override
+  String get hanokAraeResult7Title => 'Let it rain';
+
+  @override
+  String get hanokAraeResult7Body =>
+      'Concave and round tiles alternate. The roof is closed.';
+
+  @override
+  String get hanokAraeResult8Gloss => 'door frame';
+
+  @override
+  String get hanokAraeResult8Title => 'White walls, empty door frames';
+
+  @override
+  String get hanokAraeResult8Body =>
+      'The doors are still missing between the white walls.';
+
+  @override
+  String get hanokAraeResult9Gloss => 'warmth';
+
+  @override
+  String get hanokAraeResult9Title => 'Rooms with a warm floor';
+
+  @override
+  String get hanokAraeResult9Body =>
+      'The fire heats the stones, and the warmth lasts.';
+
+  @override
+  String get hanokAraeResult10Gloss => 'narrow wooden porch';
+
+  @override
+  String get hanokAraeResult10Title => 'A seat with a view of the well';
+
+  @override
+  String get hanokAraeResult10Body =>
+      'The porch is done, with a stepping stone in front of each room.';
+
+  @override
+  String get hanokAraeResult11Gloss => 'lattice door';
+
+  @override
+  String get hanokAraeResult11Title => 'Light in every door';
+
+  @override
+  String get hanokAraeResult11Body => 'Paper glows between the thin bars.';
+
+  @override
+  String get hanokAraeResult12Gloss => 'lower house';
+
+  @override
+  String get hanokAraeResult12Title => 'Your araechae is complete';
+
+  @override
+  String get hanokAraeResult12Body =>
+      'A house with three rooms now stands behind the well.';
+
+  @override
+  String get hanokAraeScheduleGo => 'See the schedule';
+
+  @override
+  String get hanokAraeScheduleTitle => 'Dokkaebi’s schedule';
+
+  @override
+  String get hanokAraeScheduleBody =>
+      '“We start before dawn!” But there’s no time written down.';
+
+  @override
+  String get hanokAraeScheduleButton => 'Ask about the time';
+
+  @override
+  String get hanokAraeScheduleTime => 'What time is it?';
+
+  @override
+  String get hanokAraeScheduleDay => 'What day is it?';
+
+  @override
+  String get hanokAraeScheduleDayBody =>
+      'You settle on nine o’clock, well after sunrise. Now the day is missing.';
+
+  @override
+  String get hanokAraeMemoryGo => 'Step into the shade';
+
+  @override
+  String get hanokAraeMemoryTitle => 'Black ink over the names';
+
+  @override
+  String get hanokAraeMemoryBody =>
+      'A frightened girl painted over the names and ran off with books wrapped in a cloth. You don’t know why yet.';
+
+  @override
+  String get hanokAraeTalkGo => 'Go to Dokkaebi';
+
+  @override
+  String get hanokAraeTalkTitle => '“Nobody’s on my side!”';
+
+  @override
+  String get hanokAraeTalkBody =>
+      'Dokkaebi says the girl stole the books. But she looked scared.';
+
+  @override
+  String get hanokAraeTalkButton => 'Answer honestly';
+
+  @override
+  String get hanokAraeTalkGloss => 'I don’t know yet.';
+
+  @override
+  String get hanokAraeRestTitle => 'That’s enough for today';
+
+  @override
+  String get hanokAraeRestBody =>
+      'Dokkaebi turns away. Joy sits down beside him without a word.';
+
+  @override
+  String get hanokAraeNextTitle => 'Joy can’t wait';
+
+  @override
+  String get hanokAraeNextBody => 'Next up: 측간, the outhouse.';
+
+  @override
+  String get hanokBuildLine37 =>
+      'After this unit, you’ll mark out the lower house behind the well.';
+
+  @override
+  String get hanokBuildLine38 =>
+      'After this unit, you’ll build the low stone base for the lower house.';
+
+  @override
+  String get hanokBuildLine39 =>
+      'After this unit, you’ll raise the posts and floor frame of the lower house.';
+
+  @override
+  String get hanokBuildLine40 =>
+      'After this unit, you’ll set the ridge purlin on the lower house.';
+
+  @override
+  String get hanokBuildLine41 =>
+      'After this unit, you’ll put up the rafters of the lower house.';
+
+  @override
+  String get hanokBuildLine42 =>
+      'After this unit, you’ll cover the rafters of the lower house with boards.';
+
+  @override
+  String get hanokBuildLine43 =>
+      'After this unit, you’ll tile the roof of the lower house.';
+
+  @override
+  String get hanokBuildLine44 =>
+      'After this unit, you’ll give the lower house its white walls.';
+
+  @override
+  String get hanokBuildLine45 =>
+      'After this unit, you’ll lay the slabs for the warm floor of the lower house.';
+
+  @override
+  String get hanokBuildLine46 =>
+      'After this unit, you’ll build the wooden porch of the lower house.';
+
+  @override
+  String get hanokBuildLine47 =>
+      'After this unit, you’ll hang the lattice doors of the lower house.';
+
+  @override
+  String get hanokBuildLine48 =>
+      'After this unit, you’ll finish the lower house.';
 }

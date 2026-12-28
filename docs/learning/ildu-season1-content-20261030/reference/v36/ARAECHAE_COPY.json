@@ -1,0 +1,906 @@
+{
+  "schema": "hangulsori-building-copy/1.0",
+  "status": "candidate_native_review_pending",
+  "date": "2026-12-28",
+  "script": "ARAECHAE_SCENES.md",
+  "building": {
+    "id": "araechae",
+    "name": {
+      "ko": "아랫채",
+      "de": "Araechae · unteres Haus",
+      "en": "Araechae · lower house"
+    },
+    "stages": 12
+  },
+  "rules": {
+    "address": {
+      "ko": "안내는 해요체, 공정 완성 문구는 사랑채와 같은 합니다체",
+      "de": "du (여럿이 함께 하면 ihr)",
+      "en": "you"
+    },
+    "paid": "paid=true인 재료 화면만 엽전을 쓴다. {cost}에는 앱의 기존 가격을 넣는다.",
+    "terms": "용어는 그림과 소리로 보여 준다. 읽기 시험으로 내지 않는다.",
+    "playerView": "번호는 PLAYER_PICTURES.md. 빈 목록이면 주인공을 보이지 않는다."
+  },
+  "screens": [
+    {
+      "id": "arae_well",
+      "title": {
+        "ko": "우물이 남아 있어요",
+        "de": "Ein Brunnen ist noch da",
+        "en": "The well is still here"
+      },
+      "body": {
+        "ko": "풀숲에 오래된 우물이 있어요. 안에 대고 불러 봐요.",
+        "de": "Im hohen Gras steht ein alter Brunnen. Ruf doch mal hinein!",
+        "en": "There’s an old well in the tall grass. Try calling into it."
+      },
+      "button": {
+        "ko": "불러 보기",
+        "de": "Hineinrufen",
+        "en": "Call into it"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [
+        "H7"
+      ]
+    },
+    {
+      "id": "arae_grass",
+      "title": {
+        "ko": "조이가 조이를 만났어요",
+        "de": "Joy trifft Joy",
+        "en": "Joy meets Joy"
+      },
+      "body": {
+        "ko": "“누구예요?” 하고 부르면 “누구예요?” 하고 돌아와요. 이제 풀을 베요.",
+        "de": "Joy ruft „누구예요?“, und „누구예요?“ kommt zurück. Jetzt ist das Gras dran.",
+        "en": "Joy calls “누구예요?” and “누구예요?” comes back. Now for the grass."
+      },
+      "button": {
+        "ko": "풀 베기",
+        "de": "Gras schneiden",
+        "en": "Cut the grass"
+      },
+      "term": "메아리",
+      "gloss": {
+        "ko": "메아리",
+        "de": "Echo",
+        "en": "echo"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [
+        "H6"
+      ]
+    },
+    {
+      "id": "arae_ready",
+      "title": {
+        "ko": "집 지을 자리가 보여요",
+        "de": "Hier kommt das Haus hin",
+        "en": "Room for a house"
+      },
+      "body": {
+        "ko": "우물 뒤가 넓게 비었어요. 방 두 칸과 마루방이 들어갈 자리예요.",
+        "de": "Hinter dem Brunnen ist jetzt viel Platz. Hier entstehen zwei Zimmer und ein Raum mit Holzboden.",
+        "en": "There’s plenty of space behind the well now. Two rooms and a wood-floored room will go here."
+      },
+      "button": {
+        "ko": "다음 수업으로",
+        "de": "Zur nächsten Lektion",
+        "en": "To the next lesson"
+      },
+      "term": "우물",
+      "gloss": {
+        "ko": "우물",
+        "de": "Brunnen",
+        "en": "well"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": []
+    },
+    {
+      "id": "arae_1_material",
+      "title": {
+        "ko": "말뚝과 새끼줄 한 바구니",
+        "de": "Pflöcke und ein Korb voll Seil",
+        "en": "Pegs and a basket of rope"
+      },
+      "body": {
+        "ko": "우물에서 몇 걸음 떨어진 곳부터 줄을 쳐요.",
+        "de": "Das erste Seil spannst du ein paar Schritte hinter dem Brunnen.",
+        "en": "Stretch the first line a few steps behind the well."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 1,
+      "processId": "ildu.araechae-site-rooms",
+      "playerView": [
+        "H5"
+      ]
+    },
+    {
+      "id": "arae_1_done",
+      "title": {
+        "ko": "칸이 셋인 집",
+        "de": "Drei Räume nebeneinander",
+        "en": "Three rooms in a row"
+      },
+      "body": {
+        "ko": "줄 사이로 방 두 칸과 마루방 자리가 보입니다.",
+        "de": "Zwischen den Seilen erkennst du zwei Zimmer und den Raum mit Holzboden.",
+        "en": "Between the ropes you can make out two rooms and the wood-floored one."
+      },
+      "button": {
+        "ko": "시간표 보기",
+        "de": "Zeitplan ansehen",
+        "en": "See the schedule"
+      },
+      "term": "말뚝",
+      "gloss": {
+        "ko": "말뚝",
+        "de": "Pflock",
+        "en": "peg"
+      },
+      "paid": false,
+      "stage": 1,
+      "processId": "ildu.araechae-site-rooms",
+      "playerView": []
+    },
+    {
+      "id": "arae_schedule",
+      "title": {
+        "ko": "도깨비의 시간표",
+        "de": "Dokkaebis Zeitplan",
+        "en": "Dokkaebi’s schedule"
+      },
+      "body": {
+        "ko": "“새벽부터 시작한다!” 그런데 시간이 안 적혀 있어요.",
+        "de": "„Los geht es in aller Frühe!“ Eine Uhrzeit steht nirgends.",
+        "en": "“We start before dawn!” But there’s no time written down."
+      },
+      "button": {
+        "ko": "시간 묻기",
+        "de": "Uhrzeit erfragen",
+        "en": "Ask about the time"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": 1,
+      "processId": "ildu.araechae-site-rooms",
+      "playerView": [],
+      "phrases": [
+        {
+          "ko": "몇 시예요?",
+          "de": "Um wie viel Uhr?",
+          "en": "What time is it?"
+        },
+        {
+          "ko": "무슨 요일이에요?",
+          "de": "An welchem Wochentag?",
+          "en": "What day is it?",
+          "body": {
+            "ko": "해 뜬 뒤 아홉 시로 함께 정했어요. 이번에는 요일이 빠졌네요.",
+            "de": "Ihr einigt euch auf neun Uhr. Da ist es längst hell. Jetzt fehlt noch der Wochentag.",
+            "en": "You settle on nine o’clock, well after sunrise. Now the day is missing."
+          }
+        }
+      ]
+    },
+    {
+      "id": "arae_2_material",
+      "title": {
+        "ko": "크고 납작한 자연석",
+        "de": "Große, flache Natursteine",
+        "en": "Big, flat natural stones"
+      },
+      "body": {
+        "ko": "다듬지 않고 생긴 대로 맞춰요.",
+        "de": "Sie werden nicht behauen. Du suchst für jeden den passenden Platz.",
+        "en": "Nobody cuts them. You find the spot where each one fits."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 2,
+      "processId": "ildu.araechae-stone-foundation",
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "arae_2_done",
+      "title": {
+        "ko": "나지막한 돌 기단",
+        "de": "Ein niedriger Sockel",
+        "en": "A low stone base"
+      },
+      "body": {
+        "ko": "가장자리에 자연석을 두르고 안쪽 흙을 다집니다.",
+        "de": "Am Rand liegen Natursteine, innen wird die Erde festgestampft.",
+        "en": "Natural stones line the edge, and the earth inside is packed down."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "자연석",
+      "gloss": {
+        "ko": "자연석",
+        "de": "Naturstein",
+        "en": "natural stone"
+      },
+      "paid": false,
+      "stage": 2,
+      "processId": "ildu.araechae-stone-foundation",
+      "playerView": []
+    },
+    {
+      "id": "arae_3_material",
+      "title": {
+        "ko": "굵은 기둥감",
+        "de": "Dicke Stämme für die Stützen",
+        "en": "Thick logs for the posts"
+      },
+      "body": {
+        "ko": "이번에는 기둥을 세우고 바닥틀까지 이어요.",
+        "de": "Diesmal stellst du die Stützen auf und baust gleich das Bodengerüst.",
+        "en": "This time you raise the posts and build the floor frame, too."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 3,
+      "processId": "ildu.araechae-posts-floor-support",
+      "playerView": [
+        "H3"
+      ]
+    },
+    {
+      "id": "arae_3_done",
+      "title": {
+        "ko": "바닥이 놓일 자리",
+        "de": "Hier kommt der Boden hin",
+        "en": "Where the floor will rest"
+      },
+      "body": {
+        "ko": "기둥 아래쪽을 나무로 이어 바닥틀을 만듭니다.",
+        "de": "Unten verbinden Hölzer die Stützen. Sie tragen später den Boden.",
+        "en": "Timbers join the posts near the ground. They’ll carry the floor."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "바닥틀",
+      "gloss": {
+        "ko": "바닥틀",
+        "de": "Bodengerüst",
+        "en": "floor frame"
+      },
+      "paid": false,
+      "stage": 3,
+      "processId": "ildu.araechae-posts-floor-support",
+      "playerView": []
+    },
+    {
+      "id": "arae_4_material",
+      "title": {
+        "ko": "네모나게 깎은 나무",
+        "de": "Kantig gehauene Hölzer",
+        "en": "Squared timbers"
+      },
+      "body": {
+        "ko": "보가 될 나무와 도리가 될 나무예요.",
+        "de": "Daraus werden Balken und Pfetten.",
+        "en": "They’ll become the beams and purlins."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 4,
+      "processId": "ildu.araechae-beams-purlins",
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "arae_4_done",
+      "title": {
+        "ko": "가장 높은 나무",
+        "de": "Das höchste Holz am Haus",
+        "en": "The highest timber"
+      },
+      "body": {
+        "ko": "꼭대기에 종도리를 얹자 지붕의 높이가 정해집니다.",
+        "de": "Ganz oben liegt die Firstpfette. Jetzt steht fest, wie hoch das Dach wird.",
+        "en": "With the ridge purlin on top, you know how high the roof will be."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "종도리",
+      "gloss": {
+        "ko": "종도리",
+        "de": "Firstpfette",
+        "en": "ridge purlin"
+      },
+      "paid": false,
+      "stage": 4,
+      "processId": "ildu.araechae-beams-purlins",
+      "playerView": []
+    },
+    {
+      "id": "arae_5_material",
+      "title": {
+        "ko": "서까래로 쓸 통나무",
+        "de": "Rundhölzer für die Sparren",
+        "en": "Round logs for the rafters"
+      },
+      "body": {
+        "ko": "굵기가 비슷한 것끼리 나란히 놓아요.",
+        "de": "Leg Hölzer nebeneinander, die ungefähr gleich dick sind.",
+        "en": "Lay logs of about the same thickness side by side."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 5,
+      "processId": "ildu.araechae-rafters-eaves",
+      "playerView": [
+        "H6"
+      ]
+    },
+    {
+      "id": "arae_5_done",
+      "title": {
+        "ko": "나란히, 나란히",
+        "de": "Schön in einer Reihe",
+        "en": "All in a row"
+      },
+      "body": {
+        "ko": "서까래를 같은 간격으로 놓습니다. 사이로 하늘이 보입니다.",
+        "de": "Die Sparren liegen in gleichem Abstand. Dazwischen sieht man den Himmel.",
+        "en": "The rafters are evenly spaced. You can see the sky between them."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "간격",
+      "gloss": {
+        "ko": "간격",
+        "de": "Abstand",
+        "en": "spacing"
+      },
+      "paid": false,
+      "stage": 5,
+      "processId": "ildu.araechae-rafters-eaves",
+      "playerView": []
+    },
+    {
+      "id": "arae_6_material",
+      "title": {
+        "ko": "널과 가는 나무",
+        "de": "Bretter und dünne Hölzer",
+        "en": "Boards and thin sticks"
+      },
+      "body": {
+        "ko": "서까래 위를 빈틈없이 덮어요.",
+        "de": "Damit deckst du die Sparren lückenlos ab.",
+        "en": "Use them to cover the rafters without a gap."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 6,
+      "processId": "ildu.araechae-roof-bed",
+      "playerView": [
+        "H7"
+      ]
+    },
+    {
+      "id": "arae_6_done",
+      "title": {
+        "ko": "지붕 밑은 벌써 시원해요",
+        "de": "Unter dem Dach ist es schon kühl",
+        "en": "Already cool under the roof"
+      },
+      "body": {
+        "ko": "널이 볕을 가리자 마루 자리에 그늘이 집니다.",
+        "de": "Die Bretter halten die Sonne ab. Wo der Boden hinkommt, liegt jetzt Schatten.",
+        "en": "The boards keep the sun out, and shade falls where the floor will be."
+      },
+      "button": {
+        "ko": "그늘로 들어가기",
+        "de": "In den Schatten",
+        "en": "Step into the shade"
+      },
+      "term": "그늘",
+      "gloss": {
+        "ko": "그늘",
+        "de": "Schatten",
+        "en": "shade"
+      },
+      "paid": false,
+      "stage": 6,
+      "processId": "ildu.araechae-roof-bed",
+      "playerView": []
+    },
+    {
+      "id": "arae_memory",
+      "title": {
+        "ko": "이름 위에 먹이 칠해졌어요",
+        "de": "Schwarze Tusche über den Namen",
+        "en": "Black ink over the names"
+      },
+      "body": {
+        "ko": "겁먹은 여자아이가 이름을 지우고 책 보자기를 안고 달려갔어요. 왜 그랬는지는 아직 몰라요.",
+        "de": "Ein verängstigtes Mädchen hat die Namen übermalt und ist mit einem Tuch voller Bücher weggelaufen. Warum, wisst ihr noch nicht.",
+        "en": "A frightened girl painted over the names and ran off with books wrapped in a cloth. You don’t know why yet."
+      },
+      "button": {
+        "ko": "본 것만 적기",
+        "de": "Nur das notieren",
+        "en": "Note only that"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": 6,
+      "processId": "ildu.araechae-roof-bed",
+      "playerView": [
+        "H0"
+      ],
+      "revealsClue": "S1-E05"
+    },
+    {
+      "id": "arae_7_material",
+      "title": {
+        "ko": "암키와와 수키와",
+        "de": "Zwei Sorten Ziegel",
+        "en": "Two kinds of tile"
+      },
+      "body": {
+        "ko": "오목한 것을 먼저 깔고 둥근 것으로 사이를 덮어요.",
+        "de": "Zuerst kommen die Rinnziegel, dann decken die runden Ziegel die Fugen.",
+        "en": "The concave ones go down first. The round ones cover the gaps."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 7,
+      "processId": "ildu.araechae-tiles",
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "arae_7_done",
+      "title": {
+        "ko": "비가 와도 괜찮아요",
+        "de": "Jetzt darf es regnen",
+        "en": "Let it rain"
+      },
+      "body": {
+        "ko": "암키와와 수키와를 번갈아 덮어 지붕을 마칩니다.",
+        "de": "Rinnziegel und runde Ziegel liegen im Wechsel. Das Dach ist dicht.",
+        "en": "Concave and round tiles alternate. The roof is closed."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "암키와",
+      "gloss": {
+        "ko": "암키와",
+        "de": "Rinnziegel",
+        "en": "concave roof tile"
+      },
+      "paid": false,
+      "stage": 7,
+      "processId": "ildu.araechae-tiles",
+      "playerView": []
+    },
+    {
+      "id": "arae_8_material",
+      "title": {
+        "ko": "외와 흙과 짚",
+        "de": "Flechtwerk, Lehm und Stroh",
+        "en": "Wattle, earth and straw"
+      },
+      "body": {
+        "ko": "기둥 사이를 막고 문 자리는 비워 둬요.",
+        "de": "Du schließt die Felder zwischen den Stützen. Wo Türen hinkommen, bleibt es offen.",
+        "en": "Fill in between the posts, but leave the doorways open."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 8,
+      "processId": "ildu.araechae-room-walls",
+      "playerView": [
+        "H7"
+      ]
+    },
+    {
+      "id": "arae_8_done",
+      "title": {
+        "ko": "하얀 벽, 빈 문틀",
+        "de": "Weiße Wände, leere Türrahmen",
+        "en": "White walls, empty door frames"
+      },
+      "body": {
+        "ko": "흰 벽 사이에 문틀만 서 있습니다.",
+        "de": "Zwischen den weißen Wänden fehlen noch die Türen.",
+        "en": "The doors are still missing between the white walls."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "문틀",
+      "gloss": {
+        "ko": "문틀",
+        "de": "Türrahmen",
+        "en": "door frame"
+      },
+      "paid": false,
+      "stage": 8,
+      "processId": "ildu.araechae-room-walls",
+      "playerView": []
+    },
+    {
+      "id": "arae_9_material",
+      "title": {
+        "ko": "납작한 구들장",
+        "de": "Flache Steinplatten",
+        "en": "Flat stone slabs"
+      },
+      "body": {
+        "ko": "방 두 칸에만 깔아요. 마루방 바닥은 나무로 해요.",
+        "de": "Sie kommen nur in die beiden Zimmer. Der dritte Raum bekommt Dielen.",
+        "en": "They’re only for the two rooms. The third gets a wooden floor."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 9,
+      "processId": "ildu.araechae-ondol",
+      "playerView": [
+        "H4"
+      ]
+    },
+    {
+      "id": "arae_9_done",
+      "title": {
+        "ko": "바닥이 따뜻한 방",
+        "de": "Zimmer mit warmem Boden",
+        "en": "Rooms with a warm floor"
+      },
+      "body": {
+        "ko": "불을 때면 돌이 데워지고 온기가 오래 남습니다.",
+        "de": "Das Feuer heizt die Steine, und die Wärme hält lange an.",
+        "en": "The fire heats the stones, and the warmth lasts."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "온기",
+      "gloss": {
+        "ko": "온기",
+        "de": "Wärme",
+        "en": "warmth"
+      },
+      "paid": false,
+      "stage": 9,
+      "processId": "ildu.araechae-ondol",
+      "playerView": []
+    },
+    {
+      "id": "arae_10_material",
+      "title": {
+        "ko": "마룻널",
+        "de": "Dielen für die Veranda",
+        "en": "Boards for the porch"
+      },
+      "body": {
+        "ko": "방 앞에 좁고 긴 마루를 놓아요.",
+        "de": "Vor den Räumen entsteht ein schmaler, langer Holzboden.",
+        "en": "A long, narrow wooden floor goes in front of the rooms."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 10,
+      "processId": "ildu.araechae-maru",
+      "playerView": [
+        "H7"
+      ]
+    },
+    {
+      "id": "arae_10_done",
+      "title": {
+        "ko": "우물이 보이는 자리",
+        "de": "Ein Platz mit Blick zum Brunnen",
+        "en": "A seat with a view of the well"
+      },
+      "body": {
+        "ko": "툇마루를 깔고 칸마다 디딤돌을 하나씩 놓습니다.",
+        "de": "Die Veranda ist fertig, und vor jedem Raum liegt ein Trittstein.",
+        "en": "The porch is done, with a stepping stone in front of each room."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "툇마루",
+      "gloss": {
+        "ko": "툇마루",
+        "de": "schmale Holzveranda",
+        "en": "narrow wooden porch"
+      },
+      "paid": false,
+      "stage": 10,
+      "processId": "ildu.araechae-maru",
+      "playerView": []
+    },
+    {
+      "id": "arae_11_material",
+      "title": {
+        "ko": "한지를 바른 살문",
+        "de": "Gittertüren mit Papier",
+        "en": "Lattice doors with paper"
+      },
+      "body": {
+        "ko": "햇빛은 들이고 바람은 막아 줘요.",
+        "de": "Sie lassen Licht herein und halten den Wind draußen.",
+        "en": "They let light in and keep the wind out."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 11,
+      "processId": "ildu.araechae-changho",
+      "playerView": [
+        "H3"
+      ]
+    },
+    {
+      "id": "arae_11_done",
+      "title": {
+        "ko": "문마다 볕이 비쳐요",
+        "de": "Licht in jeder Tür",
+        "en": "Light in every door"
+      },
+      "body": {
+        "ko": "가는 살 사이로 한지가 환하게 빛납니다.",
+        "de": "Zwischen den feinen Stäben leuchtet das Papier.",
+        "en": "Paper glows between the thin bars."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "살문",
+      "gloss": {
+        "ko": "살문",
+        "de": "Gittertür",
+        "en": "lattice door"
+      },
+      "paid": false,
+      "stage": 11,
+      "processId": "ildu.araechae-changho",
+      "playerView": []
+    },
+    {
+      "id": "arae_12_material",
+      "title": {
+        "ko": "비와 기와 몇 장",
+        "de": "Besen und übrige Ziegel",
+        "en": "A broom and leftover tiles"
+      },
+      "body": {
+        "ko": "마당을 쓸고 남은 기와를 치우면 끝이에요.",
+        "de": "Noch den Hof fegen und die Ziegel wegräumen, dann ist es geschafft.",
+        "en": "Sweep the yard, clear away the tiles, and you’re done."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 12,
+      "processId": "ildu.araechae-complete-use",
+      "playerView": [
+        "H5"
+      ]
+    },
+    {
+      "id": "arae_12_done",
+      "title": {
+        "ko": "아랫채가 완성됐어요",
+        "de": "Dein Araechae ist fertig",
+        "en": "Your araechae is complete"
+      },
+      "body": {
+        "ko": "우물 뒤에 방 두 칸과 마루방이 있는 집이 섰습니다.",
+        "de": "Hinter dem Brunnen steht jetzt ein Haus mit drei Räumen.",
+        "en": "A house with three rooms now stands behind the well."
+      },
+      "button": {
+        "ko": "도깨비에게 가기",
+        "de": "Zu Dokkaebi gehen",
+        "en": "Go to Dokkaebi"
+      },
+      "term": "아랫채",
+      "gloss": {
+        "ko": "아랫채",
+        "de": "unteres Haus",
+        "en": "lower house"
+      },
+      "paid": false,
+      "stage": 12,
+      "processId": "ildu.araechae-complete-use",
+      "playerView": []
+    },
+    {
+      "id": "arae_talk",
+      "title": {
+        "ko": "“내 편은 아무도 없구나!”",
+        "de": "„Keiner hält zu mir!“",
+        "en": "“Nobody’s on my side!”"
+      },
+      "body": {
+        "ko": "도깨비는 그 아이가 책을 훔쳤다고 해요. 그런데 그 얼굴은 무서워 보였어요.",
+        "de": "Dokkaebi sagt, das Mädchen habe die Bücher gestohlen. Aber sie sah ängstlich aus.",
+        "en": "Dokkaebi says the girl stole the books. But she looked scared."
+      },
+      "button": {
+        "ko": "솔직하게 말하기",
+        "de": "Ehrlich antworten",
+        "en": "Answer honestly"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": 12,
+      "processId": "ildu.araechae-complete-use",
+      "playerView": [],
+      "phrases": [
+        {
+          "ko": "아직 몰라요.",
+          "de": "Das weiß ich noch nicht.",
+          "en": "I don’t know yet."
+        }
+      ]
+    },
+    {
+      "id": "arae_rest",
+      "title": {
+        "ko": "오늘은 그 이야기를 그만해요",
+        "de": "Für heute ist es genug",
+        "en": "That’s enough for today"
+      },
+      "body": {
+        "ko": "도깨비가 등을 돌리고 앉아요. 조이가 말없이 옆에 앉아요.",
+        "de": "Dokkaebi dreht sich weg. Joy setzt sich still daneben.",
+        "en": "Dokkaebi turns away. Joy sits down beside him without a word."
+      },
+      "button": {
+        "ko": "계속",
+        "de": "Weiter",
+        "en": "Continue"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": 12,
+      "processId": "ildu.araechae-complete-use",
+      "playerView": []
+    },
+    {
+      "id": "arae_next",
+      "title": {
+        "ko": "조이가 급하대요",
+        "de": "Joy muss ganz dringend",
+        "en": "Joy can’t wait"
+      },
+      "body": {
+        "ko": "다음은 측간이에요. 옛날 화장실이에요.",
+        "de": "Als Nächstes: 측간, das Toilettenhäuschen.",
+        "en": "Next up: 측간, the outhouse."
+      },
+      "button": {
+        "ko": "다음 수업으로",
+        "de": "Zur nächsten Lektion",
+        "en": "To the next lesson"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": 12,
+      "processId": "ildu.araechae-complete-use",
+      "playerView": []
+    }
+  ]
+}

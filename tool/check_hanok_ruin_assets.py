@@ -28,6 +28,9 @@ SIZES = {
     **{f'jungmun_n{i}': SCENE for i in range(4)},
     **{f'jungmun_{kind}{i:02}': SCENE for kind in 'ck' for i in range(1, 13)},
     **{f'jungmun_g{i}': SCENE for i in (1, 2)},
+    **{f'arae_n{i}': SCENE for i in (0, 3)},
+    **{f'arae_{kind}{i:02}': SCENE for kind in 'ck' for i in range(1, 13)},
+    'arae_g1': SCENE,
     'g0': SCENE,
     **{f'g{i}': (368, 689) for i in range(1, 6)},
     'map': (1080, 1440),
@@ -71,7 +74,7 @@ def scan(root):
             'bytes': len(data),
         })
     return {
-        'purpose': 'Hanok tab scenes: ruin, 16 Sarangchae stages, wall, 8 Changgo stages, 12 Jungmunganchae stages, gate, plot map',
+        'purpose': 'Hanok tab scenes: ruin, 16 Sarangchae stages, wall, 8 Changgo stages, 12 Jungmunganchae stages, 12 Araechae stages, gate, plot map',
         'canon': 'docs/hanok_canon/ruin/README.md',
         'release': 'Excluded from the public bundle by tool/prepare_public_hanok_bundle.py',
         'assets': assets,

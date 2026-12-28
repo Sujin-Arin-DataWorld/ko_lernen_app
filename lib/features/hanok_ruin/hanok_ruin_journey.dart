@@ -29,7 +29,13 @@ enum HanokRuinStep {
   jungmunGatekeeper('jungmun_gatekeeper'),
   jungmunAsk('jungmun_ask'),
   jungmunMemory('jungmun_memory'),
-  jungmunRest('jungmun_rest');
+  jungmunRest('jungmun_rest'),
+  araeWell('arae_well'),
+  araeGrass('arae_grass'),
+  araeSchedule('arae_schedule'),
+  araeMemory('arae_memory'),
+  araeTalk('arae_talk'),
+  araeRest('arae_rest');
 
   const HanokRuinStep(this.id);
   final String id;
@@ -94,6 +100,20 @@ enum HanokRuinSite {
       HanokRuinStep.jungmunAsk: 'jungmun_g1',
       HanokRuinStep.jungmunMemory: 'jungmun_g2',
     },
+  ),
+  araechae(
+    HanokEstateBuilding.araechae,
+    clearing: [
+      (HanokRuinStep.araeWell, 'arae_n0'),
+      (HanokRuinStep.araeGrass, 'arae_n0'),
+    ],
+    cleared: 'arae_n3',
+    after: {
+      1: [HanokRuinStep.araeSchedule],
+      6: [HanokRuinStep.araeMemory],
+      12: [HanokRuinStep.araeTalk, HanokRuinStep.araeRest],
+    },
+    momentPictures: {HanokRuinStep.araeMemory: 'arae_g1'},
   );
 
   const HanokRuinSite(
@@ -365,6 +385,7 @@ abstract final class HanokRuinArt {
 
   static String _prefix(HanokEstateBuilding building) => switch (building) {
     HanokEstateBuilding.jungmunganchae => 'jungmun',
+    HanokEstateBuilding.araechae => 'arae',
     _ => building.name,
   };
 
@@ -403,8 +424,10 @@ abstract final class HanokRuinArt {
         site.clearing.first.$2: _lastResult(
           HanokRuinSite.values[site.index - 1],
         ),
-      for (final closeUp in site.momentPictures.values)
-        closeUp: _lastResult(site),
+      for (final MapEntry(key: stage, value: steps) in site.after.entries)
+        for (final step in steps)
+          if (site.momentPictures[step] case final closeUp?)
+            closeUp: result(site.building.offset + stage),
       for (var i = 1; i < site.clearing.length; i++)
         if (site.clearing[i].$2 != site.clearing[i - 1].$2)
           site.clearing[i].$2: site.clearing[i - 1].$2,

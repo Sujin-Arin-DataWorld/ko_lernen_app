@@ -614,7 +614,7 @@ void main() {
         YeopjeonService.loadCurrent(
           competenceLoader: () async => hanokCompetenceFixture(
             a1Completed: units,
-            a1Total: 40,
+            a1Total: 60,
             buildsEstate: buildsEstate,
           ),
           evidenceScanner: () async => {},
@@ -629,7 +629,7 @@ void main() {
       building,
       competenceLoader: () async => hanokCompetenceFixture(
         a1Completed: units,
-        a1Total: 40,
+        a1Total: 60,
         buildsEstate: buildsEstate,
       ),
       evidenceScanner: () async => {},
@@ -689,7 +689,7 @@ void main() {
 
     test('credit stops at the last building with pictures', () async {
       await load(16);
-      final wallet = await load(40);
+      final wallet = await load(52);
       expect(wallet.estateEligibleStage, HanokEstate.readyStage);
       expect(wallet.balance, 40 * HanokEstate.readyStage);
     });
