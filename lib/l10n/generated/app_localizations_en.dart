@@ -14240,20 +14240,20 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get hanokChanggoMaterial7Body =>
-      'Three sides get closed. The front stays open.';
+      'Three bays stay open. The doors go there later.';
 
   @override
-  String get hanokChanggoResult7Title => 'Closed on three sides';
+  String get hanokChanggoResult7Title => 'Walls against wind and rain';
 
   @override
   String get hanokChanggoResult7Gloss => 'plank wall';
 
   @override
   String get hanokChanggoResult7Body =>
-      'Planks at the back, earth and lime plaster at the sides.';
+      'Planks along the front, a thick earth wall at the side.';
 
   @override
-  String get hanokChanggoMaterial8Title => 'Twelve door leaves';
+  String get hanokChanggoMaterial8Title => 'Six door leaves';
 
   @override
   String get hanokChanggoMaterial8Body =>
@@ -14267,7 +14267,7 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get hanokChanggoResult8Body =>
-      'Six bays, twelve door leaves. Now everything can be shut.';
+      'Three doors, two leaves each. The first bay stays an open shed.';
 
   @override
   String get hanokChanggoBoxTitle => 'There was a box just now';

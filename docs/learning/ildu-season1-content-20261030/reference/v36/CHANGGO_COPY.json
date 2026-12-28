@@ -552,9 +552,9 @@
         "en": "Boards, lath and straw"
       },
       "body": {
-        "ko": "세 면만 막고 앞은 비워 둬요.",
-        "de": "Drei Seiten werden geschlossen, vorn bleibt es offen.",
-        "en": "Three sides get closed. The front stays open."
+        "ko": "문이 들어갈 세 칸은 비워 둬요.",
+        "de": "Drei Felder bleiben offen. Dort kommen später die Türen hin.",
+        "en": "Three bays stay open. The doors go there later."
       },
       "button": {
         "ko": "엽전 {cost}개로 가져오기",
@@ -574,13 +574,13 @@
       "id": "changgo_7_done",
       "title": {
         "ko": "비바람을 막는 벽",
-        "de": "Drei Seiten sind zu",
-        "en": "Closed on three sides"
+        "de": "Wände gegen Wind und Regen",
+        "en": "Walls against wind and rain"
       },
       "body": {
-        "ko": "뒤는 널로, 양옆은 흙과 회반죽으로 막습니다.",
-        "de": "Hinten Bretter, an den Seiten Lehm und Kalkputz.",
-        "en": "Planks at the back, earth and lime plaster at the sides."
+        "ko": "앞은 널로, 옆은 두꺼운 흙벽으로 막습니다.",
+        "de": "Vorn stehen Bretterwände, an der Seite eine dicke Lehmwand.",
+        "en": "Planks along the front, a thick earth wall at the side."
       },
       "button": {
         "ko": "이어서 배우기",
@@ -601,9 +601,9 @@
     {
       "id": "changgo_8_material",
       "title": {
-        "ko": "문짝 열두 장",
-        "de": "Zwölf Türflügel",
-        "en": "Twelve door leaves"
+        "ko": "문짝 여섯 장",
+        "de": "Sechs Türflügel",
+        "en": "Six door leaves"
       },
       "body": {
         "ko": "나무 널로 짠 문에 쇠고리를 달았어요.",
@@ -632,9 +632,9 @@
         "en": "Your storehouse is complete"
       },
       "body": {
-        "ko": "여섯 칸마다 두 짝씩, 열두 짝의 문이 닫힙니다.",
-        "de": "Sechs Felder, zwölf Türflügel. Jetzt lässt sich alles schließen.",
-        "en": "Six bays, twelve door leaves. Now everything can be shut."
+        "ko": "문은 세 칸에 두 짝씩 달았어요. 첫 칸은 문 없는 헛간이에요.",
+        "de": "Drei Türen mit je zwei Flügeln. Das erste Feld bleibt ein offener Schuppen.",
+        "en": "Three doors, two leaves each. The first bay stays an open shed."
       },
       "button": {
         "ko": "창고 열어 보기",
