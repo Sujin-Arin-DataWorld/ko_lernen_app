@@ -614,7 +614,7 @@ void main() {
         YeopjeonService.loadCurrent(
           competenceLoader: () async => hanokCompetenceFixture(
             a1Completed: units,
-            a1Total: 40,
+            a1Total: 60,
             buildsEstate: buildsEstate,
           ),
           evidenceScanner: () async => {},
@@ -629,7 +629,7 @@ void main() {
       building,
       competenceLoader: () async => hanokCompetenceFixture(
         a1Completed: units,
-        a1Total: 40,
+        a1Total: 60,
         buildsEstate: buildsEstate,
       ),
       evidenceScanner: () async => {},
