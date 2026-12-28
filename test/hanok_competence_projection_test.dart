@@ -108,7 +108,7 @@ void main() {
         ).estateConstructionStage;
     expect(
       [for (final units in const [0, 16, 17, 24, 25, 40]) estate(units)],
-      [0, 0, 1, 8, 9, 20],
+      [0, 0, 1, 8, 9, 24],
     );
     expect(estate(40, on: false), 0);
   });

@@ -595,7 +595,8 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
                 (journey.phase == HanokRuinPhase.desk ||
                     journey.phase == HanokRuinPhase.firstLesson ||
                     journey.nextStep == HanokRuinStep.changgoBox ||
-                    journey.nextStep == HanokRuinStep.jungmunMemory))
+                    journey.nextStep == HanokRuinStep.jungmunMemory ||
+                    journey.nextStep == HanokRuinStep.araeMemory))
               TravelerHand(
                 key: ValueKey('hanok-ruin-hand-${journey.phase.name}'),
                 traveler: _traveler,
@@ -711,6 +712,16 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           action: t.hanokRuinStudy,
           onAction: widget.onStudy,
         ),
+      HanokRuinPhase.firstLesson when journey.site == HanokRuinSite.araechae =>
+        _RuinView(
+          title: t.hanokAraeReadyTitle,
+          term: '우물',
+          gloss: t.hanokAraeReadyGloss,
+          body: t.hanokAraeReadyBody,
+          note: t.hanokRuinStudyHint,
+          action: t.hanokRuinStudy,
+          onAction: widget.onStudy,
+        ),
       HanokRuinPhase.firstLesson => _RuinView(
         title: t.hanokRuinCleanTitle,
         term: '마당',
@@ -726,8 +737,12 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         _ => _changgoWallView(t, journey),
       },
       HanokRuinPhase.finished => _RuinView(
-        title: t.hanokJungmunNextTitle,
-        body: t.hanokJungmunNextBody,
+        title: journey.site == HanokRuinSite.araechae
+            ? t.hanokAraeNextTitle
+            : t.hanokJungmunNextTitle,
+        body: journey.site == HanokRuinSite.araechae
+            ? t.hanokAraeNextBody
+            : t.hanokJungmunNextBody,
         action: journey.hasNextSite
             ? t.hanokRuinSyllableAction
             : t.hanokRuinStudy,
@@ -776,6 +791,20 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         gloss: t.hanokJungmunPathGloss,
         body: t.hanokJungmunPathBody,
         action: t.hanokJungmunPathButton,
+        onAction: work,
+      ),
+      HanokRuinStep.araeWell => _RuinView(
+        title: t.hanokAraeWellTitle,
+        body: t.hanokAraeWellBody,
+        action: t.hanokAraeWellButton,
+        onAction: work,
+      ),
+      HanokRuinStep.araeGrass => _RuinView(
+        title: t.hanokAraeGrassTitle,
+        term: '메아리',
+        gloss: t.hanokAraeGrassGloss,
+        body: t.hanokAraeGrassBody,
+        action: t.hanokAraeGrassButton,
         onAction: work,
       ),
       _ => _RuinView(
@@ -829,33 +858,100 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           finish();
         },
       ),
+      HanokRuinStep.araeSchedule => _scheduleView(t, finish),
+      HanokRuinStep.araeMemory => _RuinView(
+        title: t.hanokAraeMemoryTitle,
+        body: t.hanokAraeMemoryBody,
+        action: t.hanokChanggoBoxButton,
+        onAction: finish,
+      ),
+      HanokRuinStep.araeTalk => _RuinView(
+        title: t.hanokAraeTalkTitle,
+        term: '아직 몰라요.',
+        gloss: t.hanokAraeTalkGloss,
+        speak: '아직 몰라요.',
+        body: t.hanokAraeTalkBody,
+        action: t.hanokAraeTalkButton,
+        onAction: finish,
+      ),
+      HanokRuinStep.araeRest => _RuinView(
+        title: t.hanokAraeRestTitle,
+        body: t.hanokAraeRestBody,
+        action: t.hanokRuinSyllableAction,
+        onAction: () {
+          _showResult = true;
+          finish();
+        },
+      ),
       _ => _signsView(t),
     };
   }
 
   /// A question at the gate, then the sentence that asks for it once more.
-  _RuinView _gatekeeperView(AppL10n t, VoidCallback finish) => _sign == 0
-      ? _RuinView(
-          title: t.hanokJungmunGatekeeperTitle,
-          term: '누구예요?',
-          gloss: t.hanokJungmunGatekeeperWho,
-          speak: '누구예요?',
-          body: t.hanokJungmunGatekeeperBody,
-          action: t.hanokJungmunGatekeeperButton,
-          onAction: () => setState(() => _sign = 1),
-        )
-      : _RuinView(
-          title: t.hanokJungmunGatekeeperTitle,
-          term: '다시 말해 주세요.',
-          gloss: t.hanokJungmunGatekeeperAgain,
-          speak: '다시 말해 주세요.',
-          body: t.hanokJungmunGatekeeperWind,
-          action: t.hanokRuinSyllableAction,
-          onAction: () {
-            _sign = 0;
-            finish();
-          },
-        );
+  _RuinView _gatekeeperView(AppL10n t, VoidCallback finish) => _talkView(
+    title: t.hanokJungmunGatekeeperTitle,
+    lines: [
+      (
+        '누구예요?',
+        t.hanokJungmunGatekeeperWho,
+        t.hanokJungmunGatekeeperBody,
+        t.hanokJungmunGatekeeperButton,
+      ),
+      (
+        '다시 말해 주세요.',
+        t.hanokJungmunGatekeeperAgain,
+        t.hanokJungmunGatekeeperWind,
+        t.hanokRuinSyllableAction,
+      ),
+    ],
+    finish: finish,
+  );
+
+  /// Dokkaebi's schedule names no time and then no day.
+  _RuinView _scheduleView(AppL10n t, VoidCallback finish) => _talkView(
+    title: t.hanokAraeScheduleTitle,
+    lines: [
+      (
+        '몇 시예요?',
+        t.hanokAraeScheduleTime,
+        t.hanokAraeScheduleBody,
+        t.hanokAraeScheduleButton,
+      ),
+      (
+        '무슨 요일이에요?',
+        t.hanokAraeScheduleDay,
+        t.hanokAraeScheduleDayBody,
+        t.hanokRuinSyllableAction,
+      ),
+    ],
+    finish: finish,
+  );
+
+  /// Two sentences on one title, each with its meaning, the situation and the
+  /// button that says it.
+  _RuinView _talkView({
+    required String title,
+    required List<(String, String, String, String)> lines,
+    required VoidCallback finish,
+  }) {
+    final (korean, meaning, body, action) = lines[_sign];
+    return _RuinView(
+      title: title,
+      term: korean,
+      gloss: meaning,
+      speak: korean,
+      body: body,
+      action: action,
+      onAction: () {
+        if (_sign + 1 < lines.length) {
+          setState(() => _sign++);
+          return;
+        }
+        _sign = 0;
+        finish();
+      },
+    );
+  }
 
   _RuinView _tagsView(AppL10n t) => _wordsView(
     step: HanokRuinStep.jungmunTags,
@@ -872,7 +968,6 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
     tiles: const ['길', '마당', '문', '방'],
     placed: {..._tagWords.take(_sign), ..._letters},
   );
-
 
   _RuinView _signsView(AppL10n t) => _wordsView(
     step: HanokRuinStep.changgoSigns,
@@ -952,6 +1047,9 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           HanokRuinStep.jungmunTags => t.hanokJungmunTagsGo,
           HanokRuinStep.jungmunGatekeeper => t.hanokJungmunGatekeeperGo,
           HanokRuinStep.jungmunAsk => t.hanokJungmunAskGo,
+          HanokRuinStep.araeSchedule => t.hanokAraeScheduleGo,
+          HanokRuinStep.araeMemory => t.hanokAraeMemoryGo,
+          HanokRuinStep.araeTalk => t.hanokAraeTalkGo,
           _ => t.hanokRuinSyllableAction,
         },
         _goOn,

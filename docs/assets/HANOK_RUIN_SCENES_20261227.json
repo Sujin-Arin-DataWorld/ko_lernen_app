@@ -1,8 +1,138 @@
 {
-  "purpose": "Hanok tab scenes: ruin, 16 Sarangchae stages, wall, 8 Changgo stages, 12 Jungmunganchae stages, gate, plot map",
+  "purpose": "Hanok tab scenes: ruin, 16 Sarangchae stages, wall, 8 Changgo stages, 12 Jungmunganchae stages, 12 Araechae stages, gate, plot map",
   "canon": "docs/hanok_canon/ruin/README.md",
   "release": "Excluded from the public bundle by tool/prepare_public_hanok_bundle.py",
   "assets": [
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_c01.webp",
+      "sha256": "cc66339b64e38c73096f92071ee677a9223fd45fb0aab3617cd49d81e9fbbec8",
+      "bytes": 273156
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_c02.webp",
+      "sha256": "b8aa50287fcf4d1b2b73265b2b33b69db3b9dee1e3d7658b3686c57a2282e5eb",
+      "bytes": 270994
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_c03.webp",
+      "sha256": "14fa5f218199a733da8842870248ecb1d85a8b10556854425fb1ec976feb0e07",
+      "bytes": 274186
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_c04.webp",
+      "sha256": "3584e79184df402cefc4f0b5fd335e9020bb66c72b0caaf55cfe3e4fa71288ec",
+      "bytes": 276148
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_c05.webp",
+      "sha256": "b147a019307fc552c5ecedeae57660ff193592cf8e3ec4321411dbb496e7b1d5",
+      "bytes": 302268
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_c06.webp",
+      "sha256": "53edeeb8bd84989f095ef133ed1dc09afc08ca02141775e14afb5369b9e9db4c",
+      "bytes": 287070
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_c07.webp",
+      "sha256": "cde9bb4e421f248e6c1c7e251843a69421ddeae19668b375a9661e30e51950f8",
+      "bytes": 310274
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_c08.webp",
+      "sha256": "ea90cc4e803acd07abea88a89ad55c5b3cb6a345a1636500f277a172cbdf5a92",
+      "bytes": 293784
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_c09.webp",
+      "sha256": "ad14636fc8fda4daf91bc8220d17d33f6a3f40c10745d04f734e29e3eba21acc",
+      "bytes": 296018
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_c10.webp",
+      "sha256": "e9b54a31a7bc1ee87badf0c85d0fdef020ed2227046f04dad23c456f57e77eb5",
+      "bytes": 297858
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_c11.webp",
+      "sha256": "f7b6932c69278069b2e769883ef51c64f8f238822de0ee984a745af694965a86",
+      "bytes": 301226
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_c12.webp",
+      "sha256": "33bc388b6fc46955677bd3a6207d39b3009a9770fe669cd6f348e6af8d58e561",
+      "bytes": 303876
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_k01.webp",
+      "sha256": "c34765c684f37315bab03f41f57bc3aae7fc0dd6f6dae8b862285f007918f94b",
+      "bytes": 279186
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_k02.webp",
+      "sha256": "161baf7e2c9f7d9cc81aaaa94877f6ce0d8912c03a705f931611de2650fa852a",
+      "bytes": 278212
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_k03.webp",
+      "sha256": "f795b77c7a0e717aa482397e56c269678ff66f80c410133ef6b44bf496cead67",
+      "bytes": 273146
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_k04.webp",
+      "sha256": "c76d1b3129ebf5d3a7f6c78d809fd31fdc007769491ddff6c2f424fcbed10ac2",
+      "bytes": 279530
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_k05.webp",
+      "sha256": "fdefe86895ea5f4bf5629364132784bd035680cea6b5da4abe0050a895d3682f",
+      "bytes": 283068
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_k06.webp",
+      "sha256": "5104c0b0a718ad9d2094f63cf5fb4973e7cd76f88bccc46c4efb97b847ce8efc",
+      "bytes": 305824
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_k07.webp",
+      "sha256": "8b12e000a47cb889a1d15a3dbf3311906643c74087f5875d9f2b4c132b09367d",
+      "bytes": 286708
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_k08.webp",
+      "sha256": "dbcfe2c36f36b2a5c14d2c7486c2d314395ddea57b33ee9ca45cec9f3cfedf7c",
+      "bytes": 323214
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_k09.webp",
+      "sha256": "a3726cd7ce2ff24d57992569208b4c841daca31d79793ee55be552e386bb9085",
+      "bytes": 293474
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_k10.webp",
+      "sha256": "e3fdf4859c461370a853ebe6ebc9ef4cb0287b8325915fec90a8e4a288591859",
+      "bytes": 303248
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_k11.webp",
+      "sha256": "cf54a332b8c4e66a3f5d45093b11c39c17621a590446180d44f38eddb627d104",
+      "bytes": 285818
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_k12.webp",
+      "sha256": "03f9127db07adac985322e1aae3ab7dea73a444062d167910d6f9d28719ed9b5",
+      "bytes": 306546
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_n0.webp",
+      "sha256": "750b1aedde342183ed2c9942b6e7df4b54d6186d9181ef75fe69fe6027aa962b",
+      "bytes": 355798
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/arae_n3.webp",
+      "sha256": "571bd83749f6e73e7ff198ae1d88dc19ed911a9ae2e2d34b0643e4623c3bc398",
+      "bytes": 276002
+    },
     {
       "asset": "assets/illustrations/hanok_ruin/book.webp",
       "sha256": "d7aaa69d89f29855f943e37ee53ca37f68cba5c3c73a5d248d27e84e458c9ba7",
@@ -529,5 +659,7 @@
       "bytes": 339562
     }
   ],
-  "pending": []
+  "pending": [
+    "arae_g1.webp"
+  ]
 }

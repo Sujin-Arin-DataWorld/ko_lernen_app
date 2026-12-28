@@ -14,6 +14,7 @@ bool hanokRuinSeveralPieces(int stage) =>
   return switch (building) {
     HanokEstateBuilding.changgo => _changgoMaterial(t, own),
     HanokEstateBuilding.jungmunganchae => _jungmunMaterial(t, own),
+    HanokEstateBuilding.araechae => _araeMaterial(t, own),
     _ => _sarangchaeMaterial(t, own),
   };
 }
@@ -39,6 +40,9 @@ HanokStageCopy? hanokRuinResultCopy(
   }
   if (building == HanokEstateBuilding.jungmunganchae) {
     return _jungmunResult(t, own);
+  }
+  if (building == HanokEstateBuilding.araechae) {
+    return _araeResult(t, own);
   }
   final entry = construction?.stage(own);
   return entry == null
@@ -219,5 +223,95 @@ HanokStageCopy _jungmunResult(AppL10n t, int stage) => switch (stage) {
     gloss: t.hanokJungmunResult12Gloss,
     title: t.hanokJungmunResult12Title,
     body: t.hanokJungmunResult12Body,
+  ),
+};
+
+(String, String) _araeMaterial(AppL10n t, int stage) => switch (stage) {
+  1 => (t.hanokAraeMaterial1Title, t.hanokAraeMaterial1Body),
+  2 => (t.hanokAraeMaterial2Title, t.hanokAraeMaterial2Body),
+  3 => (t.hanokAraeMaterial3Title, t.hanokAraeMaterial3Body),
+  4 => (t.hanokAraeMaterial4Title, t.hanokAraeMaterial4Body),
+  5 => (t.hanokAraeMaterial5Title, t.hanokAraeMaterial5Body),
+  6 => (t.hanokAraeMaterial6Title, t.hanokAraeMaterial6Body),
+  7 => (t.hanokAraeMaterial7Title, t.hanokAraeMaterial7Body),
+  8 => (t.hanokAraeMaterial8Title, t.hanokAraeMaterial8Body),
+  9 => (t.hanokAraeMaterial9Title, t.hanokAraeMaterial9Body),
+  10 => (t.hanokAraeMaterial10Title, t.hanokAraeMaterial10Body),
+  11 => (t.hanokAraeMaterial11Title, t.hanokAraeMaterial11Body),
+  _ => (t.hanokAraeMaterial12Title, t.hanokAraeMaterial12Body),
+};
+
+HanokStageCopy _araeResult(AppL10n t, int stage) => switch (stage) {
+  1 => (
+    term: '말뚝',
+    gloss: t.hanokAraeResult1Gloss,
+    title: t.hanokAraeResult1Title,
+    body: t.hanokAraeResult1Body,
+  ),
+  2 => (
+    term: '자연석',
+    gloss: t.hanokAraeResult2Gloss,
+    title: t.hanokAraeResult2Title,
+    body: t.hanokAraeResult2Body,
+  ),
+  3 => (
+    term: '바닥틀',
+    gloss: t.hanokAraeResult3Gloss,
+    title: t.hanokAraeResult3Title,
+    body: t.hanokAraeResult3Body,
+  ),
+  4 => (
+    term: '종도리',
+    gloss: t.hanokAraeResult4Gloss,
+    title: t.hanokAraeResult4Title,
+    body: t.hanokAraeResult4Body,
+  ),
+  5 => (
+    term: '간격',
+    gloss: t.hanokAraeResult5Gloss,
+    title: t.hanokAraeResult5Title,
+    body: t.hanokAraeResult5Body,
+  ),
+  6 => (
+    term: '그늘',
+    gloss: t.hanokAraeResult6Gloss,
+    title: t.hanokAraeResult6Title,
+    body: t.hanokAraeResult6Body,
+  ),
+  7 => (
+    term: '암키와',
+    gloss: t.hanokAraeResult7Gloss,
+    title: t.hanokAraeResult7Title,
+    body: t.hanokAraeResult7Body,
+  ),
+  8 => (
+    term: '문틀',
+    gloss: t.hanokAraeResult8Gloss,
+    title: t.hanokAraeResult8Title,
+    body: t.hanokAraeResult8Body,
+  ),
+  9 => (
+    term: '온기',
+    gloss: t.hanokAraeResult9Gloss,
+    title: t.hanokAraeResult9Title,
+    body: t.hanokAraeResult9Body,
+  ),
+  10 => (
+    term: '툇마루',
+    gloss: t.hanokAraeResult10Gloss,
+    title: t.hanokAraeResult10Title,
+    body: t.hanokAraeResult10Body,
+  ),
+  11 => (
+    term: '살문',
+    gloss: t.hanokAraeResult11Gloss,
+    title: t.hanokAraeResult11Title,
+    body: t.hanokAraeResult11Body,
+  ),
+  _ => (
+    term: '아랫채',
+    gloss: t.hanokAraeResult12Gloss,
+    title: t.hanokAraeResult12Title,
+    body: t.hanokAraeResult12Body,
   ),
 };

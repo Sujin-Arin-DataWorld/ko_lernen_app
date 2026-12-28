@@ -14805,4 +14805,350 @@ class AppL10nDe extends AppL10n {
   @override
   String get hanokBuildLine36 =>
       'Nach dieser Einheit stellst du das Haus mit dem mittleren Tor fertig.';
+
+  @override
+  String get hanokAraeWellTitle => 'Ein Brunnen ist noch da';
+
+  @override
+  String get hanokAraeWellBody =>
+      'Im hohen Gras steht ein alter Brunnen. Ruf doch mal hinein!';
+
+  @override
+  String get hanokAraeWellButton => 'Hineinrufen';
+
+  @override
+  String get hanokAraeGrassTitle => 'Joy trifft Joy';
+
+  @override
+  String get hanokAraeGrassBody =>
+      'Joy ruft „누구예요?“, und „누구예요?“ kommt zurück. Jetzt ist das Gras dran.';
+
+  @override
+  String get hanokAraeGrassButton => 'Gras schneiden';
+
+  @override
+  String get hanokAraeGrassGloss => 'Echo';
+
+  @override
+  String get hanokAraeReadyTitle => 'Hier kommt das Haus hin';
+
+  @override
+  String get hanokAraeReadyBody =>
+      'Hinter dem Brunnen ist jetzt viel Platz. Hier entstehen zwei Zimmer und ein Raum mit Holzboden.';
+
+  @override
+  String get hanokAraeReadyGloss => 'Brunnen';
+
+  @override
+  String get hanokAraeMaterial1Title => 'Pflöcke und ein Korb voll Seil';
+
+  @override
+  String get hanokAraeMaterial1Body =>
+      'Das erste Seil spannst du ein paar Schritte hinter dem Brunnen.';
+
+  @override
+  String get hanokAraeMaterial2Title => 'Große, flache Natursteine';
+
+  @override
+  String get hanokAraeMaterial2Body =>
+      'Sie werden nicht behauen. Du suchst für jeden den passenden Platz.';
+
+  @override
+  String get hanokAraeMaterial3Title => 'Dicke Stämme für die Stützen';
+
+  @override
+  String get hanokAraeMaterial3Body =>
+      'Diesmal stellst du die Stützen auf und baust gleich das Bodengerüst.';
+
+  @override
+  String get hanokAraeMaterial4Title => 'Kantig gehauene Hölzer';
+
+  @override
+  String get hanokAraeMaterial4Body => 'Daraus werden Balken und Pfetten.';
+
+  @override
+  String get hanokAraeMaterial5Title => 'Rundhölzer für die Sparren';
+
+  @override
+  String get hanokAraeMaterial5Body =>
+      'Leg Hölzer nebeneinander, die ungefähr gleich dick sind.';
+
+  @override
+  String get hanokAraeMaterial6Title => 'Bretter und dünne Hölzer';
+
+  @override
+  String get hanokAraeMaterial6Body =>
+      'Damit deckst du die Sparren lückenlos ab.';
+
+  @override
+  String get hanokAraeMaterial7Title => 'Zwei Sorten Ziegel';
+
+  @override
+  String get hanokAraeMaterial7Body =>
+      'Zuerst kommen die Rinnziegel, dann decken die runden Ziegel die Fugen.';
+
+  @override
+  String get hanokAraeMaterial8Title => 'Flechtwerk, Lehm und Stroh';
+
+  @override
+  String get hanokAraeMaterial8Body =>
+      'Du schließt die Felder zwischen den Stützen. Wo Türen hinkommen, bleibt es offen.';
+
+  @override
+  String get hanokAraeMaterial9Title => 'Flache Steinplatten';
+
+  @override
+  String get hanokAraeMaterial9Body =>
+      'Sie kommen nur in die beiden Zimmer. Der dritte Raum bekommt Dielen.';
+
+  @override
+  String get hanokAraeMaterial10Title => 'Dielen für die Veranda';
+
+  @override
+  String get hanokAraeMaterial10Body =>
+      'Vor den Räumen entsteht ein schmaler, langer Holzboden.';
+
+  @override
+  String get hanokAraeMaterial11Title => 'Gittertüren mit Papier';
+
+  @override
+  String get hanokAraeMaterial11Body =>
+      'Sie lassen Licht herein und halten den Wind draußen.';
+
+  @override
+  String get hanokAraeMaterial12Title => 'Besen und übrige Ziegel';
+
+  @override
+  String get hanokAraeMaterial12Body =>
+      'Noch den Hof fegen und die Ziegel wegräumen, dann ist es geschafft.';
+
+  @override
+  String get hanokAraeResult1Gloss => 'Pflock';
+
+  @override
+  String get hanokAraeResult1Title => 'Drei Räume nebeneinander';
+
+  @override
+  String get hanokAraeResult1Body =>
+      'Zwischen den Seilen erkennst du zwei Zimmer und den Raum mit Holzboden.';
+
+  @override
+  String get hanokAraeResult2Gloss => 'Naturstein';
+
+  @override
+  String get hanokAraeResult2Title => 'Ein niedriger Sockel';
+
+  @override
+  String get hanokAraeResult2Body =>
+      'Am Rand liegen Natursteine, innen wird die Erde festgestampft.';
+
+  @override
+  String get hanokAraeResult3Gloss => 'Bodengerüst';
+
+  @override
+  String get hanokAraeResult3Title => 'Hier kommt der Boden hin';
+
+  @override
+  String get hanokAraeResult3Body =>
+      'Unten verbinden Hölzer die Stützen. Sie tragen später den Boden.';
+
+  @override
+  String get hanokAraeResult4Gloss => 'Firstpfette';
+
+  @override
+  String get hanokAraeResult4Title => 'Das höchste Holz am Haus';
+
+  @override
+  String get hanokAraeResult4Body =>
+      'Ganz oben liegt die Firstpfette. Jetzt steht fest, wie hoch das Dach wird.';
+
+  @override
+  String get hanokAraeResult5Gloss => 'Abstand';
+
+  @override
+  String get hanokAraeResult5Title => 'Schön in einer Reihe';
+
+  @override
+  String get hanokAraeResult5Body =>
+      'Die Sparren liegen in gleichem Abstand. Dazwischen sieht man den Himmel.';
+
+  @override
+  String get hanokAraeResult6Gloss => 'Schatten';
+
+  @override
+  String get hanokAraeResult6Title => 'Unter dem Dach ist es schon kühl';
+
+  @override
+  String get hanokAraeResult6Body =>
+      'Die Bretter halten die Sonne ab. Wo der Boden hinkommt, liegt jetzt Schatten.';
+
+  @override
+  String get hanokAraeResult7Gloss => 'Rinnziegel';
+
+  @override
+  String get hanokAraeResult7Title => 'Jetzt darf es regnen';
+
+  @override
+  String get hanokAraeResult7Body =>
+      'Rinnziegel und runde Ziegel liegen im Wechsel. Das Dach ist dicht.';
+
+  @override
+  String get hanokAraeResult8Gloss => 'Türrahmen';
+
+  @override
+  String get hanokAraeResult8Title => 'Weiße Wände, leere Türrahmen';
+
+  @override
+  String get hanokAraeResult8Body =>
+      'Zwischen den weißen Wänden fehlen noch die Türen.';
+
+  @override
+  String get hanokAraeResult9Gloss => 'Wärme';
+
+  @override
+  String get hanokAraeResult9Title => 'Zimmer mit warmem Boden';
+
+  @override
+  String get hanokAraeResult9Body =>
+      'Das Feuer heizt die Steine, und die Wärme hält lange an.';
+
+  @override
+  String get hanokAraeResult10Gloss => 'schmale Holzveranda';
+
+  @override
+  String get hanokAraeResult10Title => 'Ein Platz mit Blick zum Brunnen';
+
+  @override
+  String get hanokAraeResult10Body =>
+      'Die Veranda ist fertig, und vor jedem Raum liegt ein Trittstein.';
+
+  @override
+  String get hanokAraeResult11Gloss => 'Gittertür';
+
+  @override
+  String get hanokAraeResult11Title => 'Licht in jeder Tür';
+
+  @override
+  String get hanokAraeResult11Body =>
+      'Zwischen den feinen Stäben leuchtet das Papier.';
+
+  @override
+  String get hanokAraeResult12Gloss => 'unteres Haus';
+
+  @override
+  String get hanokAraeResult12Title => 'Dein Araechae ist fertig';
+
+  @override
+  String get hanokAraeResult12Body =>
+      'Hinter dem Brunnen steht jetzt ein Haus mit drei Räumen.';
+
+  @override
+  String get hanokAraeScheduleGo => 'Zeitplan ansehen';
+
+  @override
+  String get hanokAraeScheduleTitle => 'Dokkaebis Zeitplan';
+
+  @override
+  String get hanokAraeScheduleBody =>
+      '„Los geht es in aller Frühe!“ Eine Uhrzeit steht nirgends.';
+
+  @override
+  String get hanokAraeScheduleButton => 'Nach der Uhrzeit fragen';
+
+  @override
+  String get hanokAraeScheduleTime => 'Um wie viel Uhr?';
+
+  @override
+  String get hanokAraeScheduleDay => 'An welchem Wochentag?';
+
+  @override
+  String get hanokAraeScheduleDayBody =>
+      'Ihr einigt euch auf neun Uhr. Da ist es längst hell. Jetzt fehlt noch der Wochentag.';
+
+  @override
+  String get hanokAraeMemoryGo => 'In den Schatten gehen';
+
+  @override
+  String get hanokAraeMemoryTitle => 'Schwarze Tusche über den Namen';
+
+  @override
+  String get hanokAraeMemoryBody =>
+      'Ein verängstigtes Mädchen hat die Namen übermalt und ist mit einem Tuch voller Bücher weggelaufen. Warum, wisst ihr noch nicht.';
+
+  @override
+  String get hanokAraeTalkGo => 'Zu Dokkaebi gehen';
+
+  @override
+  String get hanokAraeTalkTitle => '„Keiner hält zu mir!“';
+
+  @override
+  String get hanokAraeTalkBody =>
+      'Dokkaebi sagt, das Mädchen habe die Bücher gestohlen. Aber sie sah ängstlich aus.';
+
+  @override
+  String get hanokAraeTalkButton => 'Bei dem bleiben, was ihr gesehen habt';
+
+  @override
+  String get hanokAraeTalkGloss => 'Das weiß ich noch nicht.';
+
+  @override
+  String get hanokAraeRestTitle => 'Für heute ist es genug';
+
+  @override
+  String get hanokAraeRestBody =>
+      'Dokkaebi dreht sich weg. Joy setzt sich still daneben.';
+
+  @override
+  String get hanokAraeNextTitle => 'Joy muss ganz dringend';
+
+  @override
+  String get hanokAraeNextBody => 'Als Nächstes: 측간, das Toilettenhäuschen.';
+
+  @override
+  String get hanokBuildLine37 =>
+      'Nach dieser Einheit steckst du das untere Haus hinter dem Brunnen ab.';
+
+  @override
+  String get hanokBuildLine38 =>
+      'Nach dieser Einheit setzt du den niedrigen Steinsockel für das untere Haus.';
+
+  @override
+  String get hanokBuildLine39 =>
+      'Nach dieser Einheit stellst du die Stützen für das untere Haus auf und baust sein Bodengerüst.';
+
+  @override
+  String get hanokBuildLine40 =>
+      'Nach dieser Einheit legst du die Firstpfette auf das untere Haus.';
+
+  @override
+  String get hanokBuildLine41 =>
+      'Nach dieser Einheit bringst du die Dachsparren am unteren Haus an.';
+
+  @override
+  String get hanokBuildLine42 =>
+      'Nach dieser Einheit deckst du die Sparren am unteren Haus mit Brettern ab.';
+
+  @override
+  String get hanokBuildLine43 =>
+      'Nach dieser Einheit deckst du das untere Haus mit Ziegeln.';
+
+  @override
+  String get hanokBuildLine44 =>
+      'Nach dieser Einheit bekommt das untere Haus weiße Wände.';
+
+  @override
+  String get hanokBuildLine45 =>
+      'Nach dieser Einheit legst du die Steinplatten für den warmen Boden im unteren Haus.';
+
+  @override
+  String get hanokBuildLine46 =>
+      'Nach dieser Einheit baust du die Holzveranda vor dem unteren Haus.';
+
+  @override
+  String get hanokBuildLine47 =>
+      'Nach dieser Einheit hängst du die Gittertüren am unteren Haus ein.';
+
+  @override
+  String get hanokBuildLine48 =>
+      'Nach dieser Einheit stellst du das untere Haus fertig.';
 }

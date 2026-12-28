@@ -316,6 +316,8 @@ void main() {
     const moments = ['changgo_box_memory', 'changgo_pouch'];
     const gate = ['changgo_pouch', 'changgo_wall_1', 'changgo_wall_2'];
     const gateSite = ['jungmun_tiles', 'jungmun_branches', 'jungmun_path'];
+    const gateDone = ['jungmun_ask', 'jungmun_memory', 'jungmun_rest'];
+    const araeSite = ['arae_well', 'arae_grass'];
     const gateMoments = ['jungmun_name_tags', 'jungmun_gatekeeper'];
     for (final (fixture, steps, owned, eligible) in [
       ('changgo-0-vines', site.sublist(0, 3), 0, 0),
@@ -334,6 +336,10 @@ void main() {
         20,
       ),
       ('jungmun-4-ask', gate, 20, 20),
+      ('arae-0-well', gateDone, 20, 20),
+      ('arae-1-material', [...gateDone, ...araeSite], 20, 21),
+      ('arae-2-stage-6', [...gateDone, 'arae_schedule'], 26, 26),
+      ('arae-3-complete', ['arae_talk', 'arae_rest'], 32, 32),
     ]) {
       testWidgets('capture $fixture $language', skip: !_captureEvidence, (
         tester,
