@@ -569,8 +569,8 @@
       "integratedLufs": -27.18,
       "maxDb": -13.4,
       "truePeakDbtp": -13.42,
-      "targetDb": null,
-      "calculatedGain": null,
+      "targetDb": -29.0,
+      "calculatedGain": 1.0,
       "decoderError": null,
       "normalizedDerivative": null
     },
