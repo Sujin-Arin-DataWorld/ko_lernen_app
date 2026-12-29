@@ -1,4 +1,5 @@
 import os
+import re
 import shutil
 import subprocess
 import tempfile
@@ -54,7 +55,7 @@ class ElevenLabsTtsTest(unittest.TestCase):
         with self.assertRaises(E.Budget):
             runner.run("v", "안녕하세요", [("female", "안녕하세요")])
 
-    def test_upload_skips_flagged_character_and_finished_clips(self):
+    def test_upload_skips_flagged_and_finished_clips(self):
         pairs = [("female", "가방"), ("male", "나무"), ("female", "이상"), ("maya", "네")]
         for pair in pairs:
             os.makedirs(os.path.dirname(E.out_path(pair)), exist_ok=True)
@@ -68,11 +69,20 @@ class ElevenLabsTtsTest(unittest.TestCase):
             commands.append(argv)
 
         with mock.patch.object(E.G, "gcloud_argv", lambda *a: ["gcloud", *a]):
-            self.assertEqual(E.upload(pairs, runner), (2, 1))
+            self.assertEqual(E.upload(pairs, runner), (3, 1))
             self.assertEqual(E.upload(pairs, runner), (0, 1))
         self.assertEqual(len(commands), 2)
         sources = [a for c in commands for a in c if a.endswith(".mp3")]
-        self.assertEqual(sources, [E.out_path(p) for p in pairs[:2]])
+        self.assertCountEqual(sources, [E.out_path(p) for p in pairs if p[1] != "이상"])
+        maya = next(c for c in commands if E.out_path(("maya", "네")) in c)
+        self.assertTrue(any(a.endswith("/tts/v3/female/") for a in maya))
+        self.assertIn("--custom-metadata=canonical=true", maya)
+        # 올린 파일만 표시한다.
+        calls = []
+        with mock.patch.object(E.G, "gcloud_argv", lambda *a: ["gcloud", *a]):
+            self.assertEqual(E.mark(lambda argv, **kw: calls.append(kw["input"])), 3)
+        self.assertIn(E.G.cache_relative_path("maya", "네"), calls[0])
+        self.assertNotIn(E.G.cache_relative_path("female", "이상"), calls[0])
 
     def test_letters_use_one_voice_and_scopes_partition_the_corpus(self):
         stable, cast, rest, every = (
@@ -92,6 +102,12 @@ class ElevenLabsTtsTest(unittest.TestCase):
     def test_each_character_keeps_their_own_voice_and_file(self):
         cast = E.cast_pairs()
         self.assertEqual({v for v, _ in cast}, set(E.CAST) | {"female", "male"})
+        self.assertEqual(set(E.G.CAST_VOICES), {c for c, vid in E.CAST.items() if vid})
+        profiles = E.G.load_scenario_character_voices(E.G.ROOT)
+        for who, folder in E.G.CAST_VOICES.items():
+            self.assertEqual(profiles[who], folder)
+        with open(os.path.join(E.G.ROOT, "lib/services/tts_cast_voices.dart"), encoding="utf-8") as fh:
+            self.assertEqual(dict(re.findall(r"'(\w+)': '(\w+)'", fh.read())), E.G.CAST_VOICES)
         chosen = [vid for vid in E.CAST.values() if vid]
         self.assertEqual(len(chosen), len(set(chosen)))
         jobs = E.plan([("maya", "네"), ("lena", "네")])

@@ -10,13 +10,18 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
-from tool import generate_tts  # noqa: E402
+from tool import elevenlabs_tts, generate_tts  # noqa: E402
 
 
 def payload():
     voices = {"female": [], "male": []}
     for voice, text in generate_tts.collect():
         voices[voice].append(generate_tts.cache_sha1(voice, text))
+    # Scenario lines recorded in the speaking character's own voice.
+    for voice, text in elevenlabs_tts.cast_pairs():
+        if voice in generate_tts.CAST_VOICES:
+            voices[generate_tts.voice_folder(voice)].append(
+                generate_tts.cache_sha1(voice, text))
     return {"schemaVersion": 1, "cacheRevision": "v3", "voices": {
         voice: sorted(set(hashes)) for voice, hashes in voices.items()
     }}

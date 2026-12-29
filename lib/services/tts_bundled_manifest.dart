@@ -5,6 +5,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 import 'tts_cache_key.dart';
+import 'tts_cast_voices.dart';
 
 /// Validated rootBundle authority for canonical first-dialog TTS audio.
 ///
@@ -142,7 +143,9 @@ final class TtsBundledManifest {
       final text = raw['normalizedText'];
       final hash = raw['cacheHashSha1'];
       final storagePath = raw['storagePath'];
-      if ((voice != 'female' && voice != 'male') ||
+      if ((voice != 'female' &&
+              voice != 'male' &&
+              !ttsCastVoices.containsKey(voice)) ||
           text is! String ||
           text.trim().isEmpty ||
           hash is! String ||

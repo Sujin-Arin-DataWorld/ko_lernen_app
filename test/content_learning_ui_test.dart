@@ -1013,7 +1013,7 @@ void main() {
         await tester.pumpAndSettle();
         playback[3].complete(true);
         await tester.pumpAndSettle();
-        expect(voices, ['male', 'female', 'female', 'male']);
+        expect(voices, ['minho', 'andrea', 'andrea', 'minho']);
         for (final line in scene.dialog) {
           expect(find.text(line.ko), findsWidgets);
         }
