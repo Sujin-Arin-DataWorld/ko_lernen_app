@@ -12,7 +12,8 @@
 --scope word 는 단어, example 은 예문(둘 다 낮은 레벨부터), stable(기본)은
 단어·예문·글자, cast 는 시나리오 대사(등장인물은 각자
 목소리, 점원 같은 역할은 sehee/KO Calm), rest 는 나머지, all 은 전부다.
-course 는 수업 문장이고, 아직 음성이 없는 문장부터 만든다.
+course 는 수업 문장이고, 아직 음성이 없는 문장부터 만든다. waiting 은 아직
+목소리가 없는 인물의 대사를 여성·남성 목소리로 만든다.
 CAST 의 id 가 None 인 인물(수진·크리스티안은 본인 목소리 예정)은 건너뛴다.
 등장인물 클립은 _elevenlabs/cast/{인물}/ 에 저장하고, 앱 저장소에는
 sha1("{인물}|{문장}") 이름으로 여성·남성 폴더에 올린다.
@@ -36,6 +37,7 @@ import json
 import math
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -151,6 +153,10 @@ def select(scope):
         return sorted(cast)
     if scope == "course":
         return course_pairs()
+    if scope == "waiting":  # 자기 목소리가 정해질 때까지 쓰는 여성·남성 목소리
+        voices = G.load_scenario_character_voices(G.ROOT)
+        return sorted({(voices[who], text) for who, text in cast
+                       if who in CAST and not CAST[who]})
     pairs = sorted(set(G.collect()))
     if scope in ("word", "example"):
         order = vocab_texts(("korean",) if scope == "word" else ("example_korean",))
@@ -332,7 +338,7 @@ def main(argv=None):
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description="ElevenLabs v4 로컬 합성")
-    parser.add_argument("--scope", choices=("word", "example", "stable", "cast", "rest", "course", "all"), default="stable")
+    parser.add_argument("--scope", choices=("word", "example", "stable", "cast", "rest", "course", "waiting", "all"), default="stable")
     parser.add_argument("--go", action="store_true", help="실제로 합성 (크레딧 사용)")
     parser.add_argument("--max-chars", type=int, help="이번에 쓸 최대 글자 수")
     parser.add_argument("--upload", action="store_true", help="합성해 둔 클립을 앱 Storage 에 올린다")
@@ -368,6 +374,8 @@ def main(argv=None):
     key = api_key()
     if not key:
         raise SystemExit("ELEVENLABS_API_KEY 가 없습니다 (.env 에 넣어 주세요)")
+    if not shutil.which("ffmpeg"):  # 다듬지 못하면 크레딧만 쓰고 저장하지 못한다
+        raise SystemExit("ffmpeg 를 찾을 수 없습니다. 크레딧은 쓰지 않았습니다.")
     runner = Runner(key, args.max_chars)
     try:
         for i, job in enumerate(jobs, 1):

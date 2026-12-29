@@ -575,6 +575,15 @@ def remote_cache_objects():
     return objects
 
 
+def canonical_cache_paths():
+    """Every path the shipped canonical manifest lets the app play."""
+    with open(os.path.join(ROOT, "assets/data/tts_canonical_manifest.json"),
+              encoding="utf-8") as handle:
+        voices = json.load(handle)["voices"]
+    return {f"tts/{TTS_CACHE_REVISION}/{voice}/{digest}.mp3"
+            for voice, digests in voices.items() for digest in digests}
+
+
 def remote_cache_paths():
     """Return non-empty immutable v3 paths already present in Storage."""
     return {
@@ -1851,7 +1860,8 @@ def main(argv=None):
             if size >= MIN_REMOTE_MP3_BYTES
         }
         missing = sorted(expected - remote_paths)
-        unexpected = sorted(remote_paths - expected)
+        # Character clips are canonical too, though collect() does not list them.
+        unexpected = sorted(remote_paths - expected - canonical_cache_paths())
         if scenario_manifest is not None and args.verification_output:
             receipt, receipt_missing = build_storage_verification_receipt(
                 scenario_manifest,
