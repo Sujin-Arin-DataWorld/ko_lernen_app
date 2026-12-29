@@ -8,6 +8,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ko_lernen_app/features/hanok_building/hanok_part_voice_step.dart';
 import 'package:ko_lernen_app/features/hanok_ruin/hanok_ruin_estate.dart';
+import 'package:ko_lernen_app/features/hanok_ruin/hanok_ruin_gate.dart';
 import 'package:ko_lernen_app/features/hanok_ruin/hanok_ruin_home.dart';
 import 'package:ko_lernen_app/features/hanok_ruin/hanok_ruin_journey.dart';
 import 'package:ko_lernen_app/features/hanok_ruin/hanok_ruin_scene.dart';
