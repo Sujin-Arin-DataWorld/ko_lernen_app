@@ -32,6 +32,13 @@ class _SarangbangFurnishGateState extends State<SarangbangFurnishGate> {
   Future<YeopjeonWallet> _load() =>
       (widget.loadWallet ?? YeopjeonService.loadCurrent)();
 
+  void _retry() {
+    final next = _load();
+    setState(() {
+      _wallet = next;
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     return FutureBuilder<YeopjeonWallet>(
@@ -59,7 +66,7 @@ class _SarangbangFurnishGateState extends State<SarangbangFurnishGate> {
                               icon: Icons.refresh_rounded,
                               title: t.sarangbangFurnishTitle,
                               ctaLabel: t.btnRetry,
-                              onCta: () => setState(() => _wallet = _load()),
+                              onCta: _retry,
                             )
                           : SoriEmptyState(
                               icon: Icons.chair_outlined,
