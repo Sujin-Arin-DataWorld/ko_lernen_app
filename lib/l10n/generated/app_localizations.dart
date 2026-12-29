@@ -13812,11 +13812,11 @@ abstract class AppL10n {
   /// **'Platzieren'**
   String get ilduWorldDecorPlace;
 
-  /// No description provided for @ilduWorldDecorRequires.
+  /// No description provided for @ilduWorldDecorAfterEstate.
   ///
   /// In de, this message translates to:
-  /// **'Ab {level}'**
-  String ilduWorldDecorRequires(Object level);
+  /// **'Nach allen elf Gebäuden'**
+  String get ilduWorldDecorAfterEstate;
 
   /// No description provided for @ilduWorldSaveError.
   ///
@@ -13901,6 +13901,18 @@ abstract class AppL10n {
   /// In de, this message translates to:
   /// **'Du erhältst neue Gegenstände als klar gekennzeichnete Belohnungen.'**
   String get sarangbangFurnishBody;
+
+  /// No description provided for @sarangbangFurnishLockedTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Erst das Sarangchae, dann die Einrichtung'**
+  String get sarangbangFurnishLockedTitle;
+
+  /// No description provided for @sarangbangFurnishLockedBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Deine Gegenstände sind gut aufgehoben. Sobald das Sarangchae fertig gebaut ist, kannst du sie hier aufstellen.'**
+  String get sarangbangFurnishLockedBody;
 
   /// No description provided for @sarangbangStoredTitle.
   ///

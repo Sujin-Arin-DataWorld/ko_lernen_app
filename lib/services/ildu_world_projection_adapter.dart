@@ -1,3 +1,4 @@
+import '../models/hanok_estate.dart';
 import '../models/hanok_growth.dart';
 import '../models/ildu_world_manifest.dart';
 
@@ -11,10 +12,15 @@ class IlDuWorldProjection {
   final bool hasVerifiedEvidence;
   final Set<String> earnedGrantIds;
 
+  /// Yard decorations are the reward for all eleven buildings, never for a
+  /// level. Their `unlockEra` in the manifest does not open them.
+  final bool yardsOpen;
+
   const IlDuWorldProjection({
     required this.era,
     required this.hasVerifiedEvidence,
     this.earnedGrantIds = const <String>{},
+    this.yardsOpen = false,
   });
 
   bool isAvailable(IlDuWorldEra requiredEra) =>
@@ -24,7 +30,10 @@ class IlDuWorldProjection {
 class IlDuWorldProjectionAdapter {
   const IlDuWorldProjectionAdapter();
 
-  IlDuWorldProjection fromExperience(HanokExperienceProjection projection) {
+  IlDuWorldProjection fromExperience(
+    HanokExperienceProjection projection, {
+    int seasonOwnedStage = 0,
+  }) {
     return IlDuWorldProjection(
       era: switch (projection.currentEra) {
         HanokGrowthEra.build => IlDuWorldEra.a1,
@@ -36,6 +45,7 @@ class IlDuWorldProjectionAdapter {
       },
       hasVerifiedEvidence: projection.verifiedCanDoSegmentIds.isNotEmpty,
       earnedGrantIds: projection.earnedGrantIds,
+      yardsOpen: HanokEstate.yardsOpen(seasonOwnedStage),
     );
   }
 }
