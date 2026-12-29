@@ -159,6 +159,7 @@ def gcloud_argv(*args):
 # Characters recorded in their own voice, with the Storage folder they live in.
 # Keep in sync with lib/services/tts_cast_voices.dart and elevenlabs_tts.CAST.
 CAST_VOICES = {
+    "christian": "male",
     "maya": "female",
     "hyuna": "female",
     "andrea": "female",

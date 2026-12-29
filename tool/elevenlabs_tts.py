@@ -12,9 +12,8 @@
 --scope word 는 단어, example 은 예문(둘 다 낮은 레벨부터), stable(기본)은
 단어·예문·글자, cast 는 시나리오 대사(등장인물은 각자
 목소리, 점원 같은 역할은 sehee/KO Calm), rest 는 나머지, all 은 전부다.
-course 는 수업 문장이고, 아직 음성이 없는 문장부터 만든다. waiting 은 아직
-목소리가 없는 인물의 대사를 여성·남성 목소리로 만든다.
-CAST 의 id 가 None 인 인물(수진·크리스티안은 본인 목소리 예정)은 건너뛴다.
+course 는 수업 문장이고, 아직 음성이 없는 문장부터 만든다.
+CAST 의 id 가 None 인 인물은 건너뛴다.
 등장인물 클립은 _elevenlabs/cast/{인물}/ 에 저장하고, 앱 저장소에는
 sha1("{인물}|{문장}") 이름으로 여성·남성 폴더에 올린다.
 새 인물을 녹음하면 CAST 와 generate_tts.CAST_VOICES,
@@ -51,7 +50,7 @@ from tool import generate_tts as G  # noqa: E402
 VOICES = {"female": "jtpXJKfc8wz06n9OW6cG", "male": "L4az9Gb378GIycFl2nAB"}
 CAST = {
     "sujin": None,  # Jin 본인 목소리 예정
-    "christian": None,  # Christian 본인 목소리 예정
+    "christian": "HrAPO433QYkPmU4F4CHw",  # Jun Ho - Friendly & Drama Actor
     "maya": "bQlkYuipD5BHEhntA5iz",  # JY Trendy
     "hyuna": "y5f7HlwtZW6hFLxr7puu",  # Jin - Natural & Friendly
     "andrea": "HCCfthU951yGEv1opAki",  # Soyeon
@@ -153,10 +152,6 @@ def select(scope):
         return sorted(cast)
     if scope == "course":
         return course_pairs()
-    if scope == "waiting":  # 자기 목소리가 정해질 때까지 쓰는 여성·남성 목소리
-        voices = G.load_scenario_character_voices(G.ROOT)
-        return sorted({(voices[who], text) for who, text in cast
-                       if who in CAST and not CAST[who]})
     pairs = sorted(set(G.collect()))
     if scope in ("word", "example"):
         order = vocab_texts(("korean",) if scope == "word" else ("example_korean",))
@@ -338,7 +333,7 @@ def main(argv=None):
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description="ElevenLabs v4 로컬 합성")
-    parser.add_argument("--scope", choices=("word", "example", "stable", "cast", "rest", "course", "waiting", "all"), default="stable")
+    parser.add_argument("--scope", choices=("word", "example", "stable", "cast", "rest", "course", "all"), default="stable")
     parser.add_argument("--go", action="store_true", help="실제로 합성 (크레딧 사용)")
     parser.add_argument("--max-chars", type=int, help="이번에 쓸 최대 글자 수")
     parser.add_argument("--upload", action="store_true", help="합성해 둔 클립을 앱 Storage 에 올린다")

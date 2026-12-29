@@ -5,6 +5,7 @@
 /// listed here, use the plain female/male voice. Keep in sync with
 /// `CAST_VOICES` in `tool/generate_tts.py`.
 const Map<String, String> ttsCastVoices = {
+  'christian': 'male',
   'maya': 'female',
   'hyuna': 'female',
   'andrea': 'female',
