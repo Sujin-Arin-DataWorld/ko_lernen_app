@@ -3,10 +3,10 @@
 
 The receipt lists every course-study utterance (lesson syllables and
 sentences, practice word cards, intro roleplay and scenario cues) with the
-exact Firebase Storage object that plays it. Rows already in the receipt are
-kept as they are; utterances that are new since the last receipt are looked
-up in Storage (generation, size, MD5), downloaded once and decoded to measure
-their length. Utterances no longer taught are dropped.
+exact Firebase Storage object that plays it. A row is kept while Storage still
+serves the generation it names; new and re-recorded utterances are downloaded
+once and decoded to measure their length. Utterances no longer taught are
+dropped. --check compares the utterances only and needs no login.
 
 Needs the same login as tool/generate_tts.py (gcloud auth login) and the
 audio already uploaded (`python tool/generate_tts.py --missing-from-storage`).
@@ -69,16 +69,12 @@ def gcloud_json(*args):
     return json.loads(out.stdout.decode("utf-8") or "[]")
 
 
-def storage_metadata(paths):
-    """generation, size and md5Hash for each cache path, one call per object."""
-    meta = {}
-    for i, path in enumerate(sorted(paths), 1):
-        url = f"gs://{generate_tts.BUCKET}/{path}"
-        info = gcloud_json("storage", "objects", "describe", url, "--format=json")
-        meta[path] = info
-        if i % 25 == 0:
-            print(f"  metadata {i}/{len(paths)}")
-    return meta
+def storage_metadata():
+    """{cache path: generation and md5_hash} of every stored clip, in one call."""
+    prefix = f"gs://{generate_tts.BUCKET}/tts/{generate_tts.TTS_CACHE_REVISION}/**"
+    listing = gcloud_json("storage", "objects", "list", prefix,
+                          "--format=json(name,generation,md5_hash)")
+    return {info["name"]: info for info in listing}
 
 
 def download(paths, folder):
@@ -102,13 +98,22 @@ def main():
     print(f"expected {len(expected)}, kept {len(kept)}, new {len(missing)}, dropped {dropped}")
     if args.check:
         sys.exit(1 if (missing or dropped) else 0)
+    meta = storage_metadata()
+    absent = sorted(p for p in expected if p not in meta)
+    if absent:
+        for path in absent:
+            print(f"  not in Storage: {path}  {expected[path]}")
+        raise SystemExit(f"{len(absent)} utterances have no audio yet; receipt not written")
+    current_rows = [r for r in kept
+                    if str(meta[r["cache_path"]]["generation"]) == r["gcs_generation"]]
+    print(f"re-recorded {len(kept) - len(current_rows)}")
+    missing = sorted(set(expected) - {r["cache_path"] for r in current_rows})
     if not missing and not dropped:
         print("receipt is current")
         return
 
-    rows = list(kept)
+    rows = list(current_rows)
     if missing:
-        meta = storage_metadata(missing)
         with tempfile.TemporaryDirectory() as tmp:
             download(missing, tmp)
             for path in missing:
@@ -135,7 +140,7 @@ def main():
     writer = csv.DictWriter(buf, fieldnames=FIELDS, lineterminator="\n")
     writer.writeheader()
     writer.writerows(rows)
-    RECEIPT.write_text(buf.getvalue(), encoding="utf-8")
+    RECEIPT.write_text(buf.getvalue(), encoding="utf-8", newline="\n")
     print(f"wrote {len(rows)} rows to {RECEIPT.relative_to(ROOT)}")
 
 
