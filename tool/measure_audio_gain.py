@@ -60,6 +60,9 @@ def _asset_spec(relative: str) -> AssetSpec:
         return AssetSpec(path=path, channel=channel, target_db=None)
     if path == "assets/video/intro_gate_to_madang.mp4":
         return AssetSpec(path=path, channel="cinematic", target_db=-29.0)
+    if path.startswith("assets/video/hanok/"):
+        # Mixed for the scene itself: quiet air, then a heavy gate.
+        return AssetSpec(path=path, channel="cinematic", target_db=None)
     if path.startswith("assets/video/loops/"):
         return AssetSpec(path=path, channel="ambience", target_db=-40.0)
     if path.startswith("assets/video/"):

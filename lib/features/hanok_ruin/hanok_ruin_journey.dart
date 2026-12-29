@@ -391,8 +391,6 @@ abstract final class HanokRuinArt {
 
   static String _two(int number) => number.toString().padLeft(2, '0');
 
-  static const gateFrames = ['g1', 'g2', 'g3', 'g4', 'g5'];
-
   static final List<String> names = List.unmodifiable(<String>{
     for (final site in HanokRuinSite.values) ...[
       for (final (_, picture) in site.clearing) picture,
@@ -405,7 +403,6 @@ abstract final class HanokRuinArt {
       ],
     ],
     result(0),
-    ...gateFrames,
     'map',
     'map2',
     'book',

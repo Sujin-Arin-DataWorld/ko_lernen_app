@@ -20,6 +20,7 @@ enum SoundChannel {
   ambience,
 
   /// intro_gate_to_madang.mp4 — 실행당 1회 대문 인트로.
+  /// hanok/gate_open.mp4 — 한옥 탭의 대문을 여는 장면.
   cinematic,
 
   /// 한국어 발음 TTS — 장식이 아니라 학습 내용.

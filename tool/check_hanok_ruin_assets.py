@@ -32,7 +32,6 @@ SIZES = {
     **{f'arae_{kind}{i:02}': SCENE for kind in 'ck' for i in range(1, 13)},
     'arae_g1': SCENE,
     'g0': SCENE,
-    **{f'g{i}': (368, 689) for i in range(1, 6)},
     'map': (1080, 1440),
     'map2': (1080, 1440),
     'book': (1000, 1000),
