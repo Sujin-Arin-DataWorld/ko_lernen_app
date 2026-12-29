@@ -73,7 +73,7 @@ def storage_metadata():
     """{cache path: generation and md5_hash} of every stored clip, in one call."""
     prefix = f"gs://{generate_tts.BUCKET}/tts/{generate_tts.TTS_CACHE_REVISION}/**"
     listing = gcloud_json("storage", "objects", "list", prefix,
-                          "--format=json(name,generation,md5_hash)")
+                          "--format=json")
     return {info["name"]: info for info in listing}
 
 
