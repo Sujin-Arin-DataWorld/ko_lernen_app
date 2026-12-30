@@ -11,8 +11,8 @@
     "gameFeedback": "audit-only",
     "companion": "audit-only"
   },
-  "assetCount": 44,
-  "audioStreamCount": 21,
+  "assetCount": 45,
+  "audioStreamCount": 22,
   "decoderErrorCount": 0,
   "targetIssueCount": 0,
   "assets": [
@@ -553,6 +553,24 @@
       "truePeakDbtp": null,
       "targetDb": null,
       "calculatedGain": null,
+      "decoderError": null,
+      "normalizedDerivative": null
+    },
+    {
+      "path": "assets/video/hanok/gate_open.mp4",
+      "channel": "cinematic",
+      "sourceSha256": "29d4ec58506d274e9d45bde3529c020481efa3a35f1de35149aff87474762fc7",
+      "hasAudio": true,
+      "codec": "aac",
+      "channels": 2,
+      "sampleRateHz": 44100,
+      "durationSeconds": 7.0,
+      "meanDb": -29.2,
+      "integratedLufs": -27.18,
+      "maxDb": -13.4,
+      "truePeakDbtp": -13.42,
+      "targetDb": -29.0,
+      "calculatedGain": 1.0,
       "decoderError": null,
       "normalizedDerivative": null
     },

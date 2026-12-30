@@ -7989,9 +7989,7 @@ class AppL10nDe extends AppL10n {
   String get ilduWorldDecorPlace => 'Platzieren';
 
   @override
-  String ilduWorldDecorRequires(Object level) {
-    return 'Ab $level';
-  }
+  String get ilduWorldDecorAfterEstate => 'Nach allen elf Gebäuden';
 
   @override
   String get ilduWorldSaveError =>
@@ -8041,6 +8039,14 @@ class AppL10nDe extends AppL10n {
   @override
   String get sarangbangFurnishBody =>
       'Du erhältst neue Gegenstände als klar gekennzeichnete Belohnungen.';
+
+  @override
+  String get sarangbangFurnishLockedTitle =>
+      'Erst das Sarangchae, dann die Einrichtung';
+
+  @override
+  String get sarangbangFurnishLockedBody =>
+      'Deine Gegenstände sind gut aufgehoben. Sobald das Sarangchae fertig gebaut ist, kannst du sie hier aufstellen.';
 
   @override
   String get sarangbangStoredTitle => 'Heute gesammelt';

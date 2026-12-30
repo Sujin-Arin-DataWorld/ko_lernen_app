@@ -58,7 +58,10 @@ def _asset_spec(relative: str) -> AssetSpec:
         # are mascot companion cues.
         channel = "gameFeedback" if suffix == ".wav" else "companion"
         return AssetSpec(path=path, channel=channel, target_db=None)
-    if path == "assets/video/intro_gate_to_madang.mp4":
+    if path in (
+        "assets/video/intro_gate_to_madang.mp4",
+        "assets/video/hanok/gate_open.mp4",
+    ):
         return AssetSpec(path=path, channel="cinematic", target_db=-29.0)
     if path.startswith("assets/video/loops/"):
         return AssetSpec(path=path, channel="ambience", target_db=-40.0)

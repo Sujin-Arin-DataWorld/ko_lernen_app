@@ -3912,12 +3912,7 @@
   "ilduWorldDecorBody": "Größe und Ausrichtung bleiben fest. Ziehe ein Stück frei innerhalb der erlaubten Höfe.",
   "ilduWorldDecorDone": "Fertig",
   "ilduWorldDecorPlace": "Platzieren",
-  "ilduWorldDecorRequires": "Ab {level}",
-  "@ilduWorldDecorRequires": {
-    "placeholders": {
-      "level": {}
-    }
-  },
+  "ilduWorldDecorAfterEstate": "Nach allen elf Gebäuden",
   "ilduWorldSaveError": "Die Hofgestaltung konnte nicht lokal gespeichert werden.",
   "hanokWorldIntro": "Setz dein Lernen dort fort, wo dein Hanok wächst. Jedes gebaute Gebäude führt dich zu einem Bereich von Hangul Sori.",
   "hanokWorldLegacyTitle": "Dein Hof wächst",
@@ -3942,6 +3937,8 @@
   "sarangbangStudyFurnish": "Studierstube einrichten",
   "sarangbangFurnishTitle": "Einrichten",
   "sarangbangFurnishBody": "Du erhältst neue Gegenstände als klar gekennzeichnete Belohnungen.",
+  "sarangbangFurnishLockedTitle": "Erst das Sarangchae, dann die Einrichtung",
+  "sarangbangFurnishLockedBody": "Deine Gegenstände sind gut aufgehoben. Sobald das Sarangchae fertig gebaut ist, kannst du sie hier aufstellen.",
   "sarangbangStoredTitle": "Heute gesammelt",
   "sarangbangStoredEmpty": "Neue Ausdrücke und gemeisterte Szenen erscheinen hier, sobald du sie freigeschaltet hast.",
   "sarangbangStoredBody": "{detail} · Deine aktuelle Szene bleibt auf der Startseite ausgewählt.",

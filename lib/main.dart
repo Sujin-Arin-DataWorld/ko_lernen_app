@@ -133,6 +133,7 @@ import 'screens/ildu_construction_screen.dart';
 import 'screens/ildu_estate_screen.dart';
 import 'screens/practice_hub_screen.dart';
 import 'screens/pronunciation_studio_screen.dart';
+import 'screens/sarangbang_furnish_gate.dart';
 import 'screens/sarangbang_furnish_screen.dart';
 import 'screens/sarangbang_screen.dart';
 import 'screens/settings_screen.dart';
@@ -1466,10 +1467,12 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
               );
             case '/sarangbang/furnish':
               return SoriTransitions.page(
-                (_) => SarangbangFurnishScreen(
-                  rewardFocus: settings.arguments is RoomRewardFocus
-                      ? settings.arguments as RoomRewardFocus
-                      : null,
+                (_) => SarangbangFurnishGate(
+                  child: SarangbangFurnishScreen(
+                    rewardFocus: settings.arguments is RoomRewardFocus
+                        ? settings.arguments as RoomRewardFocus
+                        : null,
+                  ),
                 ),
                 settings: settings,
               );

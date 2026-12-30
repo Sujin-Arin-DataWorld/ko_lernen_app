@@ -3757,12 +3757,7 @@
   "ilduWorldDecorBody": "Scale and direction stay fixed. Drag each item freely within its allowed courtyards.",
   "ilduWorldDecorDone": "Done",
   "ilduWorldDecorPlace": "Place",
-  "ilduWorldDecorRequires": "From {level}",
-  "@ilduWorldDecorRequires": {
-    "placeholders": {
-      "level": {}
-    }
-  },
+  "ilduWorldDecorAfterEstate": "After all eleven buildings",
   "ilduWorldSaveError": "Your courtyard layout could not be saved locally.",
   "hanokWorldIntro": "Continue learning as your Hanok grows. Each completed building leads to an area of Hangul Sori.",
   "hanokWorldLegacyTitle": "Your courtyard is growing",
@@ -3787,6 +3782,8 @@
   "sarangbangStudyFurnish": "Furnish the study room",
   "sarangbangFurnishTitle": "Furnish",
   "sarangbangFurnishBody": "You receive new objects as clearly marked rewards.",
+  "sarangbangFurnishLockedTitle": "First the Sarangchae, then the furnishings",
+  "sarangbangFurnishLockedBody": "Your items are safe. Once the Sarangchae is finished, you can place them here.",
   "sarangbangStoredTitle": "Collected today",
   "sarangbangStoredEmpty": "New expressions and mastered scenarios appear here once you unlock them.",
   "sarangbangStoredBody": "{detail} · Your current scene stays selected on Home.",

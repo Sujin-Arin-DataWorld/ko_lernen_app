@@ -22,6 +22,7 @@ import '../traveler/traveler_catalog.dart';
 import '../traveler/traveler_hand.dart';
 import '../traveler/traveler_picker.dart';
 import 'hanok_ruin_estate.dart';
+import 'hanok_ruin_gate.dart';
 import 'hanok_ruin_journey.dart';
 import 'hanok_ruin_material.dart';
 import 'hanok_ruin_scene.dart';
@@ -74,9 +75,10 @@ class HanokRuinHome extends StatefulWidget {
 
 class _HanokRuinHomeState extends State<HanokRuinHome>
     with TickerProviderStateMixin, AutomaticKeepAliveClientMixin {
+  /// Runs while the end of the gate film dissolves into the yard.
   late final AnimationController _gate = AnimationController(
     vsync: this,
-    duration: HanokRuinGateScene.duration,
+    duration: HanokRuinGateScene.dissolve,
   );
   late final AnimationController _dust = AnimationController(
     vsync: this,
@@ -244,17 +246,22 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
     }
   }
 
-  Future<void> _openGate() async {
+  void _openGate() {
     if (_opening) {
       return;
     }
-    if (!SoriMotion.reduceMotion(context)) {
-      setState(() => _opening = true);
-      await _gate.forward(from: 0);
-      // A reset during the walk returns the gate to its closed position.
-      if (!mounted || !_opening) {
-        return;
-      }
+    if (SoriMotion.reduceMotion(context)) {
+      setState(() => _finish(HanokRuinStep.gate));
+      return;
+    }
+    setState(() => _opening = true);
+  }
+
+  Future<void> _enterYard() async {
+    await _gate.forward(from: 0);
+    // A reset during the walk returns the gate to its closed position.
+    if (!mounted || !_opening) {
+      return;
     }
     setState(() {
       _opening = false;
@@ -561,22 +568,20 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
             // Keeps one element through the gate, so the yard never reloads.
             ExcludeSemantics(
               excluding: atGate || reading,
-              child: AnimatedBuilder(
-                animation: _gate,
-                builder: (context, child) => Transform.scale(
-                  scale: atGate
-                      ? HanokRuinGateScene.yardScale(_gate.value)
-                      : 1,
-                  child: child,
-                ),
-                child: HanokRuinPicture(
-                  name: atGate ? 'm0' : journey.picture,
-                  semanticLabel: title,
-                ),
+              child: HanokRuinPicture(
+                name: atGate ? 'm0' : journey.picture,
+                semanticLabel: title,
               ),
             ),
             if (atGate)
-              HanokRuinGateScene(motion: _gate, semanticLabel: title),
+              FadeTransition(
+                opacity: ReverseAnimation(_gate),
+                child: HanokRuinGateScene(
+                  opening: _opening,
+                  onOpened: () => unawaited(_enterYard()),
+                  semanticLabel: title,
+                ),
+              ),
             if (reading)
               HanokRuinBookScene(
                 placed: _letters,
@@ -659,7 +664,7 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         body: t.hanokRuinGateBody,
         note: t.hanokRuinGateNote,
         action: t.hanokRuinGateAction,
-        onAction: () => unawaited(_openGate()),
+        onAction: _openGate,
       ),
       HanokRuinPhase.desk => _RuinView(
         title: t.hanokRuinDeskTitle,

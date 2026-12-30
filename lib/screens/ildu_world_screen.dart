@@ -353,7 +353,7 @@ class _IlDuWorldScreenState extends State<IlDuWorldScreen> {
     final projection = _projection;
     if (manifest == null ||
         projection == null ||
-        !projection.isAvailable(definition.unlockEra) ||
+        !projection.yardsOpen ||
         _placements.length >=
             SharedPreferencesIlDuDecorationPlacementStore.maximumPlacements) {
       return;
@@ -627,7 +627,10 @@ class _WorldBody extends StatelessWidget {
                             manifest: manifest,
                             projection: projection,
                             selectedAnchorId: selectedAnchorId,
-                            placements: placements,
+                            // Kept in storage, shown once the yards open.
+                            placements: projection.yardsOpen
+                                ? placements
+                                : const <IlDuDecorationPlacement>[],
                             anchorPositions: anchorPositions,
                             anchorDirections: anchorDirections,
                             anchorScales: anchorScales,
@@ -1950,7 +1953,7 @@ class _DecorationPalette extends StatelessWidget {
             separatorBuilder: (_, _) => const SizedBox(width: Spacing.sm),
             itemBuilder: (context, index) {
               final definition = manifest.decorations[index];
-              final available = projection.isAvailable(definition.unlockEra);
+              final available = projection.yardsOpen;
               return SizedBox(
                 width: 92,
                 child: OutlinedButton(
@@ -1977,9 +1980,7 @@ class _DecorationPalette extends StatelessWidget {
                       Text(
                         available
                             ? t.ilduWorldDecorPlace
-                            : t.ilduWorldDecorRequires(
-                                definition.unlockEra.code.toUpperCase(),
-                              ),
+                            : t.ilduWorldDecorAfterEstate,
                         textAlign: TextAlign.center,
                         style: SoriTextTheme.of(context).caption.copyWith(
                           color: SoriColors.primaryDark,
