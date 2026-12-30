@@ -727,6 +727,17 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           action: t.hanokRuinStudy,
           onAction: widget.onStudy,
         ),
+      HanokRuinPhase.firstLesson
+          when journey.site == HanokRuinSite.southPrivy =>
+        _RuinView(
+          title: t.hanokPrivyReadyTitle,
+          term: '앞마당',
+          gloss: t.hanokPrivyReadyGloss,
+          body: t.hanokPrivyReadyBody,
+          note: t.hanokRuinStudyHint,
+          action: t.hanokRuinStudy,
+          onAction: widget.onStudy,
+        ),
       HanokRuinPhase.firstLesson => _RuinView(
         title: t.hanokRuinCleanTitle,
         term: '마당',
@@ -742,12 +753,16 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         _ => _changgoWallView(t, journey),
       },
       HanokRuinPhase.finished => _RuinView(
-        title: journey.site == HanokRuinSite.araechae
-            ? t.hanokAraeNextTitle
-            : t.hanokJungmunNextTitle,
-        body: journey.site == HanokRuinSite.araechae
-            ? t.hanokAraeNextBody
-            : t.hanokJungmunNextBody,
+        title: switch (journey.site) {
+          HanokRuinSite.araechae => t.hanokAraeNextTitle,
+          HanokRuinSite.southPrivy => t.hanokPrivyNextTitle,
+          _ => t.hanokJungmunNextTitle,
+        },
+        body: switch (journey.site) {
+          HanokRuinSite.araechae => t.hanokAraeNextBody,
+          HanokRuinSite.southPrivy => t.hanokPrivyNextBody,
+          _ => t.hanokJungmunNextBody,
+        },
         action: journey.hasNextSite
             ? t.hanokRuinSyllableAction
             : t.hanokRuinStudy,
@@ -810,6 +825,23 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         gloss: t.hanokAraeGrassGloss,
         body: t.hanokAraeGrassBody,
         action: t.hanokAraeGrassButton,
+        onAction: work,
+      ),
+      HanokRuinStep.privyHurry => _RuinView(
+        title: t.hanokPrivyHurryTitle,
+        term: '화장실이 어디예요?',
+        gloss: t.hanokPrivyHurryGloss,
+        speak: '화장실이 어디예요?',
+        body: t.hanokPrivyHurryBody,
+        action: t.hanokPrivyHurryButton,
+        onAction: work,
+      ),
+      HanokRuinStep.privyGrass => _RuinView(
+        title: t.hanokPrivyGrassTitle,
+        term: '구석',
+        gloss: t.hanokPrivyGrassGloss,
+        body: t.hanokPrivyGrassBody,
+        action: t.hanokPrivyGrassButton,
         onAction: work,
       ),
       _ => _RuinView(
@@ -888,6 +920,26 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           finish();
         },
       ),
+      HanokRuinStep.privyBoast => _RuinView(
+        title: t.hanokPrivyBoastTitle,
+        term: '괜찮아요?',
+        gloss: t.hanokPrivyBoastGloss,
+        speak: '괜찮아요?',
+        body: t.hanokPrivyBoastBody,
+        action: t.hanokPrivyBoastButton,
+        onAction: finish,
+      ),
+      HanokRuinStep.privyAdvice => _adviceView(t, finish),
+      HanokRuinStep.privyKnock => _knockView(t, finish),
+      HanokRuinStep.privyRest => _RuinView(
+        title: t.hanokPrivyRestTitle,
+        body: t.hanokPrivyRestBody,
+        action: t.hanokRuinSyllableAction,
+        onAction: () {
+          _showResult = true;
+          finish();
+        },
+      ),
       _ => _signsView(t),
     };
   }
@@ -926,6 +978,46 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         '무슨 요일이에요?',
         t.hanokAraeScheduleDay,
         t.hanokAraeScheduleDayBody,
+        t.hanokRuinSyllableAction,
+      ),
+    ],
+    finish: finish,
+  );
+
+  /// What helps, and what to leave alone for now.
+  _RuinView _adviceView(AppL10n t, VoidCallback finish) => _talkView(
+    title: t.hanokPrivyAdviceTitle,
+    lines: [
+      (
+        '따뜻한 물을 마셔 보세요.',
+        t.hanokPrivyAdviceGloss,
+        t.hanokPrivyAdviceBody,
+        t.hanokPrivyAdviceButton,
+      ),
+      (
+        '차가운 건 먹으면 안 돼요.',
+        t.hanokPrivyColdGloss,
+        t.hanokPrivyColdBody,
+        t.hanokRuinSyllableAction,
+      ),
+    ],
+    finish: finish,
+  );
+
+  /// A closed door is asked first, and it answers.
+  _RuinView _knockView(AppL10n t, VoidCallback finish) => _talkView(
+    title: t.hanokPrivyKnockTitle,
+    lines: [
+      (
+        '안에 누구 있어요?',
+        t.hanokPrivyKnockGloss,
+        t.hanokPrivyKnockBody,
+        t.hanokPrivyKnockButton,
+      ),
+      (
+        '사람 있어요!',
+        t.hanokPrivyBusyGloss,
+        t.hanokPrivyBusyBody,
         t.hanokRuinSyllableAction,
       ),
     ],
@@ -1055,6 +1147,9 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           HanokRuinStep.araeSchedule => t.hanokAraeScheduleGo,
           HanokRuinStep.araeMemory => t.hanokAraeMemoryGo,
           HanokRuinStep.araeTalk => t.hanokAraeTalkGo,
+          HanokRuinStep.privyBoast => t.hanokPrivyBoastGo,
+          HanokRuinStep.privyAdvice => t.hanokPrivyAdviceGo,
+          HanokRuinStep.privyKnock => t.hanokPrivyKnockGo,
           _ => t.hanokRuinSyllableAction,
         },
         _goOn,

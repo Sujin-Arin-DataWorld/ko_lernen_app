@@ -15084,4 +15084,302 @@ class AppL10nEn extends AppL10n {
   @override
   String get hanokBuildLine48 =>
       'After this unit, you’ll finish the lower house.';
+
+  @override
+  String get hanokPrivyHurryTitle => 'Joy has to go';
+
+  @override
+  String get hanokPrivyHurryBody =>
+      'But there isn’t one here yet. Joy has flown off to the woods.';
+
+  @override
+  String get hanokPrivyHurryButton => 'Find a spot';
+
+  @override
+  String get hanokPrivyHurryGloss => 'Where is the bathroom?';
+
+  @override
+  String get hanokPrivyGrassTitle => 'A corner of the front yard';
+
+  @override
+  String get hanokPrivyGrassBody =>
+      'Far from the rooms and close to the wall. The grass has to go first.';
+
+  @override
+  String get hanokPrivyGrassButton => 'Cut the grass';
+
+  @override
+  String get hanokPrivyGrassGloss => 'corner';
+
+  @override
+  String get hanokPrivyReadyTitle => 'This is where it goes';
+
+  @override
+  String get hanokPrivyReadyBody =>
+      'It’s not far from the main gate, so guests can find it too.';
+
+  @override
+  String get hanokPrivyReadyGloss => 'front yard';
+
+  @override
+  String get hanokPrivyBoastGo => 'Go to Dokkaebi';
+
+  @override
+  String get hanokPrivyBoastTitle => '“I don’t need one of those!”';
+
+  @override
+  String get hanokPrivyBoastBody =>
+      'Dokkaebi says a guardian is always fine. He’s hiding soft persimmons behind his back.';
+
+  @override
+  String get hanokPrivyBoastButton => 'Ask him';
+
+  @override
+  String get hanokPrivyBoastGloss => 'Are you okay?';
+
+  @override
+  String get hanokPrivyAdviceGo => 'Help Dokkaebi';
+
+  @override
+  String get hanokPrivyAdviceTitle => 'Dokkaebi has a stomachache';
+
+  @override
+  String get hanokPrivyAdviceBody =>
+      'He secretly ate too many persimmons. What might help?';
+
+  @override
+  String get hanokPrivyAdviceButton => 'Give advice';
+
+  @override
+  String get hanokPrivyAdviceGloss => 'Try drinking warm water.';
+
+  @override
+  String get hanokPrivyColdBody =>
+      '“Warm water… that doesn’t sound bad.” Joy has some advice too.';
+
+  @override
+  String get hanokPrivyColdGloss => 'You mustn’t eat anything cold.';
+
+  @override
+  String get hanokPrivyKnockGo => 'Knock on the door';
+
+  @override
+  String get hanokPrivyKnockTitle => 'Knock, knock';
+
+  @override
+  String get hanokPrivyKnockBody =>
+      'Joy is back, but the door is shut. Knock twice, softly, and ask.';
+
+  @override
+  String get hanokPrivyKnockButton => 'Ask';
+
+  @override
+  String get hanokPrivyKnockGloss => 'Is anyone in there?';
+
+  @override
+  String get hanokPrivyBusyBody =>
+      'It’s Dokkaebi. It seems a guardian needs one after all.';
+
+  @override
+  String get hanokPrivyBusyGloss => 'Occupied!';
+
+  @override
+  String get hanokPrivyRestTitle => '“Your advice was quite useful.”';
+
+  @override
+  String get hanokPrivyRestBody =>
+      'Dokkaebi quietly puts his cup away. He no longer turns his back on you.';
+
+  @override
+  String get hanokPrivyNextTitle => 'Someone is laughing in the inner yard';
+
+  @override
+  String get hanokPrivyNextBody =>
+      'Next up: 안채, the family’s main house. But nobody is there.';
+
+  @override
+  String get hanokPrivyMaterial1Title => 'A heap of flat stones';
+
+  @override
+  String get hanokPrivyMaterial1Body =>
+      'For a low base and the stones under the posts.';
+
+  @override
+  String get hanokPrivyMaterial2Title => 'Short timbers for the posts';
+
+  @override
+  String get hanokPrivyMaterial2Body =>
+      'It’s a small building, so the posts are short. You need six.';
+
+  @override
+  String get hanokPrivyMaterial3Title => 'Timber for beams and purlins';
+
+  @override
+  String get hanokPrivyMaterial3Body =>
+      'Lay it on the posts and fit the ends together.';
+
+  @override
+  String get hanokPrivyMaterial4Title => 'Slim round logs';
+
+  @override
+  String get hanokPrivyMaterial4Body =>
+      'The roof slopes four ways, so rafters go on all four sides.';
+
+  @override
+  String get hanokPrivyMaterial5Title => 'Boards for the roof';
+
+  @override
+  String get hanokPrivyMaterial5Body =>
+      'Lay them side by side until no gap shows.';
+
+  @override
+  String get hanokPrivyMaterial6Title => 'A stack of tiles';
+
+  @override
+  String get hanokPrivyMaterial6Body =>
+      'Start at the eaves and work your way up.';
+
+  @override
+  String get hanokPrivyMaterial7Title => 'Clay, straw and white lime';
+
+  @override
+  String get hanokPrivyMaterial7Body =>
+      'A wall down the middle makes two stalls.';
+
+  @override
+  String get hanokPrivyMaterial8Title => 'Two plank doors';
+
+  @override
+  String get hanokPrivyMaterial8Body =>
+      'No paper this time. Nobody should be able to see in.';
+
+  @override
+  String get hanokPrivyMaterial9Title => 'A broom and leftover tiles';
+
+  @override
+  String get hanokPrivyMaterial9Body =>
+      'Sweep in front of the doors, then you can call Joy.';
+
+  @override
+  String get hanokPrivyResult1Gloss => 'base stone';
+
+  @override
+  String get hanokPrivyResult1Title => 'Low but solid';
+
+  @override
+  String get hanokPrivyResult1Body =>
+      'A stone now marks the place of every post.';
+
+  @override
+  String get hanokPrivyResult2Gloss => 'six (things)';
+
+  @override
+  String get hanokPrivyResult2Title => 'All the posts are up';
+
+  @override
+  String get hanokPrivyResult2Body => 'Three in front and three at the back.';
+
+  @override
+  String get hanokPrivyResult3Gloss => 'wood joint';
+
+  @override
+  String get hanokPrivyResult3Title => 'Wood locks into wood';
+
+  @override
+  String get hanokPrivyResult3Body =>
+      'Beams and purlins lock together on top of the posts.';
+
+  @override
+  String get hanokPrivyResult4Gloss => 'hip rafter';
+
+  @override
+  String get hanokPrivyResult4Title => 'Four corners turn up';
+
+  @override
+  String get hanokPrivyResult4Body =>
+      'At each corner a thick hip rafter carries the eaves.';
+
+  @override
+  String get hanokPrivyResult5Gloss => 'board';
+
+  @override
+  String get hanokPrivyResult5Title => 'No more sky';
+
+  @override
+  String get hanokPrivyResult5Body =>
+      'Boards now cover all four sides of the roof.';
+
+  @override
+  String get hanokPrivyResult6Gloss => 'hipped roof';
+
+  @override
+  String get hanokPrivyResult6Title => 'A roof that slopes four ways';
+
+  @override
+  String get hanokPrivyResult6Body =>
+      'When it rains, the water runs off on every side.';
+
+  @override
+  String get hanokPrivyResult7Gloss => 'partition';
+
+  @override
+  String get hanokPrivyResult7Title => 'Two stalls, one roof';
+
+  @override
+  String get hanokPrivyResult7Body =>
+      'A partition stands behind the white walls. Only the doors are missing.';
+
+  @override
+  String get hanokPrivyResult8Gloss => 'door hinge';
+
+  @override
+  String get hanokPrivyResult8Title => 'Now the doors close';
+
+  @override
+  String get hanokPrivyResult8Body => 'Both plank doors hang on iron hinges.';
+
+  @override
+  String get hanokPrivyResult9Gloss => 'outhouse';
+
+  @override
+  String get hanokPrivyResult9Title => 'The outhouse is finished';
+
+  @override
+  String get hanokPrivyResult9Body =>
+      'Two stalls now stand in the corner of the front yard. Today people say 화장실.';
+
+  @override
+  String get hanokBuildLine49 =>
+      'After this unit, you’ll lay the base of the outhouse.';
+
+  @override
+  String get hanokBuildLine50 =>
+      'After this unit, you’ll raise the six posts of the outhouse.';
+
+  @override
+  String get hanokBuildLine51 =>
+      'After this unit, you’ll set the beams and purlins of the outhouse.';
+
+  @override
+  String get hanokBuildLine52 =>
+      'After this unit, you’ll put up the rafters of the outhouse.';
+
+  @override
+  String get hanokBuildLine53 =>
+      'After this unit, you’ll cover the rafters of the outhouse with boards.';
+
+  @override
+  String get hanokBuildLine54 =>
+      'After this unit, you’ll tile the roof of the outhouse.';
+
+  @override
+  String get hanokBuildLine55 =>
+      'After this unit, you’ll give the outhouse its walls and two stalls.';
+
+  @override
+  String get hanokBuildLine56 =>
+      'After this unit, you’ll hang the doors of the outhouse.';
+
+  @override
+  String get hanokBuildLine57 => 'After this unit, you’ll finish the outhouse.';
 }

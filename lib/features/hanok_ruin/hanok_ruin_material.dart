@@ -15,6 +15,7 @@ bool hanokRuinSeveralPieces(int stage) =>
     HanokEstateBuilding.changgo => _changgoMaterial(t, own),
     HanokEstateBuilding.jungmunganchae => _jungmunMaterial(t, own),
     HanokEstateBuilding.araechae => _araeMaterial(t, own),
+    HanokEstateBuilding.southPrivy => _privyMaterial(t, own),
     _ => _sarangchaeMaterial(t, own),
   };
 }
@@ -43,6 +44,9 @@ HanokStageCopy? hanokRuinResultCopy(
   }
   if (building == HanokEstateBuilding.araechae) {
     return _araeResult(t, own);
+  }
+  if (building == HanokEstateBuilding.southPrivy) {
+    return _privyResult(t, own);
   }
   final entry = construction?.stage(own);
   return entry == null
@@ -313,5 +317,74 @@ HanokStageCopy _araeResult(AppL10n t, int stage) => switch (stage) {
     gloss: t.hanokAraeResult12Gloss,
     title: t.hanokAraeResult12Title,
     body: t.hanokAraeResult12Body,
+  ),
+};
+
+(String, String) _privyMaterial(AppL10n t, int stage) => switch (stage) {
+  1 => (t.hanokPrivyMaterial1Title, t.hanokPrivyMaterial1Body),
+  2 => (t.hanokPrivyMaterial2Title, t.hanokPrivyMaterial2Body),
+  3 => (t.hanokPrivyMaterial3Title, t.hanokPrivyMaterial3Body),
+  4 => (t.hanokPrivyMaterial4Title, t.hanokPrivyMaterial4Body),
+  5 => (t.hanokPrivyMaterial5Title, t.hanokPrivyMaterial5Body),
+  6 => (t.hanokPrivyMaterial6Title, t.hanokPrivyMaterial6Body),
+  7 => (t.hanokPrivyMaterial7Title, t.hanokPrivyMaterial7Body),
+  8 => (t.hanokPrivyMaterial8Title, t.hanokPrivyMaterial8Body),
+  _ => (t.hanokPrivyMaterial9Title, t.hanokPrivyMaterial9Body),
+};
+
+HanokStageCopy _privyResult(AppL10n t, int stage) => switch (stage) {
+  1 => (
+    term: '받침돌',
+    gloss: t.hanokPrivyResult1Gloss,
+    title: t.hanokPrivyResult1Title,
+    body: t.hanokPrivyResult1Body,
+  ),
+  2 => (
+    term: '여섯 개',
+    gloss: t.hanokPrivyResult2Gloss,
+    title: t.hanokPrivyResult2Title,
+    body: t.hanokPrivyResult2Body,
+  ),
+  3 => (
+    term: '짜임',
+    gloss: t.hanokPrivyResult3Gloss,
+    title: t.hanokPrivyResult3Title,
+    body: t.hanokPrivyResult3Body,
+  ),
+  4 => (
+    term: '추녀',
+    gloss: t.hanokPrivyResult4Gloss,
+    title: t.hanokPrivyResult4Title,
+    body: t.hanokPrivyResult4Body,
+  ),
+  5 => (
+    term: '널빤지',
+    gloss: t.hanokPrivyResult5Gloss,
+    title: t.hanokPrivyResult5Title,
+    body: t.hanokPrivyResult5Body,
+  ),
+  6 => (
+    term: '우진각지붕',
+    gloss: t.hanokPrivyResult6Gloss,
+    title: t.hanokPrivyResult6Title,
+    body: t.hanokPrivyResult6Body,
+  ),
+  7 => (
+    term: '칸막이',
+    gloss: t.hanokPrivyResult7Gloss,
+    title: t.hanokPrivyResult7Title,
+    body: t.hanokPrivyResult7Body,
+  ),
+  8 => (
+    term: '돌쩌귀',
+    gloss: t.hanokPrivyResult8Gloss,
+    title: t.hanokPrivyResult8Title,
+    body: t.hanokPrivyResult8Body,
+  ),
+  _ => (
+    term: '측간',
+    gloss: t.hanokPrivyResult9Gloss,
+    title: t.hanokPrivyResult9Title,
+    body: t.hanokPrivyResult9Body,
   ),
 };
