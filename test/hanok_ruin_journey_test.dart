@@ -31,6 +31,7 @@ int revealed(String name) {
     ('changgo_', HanokEstateBuilding.changgo),
     ('jungmun_', HanokEstateBuilding.jungmunganchae),
     ('arae_', HanokEstateBuilding.araechae),
+    ('privy_', HanokEstateBuilding.southPrivy),
   ]) {
     if (!name.startsWith(prefix)) {
       continue;
@@ -198,7 +199,8 @@ void main() {
             now.complete &&
             (step == site.wall.lastOrNull ||
                 step == HanokRuinStep.jungmunRest ||
-                step == HanokRuinStep.araeRest);
+                step == HanokRuinStep.araeRest ||
+                step == HanokRuinStep.privyRest);
       } else if (showResult) {
         showResult = false;
         if (now.phase != HanokRuinPhase.result) {
@@ -290,6 +292,26 @@ void main() {
     expect(HanokRuinArt.fallback('arae_g1'), 'arae_c06');
   });
 
+  test('the privy keeps one view from the weeds to the last joke', () {
+    final done = [HanokRuinStep.araeTalk, HanokRuinStep.araeRest];
+    expect(play(HanokRuinSite.southPrivy, done), [
+      'clearing:privy_n0',
+      'clearing:privy_n0',
+      for (var stage = 1; stage <= 9; stage++) ...[
+        'material:privy_k0$stage',
+        'result:privy_c0$stage',
+        if (stage == 1 || stage == 5) 'moment:privy_c0$stage',
+      ],
+      'moment:privy_c09',
+      'moment:privy_c09',
+      'finished:privy_c09',
+    ]);
+    expect(
+      done.where((step) => step.id.startsWith('privy_')).toSet(),
+      hasLength(6),
+    );
+  });
+
   test('a plot opens only after the wall and moments before it', () {
     final wall = [...HanokRuinSite.changgo.wall];
     expect(journey(steps: wall, owned: 24).site, HanokRuinSite.changgo);
@@ -321,7 +343,8 @@ void main() {
         switch (owned) {
           <= 24 => HanokRuinSite.changgo,
           <= 36 => HanokRuinSite.jungmunganchae,
-          _ => HanokRuinSite.araechae,
+          <= 48 => HanokRuinSite.araechae,
+          _ => HanokRuinSite.southPrivy,
         },
       );
       expect(now.phase, HanokRuinPhase.result);
@@ -348,7 +371,7 @@ void main() {
     }
     expect(offset, 128);
     expect(HanokEstate.stageCount, 112);
-    expect(HanokEstate.readyStage, 32);
+    expect(HanokEstate.readyStage, 41);
     expect(HanokRuinSite.values.last.building, HanokEstate.readyBuilding);
   });
 
@@ -384,6 +407,12 @@ void main() {
       'arae_memory',
       'arae_talk',
       'arae_rest',
+      'privy_hurry',
+      'privy_grass',
+      'privy_boast',
+      'privy_advice',
+      'privy_knock',
+      'privy_rest',
     ]);
   });
 

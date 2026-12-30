@@ -340,6 +340,8 @@ void main() {
       ('arae-1-material', [...gateDone, ...araeSite], 20, 21),
       ('arae-2-stage-6', [...gateDone, 'arae_schedule'], 26, 26),
       ('arae-3-complete', ['arae_talk', 'arae_rest'], 32, 32),
+      ('privy-0-hurry', ['arae_talk', 'arae_rest'], 32, 32),
+      ('privy-1-complete', ['privy_knock', 'privy_rest'], 41, 41),
     ]) {
       testWidgets('capture $fixture $language', skip: !_captureEvidence, (
         tester,

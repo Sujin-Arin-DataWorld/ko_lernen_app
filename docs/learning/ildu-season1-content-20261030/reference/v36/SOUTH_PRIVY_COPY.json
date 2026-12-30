@@ -1,0 +1,769 @@
+{
+  "schema": "hangulsori-building-copy/1.0",
+  "status": "candidate_native_review_pending",
+  "date": "2026-12-30",
+  "script": "SOUTH_PRIVY_SCENES.md",
+  "building": {
+    "id": "southPrivy",
+    "name": {
+      "ko": "남측 측간",
+      "de": "Südlicher Abort · Toilettenhäuschen",
+      "en": "South privy · outhouse"
+    },
+    "stages": 9
+  },
+  "rules": {
+    "address": {
+      "ko": "안내는 해요체, 공정 완성 문구는 사랑채와 같은 합니다체",
+      "de": "du (여럿이 함께 하면 ihr)",
+      "en": "you"
+    },
+    "paid": "paid=true인 재료 화면만 엽전을 쓴다. {cost}에는 앱의 기존 가격을 넣는다.",
+    "terms": "용어는 그림과 소리로 보여 준다. 읽기 시험으로 내지 않는다.",
+    "playerView": "번호는 PLAYER_PICTURES.md. 빈 목록이면 주인공을 보이지 않는다."
+  },
+  "screens": [
+    {
+      "id": "privy_hurry",
+      "title": {
+        "ko": "조이가 급해요",
+        "de": "Joy muss mal",
+        "en": "Joy has to go"
+      },
+      "body": {
+        "ko": "하지만 여기에는 아직 없어요. 조이는 뒷산으로 날아갔어요.",
+        "de": "Aber hier gibt es noch keine. Joy ist schnell in den Wald geflogen.",
+        "en": "But there isn’t one here yet. Joy has flown off to the woods."
+      },
+      "button": {
+        "ko": "자리 찾기",
+        "de": "Platz suchen",
+        "en": "Find a spot"
+      },
+      "term": "화장실이 어디예요?",
+      "gloss": {
+        "ko": "화장실이 어디예요?",
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the bathroom?"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": []
+    },
+    {
+      "id": "privy_grass",
+      "title": {
+        "ko": "앞마당 구석이 좋겠어요",
+        "de": "Die Ecke im vorderen Hof",
+        "en": "A corner of the front yard"
+      },
+      "body": {
+        "ko": "방에서 멀고 담에 가까워요. 먼저 풀부터 베요.",
+        "de": "Weit weg von den Zimmern, nah an der Mauer. Zuerst muss das Gras weg.",
+        "en": "Far from the rooms and close to the wall. The grass has to go first."
+      },
+      "button": {
+        "ko": "풀 베기",
+        "de": "Gras schneiden",
+        "en": "Cut the grass"
+      },
+      "term": "구석",
+      "gloss": {
+        "ko": "구석",
+        "de": "Ecke",
+        "en": "corner"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [
+        "H6"
+      ]
+    },
+    {
+      "id": "privy_ready",
+      "title": {
+        "ko": "측간이 설 자리예요",
+        "de": "Hier kommt das Häuschen hin",
+        "en": "This is where it goes"
+      },
+      "body": {
+        "ko": "솟을대문에서 멀지 않아요. 손님도 쉽게 찾을 수 있어요.",
+        "de": "Es ist nicht weit vom großen Tor. So finden es auch Gäste leicht.",
+        "en": "It’s not far from the main gate, so guests can find it too."
+      },
+      "button": {
+        "ko": "다음 수업",
+        "de": "Nächste Lektion",
+        "en": "Next lesson"
+      },
+      "term": "앞마당",
+      "gloss": {
+        "ko": "앞마당",
+        "de": "vorderer Hof",
+        "en": "front yard"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": []
+    },
+    {
+      "id": "privy_1_material",
+      "title": {
+        "ko": "납작한 돌 한 무더기",
+        "de": "Ein Haufen flacher Steine",
+        "en": "A heap of flat stones"
+      },
+      "body": {
+        "ko": "낮은 기단과 기둥 밑 받침돌에 써요.",
+        "de": "Für einen niedrigen Sockel und die Steine unter den Stützen.",
+        "en": "For a low base and the stones under the posts."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 1,
+      "processId": "ildu.toilet-south-foundation",
+      "playerView": []
+    },
+    {
+      "id": "privy_1_done",
+      "title": {
+        "ko": "낮지만 단단합니다",
+        "de": "Niedrig, aber fest",
+        "en": "Low but solid"
+      },
+      "body": {
+        "ko": "기둥이 설 자리마다 받침돌이 놓였습니다.",
+        "de": "Wo gleich eine Stütze steht, liegt jetzt ein Stein.",
+        "en": "A stone now marks the place of every post."
+      },
+      "button": {
+        "ko": "도깨비에게 가기",
+        "de": "Zu Dokkaebi gehen",
+        "en": "Go to Dokkaebi"
+      },
+      "term": "받침돌",
+      "gloss": {
+        "ko": "받침돌",
+        "de": "Fundamentstein",
+        "en": "base stone"
+      },
+      "paid": false,
+      "stage": 1,
+      "processId": "ildu.toilet-south-foundation",
+      "playerView": []
+    },
+    {
+      "id": "privy_boast",
+      "title": {
+        "ko": "“나는 그런 곳 필요 없다!”",
+        "de": "„So etwas brauche ich nicht!“",
+        "en": "“I don’t need one of those!”"
+      },
+      "body": {
+        "ko": "수호신은 늘 멀쩡하대요. 그런데 등 뒤에 홍시를 숨겼어요.",
+        "de": "Ein Schutzgeist sei immer gesund, sagt Dokkaebi. Hinter seinem Rücken versteckt er weiche Kakis.",
+        "en": "Dokkaebi says a guardian is always fine. He’s hiding soft persimmons behind his back."
+      },
+      "button": {
+        "ko": "물어보기",
+        "de": "Nachfragen",
+        "en": "Ask him"
+      },
+      "term": "괜찮아요?",
+      "gloss": {
+        "ko": "괜찮아요?",
+        "de": "Alles in Ordnung?",
+        "en": "Are you okay?"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": []
+    },
+    {
+      "id": "privy_2_material",
+      "title": {
+        "ko": "짧은 기둥감",
+        "de": "Kurze Hölzer für die Stützen",
+        "en": "Short timbers for the posts"
+      },
+      "body": {
+        "ko": "작은 건물이라 기둥도 짧아요. 모두 여섯 개를 세워요.",
+        "de": "Das Häuschen ist klein, also sind auch die Stützen kurz. Sechs brauchst du.",
+        "en": "It’s a small building, so the posts are short. You need six."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 2,
+      "processId": "ildu.toilet-south-posts",
+      "playerView": []
+    },
+    {
+      "id": "privy_2_done",
+      "title": {
+        "ko": "기둥이 모두 섰습니다",
+        "de": "Alle Stützen stehen",
+        "en": "All the posts are up"
+      },
+      "body": {
+        "ko": "앞에 셋, 뒤에 셋입니다.",
+        "de": "Drei vorn und drei hinten.",
+        "en": "Three in front and three at the back."
+      },
+      "button": {
+        "ko": "다음 재료",
+        "de": "Nächstes Material",
+        "en": "Next material"
+      },
+      "term": "여섯 개",
+      "gloss": {
+        "ko": "여섯 개",
+        "de": "sechs Stück",
+        "en": "six (things)"
+      },
+      "paid": false,
+      "stage": 2,
+      "processId": "ildu.toilet-south-posts",
+      "playerView": []
+    },
+    {
+      "id": "privy_3_material",
+      "title": {
+        "ko": "보와 도리로 쓸 나무",
+        "de": "Holz für Balken und Pfetten",
+        "en": "Timber for beams and purlins"
+      },
+      "body": {
+        "ko": "기둥 위에 얹고 끝을 서로 끼워요.",
+        "de": "Leg es auf die Stützen und füg die Enden ineinander.",
+        "en": "Lay it on the posts and fit the ends together."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 3,
+      "processId": "ildu.toilet-south-beams",
+      "playerView": []
+    },
+    {
+      "id": "privy_3_done",
+      "title": {
+        "ko": "나무가 나무를 뭅니다",
+        "de": "Holz greift in Holz",
+        "en": "Wood locks into wood"
+      },
+      "body": {
+        "ko": "기둥 위에서 보와 도리가 서로 맞물립니다.",
+        "de": "Oben auf den Stützen greifen Balken und Pfetten ineinander.",
+        "en": "Beams and purlins lock together on top of the posts."
+      },
+      "button": {
+        "ko": "다음 재료",
+        "de": "Nächstes Material",
+        "en": "Next material"
+      },
+      "term": "짜임",
+      "gloss": {
+        "ko": "짜임",
+        "de": "Holzverbindung",
+        "en": "wood joint"
+      },
+      "paid": false,
+      "stage": 3,
+      "processId": "ildu.toilet-south-beams",
+      "playerView": []
+    },
+    {
+      "id": "privy_4_material",
+      "title": {
+        "ko": "가는 통나무",
+        "de": "Dünne Rundhölzer",
+        "en": "Slim round logs"
+      },
+      "body": {
+        "ko": "지붕이 네 방향으로 내려와요. 그래서 서까래도 네 쪽에 걸어요.",
+        "de": "Das Dach fällt nach vier Seiten ab. Deshalb kommen Sparren an alle vier.",
+        "en": "The roof slopes four ways, so rafters go on all four sides."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 4,
+      "processId": "ildu.toilet-south-rafters",
+      "playerView": []
+    },
+    {
+      "id": "privy_4_done",
+      "title": {
+        "ko": "네 귀퉁이가 살짝 들렸습니다",
+        "de": "Vier Ecken zeigen nach oben",
+        "en": "Four corners turn up"
+      },
+      "body": {
+        "ko": "귀퉁이마다 굵은 추녀가 처마 끝을 받칩니다.",
+        "de": "An jeder Ecke trägt ein dicker Gratsparren die Traufe.",
+        "en": "At each corner a thick hip rafter carries the eaves."
+      },
+      "button": {
+        "ko": "다음 재료",
+        "de": "Nächstes Material",
+        "en": "Next material"
+      },
+      "term": "추녀",
+      "gloss": {
+        "ko": "추녀",
+        "de": "Gratsparren",
+        "en": "hip rafter"
+      },
+      "paid": false,
+      "stage": 4,
+      "processId": "ildu.toilet-south-rafters",
+      "playerView": []
+    },
+    {
+      "id": "privy_5_material",
+      "title": {
+        "ko": "지붕에 깔 널",
+        "de": "Bretter fürs Dach",
+        "en": "Boards for the roof"
+      },
+      "body": {
+        "ko": "서까래 사이가 보이지 않게 나란히 깔아요.",
+        "de": "Leg sie dicht an dicht, bis keine Lücke mehr zu sehen ist.",
+        "en": "Lay them side by side until no gap shows."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 5,
+      "processId": "ildu.toilet-south-roof-bed",
+      "playerView": []
+    },
+    {
+      "id": "privy_5_done",
+      "title": {
+        "ko": "하늘이 가려졌습니다",
+        "de": "Kein Himmel mehr zu sehen",
+        "en": "No more sky"
+      },
+      "body": {
+        "ko": "널빤지가 지붕의 네 면을 모두 덮었습니다.",
+        "de": "Alle vier Dachflächen sind jetzt mit Brettern gedeckt.",
+        "en": "Boards now cover all four sides of the roof."
+      },
+      "button": {
+        "ko": "도깨비 돕기",
+        "de": "Dokkaebi helfen",
+        "en": "Help Dokkaebi"
+      },
+      "term": "널빤지",
+      "gloss": {
+        "ko": "널빤지",
+        "de": "Brett",
+        "en": "board"
+      },
+      "paid": false,
+      "stage": 5,
+      "processId": "ildu.toilet-south-roof-bed",
+      "playerView": []
+    },
+    {
+      "id": "privy_advice",
+      "title": {
+        "ko": "도깨비가 배탈이 났어요",
+        "de": "Dokkaebi hat Bauchweh",
+        "en": "Dokkaebi has a stomachache"
+      },
+      "body": {
+        "ko": "홍시를 몰래 너무 많이 먹었대요. 어떻게 하면 좋을까요?",
+        "de": "Er hat heimlich zu viele Kakis gegessen. Was könnte ihm helfen?",
+        "en": "He secretly ate too many persimmons. What might help?"
+      },
+      "button": {
+        "ko": "말해 주기",
+        "de": "Rat geben",
+        "en": "Give advice"
+      },
+      "term": "따뜻한 물을 마셔 보세요.",
+      "gloss": {
+        "ko": "따뜻한 물을 마셔 보세요.",
+        "de": "Trink mal warmes Wasser.",
+        "en": "Try drinking warm water."
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": []
+    },
+    {
+      "id": "privy_advice_cold",
+      "title": {
+        "ko": "도깨비가 배탈이 났어요",
+        "de": "Dokkaebi hat Bauchweh",
+        "en": "Dokkaebi has a stomachache"
+      },
+      "body": {
+        "ko": "“따뜻한 물이라…… 나쁘지 않겠군.” 조이도 한마디 해요.",
+        "de": "„Warmes Wasser … das klingt nicht schlecht.“ Joy hat auch noch einen Rat.",
+        "en": "“Warm water… that doesn’t sound bad.” Joy has some advice too."
+      },
+      "button": {
+        "ko": "계속",
+        "de": "Weiter",
+        "en": "Continue"
+      },
+      "term": "차가운 건 먹으면 안 돼요.",
+      "gloss": {
+        "ko": "차가운 건 먹으면 안 돼요.",
+        "de": "Du darfst nichts Kaltes essen.",
+        "en": "You mustn’t eat anything cold."
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": []
+    },
+    {
+      "id": "privy_6_material",
+      "title": {
+        "ko": "기와 한 무더기",
+        "de": "Ein Stapel Ziegel",
+        "en": "A stack of tiles"
+      },
+      "body": {
+        "ko": "처마 쪽에서 시작해 위로 올라가며 덮어요.",
+        "de": "Fang unten an der Traufe an und arbeite dich nach oben.",
+        "en": "Start at the eaves and work your way up."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 6,
+      "processId": "ildu.toilet-south-tiles",
+      "playerView": []
+    },
+    {
+      "id": "privy_6_done",
+      "title": {
+        "ko": "네 방향으로 흐르는 지붕",
+        "de": "Ein Dach nach vier Seiten",
+        "en": "A roof that slopes four ways"
+      },
+      "body": {
+        "ko": "비가 오면 물이 사방으로 흘러내립니다.",
+        "de": "Wenn es regnet, läuft das Wasser nach allen Seiten ab.",
+        "en": "When it rains, the water runs off on every side."
+      },
+      "button": {
+        "ko": "다음 재료",
+        "de": "Nächstes Material",
+        "en": "Next material"
+      },
+      "term": "우진각지붕",
+      "gloss": {
+        "ko": "우진각지붕",
+        "de": "Walmdach",
+        "en": "hipped roof"
+      },
+      "paid": false,
+      "stage": 6,
+      "processId": "ildu.toilet-south-tiles",
+      "playerView": []
+    },
+    {
+      "id": "privy_7_material",
+      "title": {
+        "ko": "흙과 짚, 흰 회",
+        "de": "Lehm, Stroh und weißer Kalk",
+        "en": "Clay, straw and white lime"
+      },
+      "body": {
+        "ko": "가운데에도 벽을 세우면 칸이 두 개가 돼요.",
+        "de": "Mit einer Wand in der Mitte werden zwei Kabinen daraus.",
+        "en": "A wall down the middle makes two stalls."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 7,
+      "processId": "ildu.toilet-south-walls",
+      "playerView": []
+    },
+    {
+      "id": "privy_7_done",
+      "title": {
+        "ko": "한 지붕 아래 두 칸",
+        "de": "Zwei Kabinen, ein Dach",
+        "en": "Two stalls, one roof"
+      },
+      "body": {
+        "ko": "흰 벽 안쪽이 둘로 나뉘었습니다. 이제 문만 달면 됩니다.",
+        "de": "Hinter den weißen Wänden steht eine Trennwand. Jetzt fehlen nur noch die Türen.",
+        "en": "A partition stands behind the white walls. Only the doors are missing."
+      },
+      "button": {
+        "ko": "다음 재료",
+        "de": "Nächstes Material",
+        "en": "Next material"
+      },
+      "term": "칸막이",
+      "gloss": {
+        "ko": "칸막이",
+        "de": "Trennwand",
+        "en": "partition"
+      },
+      "paid": false,
+      "stage": 7,
+      "processId": "ildu.toilet-south-walls",
+      "playerView": []
+    },
+    {
+      "id": "privy_8_material",
+      "title": {
+        "ko": "널문 두 짝",
+        "de": "Zwei Brettertüren",
+        "en": "Two plank doors"
+      },
+      "body": {
+        "ko": "이번에는 한지를 바르지 않아요. 안이 비치면 곤란하니까요.",
+        "de": "Diesmal ohne Papier. Hier soll ja niemand hineinschauen.",
+        "en": "No paper this time. Nobody should be able to see in."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 8,
+      "processId": "ildu.toilet-south-doors",
+      "playerView": []
+    },
+    {
+      "id": "privy_8_done",
+      "title": {
+        "ko": "이제 문이 닫힙니다",
+        "de": "Jetzt gehen die Türen zu",
+        "en": "Now the doors close"
+      },
+      "body": {
+        "ko": "쇠 돌쩌귀에 널문 두 짝을 걸었습니다.",
+        "de": "Beide Brettertüren hängen in eisernen Angeln.",
+        "en": "Both plank doors hang on iron hinges."
+      },
+      "button": {
+        "ko": "다음 재료",
+        "de": "Nächstes Material",
+        "en": "Next material"
+      },
+      "term": "돌쩌귀",
+      "gloss": {
+        "ko": "돌쩌귀",
+        "de": "Türangel",
+        "en": "door hinge"
+      },
+      "paid": false,
+      "stage": 8,
+      "processId": "ildu.toilet-south-doors",
+      "playerView": []
+    },
+    {
+      "id": "privy_9_material",
+      "title": {
+        "ko": "비와 남은 기와",
+        "de": "Besen und übrige Ziegel",
+        "en": "A broom and leftover tiles"
+      },
+      "body": {
+        "ko": "문 앞을 쓸고 나면 조이를 불러도 돼요.",
+        "de": "Feg noch vor den Türen. Dann darfst du Joy rufen.",
+        "en": "Sweep in front of the doors, then you can call Joy."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 9,
+      "processId": "ildu.toilet-south-care",
+      "playerView": []
+    },
+    {
+      "id": "privy_9_done",
+      "title": {
+        "ko": "측간이 완성됐습니다",
+        "de": "Das Häuschen ist fertig",
+        "en": "The outhouse is finished"
+      },
+      "body": {
+        "ko": "앞마당 구석에 두 칸짜리 측간이 섰습니다. 요즘 말로는 화장실입니다.",
+        "de": "In der Ecke des vorderen Hofs stehen jetzt zwei Kabinen. Heute sagt man 화장실.",
+        "en": "Two stalls now stand in the corner of the front yard. Today people say 화장실."
+      },
+      "button": {
+        "ko": "문 두드리기",
+        "de": "An die Tür klopfen",
+        "en": "Knock on the door"
+      },
+      "term": "측간",
+      "gloss": {
+        "ko": "측간, 화장실의 옛말",
+        "de": "Toilettenhäuschen",
+        "en": "outhouse"
+      },
+      "paid": false,
+      "stage": 9,
+      "processId": "ildu.toilet-south-care",
+      "playerView": []
+    },
+    {
+      "id": "privy_knock",
+      "title": {
+        "ko": "똑똑",
+        "de": "Klopf, klopf",
+        "en": "Knock, knock"
+      },
+      "body": {
+        "ko": "조이가 돌아왔는데 문이 닫혀 있어요. 작게 두 번 두드리고 물어봐요.",
+        "de": "Joy ist zurück, aber die Tür ist zu. Klopf zweimal leise und frag nach.",
+        "en": "Joy is back, but the door is shut. Knock twice, softly, and ask."
+      },
+      "button": {
+        "ko": "물어보기",
+        "de": "Fragen",
+        "en": "Ask"
+      },
+      "term": "안에 누구 있어요?",
+      "gloss": {
+        "ko": "안에 누구 있어요?",
+        "de": "Ist da jemand?",
+        "en": "Is anyone in there?"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": []
+    },
+    {
+      "id": "privy_knock_busy",
+      "title": {
+        "ko": "똑똑",
+        "de": "Klopf, klopf",
+        "en": "Knock, knock"
+      },
+      "body": {
+        "ko": "도깨비 목소리예요. 수호신에게도 필요했나 봐요.",
+        "de": "Das ist Dokkaebi. Ein Schutzgeist braucht so etwas wohl doch.",
+        "en": "It’s Dokkaebi. It seems a guardian needs one after all."
+      },
+      "button": {
+        "ko": "계속",
+        "de": "Weiter",
+        "en": "Continue"
+      },
+      "term": "사람 있어요!",
+      "gloss": {
+        "ko": "사람 있어요!",
+        "de": "Besetzt!",
+        "en": "Occupied!"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": []
+    },
+    {
+      "id": "privy_rest",
+      "title": {
+        "ko": "“그 조언, 꽤 쓸 만하더구나”",
+        "de": "„Dein Rat war ganz brauchbar.“",
+        "en": "“Your advice was quite useful.”"
+      },
+      "body": {
+        "ko": "도깨비가 빈 컵을 조용히 치워요. 이제는 등을 돌리지 않아요.",
+        "de": "Dokkaebi räumt still seinen Becher weg. Den Rücken dreht er euch nicht mehr zu.",
+        "en": "Dokkaebi quietly puts his cup away. He no longer turns his back on you."
+      },
+      "button": {
+        "ko": "계속",
+        "de": "Weiter",
+        "en": "Continue"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": []
+    },
+    {
+      "id": "privy_next",
+      "title": {
+        "ko": "안마당에서 웃음소리가 나요",
+        "de": "Im inneren Hof lacht jemand",
+        "en": "Someone is laughing in the inner yard"
+      },
+      "body": {
+        "ko": "다음은 안채예요. 그런데 거기엔 아무도 없어요.",
+        "de": "Als Nächstes: 안채, das Haupthaus der Familie. Dabei ist dort niemand.",
+        "en": "Next up: 안채, the family’s main house. But nobody is there."
+      },
+      "button": {
+        "ko": "계속",
+        "de": "Weiter",
+        "en": "Continue"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": []
+    }
+  ]
+}

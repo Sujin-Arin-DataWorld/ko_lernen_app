@@ -1,5 +1,5 @@
 {
-  "purpose": "Hanok tab scenes: ruin, 16 Sarangchae stages, wall, 8 Changgo stages, 12 Jungmunganchae stages, 12 Araechae stages, gate, plot map",
+  "purpose": "Hanok tab scenes: ruin, 16 Sarangchae stages, wall, 8 Changgo stages, 12 Jungmunganchae stages, 12 Araechae stages, 9 South privy stages, gate, plot map",
   "canon": "docs/hanok_canon/ruin/README.md",
   "release": "Excluded from the public bundle by tool/prepare_public_hanok_bundle.py",
   "assets": [
@@ -537,6 +537,106 @@
       "asset": "assets/illustrations/hanok_ruin/panel.webp",
       "sha256": "62c3d6811dc0a1329fbb13b1e19d47dd078e52ff42cebbd0a9075a7fe85b0285",
       "bytes": 45558
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_c01.webp",
+      "sha256": "1abe2b0537dc256ec73d671baa31fbf1269b59463295eda05ca2d7a26faf57a7",
+      "bytes": 242396
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_c02.webp",
+      "sha256": "72a558a9fbc7e8f54c0e9b6e674f32ddecbb0381f9fbcf13f88fbef6b745fc81",
+      "bytes": 255670
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_c03.webp",
+      "sha256": "dff48bbac6d289218bd0b61f7877809b7fc54b9964b433d6f0e60524e7425c96",
+      "bytes": 244952
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_c04.webp",
+      "sha256": "ea8c0a5a800199976c042c110d3f3c92591daa5d1c9889256a907b26288fd5a8",
+      "bytes": 240136
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_c05.webp",
+      "sha256": "56e9d16cb19a60a37f4c78a0eb89381d9ca880adbc337fd09ad77ababe59effb",
+      "bytes": 227292
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_c06.webp",
+      "sha256": "8b0b6842cb12522d3f2473fe520fea6cf639844e050e2f88142508e00f329f08",
+      "bytes": 230262
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_c07.webp",
+      "sha256": "01437aec314c5d535f1905be6e8cfdee75e7c46ad1d82713f8228f60e3db4cf8",
+      "bytes": 230756
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_c08.webp",
+      "sha256": "7b291336f9a516b77d738510a9c55dacc0fbccaccf975b637ae70cd9e20c9e9a",
+      "bytes": 231310
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_c09.webp",
+      "sha256": "27398ae25d77db6b30eca86ac947b3ba66cb945bbfe9bb5cb4366cc4645ed689",
+      "bytes": 232820
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_k01.webp",
+      "sha256": "2a4de79519894a7bc7c9e63d5f3dbee0bc52928859da2d1eb2c5640a8f83c81e",
+      "bytes": 250366
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_k02.webp",
+      "sha256": "428a43fb3de7e5231a834b2ecf52f3f61dcbcfd450afa948ceed2c5b0725b60d",
+      "bytes": 243932
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_k03.webp",
+      "sha256": "ff62feaeeca93ed4ae296c50d950acf03c732bffea28216c89669385e4708cf3",
+      "bytes": 258554
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_k04.webp",
+      "sha256": "8548faecdc6eb8889b1e4f06cc8085c4bb7ed1b894574bc97f99ed3ed805c2e4",
+      "bytes": 248236
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_k05.webp",
+      "sha256": "438b909b634d441d9f721ea4c60036592e022074488d0449ffdde10e1d6f138e",
+      "bytes": 249932
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_k06.webp",
+      "sha256": "e80affb30ac6911b78210fc81c7dca65325f44b0506cc6205c10266315905911",
+      "bytes": 228296
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_k07.webp",
+      "sha256": "933866158c1d810201acbb2c9e800bda447698922cbc9f7d500a515a1116e6de",
+      "bytes": 241160
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_k08.webp",
+      "sha256": "60bd1a6772db29327c3d0b108702f1dec0a902a05611d861c0964a4f04ca83bc",
+      "bytes": 233432
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_k09.webp",
+      "sha256": "37afcd2697f21cc2ceaf9a95c7ae5ae39e9b7974717e8c0a1ef3a7e47affb9cc",
+      "bytes": 232860
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_n0.webp",
+      "sha256": "1bb0b6e4a8c3f74a5bf4e388186c0a68eaed4505622a5ffc55527efe2527f97b",
+      "bytes": 350968
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/privy_n3.webp",
+      "sha256": "8cc1ebfb354526e4be428c443325dc03644e3ac16c236358f6819ab19bb63f0b",
+      "bytes": 249656
     },
     {
       "asset": "assets/illustrations/hanok_ruin/s00.webp",
