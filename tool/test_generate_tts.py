@@ -1209,6 +1209,7 @@ class TtsGeneratorContractTest(unittest.TestCase):
                 "/tmp/bbb.mp3",
                 "/tmp/ccc.mp3",
                 "gs://my-bucket/tts/v3/female/",
+                "--custom-metadata=canonical=true",
                 "--project",
                 "my-project",
             ],
@@ -1301,9 +1302,9 @@ class TtsGeneratorContractTest(unittest.TestCase):
         self.assertEqual(argv[1:3], ["storage", "cp"])
         self.assertEqual(argv[-2], "--project")
         self.assertEqual(argv[-1], generate_tts.PROJECT)
-        destination = argv[-3]
+        destination = argv[-4]
         self.assertEqual(destination, f"gs://{generate_tts.BUCKET}/tts/v3/{voice}/")
-        sources = argv[3:-3]
+        sources = argv[3:-4]
         self.assertEqual(len(sources), 2)
 
 

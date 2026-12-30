@@ -297,7 +297,7 @@ void main() {
       pending.first.complete(true);
       await tester.pump();
 
-      expect(voices, ['female', 'male']);
+      expect(voices, ['female', 'daniel']);
       expect(find.text('Sujin'), findsOneWidget);
       expect(find.text('Daniel'), findsOneWidget);
       pending.last.complete(false);

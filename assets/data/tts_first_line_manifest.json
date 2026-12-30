@@ -16,7 +16,7 @@
     "assets/data/scenarios_c2.json": "8232ff1daec59467df17cd46b5b4c35a5f4f67bd34caaf0ad0224514f4deacc0"
   },
   "scenarioCount": 219,
-  "bundledCount": 173,
+  "bundledCount": 213,
   "items": [
     {
       "scenarioId": "a1_message_contact_after_class_2026",
@@ -24,13 +24,13 @@
       "sourceSha256": "e257670d7b64aa072fa1386f356893e53210f3c593ec582282862ceb74897815",
       "firstDialogKo": "오늘 수업 어땠어요?",
       "speakerRole": "maya",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "오늘 수업 어땠어요?",
-      "cacheHashSha1": "6a458568e36a4e6c41d55dd8bc58eb3698592bd1",
-      "storagePath": "tts/v3/female/6a458568e36a4e6c41d55dd8bc58eb3698592bd1.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/6a458568e36a4e6c41d55dd8bc58eb3698592bd1.mp3",
+      "cacheHashSha1": "60463a099bc3e7cd013f04e18789f15c9463607a",
+      "storagePath": "tts/v3/female/60463a099bc3e7cd013f04e18789f15c9463607a.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/60463a099bc3e7cd013f04e18789f15c9463607a.mp3",
       "bundled": true,
-      "bundledSha256": "e3679774efa079bc4f7d485bcfe0bd784569ea6930974900e40039aa1894e445"
+      "bundledSha256": "da6cc8169db7a154d75b34f73d28902f0e3e229fdc52102bb17e04c57423de7a"
     },
     {
       "scenarioId": "a1_theme_park_date_choices",
@@ -58,7 +58,7 @@
       "storagePath": "tts/v3/female/a2828cec304e2a9ab6beeda734ad8068838999ae.mp3",
       "bundledAssetPath": "assets/tts/v3/female/a2828cec304e2a9ab6beeda734ad8068838999ae.mp3",
       "bundled": true,
-      "bundledSha256": "bbb3fd5c4b34fd2499addfaaf975784e8d24df3fda48bd3ca3ea4e704b0ce0b1"
+      "bundledSha256": "d90b49d8c8b5bfa15b52b7eb12aec21be43a8de7b9b0e3d5059d879591ecf292"
     },
     {
       "scenarioId": "a1_w10_fandom",
@@ -66,13 +66,13 @@
       "sourceSha256": "e257670d7b64aa072fa1386f356893e53210f3c593ec582282862ceb74897815",
       "firstDialogKo": "크리스티안, 여기 봐요! 이 앨범 예쁘죠?",
       "speakerRole": "maya",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "크리스티안, 여기 봐요! 이 앨범 예쁘죠?",
-      "cacheHashSha1": "f53fb39b94cad7a33fef4c72f104a7934d97427f",
-      "storagePath": "tts/v3/female/f53fb39b94cad7a33fef4c72f104a7934d97427f.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/f53fb39b94cad7a33fef4c72f104a7934d97427f.mp3",
+      "cacheHashSha1": "a96a8a39adbd08dadd246973307a16232e6cdb70",
+      "storagePath": "tts/v3/female/a96a8a39adbd08dadd246973307a16232e6cdb70.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/a96a8a39adbd08dadd246973307a16232e6cdb70.mp3",
       "bundled": true,
-      "bundledSha256": "2cc9119268e03ef6cae1fdea295ba494ccbba6d3bbbaecbef9a3ae6f4178b026"
+      "bundledSha256": "8e7935df744d0ff5fba72e1447ca5501f5e007b20610d3a424a843fccad1a905"
     },
     {
       "scenarioId": "a1_w10_numbers",
@@ -86,7 +86,7 @@
       "storagePath": "tts/v3/female/3f5410ef83fdd9c53799c740b2af529e41cbd345.mp3",
       "bundledAssetPath": "assets/tts/v3/female/3f5410ef83fdd9c53799c740b2af529e41cbd345.mp3",
       "bundled": true,
-      "bundledSha256": "e05bc4365b6563fbd885d59ee436a595f92a4a20a4591f589319b4e986cd1114"
+      "bundledSha256": "2f7854def5cf172038916153a1e2c1a01de5c8c974b6cf29afa7ba0cb010d8a1"
     },
     {
       "scenarioId": "a1_w10_partner",
@@ -114,7 +114,7 @@
       "storagePath": "tts/v3/male/8b44e03071ac94c061b8d88c180814c0d987f410.mp3",
       "bundledAssetPath": "assets/tts/v3/male/8b44e03071ac94c061b8d88c180814c0d987f410.mp3",
       "bundled": true,
-      "bundledSha256": "5da11f5661f769cf1dc5faccb2cfcb56b9dd0f33003afe4e741a71ca87a2430b"
+      "bundledSha256": "e6ff198eaaa2fe55a75a76f5df50cfc7e2509eeb2102671e07def7824cc1d9eb"
     },
     {
       "scenarioId": "a1_w10_repeat",
@@ -128,7 +128,7 @@
       "storagePath": "tts/v3/female/3eb193d8eaac74d816de468248e3fc6e297297f8.mp3",
       "bundledAssetPath": "assets/tts/v3/female/3eb193d8eaac74d816de468248e3fc6e297297f8.mp3",
       "bundled": true,
-      "bundledSha256": "7161ba2acc223446739427fa9f2e1d8ea3119425a6ec576cee1b259f1e76a893"
+      "bundledSha256": "bdd4225297ee83a710f3f005fecda7c22c9487835c90c6bea256a78ecd904244"
     },
     {
       "scenarioId": "a1_w10_taxi_stay",
@@ -142,7 +142,7 @@
       "storagePath": "tts/v3/male/549dba893cf9e61df7a60d5b29ae61eaec1ed7c8.mp3",
       "bundledAssetPath": "assets/tts/v3/male/549dba893cf9e61df7a60d5b29ae61eaec1ed7c8.mp3",
       "bundled": true,
-      "bundledSha256": "5574332fdc6365c8c9497c6ce6a07994c3ac56a0c6913020201f5c4cbe61fcf3"
+      "bundledSha256": "acc01649fa1aee9f155a800252a5e0c6ebb0762dc041fdb11858ccd24b3aa2aa"
     },
     {
       "scenarioId": "a1_w10_wayfinding",
@@ -170,7 +170,7 @@
       "storagePath": "tts/v3/male/6407e927bc6667125ae9ce92196d332c1c9b2413.mp3",
       "bundledAssetPath": "assets/tts/v3/male/6407e927bc6667125ae9ce92196d332c1c9b2413.mp3",
       "bundled": true,
-      "bundledSha256": "2efd28c725b36f618321a2aa40f9369b34d19bacea04caef30c115204044e520"
+      "bundledSha256": "4322080fcff049a5c213d91c31f4b69d362a3462fd018c676d5073d7181d3952"
     },
     {
       "scenarioId": "bakery_payment_bag",
@@ -184,7 +184,7 @@
       "storagePath": "tts/v3/female/b12085d024c2424346b97aa8e9c143722f6f4600.mp3",
       "bundledAssetPath": "assets/tts/v3/female/b12085d024c2424346b97aa8e9c143722f6f4600.mp3",
       "bundled": true,
-      "bundledSha256": "23fa445c538aa6f6ab7e115c866f6cf0965d41764d61848b3b2110af82f289ab"
+      "bundledSha256": "336440d0ce018f6abbe624c7f03b789262b336a6d0c806550274667c5e95c825"
     },
     {
       "scenarioId": "bakery_queue",
@@ -226,7 +226,7 @@
       "storagePath": "tts/v3/male/b540925b28dbc557da561ddb72a627989382d97b.mp3",
       "bundledAssetPath": "assets/tts/v3/male/b540925b28dbc557da561ddb72a627989382d97b.mp3",
       "bundled": true,
-      "bundledSha256": "45e65f3620419e692deb86197b03d4a4e8e925b942749bf2507890cac4a054a0"
+      "bundledSha256": "18be0b77ad551b7b11a7115c64fd8df919714a1b3052d1404d643461b30408f2"
     },
     {
       "scenarioId": "cafe_dessert_sold_out",
@@ -234,13 +234,13 @@
       "sourceSha256": "e257670d7b64aa072fa1386f356893e53210f3c593ec582282862ceb74897815",
       "firstDialogKo": "딸기 케이크 있어요?",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "딸기 케이크 있어요?",
-      "cacheHashSha1": "3afc025f1d784db4aac122ea4daf58f4608a6662",
-      "storagePath": "tts/v3/female/3afc025f1d784db4aac122ea4daf58f4608a6662.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/3afc025f1d784db4aac122ea4daf58f4608a6662.mp3",
+      "cacheHashSha1": "2b8af251993a3aa79d2634b63f9ae687b5084084",
+      "storagePath": "tts/v3/female/2b8af251993a3aa79d2634b63f9ae687b5084084.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/2b8af251993a3aa79d2634b63f9ae687b5084084.mp3",
       "bundled": true,
-      "bundledSha256": "92554ef67fd11cb3c02d57e2149ce059504f869cc54072e2f64eb9e035aebbcc"
+      "bundledSha256": "3d78b6c1ea94fe79465dd998855df0a7ba0910d7a512a9e6afa86583d9d2e663"
     },
     {
       "scenarioId": "clarify_repeat",
@@ -268,7 +268,7 @@
       "storagePath": "tts/v3/female/358d9c472f729bbd0fbddde4d002764e0b1ec83a.mp3",
       "bundledAssetPath": "assets/tts/v3/female/358d9c472f729bbd0fbddde4d002764e0b1ec83a.mp3",
       "bundled": true,
-      "bundledSha256": "20eabcb4f97cf87087bf1818d8372e70b3058ea480a5dad19163fd1db068c48f"
+      "bundledSha256": "0a43c322718bca93647fde4efbe5fcab1af98565a6268b20a0f81e710ed03e12"
     },
     {
       "scenarioId": "favorite_korean_music",
@@ -276,13 +276,13 @@
       "sourceSha256": "e257670d7b64aa072fa1386f356893e53210f3c593ec582282862ceb74897815",
       "firstDialogKo": "한국 음악도 좋아해요?",
       "speakerRole": "maya",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "한국 음악도 좋아해요?",
-      "cacheHashSha1": "05e4dec3d375e372c11a7a45d76db988c65cc4b6",
-      "storagePath": "tts/v3/female/05e4dec3d375e372c11a7a45d76db988c65cc4b6.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/05e4dec3d375e372c11a7a45d76db988c65cc4b6.mp3",
+      "cacheHashSha1": "18d655eb21abfc6f414e663cf4a194f40aec2128",
+      "storagePath": "tts/v3/female/18d655eb21abfc6f414e663cf4a194f40aec2128.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/18d655eb21abfc6f414e663cf4a194f40aec2128.mp3",
       "bundled": true,
-      "bundledSha256": "77b8ccc1b519576343643b6bc139a46da85a2b2ac5db5732cbc9de06b37266fd"
+      "bundledSha256": "4eddfd7e6621a5f3284be0522d27df5270404c193c23ece7611ec4e72b655ff2"
     },
     {
       "scenarioId": "first_class_meeting",
@@ -290,13 +290,13 @@
       "sourceSha256": "e257670d7b64aa072fa1386f356893e53210f3c593ec582282862ceb74897815",
       "firstDialogKo": "안녕하세요. 오늘 첫 수업이에요?",
       "speakerRole": "lena",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "안녕하세요. 오늘 첫 수업이에요?",
-      "cacheHashSha1": "4442ec2ca52642e2eddd6fd20f07dcfe7070bee8",
-      "storagePath": "tts/v3/female/4442ec2ca52642e2eddd6fd20f07dcfe7070bee8.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/4442ec2ca52642e2eddd6fd20f07dcfe7070bee8.mp3",
+      "cacheHashSha1": "a123a476a735b410c4b7ba0c0283947f5e8dbe60",
+      "storagePath": "tts/v3/female/a123a476a735b410c4b7ba0c0283947f5e8dbe60.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/a123a476a735b410c4b7ba0c0283947f5e8dbe60.mp3",
       "bundled": true,
-      "bundledSha256": "d7dfb9626566d769490386d7d81cbb1756a99127deb3b8410d9142043811456c"
+      "bundledSha256": "df269e3e8af6158705d0612379b516da0262240bde1fb5566d181e536f4650e6"
     },
     {
       "scenarioId": "home_morning_routine",
@@ -332,13 +332,13 @@
       "sourceSha256": "e257670d7b64aa072fa1386f356893e53210f3c593ec582282862ceb74897815",
       "firstDialogKo": "우리 숙제 같이 해요.",
       "speakerRole": "maya",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "우리 숙제 같이 해요.",
-      "cacheHashSha1": "2bfff8e8b3f003ef256d1ca83be8c0389f577697",
-      "storagePath": "tts/v3/female/2bfff8e8b3f003ef256d1ca83be8c0389f577697.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/2bfff8e8b3f003ef256d1ca83be8c0389f577697.mp3",
+      "cacheHashSha1": "cb662985d5dc0bbe88ef3157c7d614b462470376",
+      "storagePath": "tts/v3/female/cb662985d5dc0bbe88ef3157c7d614b462470376.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/cb662985d5dc0bbe88ef3157c7d614b462470376.mp3",
       "bundled": true,
-      "bundledSha256": "eb29f5069b759e0299d1621a020c03ddf5be9acd6f970e85ea475e33a10089a6"
+      "bundledSha256": "dada23675b6be7feb43ec8ee989e52d44d97d1b9f49dcfc7dad6cedda0cc5090"
     },
     {
       "scenarioId": "korea_stay_smalltalk",
@@ -346,13 +346,13 @@
       "sourceSha256": "e257670d7b64aa072fa1386f356893e53210f3c593ec582282862ceb74897815",
       "firstDialogKo": "한국에 언제 왔어요?",
       "speakerRole": "maya",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "한국에 언제 왔어요?",
-      "cacheHashSha1": "8d98042fc6bbb30cd316548fec2fbebeb81c2eef",
-      "storagePath": "tts/v3/female/8d98042fc6bbb30cd316548fec2fbebeb81c2eef.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/8d98042fc6bbb30cd316548fec2fbebeb81c2eef.mp3",
+      "cacheHashSha1": "c110592e9a0c1c3f0429da03e989294dde505d36",
+      "storagePath": "tts/v3/female/c110592e9a0c1c3f0429da03e989294dde505d36.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/c110592e9a0c1c3f0429da03e989294dde505d36.mp3",
       "bundled": true,
-      "bundledSha256": "164a0fbc2b24b216b2fb69a9e909df614639ec6a0046de5925df63f1be575a52"
+      "bundledSha256": "9b836d7c5738cdca71151928a952c6b26a6414cd3490c838332a596ba35fb554"
     },
     {
       "scenarioId": "mart_grocery",
@@ -422,7 +422,7 @@
       "storagePath": "tts/v3/male/87f48676860413d906de0274af3c43e7591816ca.mp3",
       "bundledAssetPath": "assets/tts/v3/male/87f48676860413d906de0274af3c43e7591816ca.mp3",
       "bundled": true,
-      "bundledSha256": "89a4939a7da6060de9759d916060583965fcd5bffe7a8fced7aeade3fb66eec4"
+      "bundledSha256": "f63003290ceea375f9e7cd56fe15fe313bd65588bfe7ae98453a434da2ab6381"
     },
     {
       "scenarioId": "umbrella_weather",
@@ -444,13 +444,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "와, 보자기로 싸니까 훨씬 고급스럽다.",
       "speakerRole": "minho",
-      "voice": "male",
+      "voice": "minho",
       "normalizedText": "와, 보자기로 싸니까 훨씬 고급스럽다.",
-      "cacheHashSha1": "fe2102b7bd5e02e5a6df900aa07abd4cc91fe33a",
-      "storagePath": "tts/v3/male/fe2102b7bd5e02e5a6df900aa07abd4cc91fe33a.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "597c5883a74647bdbdc5e60f3a71529a4f2c48db",
+      "storagePath": "tts/v3/male/597c5883a74647bdbdc5e60f3a71529a4f2c48db.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/597c5883a74647bdbdc5e60f3a71529a4f2c48db.mp3",
+      "bundled": true,
+      "bundledSha256": "dc51f1ef7898fa5ac3447d2172eb99a7f022a5716ef1241e6942c165a84cd0b5"
     },
     {
       "scenarioId": "a2_byeongcheol_walk_break",
@@ -458,13 +458,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "여기서 조금 더 걸을까요?",
       "speakerRole": "byeongcheol",
-      "voice": "male",
+      "voice": "byeongcheol",
       "normalizedText": "여기서 조금 더 걸을까요?",
-      "cacheHashSha1": "8babe183b2dc55a78e15a6624a69629448b0be11",
-      "storagePath": "tts/v3/male/8babe183b2dc55a78e15a6624a69629448b0be11.mp3",
-      "bundledAssetPath": "assets/tts/v3/male/8babe183b2dc55a78e15a6624a69629448b0be11.mp3",
+      "cacheHashSha1": "f5aeee8fa92b0c5bea4f7a59184182c178124da4",
+      "storagePath": "tts/v3/male/f5aeee8fa92b0c5bea4f7a59184182c178124da4.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/f5aeee8fa92b0c5bea4f7a59184182c178124da4.mp3",
       "bundled": true,
-      "bundledSha256": "2efb29bd9e7f93b60e563b6065307e024a1a76ab0fdf08975cc9dca588777ed6"
+      "bundledSha256": "3ccbb1acb4d3b7c4a36ec0310cbecdbf7e3a0585bdfe7d2ace7c28643cedfae0"
     },
     {
       "scenarioId": "a2_dongsun_christian_suspicious_delivery_text",
@@ -472,13 +472,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "크리스티안, 이 문자 좀 봐 줄래요? '배송 주소가 틀렸습니다. 링크에서 확인하세요.' 이렇게 왔어요.",
       "speakerRole": "dongsun",
-      "voice": "female",
+      "voice": "dongsun",
       "normalizedText": "크리스티안, 이 문자 좀 봐 줄래요? '배송 주소가 틀렸습니다. 링크에서 확인하세요.' 이렇게 왔어요.",
-      "cacheHashSha1": "2d5f0e5d72fffbe844c2ca16bed62306d5ad6430",
-      "storagePath": "tts/v3/female/2d5f0e5d72fffbe844c2ca16bed62306d5ad6430.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "51f1f1791cdcd2d8983456d577efcfd204fc63f2",
+      "storagePath": "tts/v3/female/51f1f1791cdcd2d8983456d577efcfd204fc63f2.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/51f1f1791cdcd2d8983456d577efcfd204fc63f2.mp3",
+      "bundled": true,
+      "bundledSha256": "6818d7be9838facc3296ce7e3459b49ecd955b4d7dedb371b8d9e00a0fc0d372"
     },
     {
       "scenarioId": "a2_jun_game_time_change",
@@ -528,13 +528,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "현아 씨, 내일 오후에 한강 갈까요?",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "현아 씨, 내일 오후에 한강 갈까요?",
-      "cacheHashSha1": "b64eed6de4ffa7ce19757af4107eceaffa91322f",
-      "storagePath": "tts/v3/female/b64eed6de4ffa7ce19757af4107eceaffa91322f.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/b64eed6de4ffa7ce19757af4107eceaffa91322f.mp3",
+      "cacheHashSha1": "4b942dcaeabe842a1b0fecfb7a784f6abc0b8672",
+      "storagePath": "tts/v3/female/4b942dcaeabe842a1b0fecfb7a784f6abc0b8672.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/4b942dcaeabe842a1b0fecfb7a784f6abc0b8672.mp3",
       "bundled": true,
-      "bundledSha256": "b727529acdd317e622cea5508555f336defde05c1ce3cf26b8179c2af18e90d4"
+      "bundledSha256": "6bfe2092165a353d7f5e5998b388d217377521a85209f4275652180a6ae67bc4"
     },
     {
       "scenarioId": "a2_lena_maya_buchae_gift_choice",
@@ -542,13 +542,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "현아한테 작은 선물을 주고 싶은데, 이 부채 어때?",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "현아한테 작은 선물을 주고 싶은데, 이 부채 어때?",
-      "cacheHashSha1": "388164232befed94c0df84fef120f8536581dcea",
-      "storagePath": "tts/v3/female/388164232befed94c0df84fef120f8536581dcea.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/388164232befed94c0df84fef120f8536581dcea.mp3",
+      "cacheHashSha1": "dd876a3f54d854d0bbb5d4d648a064abeb2b70a5",
+      "storagePath": "tts/v3/female/dd876a3f54d854d0bbb5d4d648a064abeb2b70a5.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/dd876a3f54d854d0bbb5d4d648a064abeb2b70a5.mp3",
       "bundled": true,
-      "bundledSha256": "f67737faff33f994cecc2ee47a331693642cfaf0f49fad2713c02c700b3ae533"
+      "bundledSha256": "7ab44655a27aab7215f06429d4838c17d2c212b91ea8d048f28012d4802a8465"
     },
     {
       "scenarioId": "a2_message_change_of_plan_2026",
@@ -556,13 +556,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "미안해. 버스가 너무 늦게 와서 여섯 시에는 못 갈 것 같아.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "미안해. 버스가 너무 늦게 와서 여섯 시에는 못 갈 것 같아.",
-      "cacheHashSha1": "6e8e631a93c9c7f203cd829e346407c9013dfe19",
-      "storagePath": "tts/v3/female/6e8e631a93c9c7f203cd829e346407c9013dfe19.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/6e8e631a93c9c7f203cd829e346407c9013dfe19.mp3",
+      "cacheHashSha1": "3c687ca1ad1b622a76d80914ba80620898141046",
+      "storagePath": "tts/v3/female/3c687ca1ad1b622a76d80914ba80620898141046.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/3c687ca1ad1b622a76d80914ba80620898141046.mp3",
       "bundled": true,
-      "bundledSha256": "b95469e1fbc8398d1cd782866bfb4af45e32e2ebed7fdc3ead7d047e9ab080d5"
+      "bundledSha256": "d0ed5ceb5eaa99d0594b1000b47628d48675eb3185650a9a312a5042e4028e1a"
     },
     {
       "scenarioId": "a2_minho_weekend_cooking_plan",
@@ -570,13 +570,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "이번 토요일에 같이 요리할까?",
       "speakerRole": "minho",
-      "voice": "male",
+      "voice": "minho",
       "normalizedText": "이번 토요일에 같이 요리할까?",
-      "cacheHashSha1": "672d810178ea33ffed8d4d8935be7a15882db2fb",
-      "storagePath": "tts/v3/male/672d810178ea33ffed8d4d8935be7a15882db2fb.mp3",
-      "bundledAssetPath": "assets/tts/v3/male/672d810178ea33ffed8d4d8935be7a15882db2fb.mp3",
+      "cacheHashSha1": "0e2d1659aa041b134ebb5dea767978e14ffb589c",
+      "storagePath": "tts/v3/male/0e2d1659aa041b134ebb5dea767978e14ffb589c.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/0e2d1659aa041b134ebb5dea767978e14ffb589c.mp3",
       "bundled": true,
-      "bundledSha256": "7bd655d5074b522477a559f7edcdb8ea1cbe3c001c2597499c77bb6d745ec319"
+      "bundledSha256": "29934bcd0f9911ad8eba428163a814121fb2a2076f90800d053f04453768ce86"
     },
     {
       "scenarioId": "a2_theme_park_date_break",
@@ -602,9 +602,9 @@
       "normalizedText": "안녕하세요. 새로 이사 오셨죠?",
       "cacheHashSha1": "fcf4783ba14a002dd2d72b8f149fa5d257edc994",
       "storagePath": "tts/v3/male/fcf4783ba14a002dd2d72b8f149fa5d257edc994.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/fcf4783ba14a002dd2d72b8f149fa5d257edc994.mp3",
+      "bundled": true,
+      "bundledSha256": "6588e805644098eb1420144c8fd0d61b21134e64d71f6f46a751d1e41692abfd"
     },
     {
       "scenarioId": "a2_w10_booking",
@@ -618,7 +618,7 @@
       "storagePath": "tts/v3/male/0b1255b82ff677e03c926695d38082252ed7cee3.mp3",
       "bundledAssetPath": "assets/tts/v3/male/0b1255b82ff677e03c926695d38082252ed7cee3.mp3",
       "bundled": true,
-      "bundledSha256": "6450f0341deb592e09dfb186a88872d0bde22cfe26cab8aba4c115add7965cbf"
+      "bundledSha256": "f019cd75cd87314c692ba99825a6bb1f8c8d1625fea130d3a47d5d3eb6a188b9"
     },
     {
       "scenarioId": "a2_w10_buy",
@@ -632,7 +632,7 @@
       "storagePath": "tts/v3/female/fe617155cfaab0645b79890c1d5f1bc4f55fbd8c.mp3",
       "bundledAssetPath": "assets/tts/v3/female/fe617155cfaab0645b79890c1d5f1bc4f55fbd8c.mp3",
       "bundled": true,
-      "bundledSha256": "6d321004cc1757d49bbee287faba89032e23cf42b3a9dff51d3616f62aa4795a"
+      "bundledSha256": "4a1cd4822cbd73b4f6e35a6de0d5021b3eca5ef8790fd9ef64ea69622da2e884"
     },
     {
       "scenarioId": "a2_w10_enrolment",
@@ -646,7 +646,7 @@
       "storagePath": "tts/v3/female/8d65b025e3811d1e324ca87c2a720b3eac246350.mp3",
       "bundledAssetPath": "assets/tts/v3/female/8d65b025e3811d1e324ca87c2a720b3eac246350.mp3",
       "bundled": true,
-      "bundledSha256": "6d0a24c0d3975d33ee9633ef0307ecf317b0d26ca7bce9d4265afdf9cb1f49b5"
+      "bundledSha256": "d3509555b343de7ceb99c703ac92c478bcfe05200a88dc3f797f34e0b19e5b6b"
     },
     {
       "scenarioId": "a2_w10_fandom",
@@ -654,13 +654,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "우리 몇 번째야? 줄이 진짜 길다.",
       "speakerRole": "lena",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "우리 몇 번째야? 줄이 진짜 길다.",
-      "cacheHashSha1": "d4320dafa54c74b69c91d4164f20fabe40fd3704",
-      "storagePath": "tts/v3/female/d4320dafa54c74b69c91d4164f20fabe40fd3704.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/d4320dafa54c74b69c91d4164f20fabe40fd3704.mp3",
+      "cacheHashSha1": "ed4045a17b5294b8b84c7076b1dbbbcba5a5f8ab",
+      "storagePath": "tts/v3/female/ed4045a17b5294b8b84c7076b1dbbbcba5a5f8ab.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/ed4045a17b5294b8b84c7076b1dbbbcba5a5f8ab.mp3",
       "bundled": true,
-      "bundledSha256": "96db4c8db57c83c527de3b423053ed2228059d645ce896622cb0980707aeb7c2"
+      "bundledSha256": "408a1a95e0b5e1adec4e027b82500e0265225180cce1e2deb35e0cffc4033e5d"
     },
     {
       "scenarioId": "a2_w10_friends",
@@ -668,13 +668,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "밥 진짜 맛있었다. 이제 뭐 할까?",
       "speakerRole": "maya",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "밥 진짜 맛있었다. 이제 뭐 할까?",
-      "cacheHashSha1": "1e568b52fce3970237370266b2c116e7b4e5145b",
-      "storagePath": "tts/v3/female/1e568b52fce3970237370266b2c116e7b4e5145b.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/1e568b52fce3970237370266b2c116e7b4e5145b.mp3",
+      "cacheHashSha1": "aac854cfd541669f912c3100ac37042ec18089e6",
+      "storagePath": "tts/v3/female/aac854cfd541669f912c3100ac37042ec18089e6.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/aac854cfd541669f912c3100ac37042ec18089e6.mp3",
       "bundled": true,
-      "bundledSha256": "8de24a52df7b1d7d3de42673839b6328eee9b18763d4de64522ed20c28e8d778"
+      "bundledSha256": "1cd18fec79bfcf9da80b8b8329f820a0aeb2415c2ad47724902830232a0c6805"
     },
     {
       "scenarioId": "a2_w10_money",
@@ -688,7 +688,7 @@
       "storagePath": "tts/v3/female/3f5410ef83fdd9c53799c740b2af529e41cbd345.mp3",
       "bundledAssetPath": "assets/tts/v3/female/3f5410ef83fdd9c53799c740b2af529e41cbd345.mp3",
       "bundled": true,
-      "bundledSha256": "e05bc4365b6563fbd885d59ee436a595f92a4a20a4591f589319b4e986cd1114"
+      "bundledSha256": "2f7854def5cf172038916153a1e2c1a01de5c8c974b6cf29afa7ba0cb010d8a1"
     },
     {
       "scenarioId": "a2_w10_partner",
@@ -714,9 +714,9 @@
       "normalizedText": "어서 오세요. 뭐 도와드릴까요?",
       "cacheHashSha1": "dd6bbbac2571d284fd88b36832da920336255024",
       "storagePath": "tts/v3/female/dd6bbbac2571d284fd88b36832da920336255024.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/female/dd6bbbac2571d284fd88b36832da920336255024.mp3",
+      "bundled": true,
+      "bundledSha256": "6cdf272aaf457ba33d041c6e8c9579941cdda8bf6e8a8f725eaffeac0b932df1"
     },
     {
       "scenarioId": "convenience_parcel_pickup",
@@ -730,7 +730,7 @@
       "storagePath": "tts/v3/female/4929a18b96304c90d8b69e9874d661c1bbd6eea1.mp3",
       "bundledAssetPath": "assets/tts/v3/female/4929a18b96304c90d8b69e9874d661c1bbd6eea1.mp3",
       "bundled": true,
-      "bundledSha256": "fef023ff19999ac4d3a3683a7d941601a1d6664e63005bafff5967a4759ed216"
+      "bundledSha256": "9d0f832e7bf19117eef3018cd79910fc9d133d9f390a7dab49fd003d8cf60924"
     },
     {
       "scenarioId": "delivery_dinner_spicy",
@@ -756,9 +756,9 @@
       "normalizedText": "마야 씨, 메일에 첨부파일이 없어요.",
       "cacheHashSha1": "580f866ddc30d7928b9e4263574a313a6e667c17",
       "storagePath": "tts/v3/female/580f866ddc30d7928b9e4263574a313a6e667c17.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/female/580f866ddc30d7928b9e4263574a313a6e667c17.mp3",
+      "bundled": true,
+      "bundledSha256": "0dd2303acab9ed360598eb0813a775a53e018c3cf48599c90821d34272c9e450"
     },
     {
       "scenarioId": "favorite_drama_chat",
@@ -808,13 +808,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "갑자기 취소해서 미안해.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "갑자기 취소해서 미안해.",
-      "cacheHashSha1": "30b375d8473d925bbe394f3ecfdeffca414989d2",
-      "storagePath": "tts/v3/female/30b375d8473d925bbe394f3ecfdeffca414989d2.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/30b375d8473d925bbe394f3ecfdeffca414989d2.mp3",
+      "cacheHashSha1": "4361ede7c5b9f45516826dbbe4ca382e9f5097d4",
+      "storagePath": "tts/v3/female/4361ede7c5b9f45516826dbbe4ca382e9f5097d4.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/4361ede7c5b9f45516826dbbe4ca382e9f5097d4.mp3",
       "bundled": true,
-      "bundledSha256": "2ad2a2c602e63030d438b0cec56ba5d649d61e26b012177ac726f49c842753a3"
+      "bundledSha256": "ab4d46b84affd2aa44870416a7b4565fd23abd0407abb2c61531fbd1f4cc1b60"
     },
     {
       "scenarioId": "group_chat_photo_permission",
@@ -822,13 +822,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "이 사진 올려도 돼?",
       "speakerRole": "maya",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "이 사진 올려도 돼?",
-      "cacheHashSha1": "2a3073af90f3c12172f5a663785440834054cba3",
-      "storagePath": "tts/v3/female/2a3073af90f3c12172f5a663785440834054cba3.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/2a3073af90f3c12172f5a663785440834054cba3.mp3",
+      "cacheHashSha1": "5088b06006f433e9324a5cd2e7c21d76963a2ad4",
+      "storagePath": "tts/v3/female/5088b06006f433e9324a5cd2e7c21d76963a2ad4.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/5088b06006f433e9324a5cd2e7c21d76963a2ad4.mp3",
       "bundled": true,
-      "bundledSha256": "c4bb6649dd75cafe6692e89dc0608ee03f2bac5400af0731f28f85aa61310798"
+      "bundledSha256": "18924f5d726e715fbac025adcee27aeb1d7a717218b917d4d216ba48d59e0dd6"
     },
     {
       "scenarioId": "gym_class_cancel",
@@ -840,9 +840,9 @@
       "normalizedText": "안녕하세요. 뭐 도와드릴까요?",
       "cacheHashSha1": "44631a611353cfc8b9d11fc1799b202517dafb8a",
       "storagePath": "tts/v3/female/44631a611353cfc8b9d11fc1799b202517dafb8a.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/female/44631a611353cfc8b9d11fc1799b202517dafb8a.mp3",
+      "bundled": true,
+      "bundledSha256": "f89e1c5691f5001080312edb7d54accad8cb2694501f578f187038a4052dbb48"
     },
     {
       "scenarioId": "jeju_bus_missed",
@@ -850,13 +850,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "다니엘, 우리 막차 놓쳤어.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "다니엘, 우리 막차 놓쳤어.",
-      "cacheHashSha1": "33e24462e42815d0029d0b8c013bd334d17e4d68",
-      "storagePath": "tts/v3/female/33e24462e42815d0029d0b8c013bd334d17e4d68.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "9851e0569030fa6604b4af4689be45658a445c2b",
+      "storagePath": "tts/v3/female/9851e0569030fa6604b4af4689be45658a445c2b.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/9851e0569030fa6604b4af4689be45658a445c2b.mp3",
+      "bundled": true,
+      "bundledSha256": "adeb9abd61247d99a430487940bab1248ee82c7a462cc41670f968e889be08d8"
     },
     {
       "scenarioId": "library_card_problem",
@@ -864,13 +864,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "저기요. 카드가 안 돼요.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "저기요. 카드가 안 돼요.",
-      "cacheHashSha1": "171e97e8f91e35ec617b07d8ff33c9806a865a14",
-      "storagePath": "tts/v3/female/171e97e8f91e35ec617b07d8ff33c9806a865a14.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/171e97e8f91e35ec617b07d8ff33c9806a865a14.mp3",
+      "cacheHashSha1": "ae7cc8b14bb18a0629c13252c3330abecbb31fb6",
+      "storagePath": "tts/v3/female/ae7cc8b14bb18a0629c13252c3330abecbb31fb6.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/ae7cc8b14bb18a0629c13252c3330abecbb31fb6.mp3",
       "bundled": true,
-      "bundledSha256": "16819a2dea644a9f672d46b6302d7b6a98278ec849bb5706d8af6e1c7073cd56"
+      "bundledSha256": "a4bf5078319f1e1ec7faaf5c17e82e3e37be3851d049a3b0d9c278a8277d35b7"
     },
     {
       "scenarioId": "package_wrong_door",
@@ -884,7 +884,7 @@
       "storagePath": "tts/v3/male/e15ee7dbcb688d131b30dad14f129f5270a2412d.mp3",
       "bundledAssetPath": "assets/tts/v3/male/e15ee7dbcb688d131b30dad14f129f5270a2412d.mp3",
       "bundled": true,
-      "bundledSha256": "92681a97cf29deff3d3c56b34dcda622931b46a8a5cdc0f0d0848cc6695e206f"
+      "bundledSha256": "0f2e67bd3ef5f2c3ede916f760eae0c9f392138e03c2ff7e7e23e951f7165ff8"
     },
     {
       "scenarioId": "pharmacy_cold_medicine",
@@ -898,7 +898,7 @@
       "storagePath": "tts/v3/female/2b5191a04239cba57b7d4a294b4c438ba817073a.mp3",
       "bundledAssetPath": "assets/tts/v3/female/2b5191a04239cba57b7d4a294b4c438ba817073a.mp3",
       "bundled": true,
-      "bundledSha256": "00e96d5f168de42d76207ba2c36ffde196e20207a8ed106d9b37fd462fe123a0"
+      "bundledSha256": "d49f25910c9533d4785c1e20a298ea4b43089bc8f545a011e45ed47ad5b6d574"
     },
     {
       "scenarioId": "plans_with_friend",
@@ -920,13 +920,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "지하철이 늦어서 십 분쯤 늦을 것 같아.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "지하철이 늦어서 십 분쯤 늦을 것 같아.",
-      "cacheHashSha1": "2d93d61161f108cd4f2755f9e30f4340d99d6814",
-      "storagePath": "tts/v3/female/2d93d61161f108cd4f2755f9e30f4340d99d6814.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/2d93d61161f108cd4f2755f9e30f4340d99d6814.mp3",
+      "cacheHashSha1": "81d064d75f30c8346fab621447172c6903cf5846",
+      "storagePath": "tts/v3/female/81d064d75f30c8346fab621447172c6903cf5846.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/81d064d75f30c8346fab621447172c6903cf5846.mp3",
       "bundled": true,
-      "bundledSha256": "a091a2b48d89375171e396a6acf6153990aedc47ff0dbe80dd410b02b6018666"
+      "bundledSha256": "2cbe2cf1ba96e14d2c8060cd5d1fc5e3411a687cf3a6917cae911e362238287e"
     },
     {
       "scenarioId": "samgyeopsal_first_time",
@@ -948,13 +948,13 @@
       "sourceSha256": "db17bd1c1642d9e1f1d01441c78c437c81cd081439fd6cc7737356720d76d14c",
       "firstDialogKo": "기사님, 좀 천천히 가 주실 수 있을까요?",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "기사님, 좀 천천히 가 주실 수 있을까요?",
-      "cacheHashSha1": "97062cec52a484eccdf698c5e35a9f8d8e38ac37",
-      "storagePath": "tts/v3/female/97062cec52a484eccdf698c5e35a9f8d8e38ac37.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "23a2033ffe9a796835b387a3a66d050dad224b89",
+      "storagePath": "tts/v3/female/23a2033ffe9a796835b387a3a66d050dad224b89.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/23a2033ffe9a796835b387a3a66d050dad224b89.mp3",
+      "bundled": true,
+      "bundledSha256": "241e28b5cfe9be2ec3617a35f6d6b3bd2331afbc0c10bd6bffcd2fb7f6e55c16"
     },
     {
       "scenarioId": "train_seat_swap",
@@ -966,9 +966,9 @@
       "normalizedText": "저기, 죄송한데 여기 제 자리인 것 같아요.",
       "cacheHashSha1": "c6200f4c5779daedf4ec7c4a2ab283170fb2c2d4",
       "storagePath": "tts/v3/male/c6200f4c5779daedf4ec7c4a2ab283170fb2c2d4.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/c6200f4c5779daedf4ec7c4a2ab283170fb2c2d4.mp3",
+      "bundled": true,
+      "bundledSha256": "bbdeff944b9aa6d7b12365a491fa63f6bed73ded340154e0f088ab68fde38fd4"
     },
     {
       "scenarioId": "ai_summary_wrong_fact",
@@ -976,13 +976,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "요약에는 행사가 5월 12일이라고 되어 있는데 원문은 21일이에요.",
       "speakerRole": "hyuna",
-      "voice": "female",
+      "voice": "hyuna",
       "normalizedText": "요약에는 행사가 5월 12일이라고 되어 있는데 원문은 21일이에요.",
-      "cacheHashSha1": "ae58a40c02a3e63eec72a2267cf4074401dbad4b",
-      "storagePath": "tts/v3/female/ae58a40c02a3e63eec72a2267cf4074401dbad4b.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/ae58a40c02a3e63eec72a2267cf4074401dbad4b.mp3",
+      "cacheHashSha1": "a116e84e0b2fa132ea312e615318186664d25ac0",
+      "storagePath": "tts/v3/female/a116e84e0b2fa132ea312e615318186664d25ac0.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/a116e84e0b2fa132ea312e615318186664d25ac0.mp3",
       "bundled": true,
-      "bundledSha256": "caedf0c263883a8a5e154ab70ddef4c0aca50a1dea175f7a043a64c1c404a04d"
+      "bundledSha256": "67def1a4a3f10fecb6eb4bd5d575af01d9087075db390d520bc59b73da2f78ab"
     },
     {
       "scenarioId": "apartment_recycling_mixup",
@@ -996,7 +996,7 @@
       "storagePath": "tts/v3/male/f0d5847d32e21e65c7731460b5d79e64c1b8dc5a.mp3",
       "bundledAssetPath": "assets/tts/v3/male/f0d5847d32e21e65c7731460b5d79e64c1b8dc5a.mp3",
       "bundled": true,
-      "bundledSha256": "c8133b092c15c4dca0ba12160104a6ae16d1ada81756c660a10ca00f92d6b6b8"
+      "bundledSha256": "de2d8d49fe84edf2e1f2a233759b3b4751da9420bf8e7fc7015b72c7dd6f9373"
     },
     {
       "scenarioId": "b1_andrea_minho_family_calendar",
@@ -1004,13 +1004,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "다음 주 화요일엔 내가 늦어. 학원 수업이 끝나면 준이를 데리러 가 줄래?",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "다음 주 화요일엔 내가 늦어. 학원 수업이 끝나면 준이를 데리러 가 줄래?",
-      "cacheHashSha1": "d051a9368412ad0eb7b304db7cc0fe9ccb5dcf85",
-      "storagePath": "tts/v3/female/d051a9368412ad0eb7b304db7cc0fe9ccb5dcf85.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/d051a9368412ad0eb7b304db7cc0fe9ccb5dcf85.mp3",
+      "cacheHashSha1": "184a6fa394185952596b7cb71a5f85867a8f360b",
+      "storagePath": "tts/v3/female/184a6fa394185952596b7cb71a5f85867a8f360b.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/184a6fa394185952596b7cb71a5f85867a8f360b.mp3",
       "bundled": true,
-      "bundledSha256": "9bd58268b80785198d4063d8a0b1ccb1f031b1348446012e98306d4bca01f081"
+      "bundledSha256": "ba593a160795e00b85cfb0dd1da7a5cd7c4d0ab4eb989d9f143c9deec551a2b4"
     },
     {
       "scenarioId": "b1_andrea_minho_friday_schedule",
@@ -1018,13 +1018,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "요즘 회사에서 금요일 오후를 어떻게 할지 얘기가 계속 나와.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "요즘 회사에서 금요일 오후를 어떻게 할지 얘기가 계속 나와.",
-      "cacheHashSha1": "875f42f318a038683e6e2c92056cad9ccefea363",
-      "storagePath": "tts/v3/female/875f42f318a038683e6e2c92056cad9ccefea363.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/875f42f318a038683e6e2c92056cad9ccefea363.mp3",
+      "cacheHashSha1": "7e979c8ef110bfee425d39aba8e99e89fd277aad",
+      "storagePath": "tts/v3/female/7e979c8ef110bfee425d39aba8e99e89fd277aad.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/7e979c8ef110bfee425d39aba8e99e89fd277aad.mp3",
       "bundled": true,
-      "bundledSha256": "461f32f485d84d9ae9984da3d1dc264aa0113f666f29c12be85a309b94990f16"
+      "bundledSha256": "36a124a39ef80aa96df30fef4ae594c7f4809026d258779285fa76d77b5fc211"
     },
     {
       "scenarioId": "b1_byeongcheol_hwaseong_memory_check",
@@ -1032,13 +1032,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "예전에는 이쪽으로 산책 오는 사람이 지금보다 적었던 기억이 납니다.",
       "speakerRole": "byeongcheol",
-      "voice": "male",
+      "voice": "byeongcheol",
       "normalizedText": "예전에는 이쪽으로 산책 오는 사람이 지금보다 적었던 기억이 납니다.",
-      "cacheHashSha1": "7b752889c1d43b30815d771a095442278310171f",
-      "storagePath": "tts/v3/male/7b752889c1d43b30815d771a095442278310171f.mp3",
-      "bundledAssetPath": "assets/tts/v3/male/7b752889c1d43b30815d771a095442278310171f.mp3",
+      "cacheHashSha1": "32477ffc71de8821497ca9e359a96d193cdbc336",
+      "storagePath": "tts/v3/male/32477ffc71de8821497ca9e359a96d193cdbc336.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/32477ffc71de8821497ca9e359a96d193cdbc336.mp3",
       "bundled": true,
-      "bundledSha256": "e2d5046896cec738e2920a63d283f812f42ef5b089d10dc8dc462df0df690d4a"
+      "bundledSha256": "ccb33eb07dc2f01fcf45c6b45fca065520d01c4fca2056586de809e412ef5cc9"
     },
     {
       "scenarioId": "b1_christian_sujin_suspicious_text_followup",
@@ -1060,13 +1060,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "마야 씨, 수선 가격 조금 바꾸려고 하는데 공지까지 무서우면 손님 다 도망가겠죠?",
       "speakerRole": "dongsun",
-      "voice": "female",
+      "voice": "dongsun",
       "normalizedText": "마야 씨, 수선 가격 조금 바꾸려고 하는데 공지까지 무서우면 손님 다 도망가겠죠?",
-      "cacheHashSha1": "1b2bd9dcc6bea0a2bd13d3c575e6fe989a330918",
-      "storagePath": "tts/v3/female/1b2bd9dcc6bea0a2bd13d3c575e6fe989a330918.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/1b2bd9dcc6bea0a2bd13d3c575e6fe989a330918.mp3",
+      "cacheHashSha1": "f4d6d79439ce111d3c2cf561e352f4d27b2be456",
+      "storagePath": "tts/v3/female/f4d6d79439ce111d3c2cf561e352f4d27b2be456.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/f4d6d79439ce111d3c2cf561e352f4d27b2be456.mp3",
       "bundled": true,
-      "bundledSha256": "b06afe78cc8bcf2b6cee08da530d2b3fceff1838bc1028da92ad39a12d85fd93"
+      "bundledSha256": "c3a570cff8db4a31d327c379ab443875dee96715180aaff0f4e91da92583b378"
     },
     {
       "scenarioId": "b1_dongsun_norigae_shop_post",
@@ -1074,13 +1074,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "사장님, 이 노리개 사진을 가게 페이지에 올려도 될까요?",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "사장님, 이 노리개 사진을 가게 페이지에 올려도 될까요?",
-      "cacheHashSha1": "d3f710fb2c2508e6723a0b26641a177a2b28acf8",
-      "storagePath": "tts/v3/female/d3f710fb2c2508e6723a0b26641a177a2b28acf8.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/d3f710fb2c2508e6723a0b26641a177a2b28acf8.mp3",
+      "cacheHashSha1": "6fb4f8bf08bc7c249d721a1b18aebae424a5d5b3",
+      "storagePath": "tts/v3/female/6fb4f8bf08bc7c249d721a1b18aebae424a5d5b3.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/6fb4f8bf08bc7c249d721a1b18aebae424a5d5b3.mp3",
       "bundled": true,
-      "bundledSha256": "9a39f8407acfedf186114b5a235622a7878faf77b24636d898487202f7348e37"
+      "bundledSha256": "9a3a2784cd2e89c024a00762e8a4de4da2724ede5ecf0a3c6535e224a730c4a5"
     },
     {
       "scenarioId": "b1_dongsun_sujin_repair_price",
@@ -1088,13 +1088,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "수진아, 엄마 수선 가격표 좀 다시 보려고.",
       "speakerRole": "dongsun",
-      "voice": "female",
+      "voice": "dongsun",
       "normalizedText": "수진아, 엄마 수선 가격표 좀 다시 보려고.",
-      "cacheHashSha1": "2a92ead7f6bcf736955e78cbb6bbbf8f1ee19bb1",
-      "storagePath": "tts/v3/female/2a92ead7f6bcf736955e78cbb6bbbf8f1ee19bb1.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/2a92ead7f6bcf736955e78cbb6bbbf8f1ee19bb1.mp3",
+      "cacheHashSha1": "5d5b0ceea2e6518a9e97d43be6aba2658c1d2cdc",
+      "storagePath": "tts/v3/female/5d5b0ceea2e6518a9e97d43be6aba2658c1d2cdc.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/5d5b0ceea2e6518a9e97d43be6aba2658c1d2cdc.mp3",
       "bundled": true,
-      "bundledSha256": "d51ee83bd79b8b422905d4ff87f42b3efbd837430ac1d63a0a5c2c4d26fd257a"
+      "bundledSha256": "46330b5327aadeede13aa9bde5f22c94d76a732d43544fc2b5aa004170862d60"
     },
     {
       "scenarioId": "b1_jun_andrea_phone_house_rules",
@@ -1130,13 +1130,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "현아 씨, 토요일에 그 골목 같이 가는 거 어때요? 요즘 사진만 보면 다 거기예요.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "현아 씨, 토요일에 그 골목 같이 가는 거 어때요? 요즘 사진만 보면 다 거기예요.",
-      "cacheHashSha1": "4b2a6d9634b883af5d7f61b467706dc54e68b461",
-      "storagePath": "tts/v3/female/4b2a6d9634b883af5d7f61b467706dc54e68b461.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/4b2a6d9634b883af5d7f61b467706dc54e68b461.mp3",
+      "cacheHashSha1": "e0c7ae59d443fea699ad3ef46ab433997589a15d",
+      "storagePath": "tts/v3/female/e0c7ae59d443fea699ad3ef46ab433997589a15d.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/e0c7ae59d443fea699ad3ef46ab433997589a15d.mp3",
       "bundled": true,
-      "bundledSha256": "1c1a5841cbcc793e7714ece4ba4be1d9f62ddce261e1adacba666a2c40e8fb50"
+      "bundledSha256": "2e3f8f94f1d7c758b656356adc9c45c21656c874e9d2310f1f8aa2f08b4e35a8"
     },
     {
       "scenarioId": "b1_lena_maya_beyond_music",
@@ -1144,13 +1144,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "저 처음엔 진짜 음악 때문에 한국에 관심 생겼거든요.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "저 처음엔 진짜 음악 때문에 한국에 관심 생겼거든요.",
-      "cacheHashSha1": "660f9b7883e883b90c380dacdefa41605e302abd",
-      "storagePath": "tts/v3/female/660f9b7883e883b90c380dacdefa41605e302abd.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/660f9b7883e883b90c380dacdefa41605e302abd.mp3",
+      "cacheHashSha1": "306001d44967f13d939d17a5e943edb4bbec3652",
+      "storagePath": "tts/v3/female/306001d44967f13d939d17a5e943edb4bbec3652.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/306001d44967f13d939d17a5e943edb4bbec3652.mp3",
       "bundled": true,
-      "bundledSha256": "9aa5b1092eecca68c57b7336875b05adee2726086e78044aa8e49a6c210839a8"
+      "bundledSha256": "9e2f2c4c0c3de88c27c9912fde3944083c940d305a4b4b6653f870385f87af8a"
     },
     {
       "scenarioId": "b1_maya_daniel_ai_campaign_cut",
@@ -1158,13 +1158,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "다니엘, 이 장면도 우리가 지난주에 찍은 거예요?",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "다니엘, 이 장면도 우리가 지난주에 찍은 거예요?",
-      "cacheHashSha1": "1825659dbde43129f7922b3f424226578189b438",
-      "storagePath": "tts/v3/female/1825659dbde43129f7922b3f424226578189b438.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/1825659dbde43129f7922b3f424226578189b438.mp3",
+      "cacheHashSha1": "9e69f386a792f6540ad0ecd6b671e28d60d89e6b",
+      "storagePath": "tts/v3/female/9e69f386a792f6540ad0ecd6b671e28d60d89e6b.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/9e69f386a792f6540ad0ecd6b671e28d60d89e6b.mp3",
       "bundled": true,
-      "bundledSha256": "48c1f217e6d2ac4ea5845400485f01f7a4291f7eed80eb8cec208fb92606e625"
+      "bundledSha256": "9109b907756357f3c0ea94112b2a1bb9a35ac2450c2d731d2dcc2fe32b85feaf"
     },
     {
       "scenarioId": "b1_minho_christian_hanok_cafe_meeting",
@@ -1172,13 +1172,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "여기가 제가 말한 한옥 카페예요. 마당 쪽에도 자리가 있네요.",
       "speakerRole": "minho",
-      "voice": "male",
+      "voice": "minho",
       "normalizedText": "여기가 제가 말한 한옥 카페예요. 마당 쪽에도 자리가 있네요.",
-      "cacheHashSha1": "15c9f440ed11b538a61a2a89b7487f8a0c28a8f4",
-      "storagePath": "tts/v3/male/15c9f440ed11b538a61a2a89b7487f8a0c28a8f4.mp3",
-      "bundledAssetPath": "assets/tts/v3/male/15c9f440ed11b538a61a2a89b7487f8a0c28a8f4.mp3",
+      "cacheHashSha1": "a0f13b9137729af0973f5d6aada20bed5cd4efbf",
+      "storagePath": "tts/v3/male/a0f13b9137729af0973f5d6aada20bed5cd4efbf.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/a0f13b9137729af0973f5d6aada20bed5cd4efbf.mp3",
       "bundled": true,
-      "bundledSha256": "7f7115e3147a247240da447c30fa282d66f470693e9e669305c9701ee0f7b922"
+      "bundledSha256": "a2e4fae0c9f95c4a5867a3770df5fd31ebadce87daab87668d76d1cc4b505224"
     },
     {
       "scenarioId": "b1_sujin_byeongcheol_family_verification_rule",
@@ -1214,13 +1214,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "회의 전에 한 가지 정정할 게 있습니다. 공유한 일정표에 파일 검토 시간이 빠졌습니다.",
       "speakerRole": "andrea",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "회의 전에 한 가지 정정할 게 있습니다. 공유한 일정표에 파일 검토 시간이 빠졌습니다.",
-      "cacheHashSha1": "28d4a6f0d666fdb01828c2adc06d029d482abeaf",
-      "storagePath": "tts/v3/female/28d4a6f0d666fdb01828c2adc06d029d482abeaf.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/28d4a6f0d666fdb01828c2adc06d029d482abeaf.mp3",
+      "cacheHashSha1": "0cb5bc8629205e49077e33764b7dfe1be5fc601a",
+      "storagePath": "tts/v3/female/0cb5bc8629205e49077e33764b7dfe1be5fc601a.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/0cb5bc8629205e49077e33764b7dfe1be5fc601a.mp3",
       "bundled": true,
-      "bundledSha256": "3527715cac003816501b038afd2e0a5f0db651d709d443f7ea47b5bbf1d1ec10"
+      "bundledSha256": "a1615d525a00b7fb0848a5c21f452e2fe6a876fdea1dba02ed0a53717e1719f9"
     },
     {
       "scenarioId": "b1_theme_park_date_thrill",
@@ -1242,13 +1242,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "저기요, 죄송한데 영수증을 보니까 커피가 두 잔 값으로 찍혀 있어요.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "저기요, 죄송한데 영수증을 보니까 커피가 두 잔 값으로 찍혀 있어요.",
-      "cacheHashSha1": "7711b26f43d8cee404a79f9ca00ee5748c170df7",
-      "storagePath": "tts/v3/female/7711b26f43d8cee404a79f9ca00ee5748c170df7.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/7711b26f43d8cee404a79f9ca00ee5748c170df7.mp3",
+      "cacheHashSha1": "98e100aad4b6d7d23bd444badedab8587610547b",
+      "storagePath": "tts/v3/female/98e100aad4b6d7d23bd444badedab8587610547b.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/98e100aad4b6d7d23bd444badedab8587610547b.mp3",
       "bundled": true,
-      "bundledSha256": "0dfa8955f0e9bdb1579edd32b8d9331229dc539c9aadd4dc4ca2874a6c413227"
+      "bundledSha256": "7b8a50b827954e13ed9d5f38c60d9eb83222212b087fb6f2cf2207abca617b8c"
     },
     {
       "scenarioId": "b1_w10_cancellation",
@@ -1270,13 +1270,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "큰일 났어. 티켓팅 시작하자마자 서버가 다운됐어.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "큰일 났어. 티켓팅 시작하자마자 서버가 다운됐어.",
-      "cacheHashSha1": "3e20d36a2d4185ac191432373c15cf1fd9bb4416",
-      "storagePath": "tts/v3/female/3e20d36a2d4185ac191432373c15cf1fd9bb4416.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/3e20d36a2d4185ac191432373c15cf1fd9bb4416.mp3",
+      "cacheHashSha1": "0109c9bdc87540f1a3f7377024631ee566f0b21c",
+      "storagePath": "tts/v3/female/0109c9bdc87540f1a3f7377024631ee566f0b21c.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/0109c9bdc87540f1a3f7377024631ee566f0b21c.mp3",
       "bundled": true,
-      "bundledSha256": "fec31c011d226f11082390f157e0c5af000c79a6f7169dfc3fe4479f9fd7e190"
+      "bundledSha256": "eecba6156b260158f907f2ed85a498c9cb782964f083b3c97d8573f5aa65650c"
     },
     {
       "scenarioId": "b1_w10_form",
@@ -1288,9 +1288,9 @@
       "normalizedText": "어서 오세요. 어떤 일로 오셨어요?",
       "cacheHashSha1": "ea32aff3ec5cb944534902d2ca08c254ccb4a54d",
       "storagePath": "tts/v3/male/ea32aff3ec5cb944534902d2ca08c254ccb4a54d.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/ea32aff3ec5cb944534902d2ca08c254ccb4a54d.mp3",
+      "bundled": true,
+      "bundledSha256": "7213ef4a76b5c0b88fea6d0a4ba9448961b10958f0ae6c599caf73661d73ce3d"
     },
     {
       "scenarioId": "b1_w10_friends",
@@ -1318,7 +1318,7 @@
       "storagePath": "tts/v3/male/c0072974213e9132b9b9c55d33a57f261c35f320.mp3",
       "bundledAssetPath": "assets/tts/v3/male/c0072974213e9132b9b9c55d33a57f261c35f320.mp3",
       "bundled": true,
-      "bundledSha256": "c0244de7486d910828a82b6f76108d5e198d4a61c920d4a5ef5b5df8bcb853bc"
+      "bundledSha256": "c9e9ee59e92acfc3974b7ef0a7ec26e7d37d6c2ad6c009b46aa15da460692211"
     },
     {
       "scenarioId": "b1_w10_insurance",
@@ -1326,13 +1326,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "안녕하세요, 실손보험 청구 때문에 전화했는데요.",
       "speakerRole": "user",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "안녕하세요, 실손보험 청구 때문에 전화했는데요.",
-      "cacheHashSha1": "0337f1c364d641f84ab8939d57784361b0b1713d",
-      "storagePath": "tts/v3/male/0337f1c364d641f84ab8939d57784361b0b1713d.mp3",
-      "bundledAssetPath": "assets/tts/v3/male/0337f1c364d641f84ab8939d57784361b0b1713d.mp3",
+      "cacheHashSha1": "f45f6616a9da92d2ab5caf2834d78fe2523d334a",
+      "storagePath": "tts/v3/male/f45f6616a9da92d2ab5caf2834d78fe2523d334a.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/f45f6616a9da92d2ab5caf2834d78fe2523d334a.mp3",
       "bundled": true,
-      "bundledSha256": "8a235938e3d05801a7438d1ee797a5aa1cb8b93ebca66d4940562c39b6b71b73"
+      "bundledSha256": "d20217e762803cc7b0e487ab7fb1a297be289344d2e64cced1c49d6f9cacfabf"
     },
     {
       "scenarioId": "b1_w10_partner",
@@ -1358,9 +1358,9 @@
       "normalizedText": "네, 서비스센터입니다. 어떤 문제가 있으세요?",
       "cacheHashSha1": "dc8287f901caae0d4e67beb4c59826d80a401312",
       "storagePath": "tts/v3/female/dc8287f901caae0d4e67beb4c59826d80a401312.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/female/dc8287f901caae0d4e67beb4c59826d80a401312.mp3",
+      "bundled": true,
+      "bundledSha256": "10b6dcbf95445a2c2c6a6e28c9c924299185b6bf6446037f2798a286eca6a039"
     },
     {
       "scenarioId": "birthday_expectation_gap",
@@ -1382,13 +1382,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "일이 늦게 끝날 것 같아서 오후 기차로 바꿨어.",
       "speakerRole": "user",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "일이 늦게 끝날 것 같아서 오후 기차로 바꿨어.",
-      "cacheHashSha1": "55af54b647a25fe3a489e24f52d7820ec8c6e18d",
-      "storagePath": "tts/v3/male/55af54b647a25fe3a489e24f52d7820ec8c6e18d.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "fd1de693b60a91870f4a36b89f18d28f5cbe81a3",
+      "storagePath": "tts/v3/male/fd1de693b60a91870f4a36b89f18d28f5cbe81a3.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/fd1de693b60a91870f4a36b89f18d28f5cbe81a3.mp3",
+      "bundled": true,
+      "bundledSha256": "15365c67dca0cc02a2cfc26480a286d856baca17a51910425e3c0efb59f013bb"
     },
     {
       "scenarioId": "community_festival_shift",
@@ -1402,7 +1402,7 @@
       "storagePath": "tts/v3/male/a7bd31743279569a42282d1b032b844a3465c40e.mp3",
       "bundledAssetPath": "assets/tts/v3/male/a7bd31743279569a42282d1b032b844a3465c40e.mp3",
       "bundled": true,
-      "bundledSha256": "cca038a7fb6b2af4f5dd836fcd96dddb7360f4a1e9effd41046e95fa74642ba6"
+      "bundledSha256": "c409fcf8cf420d011c15177d8b18d39e1397da26d9a0a8b9cbdb3e41676a4d80"
     },
     {
       "scenarioId": "company_instagram_wrong_account",
@@ -1410,13 +1410,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "큰일 났어요. 회사 인스타 계정으로 제 개인 스토리를 올려 버렸어요.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "큰일 났어요. 회사 인스타 계정으로 제 개인 스토리를 올려 버렸어요.",
-      "cacheHashSha1": "c32c2dcfa908a4f6f9e8c74ccbb119958091155c",
-      "storagePath": "tts/v3/female/c32c2dcfa908a4f6f9e8c74ccbb119958091155c.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "742f3a1831b529fbe3763813a14959092a4db297",
+      "storagePath": "tts/v3/female/742f3a1831b529fbe3763813a14959092a4db297.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/742f3a1831b529fbe3763813a14959092a4db297.mp3",
+      "bundled": true,
+      "bundledSha256": "dcef597fb8cba83388b161964d51d2df9aa9a29b0846056fa126570394098b08"
     },
     {
       "scenarioId": "date_or_friendly_coffee",
@@ -1444,7 +1444,7 @@
       "storagePath": "tts/v3/female/5f318efc9ce3cc400b6f6fe93629548c71b4b83f.mp3",
       "bundledAssetPath": "assets/tts/v3/female/5f318efc9ce3cc400b6f6fe93629548c71b4b83f.mp3",
       "bundled": true,
-      "bundledSha256": "bb1ba50393e689dd10ff83fb3126d23938594abde8ed88e69162ed66abdc9580"
+      "bundledSha256": "c14b0ee303715df238ebe93656372c6e07f361ecd46007d9783911cc16ed0c75"
     },
     {
       "scenarioId": "jeju_rain_plan_change",
@@ -1452,13 +1452,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "바람이 너무 세서 배가 취소됐대.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "바람이 너무 세서 배가 취소됐대.",
-      "cacheHashSha1": "167cda1a805a47f9ddbd86e819e3a2a7aaf22bd2",
-      "storagePath": "tts/v3/female/167cda1a805a47f9ddbd86e819e3a2a7aaf22bd2.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/167cda1a805a47f9ddbd86e819e3a2a7aaf22bd2.mp3",
+      "cacheHashSha1": "ef9c3a0d059f865601f912370c47b166fd4f314d",
+      "storagePath": "tts/v3/female/ef9c3a0d059f865601f912370c47b166fd4f314d.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/ef9c3a0d059f865601f912370c47b166fd4f314d.mp3",
       "bundled": true,
-      "bundledSha256": "2214b312dc8f7b190f1817285c019e85798bf4b713c28962b435ab93737cbd32"
+      "bundledSha256": "9f53c0be6ac101ba8914f78dda1a9d00b3aa9141a88ce96e49cf2764ae591efc"
     },
     {
       "scenarioId": "ktx_sold_out_alternative",
@@ -1466,13 +1466,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "세 시 KTX는 다 매진이야.",
       "speakerRole": "user",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "세 시 KTX는 다 매진이야.",
-      "cacheHashSha1": "e00397e7a7ef099b77d5a95ba7511f5fb72a9f85",
-      "storagePath": "tts/v3/male/e00397e7a7ef099b77d5a95ba7511f5fb72a9f85.mp3",
-      "bundledAssetPath": "assets/tts/v3/male/e00397e7a7ef099b77d5a95ba7511f5fb72a9f85.mp3",
+      "cacheHashSha1": "f4bfc4994069759061b86004c674122278430a09",
+      "storagePath": "tts/v3/male/f4bfc4994069759061b86004c674122278430a09.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/f4bfc4994069759061b86004c674122278430a09.mp3",
       "bundled": true,
-      "bundledSha256": "aa9e288d386a25b769ed1bfdbac94edfc2fc9a1e486e036272a26264331290fc"
+      "bundledSha256": "8e2633fd53d33e7ef396ceaf98e8e493767c01b79cd8112b6899b05c23c8eed9"
     },
     {
       "scenarioId": "noisy_neighbor_evening",
@@ -1486,7 +1486,7 @@
       "storagePath": "tts/v3/male/e15ee7dbcb688d131b30dad14f129f5270a2412d.mp3",
       "bundledAssetPath": "assets/tts/v3/male/e15ee7dbcb688d131b30dad14f129f5270a2412d.mp3",
       "bundled": true,
-      "bundledSha256": "92681a97cf29deff3d3c56b34dcda622931b46a8a5cdc0f0d0848cc6695e206f"
+      "bundledSha256": "0f2e67bd3ef5f2c3ede916f760eae0c9f392138e03c2ff7e7e23e951f7165ff8"
     },
     {
       "scenarioId": "park_pet_manners",
@@ -1494,13 +1494,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "죄송한데, 줄이 길어서 넘어질 뻔했어요.",
       "speakerRole": "user",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "죄송한데, 줄이 길어서 넘어질 뻔했어요.",
-      "cacheHashSha1": "ca309f05d316da0752145d9b983866e97dbce59a",
-      "storagePath": "tts/v3/male/ca309f05d316da0752145d9b983866e97dbce59a.mp3",
-      "bundledAssetPath": "assets/tts/v3/male/ca309f05d316da0752145d9b983866e97dbce59a.mp3",
+      "cacheHashSha1": "6a1f6e1bae96b3ab5e68a2f0963051bca3a0461a",
+      "storagePath": "tts/v3/male/6a1f6e1bae96b3ab5e68a2f0963051bca3a0461a.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/6a1f6e1bae96b3ab5e68a2f0963051bca3a0461a.mp3",
       "bundled": true,
-      "bundledSha256": "6059563061c8d59005ae22b83b30306efbe2da06de2cc39a1ab50877e4a06957"
+      "bundledSha256": "6d95d00a4de0c4c83fa63363be827c797130ada64b0170472251c484b1345a00"
     },
     {
       "scenarioId": "reel_caption_misunderstanding",
@@ -1508,13 +1508,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "아니, 웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "아니, 웃기려고 쓴 건데 가게를 비꼬는 것처럼 보여.",
-      "cacheHashSha1": "1966b2312d4883bb4d35332feceb83c06d158645",
-      "storagePath": "tts/v3/female/1966b2312d4883bb4d35332feceb83c06d158645.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "c18cc88174e11ef8e415e129d262a1f66d80093f",
+      "storagePath": "tts/v3/female/c18cc88174e11ef8e415e129d262a1f66d80093f.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/c18cc88174e11ef8e415e129d262a1f66d80093f.mp3",
+      "bundled": true,
+      "bundledSha256": "d1bf1ab48aa9132623cb87b7cf7ffb9b35d55c0086ebce8133ca2e1a0a334381"
     },
     {
       "scenarioId": "running_injury_training_plan",
@@ -1522,13 +1522,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "다니엘, 아까부터 계속 절뚝거리는데 괜찮아?",
       "speakerRole": "hyuna",
-      "voice": "female",
+      "voice": "hyuna",
       "normalizedText": "다니엘, 아까부터 계속 절뚝거리는데 괜찮아?",
-      "cacheHashSha1": "4ab25e02abec8c2635600b3199f8c52be19da177",
-      "storagePath": "tts/v3/female/4ab25e02abec8c2635600b3199f8c52be19da177.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/4ab25e02abec8c2635600b3199f8c52be19da177.mp3",
+      "cacheHashSha1": "9725938dd94f220fcb983c6032d8c69cc89f6d87",
+      "storagePath": "tts/v3/female/9725938dd94f220fcb983c6032d8c69cc89f6d87.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/9725938dd94f220fcb983c6032d8c69cc89f6d87.mp3",
       "bundled": true,
-      "bundledSha256": "8b98f3bc30b8bf230116baa66965b22db8b4db527be1a3412acf135b92b27983"
+      "bundledSha256": "2b89dbf24983338e953faab41ce0d4bfdb764611c2a2d4d995d06ba9f5e4be17"
     },
     {
       "scenarioId": "secondhand_hidden_defect",
@@ -1536,13 +1536,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "잠깐만요. 게시글 사진에는 이 흠집이 없었는데요.",
       "speakerRole": "user",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "잠깐만요. 게시글 사진에는 이 흠집이 없었는데요.",
-      "cacheHashSha1": "c9c1e6b7f0288b917f7be35b60a045a3f18282b9",
-      "storagePath": "tts/v3/male/c9c1e6b7f0288b917f7be35b60a045a3f18282b9.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "5853dcadccbc9e0ea91c222af917ee004da37c38",
+      "storagePath": "tts/v3/male/5853dcadccbc9e0ea91c222af917ee004da37c38.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/5853dcadccbc9e0ea91c222af917ee004da37c38.mp3",
+      "bundled": true,
+      "bundledSha256": "1bc4494c081b8fc8dac0c160dba3823bfc5974f176c4d464f7dd227c11af469a"
     },
     {
       "scenarioId": "shared_cup_recycling",
@@ -1550,13 +1550,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "회의가 끝날 때마다 일회용 컵이 너무 많이 남아요.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "회의가 끝날 때마다 일회용 컵이 너무 많이 남아요.",
-      "cacheHashSha1": "cec7191f13e8a62a7068e2299349b6ed08415153",
-      "storagePath": "tts/v3/female/cec7191f13e8a62a7068e2299349b6ed08415153.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/cec7191f13e8a62a7068e2299349b6ed08415153.mp3",
+      "cacheHashSha1": "b784d22c5f812843d6dbe65329923940dc5ab953",
+      "storagePath": "tts/v3/female/b784d22c5f812843d6dbe65329923940dc5ab953.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/b784d22c5f812843d6dbe65329923940dc5ab953.mp3",
       "bundled": true,
-      "bundledSha256": "a124753a38ce571a97189040da07c09fee832eceac07ba4fe75cf6c3e8b7a3d5"
+      "bundledSha256": "a93d00ae6db294283669092b999f2dda434684256f97c77345a10b299e5c306f"
     },
     {
       "scenarioId": "shared_document_old_version",
@@ -1578,13 +1578,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "레나, 우리 이제 말 놓을까?",
       "speakerRole": "maya",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "레나, 우리 이제 말 놓을까?",
-      "cacheHashSha1": "feedbe0f15a9e3ee569a6da54fbe979df1bc4db7",
-      "storagePath": "tts/v3/female/feedbe0f15a9e3ee569a6da54fbe979df1bc4db7.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/feedbe0f15a9e3ee569a6da54fbe979df1bc4db7.mp3",
+      "cacheHashSha1": "c87880d50b4ea39554c910fcae74ed5527e36569",
+      "storagePath": "tts/v3/female/c87880d50b4ea39554c910fcae74ed5527e36569.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/c87880d50b4ea39554c910fcae74ed5527e36569.mp3",
       "bundled": true,
-      "bundledSha256": "f8a193de60f8fc0cf291886dd49fb75c3104898663ecb1a5a9bfbffd394c6dae"
+      "bundledSha256": "8254754fb9f512e639724b90477fdeb4b179aa0737f1a76cc5f60f07f2d190c1"
     },
     {
       "scenarioId": "subscription_cancel_charge",
@@ -1598,7 +1598,7 @@
       "storagePath": "tts/v3/female/aa4c646c57f62cda134dbd72f02f2da620164ee4.mp3",
       "bundledAssetPath": "assets/tts/v3/female/aa4c646c57f62cda134dbd72f02f2da620164ee4.mp3",
       "bundled": true,
-      "bundledSha256": "20187d74a100cd3e10e011d8453e3c1b3bbaebf9982b7ef65e49f89b69b15915"
+      "bundledSha256": "c4b9e3eb9098b15f0f3825768cbfb8611883efe8324e0e517aaee4785e0f45c4"
     },
     {
       "scenarioId": "team_update_indirect_speech",
@@ -1606,13 +1606,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "다른 팀에서 시간이 바뀔 수도 있다고 연락이 왔어요.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "다른 팀에서 시간이 바뀔 수도 있다고 연락이 왔어요.",
-      "cacheHashSha1": "25389d831a806a8390cf59edcb6e585ae6f959c6",
-      "storagePath": "tts/v3/female/25389d831a806a8390cf59edcb6e585ae6f959c6.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/25389d831a806a8390cf59edcb6e585ae6f959c6.mp3",
+      "cacheHashSha1": "843bc8d21d3b4d62e844609ae61c556a8c8e8c8c",
+      "storagePath": "tts/v3/female/843bc8d21d3b4d62e844609ae61c556a8c8e8c8c.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/843bc8d21d3b4d62e844609ae61c556a8c8e8c8c.mp3",
       "bundled": true,
-      "bundledSha256": "2bcfbe18ad34accae719d82677f742366dbd6a8d4927dca15d4848b2c9a9fce3"
+      "bundledSha256": "54641d32f94a0ebfbfd7e8d1b9e04d7d27ce0786666ccf1f05ad67f153859ae8"
     },
     {
       "scenarioId": "work_message_too_direct",
@@ -1620,13 +1620,13 @@
       "sourceSha256": "f0cf1c93bbb97e980e693bc0b46dc9920e92657bb1cb34432f24d85cb41cc5ca",
       "firstDialogKo": "마야, ‘오늘 안에 가능하실까요?’만 보내면 조금 재촉하는 것처럼 들려요.",
       "speakerRole": "andrea",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "마야, ‘오늘 안에 가능하실까요?’만 보내면 조금 재촉하는 것처럼 들려요.",
-      "cacheHashSha1": "27f7ae512dfee5fdaf7b22cd60a9fab4cee4e485",
-      "storagePath": "tts/v3/female/27f7ae512dfee5fdaf7b22cd60a9fab4cee4e485.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/27f7ae512dfee5fdaf7b22cd60a9fab4cee4e485.mp3",
+      "cacheHashSha1": "88ce763c89b7d04a951864db98686d10a7e3eb07",
+      "storagePath": "tts/v3/female/88ce763c89b7d04a951864db98686d10a7e3eb07.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/88ce763c89b7d04a951864db98686d10a7e3eb07.mp3",
       "bundled": true,
-      "bundledSha256": "69b0ec4c46f3b6cbf4191188be6702eaf33cb5c49a015f986bc241fd9750e82e"
+      "bundledSha256": "30efef8f53014f620d490897fe54a69ed8681bff1d9c31f01d58f27da9176666"
     },
     {
       "scenarioId": "accessible_festival_route",
@@ -1640,7 +1640,7 @@
       "storagePath": "tts/v3/male/ecfab5af1e858e2ab7b861d168e2b9c026921392.mp3",
       "bundledAssetPath": "assets/tts/v3/male/ecfab5af1e858e2ab7b861d168e2b9c026921392.mp3",
       "bundled": true,
-      "bundledSha256": "e2860ae7eef75ffc5189ea94afbc9dc1d7152d0ce7abb675f3352f0d9e7f2fa2"
+      "bundledSha256": "fd2ed626565d040aabe855b1a5ca9658bacc54f7fe6ce75657d01029e53321c5"
     },
     {
       "scenarioId": "ai_image_disclosure",
@@ -1654,7 +1654,7 @@
       "storagePath": "tts/v3/female/8157ec1b75f1507ebd2f50a28b3f4224ccc7b17c.mp3",
       "bundledAssetPath": "assets/tts/v3/female/8157ec1b75f1507ebd2f50a28b3f4224ccc7b17c.mp3",
       "bundled": true,
-      "bundledSha256": "e20c82016969efa70e8d3f450904fdd1554e09ec3fd07448900ad3012be24869"
+      "bundledSha256": "2acd554a90a94ba489e9658ca25cb8f7551d666a6eea0aade5341bcca0306b38"
     },
     {
       "scenarioId": "b2_byeongcheol_sujin_heat_electricity",
@@ -1676,13 +1676,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "작업실에서 촬영은 가능하다고 했는데, 작업 전 과정을 공개하는 건 부담스럽다고 했어요.",
       "speakerRole": "hyuna",
-      "voice": "female",
+      "voice": "hyuna",
       "normalizedText": "작업실에서 촬영은 가능하다고 했는데, 작업 전 과정을 공개하는 건 부담스럽다고 했어요.",
-      "cacheHashSha1": "550e4bec70150a95a9cd3fbe7f8d841afd9780f3",
-      "storagePath": "tts/v3/female/550e4bec70150a95a9cd3fbe7f8d841afd9780f3.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/550e4bec70150a95a9cd3fbe7f8d841afd9780f3.mp3",
+      "cacheHashSha1": "06e2b90df9af98ef86c03a6ada130b8462c79cfc",
+      "storagePath": "tts/v3/female/06e2b90df9af98ef86c03a6ada130b8462c79cfc.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/06e2b90df9af98ef86c03a6ada130b8462c79cfc.mp3",
       "bundled": true,
-      "bundledSha256": "790f50ea0e78e2a68619c2f0d0cda76cb8376e9f7fbbf4454fa85f319eb888c5"
+      "bundledSha256": "97e53ebcf3f08183a736dd72b2d592a60932aea8d8fae030fce5bc84393d2293"
     },
     {
       "scenarioId": "b2_daniel_sujin_ai_asset_handoff",
@@ -1690,13 +1690,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "수진 씨, 실제로 찍은 이미지랑 AI로 생성한 이미지는 폴더부터 나눠 둘게요.",
       "speakerRole": "user",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "수진 씨, 실제로 찍은 이미지랑 AI로 생성한 이미지는 폴더부터 나눠 둘게요.",
-      "cacheHashSha1": "0af7054dd71e2cadbc91ba4599417d281d85f988",
-      "storagePath": "tts/v3/male/0af7054dd71e2cadbc91ba4599417d281d85f988.mp3",
-      "bundledAssetPath": "assets/tts/v3/male/0af7054dd71e2cadbc91ba4599417d281d85f988.mp3",
+      "cacheHashSha1": "fbe5d9e1566800a0ba7bd08d213c770aaef06c2a",
+      "storagePath": "tts/v3/male/fbe5d9e1566800a0ba7bd08d213c770aaef06c2a.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/fbe5d9e1566800a0ba7bd08d213c770aaef06c2a.mp3",
       "bundled": true,
-      "bundledSha256": "e0776247fae89db74d190eb77f895326879310dc1b5bbc1f13114c21f23c6e33"
+      "bundledSha256": "0d5a149c0a15a17889fce74d9df977a80aab1d19af7ef47ea8ea4c2acc31f85b"
     },
     {
       "scenarioId": "b2_hyuna_andrea_work_family_choices",
@@ -1704,13 +1704,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "요즘 출생이나 일과 가정 얘기 나오면 숫자부터 앞에 나오잖아요.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "hyuna",
       "normalizedText": "요즘 출생이나 일과 가정 얘기 나오면 숫자부터 앞에 나오잖아요.",
-      "cacheHashSha1": "257c34493b5aa0b80a2706fdcaf915608a2ae279",
-      "storagePath": "tts/v3/female/257c34493b5aa0b80a2706fdcaf915608a2ae279.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/257c34493b5aa0b80a2706fdcaf915608a2ae279.mp3",
+      "cacheHashSha1": "1bfe9a076095f3e5677a18d9dac633e959b2179d",
+      "storagePath": "tts/v3/female/1bfe9a076095f3e5677a18d9dac633e959b2179d.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/1bfe9a076095f3e5677a18d9dac633e959b2179d.mp3",
       "bundled": true,
-      "bundledSha256": "4ee25a5ca6019d9462e74d81537e4d5314f2d2be31d8e349deda2caf9838ecf0"
+      "bundledSha256": "e93260ae6d4e271ffb0171d7b14443da300a89fff0d35d116ae51c45e47a740c"
     },
     {
       "scenarioId": "b2_hyuna_daniel_gyeongju_after_apec",
@@ -1718,13 +1718,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "APEC 끝난 뒤에 경주 다시 찍으면 행사 때랑 분위기 완전 다르겠죠.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "hyuna",
       "normalizedText": "APEC 끝난 뒤에 경주 다시 찍으면 행사 때랑 분위기 완전 다르겠죠.",
-      "cacheHashSha1": "d21a70b83598ead67869c3c6fbde4e203b90cf33",
-      "storagePath": "tts/v3/female/d21a70b83598ead67869c3c6fbde4e203b90cf33.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/d21a70b83598ead67869c3c6fbde4e203b90cf33.mp3",
+      "cacheHashSha1": "2461c72fc99d5e1ad19589859c97d07d4d6693c2",
+      "storagePath": "tts/v3/female/2461c72fc99d5e1ad19589859c97d07d4d6693c2.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/2461c72fc99d5e1ad19589859c97d07d4d6693c2.mp3",
       "bundled": true,
-      "bundledSha256": "84ab45ca0ee17e6f1843f7ae0f6a37b53062e9a37ca58768d0cc1c9d483faeb6"
+      "bundledSha256": "bc4735cd91a19f57fc66336c01d056683555482cbf02bbd766d70d92752377fa"
     },
     {
       "scenarioId": "b2_hyuna_daniel_nongak_festival_filming",
@@ -1732,13 +1732,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "아까 본 게 농악이죠? 저는 음악만 하는 줄 알았는데 사람들이 계속 움직이고 춤도 추더라고요.",
       "speakerRole": "user",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "아까 본 게 농악이죠? 저는 음악만 하는 줄 알았는데 사람들이 계속 움직이고 춤도 추더라고요.",
-      "cacheHashSha1": "8c7e123a0ac11f3c3fb21145f35a0a264eb8523d",
-      "storagePath": "tts/v3/male/8c7e123a0ac11f3c3fb21145f35a0a264eb8523d.mp3",
-      "bundledAssetPath": "assets/tts/v3/male/8c7e123a0ac11f3c3fb21145f35a0a264eb8523d.mp3",
+      "cacheHashSha1": "4ec1f2727498197c77b0a9abae5f5e37092a8c91",
+      "storagePath": "tts/v3/male/4ec1f2727498197c77b0a9abae5f5e37092a8c91.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/4ec1f2727498197c77b0a9abae5f5e37092a8c91.mp3",
       "bundled": true,
-      "bundledSha256": "6fb2a7522f24eee69a67ce77f3672c2fdd159068d70502e3f38ff5c110e6335c"
+      "bundledSha256": "6abdc716e5e87e6eefab73a76ace3577b119b765bd8c8a834dbdec1e617e1a91"
     },
     {
       "scenarioId": "b2_hyuna_daniel_resident_flow_filming",
@@ -1746,13 +1746,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "이 골목, 화면은 진짜 좋은데 오후엔 사람이 끊이질 않네요.",
       "speakerRole": "user",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "이 골목, 화면은 진짜 좋은데 오후엔 사람이 끊이질 않네요.",
-      "cacheHashSha1": "35952b84158ff814c420e03bcc73ef667e525aed",
-      "storagePath": "tts/v3/male/35952b84158ff814c420e03bcc73ef667e525aed.mp3",
-      "bundledAssetPath": "assets/tts/v3/male/35952b84158ff814c420e03bcc73ef667e525aed.mp3",
+      "cacheHashSha1": "4d870f7d7cb7a8fddfe24904c0e946d06d94b3f5",
+      "storagePath": "tts/v3/male/4d870f7d7cb7a8fddfe24904c0e946d06d94b3f5.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/4d870f7d7cb7a8fddfe24904c0e946d06d94b3f5.mp3",
       "bundled": true,
-      "bundledSha256": "c086a4c40ace7d95ff9bc581c5e8b2c7bea7660418f6665cb96e23cedebf43d8"
+      "bundledSha256": "f0a32607da30dda77d6b7cd9ca731a5797c9575be29623b7da85a7f92cc8c688"
     },
     {
       "scenarioId": "b2_hyuna_sujin_gyeongju_fieldnotes",
@@ -1760,13 +1760,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "수진아, 나 다음 주에 경주로 답사 가. APEC 이후에 도시 소개가 어떻게 바뀌었는지도 좀 보려고.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "hyuna",
       "normalizedText": "수진아, 나 다음 주에 경주로 답사 가. APEC 이후에 도시 소개가 어떻게 바뀌었는지도 좀 보려고.",
-      "cacheHashSha1": "04ad4ba6dfe2be99dab6306f89dd874ad0e09937",
-      "storagePath": "tts/v3/female/04ad4ba6dfe2be99dab6306f89dd874ad0e09937.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "7552f6040e36ea48a70f67bea4fda1789ab3c116",
+      "storagePath": "tts/v3/female/7552f6040e36ea48a70f67bea4fda1789ab3c116.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/7552f6040e36ea48a70f67bea4fda1789ab3c116.mp3",
+      "bundled": true,
+      "bundledSha256": "ba6a706fc61ddce5a73e781e0f4eabf3555d8b1f06beb773bceed33a31e07c48"
     },
     {
       "scenarioId": "b2_maya_daniel_pansori_promo_clip",
@@ -1774,13 +1774,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "와… 생각보다 훨씬 강렬하네요. 무대에는 두 분밖에 없는데 꽉 찬 느낌이었어요.",
       "speakerRole": "daniel",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "와… 생각보다 훨씬 강렬하네요. 무대에는 두 분밖에 없는데 꽉 찬 느낌이었어요.",
-      "cacheHashSha1": "3fd0bf2ce2316c31c63b64c530be918ec4aa0fa0",
-      "storagePath": "tts/v3/male/3fd0bf2ce2316c31c63b64c530be918ec4aa0fa0.mp3",
-      "bundledAssetPath": "assets/tts/v3/male/3fd0bf2ce2316c31c63b64c530be918ec4aa0fa0.mp3",
+      "cacheHashSha1": "2c0ddf89d54311632fe146dd9dd819c1f777a88f",
+      "storagePath": "tts/v3/male/2c0ddf89d54311632fe146dd9dd819c1f777a88f.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/2c0ddf89d54311632fe146dd9dd819c1f777a88f.mp3",
       "bundled": true,
-      "bundledSha256": "a424318c8598abeb2edc41f2d32236b32f447b47a29d93dbc47126aad2065c51"
+      "bundledSha256": "ae4298e0a4d02ca39fa99697ae3b69f18152e7a4a2a863a7a2b590cadb538359"
     },
     {
       "scenarioId": "b2_maya_daniel_tradition_reinterpretation",
@@ -1788,13 +1788,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "이번 영상에서 전통 장신구를 현대 의상에 같이 쓰면 진짜 예쁠 것 같아요.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "이번 영상에서 전통 장신구를 현대 의상에 같이 쓰면 진짜 예쁠 것 같아요.",
-      "cacheHashSha1": "5600b34203f0efd83a83e71cc4991b5a2d44955b",
-      "storagePath": "tts/v3/female/5600b34203f0efd83a83e71cc4991b5a2d44955b.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/5600b34203f0efd83a83e71cc4991b5a2d44955b.mp3",
+      "cacheHashSha1": "a2596c4857c26bbb77dfdb293ed673b1af0bd6e9",
+      "storagePath": "tts/v3/female/a2596c4857c26bbb77dfdb293ed673b1af0bd6e9.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/a2596c4857c26bbb77dfdb293ed673b1af0bd6e9.mp3",
       "bundled": true,
-      "bundledSha256": "a31c23abdc302366f69ddd67d81dc583800416eb7fefe7cb0cb493dcb1d1b7db"
+      "bundledSha256": "4476de120ff2fc644827bba3e40fd430b18f6e9914b14f98a2599891369442ba"
     },
     {
       "scenarioId": "b2_meeting_hold_for_evidence_2026",
@@ -1802,13 +1802,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "오늘 안에 이 제안을 확정하면 좋겠습니다.",
       "speakerRole": "andrea",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "오늘 안에 이 제안을 확정하면 좋겠습니다.",
-      "cacheHashSha1": "b15b1c1ac558e7aed947a2843f7bab7d8295c200",
-      "storagePath": "tts/v3/female/b15b1c1ac558e7aed947a2843f7bab7d8295c200.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/b15b1c1ac558e7aed947a2843f7bab7d8295c200.mp3",
+      "cacheHashSha1": "2e05a4ae1b3e94576667630104d5a4fab8e5d144",
+      "storagePath": "tts/v3/female/2e05a4ae1b3e94576667630104d5a4fab8e5d144.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/2e05a4ae1b3e94576667630104d5a4fab8e5d144.mp3",
       "bundled": true,
-      "bundledSha256": "62e0902d2e720ca311c7ba409c0d7304fba99ee34a8bda25ffdcd80cb73963f0"
+      "bundledSha256": "6aa910ffc5b143647afe9133ee0852d8db2945c7fb1c0e338f5c83cceea54c69"
     },
     {
       "scenarioId": "b2_sujin_minho_shorter_hours_tradeoff",
@@ -1850,7 +1850,7 @@
       "storagePath": "tts/v3/male/c9b720413f727ae58cec325bf7fa54616b9e401c.mp3",
       "bundledAssetPath": "assets/tts/v3/male/c9b720413f727ae58cec325bf7fa54616b9e401c.mp3",
       "bundled": true,
-      "bundledSha256": "540c6ec02c7aa3de98590c66647de0f7f4f337a25613cd6b1ba52f6470ebfecf"
+      "bundledSha256": "d21765b2bcf2c71052479c873e8eca29353daed1c892e93f3942bc85e57a18a6"
     },
     {
       "scenarioId": "b2_w10_fandom",
@@ -1862,9 +1862,9 @@
       "normalizedText": "이번 지하철 광고 비용 때문에 회원들 의견이 갈렸어.",
       "cacheHashSha1": "e323b406f6645b0abab81281c25a3b07c1e814da",
       "storagePath": "tts/v3/female/e323b406f6645b0abab81281c25a3b07c1e814da.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/female/e323b406f6645b0abab81281c25a3b07c1e814da.mp3",
+      "bundled": true,
+      "bundledSha256": "5f46ce2122fbcb7cd28bb0d897cd81dc083aa72accac35afe828594b4640761b"
     },
     {
       "scenarioId": "b2_w10_health",
@@ -1876,9 +1876,9 @@
       "normalizedText": "처방전 확인했습니다. 약 드시는 방법 설명해 드릴게요.",
       "cacheHashSha1": "9f019ca52811b243896d219041d14cedef36758c",
       "storagePath": "tts/v3/female/9f019ca52811b243896d219041d14cedef36758c.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/female/9f019ca52811b243896d219041d14cedef36758c.mp3",
+      "bundled": true,
+      "bundledSha256": "d154b406e2de5324cd5d004771e8b00ff8431874a55390154bd1fbdf2c39589a"
     },
     {
       "scenarioId": "b2_w10_hiring",
@@ -1892,7 +1892,7 @@
       "storagePath": "tts/v3/female/4ba258b1a688dad952f2f04111abd77c4b43b163.mp3",
       "bundledAssetPath": "assets/tts/v3/female/4ba258b1a688dad952f2f04111abd77c4b43b163.mp3",
       "bundled": true,
-      "bundledSha256": "25039e24a07581c0ec94c008a17394bce8aeb2612f16176996beedd8993443ba"
+      "bundledSha256": "3df76be0941d847abccf2d40ddcbf6ffeecaacdfb2d7cc2ad4345840aff2a844"
     },
     {
       "scenarioId": "b2_w10_negotiate",
@@ -1906,7 +1906,7 @@
       "storagePath": "tts/v3/male/62a4ff3add02d1f1b1f67eeb1e91b060d3f908f1.mp3",
       "bundledAssetPath": "assets/tts/v3/male/62a4ff3add02d1f1b1f67eeb1e91b060d3f908f1.mp3",
       "bundled": true,
-      "bundledSha256": "5afced797f32f7288bc0ccc5d08c89ead6edc07277986d5677eb492eeaf2cdf4"
+      "bundledSha256": "0cbd32d127e8806b84830d04677bd44dddc0bca4e0ee226cf0bf85d11a967042"
     },
     {
       "scenarioId": "b2_w10_notice",
@@ -1918,9 +1918,9 @@
       "normalizedText": "네, 주정차 단속 민원 담당입니다. 어떤 일로 전화 주셨어요?",
       "cacheHashSha1": "e5a11946c41d8dd7c428040a70909d8f4e9cec7c",
       "storagePath": "tts/v3/male/e5a11946c41d8dd7c428040a70909d8f4e9cec7c.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/e5a11946c41d8dd7c428040a70909d8f4e9cec7c.mp3",
+      "bundled": true,
+      "bundledSha256": "04bf225ae23c31aa726223ac29df371539d956973c540407c9fa8294c3c7b2f6"
     },
     {
       "scenarioId": "b2_w10_partner",
@@ -1942,13 +1942,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "몇 년 전에 가입한 계정인데요, 지금 어떤 정보가 저장돼 있는지 알고 싶어서요.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "몇 년 전에 가입한 계정인데요, 지금 어떤 정보가 저장돼 있는지 알고 싶어서요.",
-      "cacheHashSha1": "486541ae7abc9f57025957d43805df2985efcdb1",
-      "storagePath": "tts/v3/female/486541ae7abc9f57025957d43805df2985efcdb1.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "3e8ec6185f816f038567a64fb00f486ab82ab260",
+      "storagePath": "tts/v3/female/3e8ec6185f816f038567a64fb00f486ab82ab260.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/3e8ec6185f816f038567a64fb00f486ab82ab260.mp3",
+      "bundled": true,
+      "bundledSha256": "48777f1eb99c2bdfa56e25b6f0c352d26f44748237777aca87e0c5ce7306a39b"
     },
     {
       "scenarioId": "b2_w10_travel",
@@ -1962,7 +1962,7 @@
       "storagePath": "tts/v3/female/08e0acced0138be020ae330ae0d35143a585e455.mp3",
       "bundledAssetPath": "assets/tts/v3/female/08e0acced0138be020ae330ae0d35143a585e455.mp3",
       "bundled": true,
-      "bundledSha256": "51258257d97a21ac1f5ebe981448db08440aa7de1baa67d3e0b95960d0dd4fe6"
+      "bundledSha256": "dedafc1ef85328adf5939f49e30abf9f06debe4a725c33bdebab54ae48046330"
     },
     {
       "scenarioId": "brand_private_account_boundary",
@@ -1970,13 +1970,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "마야 씨가 개인 계정에 올리는 후기처럼 현장감 있게 써 보면 어때요?",
       "speakerRole": "andrea",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "마야 씨가 개인 계정에 올리는 후기처럼 현장감 있게 써 보면 어때요?",
-      "cacheHashSha1": "8fd9b456cd2e7187c56aa9b0e10a32d96de3a2d7",
-      "storagePath": "tts/v3/female/8fd9b456cd2e7187c56aa9b0e10a32d96de3a2d7.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "08b240cbf2994e708718de1f8f437015a4d54cd6",
+      "storagePath": "tts/v3/female/08b240cbf2994e708718de1f8f437015a4d54cd6.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/08b240cbf2994e708718de1f8f437015a4d54cd6.mp3",
+      "bundled": true,
+      "bundledSha256": "61c58d961ac4677b8a3604feb98b0d8242d5fb6be44842a888cfe56b3b73529c"
     },
     {
       "scenarioId": "community_event_compromise",
@@ -1990,7 +1990,7 @@
       "storagePath": "tts/v3/male/9d9a25bba4100b7a3a9ad23655c2af43b86a19bb.mp3",
       "bundledAssetPath": "assets/tts/v3/male/9d9a25bba4100b7a3a9ad23655c2af43b86a19bb.mp3",
       "bundled": true,
-      "bundledSha256": "beda655a2908422ef504c5a1b0b9414cd2a67d64e12a6a74872f1c95ca480ed8"
+      "bundledSha256": "234897200403fa86513d1be980f5126c4a8fdb4bac350a76736fd5228440a822"
     },
     {
       "scenarioId": "delivery_refund_evidence",
@@ -2004,7 +2004,7 @@
       "storagePath": "tts/v3/female/ebfcf87a0def5901a5ceaa60c13f0060c87f6a53.mp3",
       "bundledAssetPath": "assets/tts/v3/female/ebfcf87a0def5901a5ceaa60c13f0060c87f6a53.mp3",
       "bundled": true,
-      "bundledSha256": "75957a5400a94e2aaa28bc60e5eb30cf74332f90b95b832be8742fa2e2048b16"
+      "bundledSha256": "8f6a56dca1849c147f3a453f04655dfea5911309a6bf3663b335bde270f5cc42"
     },
     {
       "scenarioId": "direct_feedback_misread",
@@ -2012,13 +2012,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "아까 ‘이건 다시 해야 해’라고만 해서, 내 작업이 전부 별로라는 줄 알았어.",
       "speakerRole": "maya",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "아까 ‘이건 다시 해야 해’라고만 해서, 내 작업이 전부 별로라는 줄 알았어.",
-      "cacheHashSha1": "cc9f223ee718bb292ad689254c090f077fa190bd",
-      "storagePath": "tts/v3/female/cc9f223ee718bb292ad689254c090f077fa190bd.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "926ee26b2155918d23c4cfd70ba05f3752f5e4ce",
+      "storagePath": "tts/v3/female/926ee26b2155918d23c4cfd70ba05f3752f5e4ce.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/926ee26b2155918d23c4cfd70ba05f3752f5e4ce.mp3",
+      "bundled": true,
+      "bundledSha256": "44cace890224ac895b3c63876bd88be4ca2566e0393c8e43f53797382f5450bb"
     },
     {
       "scenarioId": "feedback_specific_example",
@@ -2026,13 +2026,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "다음 프로젝트에서는 조금 더 주도적으로 움직였으면 해요.",
       "speakerRole": "andrea",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "다음 프로젝트에서는 조금 더 주도적으로 움직였으면 해요.",
-      "cacheHashSha1": "b7b3e15e70b5051c27a78b673dcbc1f040fc598f",
-      "storagePath": "tts/v3/female/b7b3e15e70b5051c27a78b673dcbc1f040fc598f.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/b7b3e15e70b5051c27a78b673dcbc1f040fc598f.mp3",
+      "cacheHashSha1": "f690e2899e3d71fd837e3779e251f66808f7aa13",
+      "storagePath": "tts/v3/female/f690e2899e3d71fd837e3779e251f66808f7aa13.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/f690e2899e3d71fd837e3779e251f66808f7aa13.mp3",
       "bundled": true,
-      "bundledSha256": "ec493661eea5841af25813e2a1eabc5435ad9121628f4c7a7ab505ad8db40405"
+      "bundledSha256": "311a74ccccb01f59daf83773c455e7bc06dbaf6fce77ad04c064b46a0e07b5c0"
     },
     {
       "scenarioId": "filming_permission",
@@ -2040,13 +2040,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "가게 안을 잠깐 촬영해도 괜찮으세요?",
       "speakerRole": "user",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "가게 안을 잠깐 촬영해도 괜찮으세요?",
-      "cacheHashSha1": "3272d8c84cb02a22f049b74ea92298a8f9c3fb29",
-      "storagePath": "tts/v3/male/3272d8c84cb02a22f049b74ea92298a8f9c3fb29.mp3",
-      "bundledAssetPath": "assets/tts/v3/male/3272d8c84cb02a22f049b74ea92298a8f9c3fb29.mp3",
+      "cacheHashSha1": "56cbf5662e039ece7afd87a87a23a28ea0dd33c0",
+      "storagePath": "tts/v3/male/56cbf5662e039ece7afd87a87a23a28ea0dd33c0.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/56cbf5662e039ece7afd87a87a23a28ea0dd33c0.mp3",
       "bundled": true,
-      "bundledSha256": "ae9c63819263831fdba744b2f9a5a358923363cc768d4cc4a1b644036816691f"
+      "bundledSha256": "82f6cd3a4642fecf7f652e572636dbbae2c32c053861607da9802c35632030b3"
     },
     {
       "scenarioId": "freelance_scope_change",
@@ -2060,7 +2060,7 @@
       "storagePath": "tts/v3/male/94dd45f2359463dfffb40970dce47b7f728e189c.mp3",
       "bundledAssetPath": "assets/tts/v3/male/94dd45f2359463dfffb40970dce47b7f728e189c.mp3",
       "bundled": true,
-      "bundledSha256": "78542239bf400399d30091fb7c59231554a18166757673ad7b636a5fe350e00f"
+      "bundledSha256": "18e76b5d95b717ce849aa9b84217434e04ba96d232cc06fd11572f76112492b7"
     },
     {
       "scenarioId": "fremdschaemen_live",
@@ -2068,13 +2068,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "오늘 라이브 어땠어? 분위기 좋았지?",
       "speakerRole": "maya",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "오늘 라이브 어땠어? 분위기 좋았지?",
-      "cacheHashSha1": "37d3abfdda8a31903a4795c092a8a13e13299350",
-      "storagePath": "tts/v3/female/37d3abfdda8a31903a4795c092a8a13e13299350.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/37d3abfdda8a31903a4795c092a8a13e13299350.mp3",
+      "cacheHashSha1": "f777616b6256e99627c221a69b03a38e3e89bc1d",
+      "storagePath": "tts/v3/female/f777616b6256e99627c221a69b03a38e3e89bc1d.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/f777616b6256e99627c221a69b03a38e3e89bc1d.mp3",
       "bundled": true,
-      "bundledSha256": "63cb2b57b0898c19bac904dea32844837c2b097c0fe54799df072dde5584ff4c"
+      "bundledSha256": "215c1870dc0bd4d48c7540ad3fdb8068362f337992102b0f8fc8f96a62b692bd"
     },
     {
       "scenarioId": "library_quiet_zone_conflict",
@@ -2088,7 +2088,7 @@
       "storagePath": "tts/v3/male/7fb0b29d5b9d9a48cd27cbb1b5f873414440327b.mp3",
       "bundledAssetPath": "assets/tts/v3/male/7fb0b29d5b9d9a48cd27cbb1b5f873414440327b.mp3",
       "bundled": true,
-      "bundledSha256": "4e24a5de7d04868ccde44d7a820522497eccced1e6fe7644c18ab9bcf4527719"
+      "bundledSha256": "02707d6e67c5eefc87ce2e4d07d24c2ef46cd81a101e0c01f920d4fdb08fa9b5"
     },
     {
       "scenarioId": "meeting_disagreement_evidence",
@@ -2096,13 +2096,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "이 영상은 조회 수가 가장 높으니 성과가 좋았다고 볼 수 있겠어요.",
       "speakerRole": "andrea",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "이 영상은 조회 수가 가장 높으니 성과가 좋았다고 볼 수 있겠어요.",
-      "cacheHashSha1": "e43144ee0d25b3856d238c2d3eb798ee88cfe522",
-      "storagePath": "tts/v3/female/e43144ee0d25b3856d238c2d3eb798ee88cfe522.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/e43144ee0d25b3856d238c2d3eb798ee88cfe522.mp3",
+      "cacheHashSha1": "f36fc9db75c2565d8047c2a1626da89aac61aa42",
+      "storagePath": "tts/v3/female/f36fc9db75c2565d8047c2a1626da89aac61aa42.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/f36fc9db75c2565d8047c2a1626da89aac61aa42.mp3",
       "bundled": true,
-      "bundledSha256": "24d2b477a08b3156c2b6740d116046de1a0eeecb22e69f2de53dc9e00a5235a2"
+      "bundledSha256": "fad3f80a218440f727d5636feb131c48d8762da1c69775a6cfaf66c08346928f"
     },
     {
       "scenarioId": "meeting_opening_context",
@@ -2110,13 +2110,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "제가 이 회의는 처음이라서요, 하나만 먼저 여쭤봐도 될까요?",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "제가 이 회의는 처음이라서요, 하나만 먼저 여쭤봐도 될까요?",
-      "cacheHashSha1": "0c97df54c870c8daad5ce1f8461f136cfa117b1a",
-      "storagePath": "tts/v3/female/0c97df54c870c8daad5ce1f8461f136cfa117b1a.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "7056c356481829e29de2234e30ef60a2106150c5",
+      "storagePath": "tts/v3/female/7056c356481829e29de2234e30ef60a2106150c5.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/7056c356481829e29de2234e30ef60a2106150c5.mp3",
+      "bundled": true,
+      "bundledSha256": "b4f61a48cc37868d061eb8685985e92ed7de24bb6425c32229d93bb68bf262ee"
     },
     {
       "scenarioId": "neighborhood_filming_notice",
@@ -2130,7 +2130,7 @@
       "storagePath": "tts/v3/male/5d0de878387982dbe083163f4217ab1b3557b816.mp3",
       "bundledAssetPath": "assets/tts/v3/male/5d0de878387982dbe083163f4217ab1b3557b816.mp3",
       "bundled": true,
-      "bundledSha256": "2e3dea4723795e07ee2e729929d7f8aac9b5dd628d492f70740c51ca0d5ef1c5"
+      "bundledSha256": "fb4547f98dd3fedc138d93ba6e560ccce620d1ce29a88bed63e9d0c9b22da022"
     },
     {
       "scenarioId": "partner_family_titles",
@@ -2158,7 +2158,7 @@
       "storagePath": "tts/v3/female/9fa6f9cbcdb620cc9b06b5302f8d3c72eedc3da3.mp3",
       "bundledAssetPath": "assets/tts/v3/female/9fa6f9cbcdb620cc9b06b5302f8d3c72eedc3da3.mp3",
       "bundled": true,
-      "bundledSha256": "c4683fc392c76c0c8a5f3954d3c4aa0c2e33d8b8e4dbf6154cbb3bf8126cef76"
+      "bundledSha256": "b1f10d6c6605053cc3af3b5a17cef99e61fab4367e62582d725b113628825de2"
     },
     {
       "scenarioId": "recycling_policy_pilot",
@@ -2186,7 +2186,7 @@
       "storagePath": "tts/v3/female/23938cfc10174a8d1d9cfab66eab7632eefc639b.mp3",
       "bundledAssetPath": "assets/tts/v3/female/23938cfc10174a8d1d9cfab66eab7632eefc639b.mp3",
       "bundled": true,
-      "bundledSha256": "94a5f02772d80e9adf7508b81ef12ba8c89e2765dc27e8a3f7bb658406d7a33b"
+      "bundledSha256": "45aaac4d3ff721531d8a15209cde5920c05e6844a5e0b3b9eaff9fd9bdefb9f5"
     },
     {
       "scenarioId": "train_delay_connection",
@@ -2194,13 +2194,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "기차가 늦어져서 다음 열차를 놓칠 것 같은데, 혹시 변경할 수 있을까요?",
       "speakerRole": "user",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "기차가 늦어져서 다음 열차를 놓칠 것 같은데, 혹시 변경할 수 있을까요?",
-      "cacheHashSha1": "dd0bf497ef0b2734eeafc2110608bb31b7d048ed",
-      "storagePath": "tts/v3/male/dd0bf497ef0b2734eeafc2110608bb31b7d048ed.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "1459d7ba6d784e5e9e0b0d5d1b499b7836fb3686",
+      "storagePath": "tts/v3/male/1459d7ba6d784e5e9e0b0d5d1b499b7836fb3686.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/1459d7ba6d784e5e9e0b0d5d1b499b7836fb3686.mp3",
+      "bundled": true,
+      "bundledSha256": "fa2c7d65729b7143520a0e68337027646e0b469bc8dedc1fff7dcf072e9eb236"
     },
     {
       "scenarioId": "wedding_invitation_expectation",
@@ -2208,13 +2208,13 @@
       "sourceSha256": "4cf2fe97863e4a143c5063db5af4980b76fab5c23427cd8f4b5bf0b3ef5600a0",
       "firstDialogKo": "동료한테 청첩장을 받았어요. 그날 약속을 취소해야겠죠?",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "동료한테 청첩장을 받았어요. 그날 약속을 취소해야겠죠?",
-      "cacheHashSha1": "a62010b8f96d2080d4d4a88c3a9f4e466221e484",
-      "storagePath": "tts/v3/female/a62010b8f96d2080d4d4a88c3a9f4e466221e484.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/a62010b8f96d2080d4d4a88c3a9f4e466221e484.mp3",
+      "cacheHashSha1": "036869cff7e77f12292a332b659ff9bc5f56c62c",
+      "storagePath": "tts/v3/female/036869cff7e77f12292a332b659ff9bc5f56c62c.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/036869cff7e77f12292a332b659ff9bc5f56c62c.mp3",
       "bundled": true,
-      "bundledSha256": "16d121fa289a100f716c4d54138fdac6ec397ba4bb99954cffea92727898ad90"
+      "bundledSha256": "19f62d239b9106a2334531a5c88d7c271edd71f7093dbe9a9efbeaf78cfd9e4e"
     },
     {
       "scenarioId": "after_hours_messages",
@@ -2228,7 +2228,7 @@
       "storagePath": "tts/v3/female/9168e3f0f51a6394f11f214083bcac00a4c6d093.mp3",
       "bundledAssetPath": "assets/tts/v3/female/9168e3f0f51a6394f11f214083bcac00a4c6d093.mp3",
       "bundled": true,
-      "bundledSha256": "af913512c59f8275b6bb3672c8226c3b95fcdd17417ac2a9f5f4d8d5af57ff74"
+      "bundledSha256": "a405f84fb806880be9c89961a0826d0ce04fc4569b08ca393e5f13176b7f3efb"
     },
     {
       "scenarioId": "ai_interview_screening_transparency",
@@ -2236,13 +2236,13 @@
       "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "기술 설명을 길게 넣으면 지원자가 더 혼란스러울 수 있어요.",
       "speakerRole": "andrea",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "기술 설명을 길게 넣으면 지원자가 더 혼란스러울 수 있어요.",
-      "cacheHashSha1": "4dfc905925bcc7bad3b7542eae8dece247f2e3e6",
-      "storagePath": "tts/v3/female/4dfc905925bcc7bad3b7542eae8dece247f2e3e6.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/4dfc905925bcc7bad3b7542eae8dece247f2e3e6.mp3",
+      "cacheHashSha1": "e50a7185a56d2cbf50316c0d765ddbd3de14c27b",
+      "storagePath": "tts/v3/female/e50a7185a56d2cbf50316c0d765ddbd3de14c27b.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/e50a7185a56d2cbf50316c0d765ddbd3de14c27b.mp3",
       "bundled": true,
-      "bundledSha256": "64e5c1d20491482f8f8003762ee5e3e4a3f9cd6252c41c1c6a8b569241c70b99"
+      "bundledSha256": "1f461ed20433074f809b1ee82af73ffdde2574217ed017145f7af88716432beb"
     },
     {
       "scenarioId": "ai_translation_voice_loss",
@@ -2250,13 +2250,13 @@
       "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "자동 자막이 짧고 읽기도 쉬워졌는데, 뭐가 문제야?",
       "speakerRole": "user",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "자동 자막이 짧고 읽기도 쉬워졌는데, 뭐가 문제야?",
-      "cacheHashSha1": "e49955d140479c20d270de95d9e2617e8d8588c6",
-      "storagePath": "tts/v3/male/e49955d140479c20d270de95d9e2617e8d8588c6.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "a1b7e46a452e3b07b7d0b689ca5cd93a1b4e231b",
+      "storagePath": "tts/v3/male/a1b7e46a452e3b07b7d0b689ca5cd93a1b4e231b.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/a1b7e46a452e3b07b7d0b689ca5cd93a1b4e231b.mp3",
+      "bundled": true,
+      "bundledSha256": "1837ecd5bd24dab884942de542a4069997542d95b3f90e3925314a2f236f68c4"
     },
     {
       "scenarioId": "anonymous_survey_trust",
@@ -2264,13 +2264,13 @@
       "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "이름과 이메일을 받지 않으니 익명 설문이라고 안내해도 되겠죠?",
       "speakerRole": "andrea",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "이름과 이메일을 받지 않으니 익명 설문이라고 안내해도 되겠죠?",
-      "cacheHashSha1": "e06867c2d005e000a3526a3705e0bc14373f673f",
-      "storagePath": "tts/v3/female/e06867c2d005e000a3526a3705e0bc14373f673f.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/e06867c2d005e000a3526a3705e0bc14373f673f.mp3",
+      "cacheHashSha1": "ddaf7f4bea1501986655bae527ef76177081100e",
+      "storagePath": "tts/v3/female/ddaf7f4bea1501986655bae527ef76177081100e.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/ddaf7f4bea1501986655bae527ef76177081100e.mp3",
       "bundled": true,
-      "bundledSha256": "a120db7fe570f7a2b38df5ab6805d9b1dd68d1d8f624f8845ee39f2bd7cfe162"
+      "bundledSha256": "b0457a2ef2ff13a3810923d0d0ee8d1718b1542f4e19e496643ec4f2b06557f2"
     },
     {
       "scenarioId": "c1_maya_hyuna_daniel_talchum_shortform",
@@ -2278,13 +2278,13 @@
       "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "공연 장면 뒤에 우리가 만든 짧은 동작을 붙이면 영상 리듬이 좋아질 것 같아요.",
       "speakerRole": "daniel",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "공연 장면 뒤에 우리가 만든 짧은 동작을 붙이면 영상 리듬이 좋아질 것 같아요.",
-      "cacheHashSha1": "db68d8b83d8c0b20eb6f3fe603815201e75e14fc",
-      "storagePath": "tts/v3/male/db68d8b83d8c0b20eb6f3fe603815201e75e14fc.mp3",
-      "bundledAssetPath": "assets/tts/v3/male/db68d8b83d8c0b20eb6f3fe603815201e75e14fc.mp3",
+      "cacheHashSha1": "7bc91ca6a6269d8f0cce380d6d58b02863ea914f",
+      "storagePath": "tts/v3/male/7bc91ca6a6269d8f0cce380d6d58b02863ea914f.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/7bc91ca6a6269d8f0cce380d6d58b02863ea914f.mp3",
       "bundled": true,
-      "bundledSha256": "6e95167a125e2c53175f397314691fc07f8c600995fba039b7917b552ab5e1be"
+      "bundledSha256": "0213588c59ec49676ebf41fad30c1344362532df1ce0cc17a301d0b5d92dd09d"
     },
     {
       "scenarioId": "c1_theme_park_date_next_time",
@@ -2306,13 +2306,13 @@
       "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "이번 캠페인 자료 준비 때문에 계약서 폴더 접근 권한이 필요합니다.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "이번 캠페인 자료 준비 때문에 계약서 폴더 접근 권한이 필요합니다.",
-      "cacheHashSha1": "ccf7816e6384288866b4701f42808c5fdaadbe30",
-      "storagePath": "tts/v3/female/ccf7816e6384288866b4701f42808c5fdaadbe30.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/ccf7816e6384288866b4701f42808c5fdaadbe30.mp3",
+      "cacheHashSha1": "21a1481b34afe3efc5cd0fcdeff6ed1f2ad7a389",
+      "storagePath": "tts/v3/female/21a1481b34afe3efc5cd0fcdeff6ed1f2ad7a389.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/21a1481b34afe3efc5cd0fcdeff6ed1f2ad7a389.mp3",
       "bundled": true,
-      "bundledSha256": "5ec21c439d0979fe18177493cadc452e3cb6bdcfd0b930f2621694e3379ef725"
+      "bundledSha256": "eedbb94152dcf99c96f19d1cad6d6a5dad187c7dc07ad1226582147f5978fcaf"
     },
     {
       "scenarioId": "c1_w10_clinical",
@@ -2326,7 +2326,7 @@
       "storagePath": "tts/v3/female/e9c440723c7347ff64ec81373b2b660bae62a951.mp3",
       "bundledAssetPath": "assets/tts/v3/female/e9c440723c7347ff64ec81373b2b660bae62a951.mp3",
       "bundled": true,
-      "bundledSha256": "8df4a430b980d178c6f51a873c39cc7053bf3107b33dbbdc0771a937b41b0854"
+      "bundledSha256": "3562bb4e906b92a0ea2f7a2960c444c5d3eb9366d0b4364e26695826ae8fa108"
     },
     {
       "scenarioId": "c1_w10_conflict_interest",
@@ -2340,7 +2340,7 @@
       "storagePath": "tts/v3/female/df31e9e365f206e1bedbc2b6e4863c6c76b61f14.mp3",
       "bundledAssetPath": "assets/tts/v3/female/df31e9e365f206e1bedbc2b6e4863c6c76b61f14.mp3",
       "bundled": true,
-      "bundledSha256": "3119bf6b50abcfb2c7bdb05958f00ee96615109df6b465f599a00abf95dd04dc"
+      "bundledSha256": "4d6ea215d25e7dfb22a14eed49b0c0e94a449b2fafc621cb0b9489855bf63b79"
     },
     {
       "scenarioId": "c1_w10_facework",
@@ -2348,13 +2348,13 @@
       "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "잠깐 시간 괜찮으면 보고서 하나만 같이 볼까요?",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "잠깐 시간 괜찮으면 보고서 하나만 같이 볼까요?",
-      "cacheHashSha1": "a851ef716adf9a40d0251ef4f7bbd7a6a97a777e",
-      "storagePath": "tts/v3/female/a851ef716adf9a40d0251ef4f7bbd7a6a97a777e.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/a851ef716adf9a40d0251ef4f7bbd7a6a97a777e.mp3",
+      "cacheHashSha1": "fda822b4029f335c5137ed6fbf5655b51bf109cf",
+      "storagePath": "tts/v3/female/fda822b4029f335c5137ed6fbf5655b51bf109cf.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/fda822b4029f335c5137ed6fbf5655b51bf109cf.mp3",
       "bundled": true,
-      "bundledSha256": "dae0e3d719d1dfe107cd18d3b7ce7fbc177d70e93e4c66c07bff80ff353209fa"
+      "bundledSha256": "55861ddf7f6549010e9ca0292209a8c2f766cb60d987864b961fde9675fde5bc"
     },
     {
       "scenarioId": "c1_w10_fandom",
@@ -2362,13 +2362,13 @@
       "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "이 영상 봤어? 사생활 부분까지 다 찍혀서 퍼졌더라.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "이 영상 봤어? 사생활 부분까지 다 찍혀서 퍼졌더라.",
-      "cacheHashSha1": "753eb8e189092253d28b0223541d13b645c0d03e",
-      "storagePath": "tts/v3/female/753eb8e189092253d28b0223541d13b645c0d03e.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/753eb8e189092253d28b0223541d13b645c0d03e.mp3",
+      "cacheHashSha1": "83c1d949f60919b9de3b061796bf6dab1941f26c",
+      "storagePath": "tts/v3/female/83c1d949f60919b9de3b061796bf6dab1941f26c.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/83c1d949f60919b9de3b061796bf6dab1941f26c.mp3",
       "bundled": true,
-      "bundledSha256": "c28bf5811b4fe014a7f07b00c9222ba9f6ca90732d689131ad54c33128e77399"
+      "bundledSha256": "a3659ef5e4765f656312191a3adfe9811946930890c20d9af1a7a3648e0e07f4"
     },
     {
       "scenarioId": "c1_w10_friends",
@@ -2376,13 +2376,13 @@
       "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "오랜만이다. 요즘 통 연락이 안 됐네.",
       "speakerRole": "hyuna",
-      "voice": "female",
+      "voice": "hyuna",
       "normalizedText": "오랜만이다. 요즘 통 연락이 안 됐네.",
-      "cacheHashSha1": "f345444e9824bfa51203961ead7bb891b6b0cbb5",
-      "storagePath": "tts/v3/female/f345444e9824bfa51203961ead7bb891b6b0cbb5.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/f345444e9824bfa51203961ead7bb891b6b0cbb5.mp3",
+      "cacheHashSha1": "d3745c7a350df3280c8d378a782138e0710fd6b5",
+      "storagePath": "tts/v3/female/d3745c7a350df3280c8d378a782138e0710fd6b5.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/d3745c7a350df3280c8d378a782138e0710fd6b5.mp3",
       "bundled": true,
-      "bundledSha256": "0ecea75bfe9cd4db83dd04d1be503d06464be5e56a8acb40a154bec1f6bf663b"
+      "bundledSha256": "d68e3307ecf9971923cb0d416e37fcecf28444608edea673782d91088e54fe0b"
     },
     {
       "scenarioId": "c1_w10_labor",
@@ -2394,9 +2394,9 @@
       "normalizedText": "이번 평가는 실적표에 나온 숫자를 기준으로 하려고 합니다.",
       "cacheHashSha1": "ef7e513ce07baeed8f65da6e8f2780a791fd10a9",
       "storagePath": "tts/v3/male/ef7e513ce07baeed8f65da6e8f2780a791fd10a9.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/ef7e513ce07baeed8f65da6e8f2780a791fd10a9.mp3",
+      "bundled": true,
+      "bundledSha256": "2700849581298f36e73656504527c800831b3a2e4fbfae95317fc9bef0759aae"
     },
     {
       "scenarioId": "c1_w10_methodology",
@@ -2410,7 +2410,7 @@
       "storagePath": "tts/v3/female/d69e063e4d3705ca1736651496d2de6bff6a816d.mp3",
       "bundledAssetPath": "assets/tts/v3/female/d69e063e4d3705ca1736651496d2de6bff6a816d.mp3",
       "bundled": true,
-      "bundledSha256": "5545826a6d8936af498e923806f1d9af7e08a26212ffc0bac3d535f21151f35e"
+      "bundledSha256": "18afa4146c1d2805fd769895eaf6b195565d2f3b1b9f1d04916d20c8e55c804b"
     },
     {
       "scenarioId": "c1_w10_uncertainty",
@@ -2424,7 +2424,7 @@
       "storagePath": "tts/v3/male/298cf8899ce277448ff62f12b89ff2e444306ca8.mp3",
       "bundledAssetPath": "assets/tts/v3/male/298cf8899ce277448ff62f12b89ff2e444306ca8.mp3",
       "bundled": true,
-      "bundledSha256": "b31ef832874241a97bee3dd2d0d1e18bee42f74ca3eaea7cd323d7fe7c82d5a3"
+      "bundledSha256": "e53b8d5d5680916fb326ac39406346313779307a2b129b2932f35a1deb25e4f5"
     },
     {
       "scenarioId": "deepfake_verification",
@@ -2436,9 +2436,9 @@
       "normalizedText": "영상이 이미 엄청 퍼졌으니까, 발언 내용 위주로 기사 내죠.",
       "cacheHashSha1": "75b8666bca4844a9627d6d10e67d6890e31a36df",
       "storagePath": "tts/v3/female/75b8666bca4844a9627d6d10e67d6890e31a36df.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/female/75b8666bca4844a9627d6d10e67d6890e31a36df.mp3",
+      "bundled": true,
+      "bundledSha256": "c2afed38b83b7083edc7071684ffb9567e636c96aaf5827df8946c3459e83afb"
     },
     {
       "scenarioId": "delivery_rider_safety_tradeoff",
@@ -2450,9 +2450,9 @@
       "normalizedText": "‘빠른 배달’ 배지 덕분에 고객이 가게를 빨리 고르고, 주문도 늘었습니다.",
       "cacheHashSha1": "a4e1629608a930d13b0d7c83e4732506142a0f38",
       "storagePath": "tts/v3/male/a4e1629608a930d13b0d7c83e4732506142a0f38.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/a4e1629608a930d13b0d7c83e4732506142a0f38.mp3",
+      "bundled": true,
+      "bundledSha256": "c73f47074b485f366b49d93c8a9bbbd46209f5851181795bf508896411a8d585"
     },
     {
       "scenarioId": "fan_translation_credit",
@@ -2466,7 +2466,7 @@
       "storagePath": "tts/v3/female/7927e8722843f7c3e498b6c4a4a0670ffe3febb2.mp3",
       "bundledAssetPath": "assets/tts/v3/female/7927e8722843f7c3e498b6c4a4a0670ffe3febb2.mp3",
       "bundled": true,
-      "bundledSha256": "f18c747a3d3ea1991343b7a570f591c8875151f166f4749d98d6c70906baf1b0"
+      "bundledSha256": "3d01b8222b8af0c9baf9cb717989a2408bff5d5ef90afc9f8bb35acee9af803c"
     },
     {
       "scenarioId": "gentrification_storefront",
@@ -2478,9 +2478,9 @@
       "normalizedText": "홍보를 시작한 뒤로 방문객도, 카드 매출도 다 늘었습니다.",
       "cacheHashSha1": "a83e94426a37739e6e7cd43685a8ef0ec6dfaa04",
       "storagePath": "tts/v3/male/a83e94426a37739e6e7cd43685a8ef0ec6dfaa04.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/a83e94426a37739e6e7cd43685a8ef0ec6dfaa04.mp3",
+      "bundled": true,
+      "bundledSha256": "45e4a7a4fe24b710786a9ae6afb6cf32453021d682990943169d8185e09ef833"
     },
     {
       "scenarioId": "heatwave_shelter_access",
@@ -2492,9 +2492,9 @@
       "normalizedText": "저희 구는 기준보다 무더위 쉼터를 더 많이 운영하고 있습니다.",
       "cacheHashSha1": "c0e42b938ddc25a06186b4c88e58c16b5aec7c98",
       "storagePath": "tts/v3/male/c0e42b938ddc25a06186b4c88e58c16b5aec7c98.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/c0e42b938ddc25a06186b4c88e58c16b5aec7c98.mp3",
+      "bundled": true,
+      "bundledSha256": "7f268f712300f720f7467fc44b7abe2b434e431a833b248c41c53edc0277b899"
     },
     {
       "scenarioId": "kiosk_generation_access",
@@ -2506,9 +2506,9 @@
       "normalizedText": "키오스크로 바꾼 뒤에 평균 대기 시간이 2분 줄었습니다.",
       "cacheHashSha1": "26b5be583645d7c130a5de87a7397c51fe0580d8",
       "storagePath": "tts/v3/male/26b5be583645d7c130a5de87a7397c51fe0580d8.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/26b5be583645d7c130a5de87a7397c51fe0580d8.mp3",
+      "bundled": true,
+      "bundledSha256": "47f10a737d67813dbc3cdfd20e002b575959e8329feeef2bbe3c3d9c33994c62"
     },
     {
       "scenarioId": "museum_label_multiple_views",
@@ -2520,9 +2520,9 @@
       "normalizedText": "설명문은 짧아야 해서, 이 도구가 생활을 편리하게 했다는 점만 남겼습니다.",
       "cacheHashSha1": "5c33c429d84e94974a4d705c9e9f03e1273bd606",
       "storagePath": "tts/v3/male/5c33c429d84e94974a4d705c9e9f03e1273bd606.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/5c33c429d84e94974a4d705c9e9f03e1273bd606.mp3",
+      "bundled": true,
+      "bundledSha256": "14946c4775077fea84cf2ab30306a12b74dbb2695b3842e4665df32aacb5a341"
     },
     {
       "scenarioId": "nightlife_noise_balance",
@@ -2534,9 +2534,9 @@
       "normalizedText": "야간 영업을 시작하고 매출도 일자리도 늘어서, 영업시간을 줄이기는 어렵습니다.",
       "cacheHashSha1": "e033df4c9f129b0bdefa71be84a26bbd65dc074d",
       "storagePath": "tts/v3/male/e033df4c9f129b0bdefa71be84a26bbd65dc074d.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/e033df4c9f129b0bdefa71be84a26bbd65dc074d.mp3",
+      "bundled": true,
+      "bundledSha256": "06c00fc69bccd8a7e4372d5773d636987d31a3d027933fd5913fa3a8e2d048ff"
     },
     {
       "scenarioId": "platform_moderation_appeal",
@@ -2550,7 +2550,7 @@
       "storagePath": "tts/v3/male/2174b8b39c335183650ba2b1aeb503bf69a1eb78.mp3",
       "bundledAssetPath": "assets/tts/v3/male/2174b8b39c335183650ba2b1aeb503bf69a1eb78.mp3",
       "bundled": true,
-      "bundledSha256": "5f64269b0a7714c1265c27b33f7fc45ce3a7602f884f138759f93f170d8fb10a"
+      "bundledSha256": "8267dd779dc8c3124634ebd43acace0dffc062d896f59a3e752ecebd204a0a15"
     },
     {
       "scenarioId": "public_consultation_access",
@@ -2562,9 +2562,9 @@
       "normalizedText": "설문 응답이 천 건을 넘었으니까 참여는 충분했다고 봅니다.",
       "cacheHashSha1": "54befc49f8e0913a97f11c9d809592b1c1f9f34e",
       "storagePath": "tts/v3/male/54befc49f8e0913a97f11c9d809592b1c1f9f34e.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/54befc49f8e0913a97f11c9d809592b1c1f9f34e.mp3",
+      "bundled": true,
+      "bundledSha256": "22fce10968d814ce967c17da4a963d2ca55d48ab5a495291569b1f4da33c009a"
     },
     {
       "scenarioId": "research_limits_presentation",
@@ -2578,7 +2578,7 @@
       "storagePath": "tts/v3/female/e8ea832ad5c977218c3c1e494ea0442a49644d69.mp3",
       "bundledAssetPath": "assets/tts/v3/female/e8ea832ad5c977218c3c1e494ea0442a49644d69.mp3",
       "bundled": true,
-      "bundledSha256": "0d3219f10f0562d1245f4f7045a4681653381041ebb2b4523957ebbf04c6a3bf"
+      "bundledSha256": "e89289d22f824062b8c3c9f6636586f352cc66cf6ce44ef86c85ae02f1ce2a1b"
     },
     {
       "scenarioId": "school_phone_rule",
@@ -2592,7 +2592,7 @@
       "storagePath": "tts/v3/male/31b8dd0b7a8384aed5302ec5d5cae0d54f9e5808.mp3",
       "bundledAssetPath": "assets/tts/v3/male/31b8dd0b7a8384aed5302ec5d5cae0d54f9e5808.mp3",
       "bundled": true,
-      "bundledSha256": "54abb19a3ba2ccf97d6774793732ff594bee55aab9c043b05fbd1febe3695470"
+      "bundledSha256": "2a618517caedeb808ad2aac70358191fc9b848b1f276ea7e6d8fcb9d299a0a89"
     },
     {
       "scenarioId": "tradition_reinterpreted_stage",
@@ -2600,13 +2600,13 @@
       "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "젊은 관객에게 닿으려면 도입부를 줄이고 후렴을 더 강하게 만들면 어떨까요?",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "maya",
       "normalizedText": "젊은 관객에게 닿으려면 도입부를 줄이고 후렴을 더 강하게 만들면 어떨까요?",
-      "cacheHashSha1": "380b76c0061d4b4fa4ec1b42eeb1de7c4db2d861",
-      "storagePath": "tts/v3/female/380b76c0061d4b4fa4ec1b42eeb1de7c4db2d861.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/380b76c0061d4b4fa4ec1b42eeb1de7c4db2d861.mp3",
+      "cacheHashSha1": "865de21635505aec7e42646cd97e7371b2752122",
+      "storagePath": "tts/v3/female/865de21635505aec7e42646cd97e7371b2752122.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/865de21635505aec7e42646cd97e7371b2752122.mp3",
       "bundled": true,
-      "bundledSha256": "115807c19b55c72dded899dc5bc7e2e80760924cc989a84d7b03f172082d8d46"
+      "bundledSha256": "0e97f076c675b9061c9e4cfa024a50d3f8fb8a5cd2f680c1fcaffc4b05db1d30"
     },
     {
       "scenarioId": "training_data_copyright",
@@ -2620,7 +2620,7 @@
       "storagePath": "tts/v3/male/65fcb2a4171fa77a525bc09229b0c5a578977a24.mp3",
       "bundledAssetPath": "assets/tts/v3/male/65fcb2a4171fa77a525bc09229b0c5a578977a24.mp3",
       "bundled": true,
-      "bundledSha256": "e577bdb08fa54ace1414602d9a40edc3d2a51e1ab9c095440fd1e6a8ca05d66b"
+      "bundledSha256": "aed7d122cbf8b4ffdfb6aff0571ff0cba9f3a5a72360cf7cd418c5a1db591ac8"
     },
     {
       "scenarioId": "workload_allocation_hidden_labor",
@@ -2628,13 +2628,13 @@
       "sourceSha256": "e2b8e89d38aaad12521c57804318a38aadfd9294ca7f912b28984d6a320bc4df",
       "firstDialogKo": "업무표를 보면 세 사람이 맡은 결과물 수는 거의 같네요.",
       "speakerRole": "andrea",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "업무표를 보면 세 사람이 맡은 결과물 수는 거의 같네요.",
-      "cacheHashSha1": "217ca29d480fde77ab3ab1fd08d57c32d9d789ef",
-      "storagePath": "tts/v3/female/217ca29d480fde77ab3ab1fd08d57c32d9d789ef.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "67f3559d91e187d5511b01986665c93f718f1d07",
+      "storagePath": "tts/v3/female/67f3559d91e187d5511b01986665c93f718f1d07.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/67f3559d91e187d5511b01986665c93f718f1d07.mp3",
+      "bundled": true,
+      "bundledSha256": "29e16455586fc6032e4799a0747d3c8dc890256e934ffb134d1cf7bf901bd992"
     },
     {
       "scenarioId": "youth_housing_plain_language",
@@ -2646,9 +2646,9 @@
       "normalizedText": "조건을 빼면 안내가 부정확해질 수 있어서, 원문 그대로 두는 게 맞습니다.",
       "cacheHashSha1": "1e5758f822faeb5952806af95610262932e664b2",
       "storagePath": "tts/v3/male/1e5758f822faeb5952806af95610262932e664b2.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/1e5758f822faeb5952806af95610262932e664b2.mp3",
+      "bundled": true,
+      "bundledSha256": "261cbb46b0960f8809b91be5c36646a683f54a0d8dff55f36949a43ccb08996e"
     },
     {
       "scenarioId": "ai_hiring_appeal",
@@ -2660,9 +2660,9 @@
       "normalizedText": "영상 업로드 오류가 있었는데, 결과에는 점수만 나오고 아무 설명도 없었습니다.",
       "cacheHashSha1": "0adb425b698b79fffb3bca4135e7984984b4050c",
       "storagePath": "tts/v3/male/0adb425b698b79fffb3bca4135e7984984b4050c.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/0adb425b698b79fffb3bca4135e7984984b4050c.mp3",
+      "bundled": true,
+      "bundledSha256": "778869081ef3bd445f252f7cad63543762f2e789e0fa6ace6192a3ef4efb295f"
     },
     {
       "scenarioId": "automated_benefit_denial",
@@ -2676,7 +2676,7 @@
       "storagePath": "tts/v3/male/a8e9666a44f50a8937585b6692244d7ebc30bdd3.mp3",
       "bundledAssetPath": "assets/tts/v3/male/a8e9666a44f50a8937585b6692244d7ebc30bdd3.mp3",
       "bundled": true,
-      "bundledSha256": "e37aad731f7ea70955e49a691933f33fec4621760434aa7ccb77e05d8eec538a"
+      "bundledSha256": "374f5fac735bbca583fc19d063effbb5f7e7e4950e1036fc48d14f6e6e6943b7"
     },
     {
       "scenarioId": "autonomous_delivery_liability",
@@ -2690,7 +2690,7 @@
       "storagePath": "tts/v3/male/5af2bddd116ddc2a26312f6416c8c96433e3f0ad.mp3",
       "bundledAssetPath": "assets/tts/v3/male/5af2bddd116ddc2a26312f6416c8c96433e3f0ad.mp3",
       "bundled": true,
-      "bundledSha256": "f1639440f5a3145d75b65ce3fcd628b393c25a0bc6d1e35fa2d926095e0699a9"
+      "bundledSha256": "e34f601e8e6a61bda8c42aad2ab0432f39aa8a61f5ba21754fb7d780b70eb1a2"
     },
     {
       "scenarioId": "c2_public_redress_briefing_2026",
@@ -2698,13 +2698,13 @@
       "sourceSha256": "8232ff1daec59467df17cd46b5b4c35a5f4f67bd34caaf0ad0224514f4deacc0",
       "firstDialogKo": "지금부터 자동 결과에 이의를 제기하는 절차를 설명드리겠습니다. 질문은 한 번에 하나씩 받겠습니다.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "andrea",
       "normalizedText": "지금부터 자동 결과에 이의를 제기하는 절차를 설명드리겠습니다. 질문은 한 번에 하나씩 받겠습니다.",
-      "cacheHashSha1": "5d1e7c155b406c5b85cb8c662800d7d79778cdee",
-      "storagePath": "tts/v3/female/5d1e7c155b406c5b85cb8c662800d7d79778cdee.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/5d1e7c155b406c5b85cb8c662800d7d79778cdee.mp3",
+      "cacheHashSha1": "27aa92faa6d5663e7e80878eea16978ab515de60",
+      "storagePath": "tts/v3/female/27aa92faa6d5663e7e80878eea16978ab515de60.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/27aa92faa6d5663e7e80878eea16978ab515de60.mp3",
       "bundled": true,
-      "bundledSha256": "28104ea8afa06ad9033a85047beb8f91e9d528c2bbe60c1a84933191cee7634e"
+      "bundledSha256": "f65d245f020acb6e2512d2c67e96da3c28841005dfecc1612b982541860dfb30"
     },
     {
       "scenarioId": "c2_theme_park_date_reflection",
@@ -2726,13 +2726,13 @@
       "sourceSha256": "8232ff1daec59467df17cd46b5b4c35a5f4f67bd34caaf0ad0224514f4deacc0",
       "firstDialogKo": "관람객 설문을 보면 절반이 작품 의도를 전혀 다르게 이해하고 있습니다.",
       "speakerRole": "lena",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "관람객 설문을 보면 절반이 작품 의도를 전혀 다르게 이해하고 있습니다.",
-      "cacheHashSha1": "731fddeffee499e657a1104363dc1d8997a8fc83",
-      "storagePath": "tts/v3/female/731fddeffee499e657a1104363dc1d8997a8fc83.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/731fddeffee499e657a1104363dc1d8997a8fc83.mp3",
+      "cacheHashSha1": "73efe10adbab8b403cc625ab11a2964e32072aad",
+      "storagePath": "tts/v3/female/73efe10adbab8b403cc625ab11a2964e32072aad.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/73efe10adbab8b403cc625ab11a2964e32072aad.mp3",
       "bundled": true,
-      "bundledSha256": "cf38817cdf0c58d6698b050a623252a415b7709f59720878b16eb5ecc72e34f1"
+      "bundledSha256": "0523fd482692f7ddaa6ac7b49273e84fd453743fb646d69b4923ebe35892846a"
     },
     {
       "scenarioId": "c2_w10_fandom",
@@ -2740,13 +2740,13 @@
       "sourceSha256": "8232ff1daec59467df17cd46b5b4c35a5f4f67bd34caaf0ad0224514f4deacc0",
       "firstDialogKo": "제 2차 창작물을 거의 그대로 가져가 편집해서 유료로 판매한 계정을 신고했는데 아직 조치가 없어요.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "lena",
       "normalizedText": "제 2차 창작물을 거의 그대로 가져가 편집해서 유료로 판매한 계정을 신고했는데 아직 조치가 없어요.",
-      "cacheHashSha1": "832ef794a42840601b51f3104a610a5eb6c3c6f3",
-      "storagePath": "tts/v3/female/832ef794a42840601b51f3104a610a5eb6c3c6f3.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/832ef794a42840601b51f3104a610a5eb6c3c6f3.mp3",
+      "cacheHashSha1": "8d403aff7cdaff2481bed5c7352b168356811907",
+      "storagePath": "tts/v3/female/8d403aff7cdaff2481bed5c7352b168356811907.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/8d403aff7cdaff2481bed5c7352b168356811907.mp3",
       "bundled": true,
-      "bundledSha256": "0554199a99c288411938b54a35e458511166600e86ce54efe038316501b1b99f"
+      "bundledSha256": "8e1057b71c6fec7b46ae0f25a049ba9c80df08828038e8b5dacdc73080772dfa"
     },
     {
       "scenarioId": "c2_w10_friends",
@@ -2754,13 +2754,13 @@
       "sourceSha256": "8232ff1daec59467df17cd46b5b4c35a5f4f67bd34caaf0ad0224514f4deacc0",
       "firstDialogKo": "요즘 네가 좀 지쳐 보여서, 우리 이 얘기 한번 제대로 해야 할 것 같아.",
       "speakerRole": "user",
-      "voice": "female",
+      "voice": "hyuna",
       "normalizedText": "요즘 네가 좀 지쳐 보여서, 우리 이 얘기 한번 제대로 해야 할 것 같아.",
-      "cacheHashSha1": "480ae8a87baa4558b2878d0cb82421d10cddaea8",
-      "storagePath": "tts/v3/female/480ae8a87baa4558b2878d0cb82421d10cddaea8.mp3",
-      "bundledAssetPath": "assets/tts/v3/female/480ae8a87baa4558b2878d0cb82421d10cddaea8.mp3",
+      "cacheHashSha1": "65d83449bb2f8d825477e60763dcf80e55ec3fd8",
+      "storagePath": "tts/v3/female/65d83449bb2f8d825477e60763dcf80e55ec3fd8.mp3",
+      "bundledAssetPath": "assets/tts/v3/female/65d83449bb2f8d825477e60763dcf80e55ec3fd8.mp3",
       "bundled": true,
-      "bundledSha256": "9ba27e55892e124ff7feff55b4b138b431aa2b55c640f0a85e8dd5209acb5e32"
+      "bundledSha256": "540ef2de6156553bca7369e458b47430d77de5f526c4da9552cc5a4eaf812aa0"
     },
     {
       "scenarioId": "c2_w10_history",
@@ -2788,7 +2788,7 @@
       "storagePath": "tts/v3/female/745f29fe98e9c3d9b316d2b0fe4c4cf3c3ee2329.mp3",
       "bundledAssetPath": "assets/tts/v3/female/745f29fe98e9c3d9b316d2b0fe4c4cf3c3ee2329.mp3",
       "bundled": true,
-      "bundledSha256": "cfabd3c47dc9d069af5883969657f16f727539021f4c487e4a1d9a4e6ba34ba5"
+      "bundledSha256": "d9872bf4bfa035a86ffb22917bba60a565bc7d7559883d2ada7133afa0b1c54f"
     },
     {
       "scenarioId": "c2_w10_jurisdiction",
@@ -2802,7 +2802,7 @@
       "storagePath": "tts/v3/female/4f163e4efc16841c6e67b798670019d40a6c06f6.mp3",
       "bundledAssetPath": "assets/tts/v3/female/4f163e4efc16841c6e67b798670019d40a6c06f6.mp3",
       "bundled": true,
-      "bundledSha256": "33259479049250164fdb96058a4be7355e68417938b9afe207c8d586de59c2b1"
+      "bundledSha256": "a11fa03f670a905a22492d358b3c7f968bcb8dfa275b1ee8e8fb6586bc2c4028"
     },
     {
       "scenarioId": "c2_w10_limitation",
@@ -2830,7 +2830,7 @@
       "storagePath": "tts/v3/male/8f41b8e8d41fc38704fd94b7f262222175c21b4c.mp3",
       "bundledAssetPath": "assets/tts/v3/male/8f41b8e8d41fc38704fd94b7f262222175c21b4c.mp3",
       "bundled": true,
-      "bundledSha256": "8e2c41792fc33c66bf4432e66831b83a3ea2d7df9ba7f44e14b744805f45c339"
+      "bundledSha256": "9fe14f1498a42649de6b6003a563dee36924a7aae0a45d4631bcebf59f023b4b"
     },
     {
       "scenarioId": "c2_w10_record",
@@ -2844,7 +2844,7 @@
       "storagePath": "tts/v3/male/cf55f63c03f3b33a8c928cd5bb3da8113b74dda8.mp3",
       "bundledAssetPath": "assets/tts/v3/male/cf55f63c03f3b33a8c928cd5bb3da8113b74dda8.mp3",
       "bundled": true,
-      "bundledSha256": "5658fb568e2e8599c15350b9737c171f4f4804ea29346cca29008c20107bd1e8"
+      "bundledSha256": "01a1824e347d78ca38521598090c915e871cd081aa9404afa25e86283143248b"
     },
     {
       "scenarioId": "causal_claim_headline",
@@ -2858,7 +2858,7 @@
       "storagePath": "tts/v3/female/e28a54ac59ad675163b42e4553fbfbe39e11b0c9.mp3",
       "bundledAssetPath": "assets/tts/v3/female/e28a54ac59ad675163b42e4553fbfbe39e11b0c9.mp3",
       "bundled": true,
-      "bundledSha256": "932540ba177a46fe93bfe30412846ba2c8118934fbc5dad2aaa389bc9a670473"
+      "bundledSha256": "968518f347fb4c8897ff6b4fe3d710a16a044136115bd203142d8924b5493436"
     },
     {
       "scenarioId": "central_local_disaster_responsibility",
@@ -2872,7 +2872,7 @@
       "storagePath": "tts/v3/male/eec467bb5e23858bfc992eb7eb4118aeb85f95d8.mp3",
       "bundledAssetPath": "assets/tts/v3/male/eec467bb5e23858bfc992eb7eb4118aeb85f95d8.mp3",
       "bundled": true,
-      "bundledSha256": "1a64b936a246b4ead44a0c332fa5c365896d59de541deec10f4d2ac96504b6cf"
+      "bundledSha256": "5253116657797b669cb3a7208e03976e6765e3b3a6b3d180571a3eae49de0ec0"
     },
     {
       "scenarioId": "climate_model_local_decision",
@@ -2886,7 +2886,7 @@
       "storagePath": "tts/v3/male/8e4adf074a14a997d1f90d1f4b624ed310c583cf.mp3",
       "bundledAssetPath": "assets/tts/v3/male/8e4adf074a14a997d1f90d1f4b624ed310c583cf.mp3",
       "bundled": true,
-      "bundledSha256": "052dbc95f78f23f2413cdec6d53e4a9551c51cd55f33e21f079d9ee13a58faac"
+      "bundledSha256": "0f98c5b141e43e9eb19745d04dab10379b062dfa1b4ffd2dd08878c30806d44c"
     },
     {
       "scenarioId": "diaspora_name_identity",
@@ -2900,7 +2900,7 @@
       "storagePath": "tts/v3/male/315e2dcef9f905a27dd0bd41fb7a4355791c6de8.mp3",
       "bundledAssetPath": "assets/tts/v3/male/315e2dcef9f905a27dd0bd41fb7a4355791c6de8.mp3",
       "bundled": true,
-      "bundledSha256": "1825abd5d77e31a8ca4d15082e19a5e294c19af7bc709a0f7e73aa3d510b2ab3"
+      "bundledSha256": "fd8ab5db0dffe2b25bea8e28fbbc83fa2ce609809b46f04fcd3341c76251aefb"
     },
     {
       "scenarioId": "emergency_price_controls",
@@ -2914,7 +2914,7 @@
       "storagePath": "tts/v3/male/dda193fd037e8baf1c12124c878a760d0111dd4a.mp3",
       "bundledAssetPath": "assets/tts/v3/male/dda193fd037e8baf1c12124c878a760d0111dd4a.mp3",
       "bundled": true,
-      "bundledSha256": "0d01041fd8b48d47c5a5ae6be7fe6729bc600f906866f736a17650941fb44612"
+      "bundledSha256": "9adc43889b0d7c9789699a33ad1ce26c3aecac27233cfbb92eb32753bb47d915"
     },
     {
       "scenarioId": "fact_check_label_power",
@@ -2926,9 +2926,9 @@
       "normalizedText": "숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 명확합니다.",
       "cacheHashSha1": "913dd5a6e57d84abfb2ff60f631ac1a5c0440370",
       "storagePath": "tts/v3/male/913dd5a6e57d84abfb2ff60f631ac1a5c0440370.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/913dd5a6e57d84abfb2ff60f631ac1a5c0440370.mp3",
+      "bundled": true,
+      "bundledSha256": "01fe23e6753cc1fa6837ffca86a00df5b451ce7e0e9d9002efce6437e1fab7c7"
     },
     {
       "scenarioId": "family_memory_conflict",
@@ -2950,13 +2950,13 @@
       "sourceSha256": "8232ff1daec59467df17cd46b5b4c35a5f4f67bd34caaf0ad0224514f4deacc0",
       "firstDialogKo": "영상 덕분에 가게 매출이 늘었다는 연락을 받아서 처음에는 좋은 일이라고만 생각했습니다.",
       "speakerRole": "user",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "영상 덕분에 가게 매출이 늘었다는 연락을 받아서 처음에는 좋은 일이라고만 생각했습니다.",
-      "cacheHashSha1": "22b94f270c97a54b2897d3921f6bf185f10edb08",
-      "storagePath": "tts/v3/male/22b94f270c97a54b2897d3921f6bf185f10edb08.mp3",
-      "bundledAssetPath": "assets/tts/v3/male/22b94f270c97a54b2897d3921f6bf185f10edb08.mp3",
+      "cacheHashSha1": "d335e68cebaa1ac9abab292db9e24aba7382c916",
+      "storagePath": "tts/v3/male/d335e68cebaa1ac9abab292db9e24aba7382c916.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/d335e68cebaa1ac9abab292db9e24aba7382c916.mp3",
       "bundled": true,
-      "bundledSha256": "26afe759ecb9f62b1bd9a22266293b1581b0ff6328be4478886df579a8aaf2b4"
+      "bundledSha256": "0608fda67b10117e0ade86ba93d666e5d9b5fe3c33d4e435df47119276c40f51"
     },
     {
       "scenarioId": "housing_tax_intergenerational",
@@ -2970,7 +2970,7 @@
       "storagePath": "tts/v3/female/536ed3c9d63eefe824b4a102e4af0891b3627cb8.mp3",
       "bundledAssetPath": "assets/tts/v3/female/536ed3c9d63eefe824b4a102e4af0891b3627cb8.mp3",
       "bundled": true,
-      "bundledSha256": "9d0e40650051b268a8d5ac57ab10b12e7eb3ea9852d358fe8cf5e87eead4ae88"
+      "bundledSha256": "bd08279f705f4c8103160992076e14ea04bf9bdf4b1943cc8b1e28ded4cee78c"
     },
     {
       "scenarioId": "medical_uncertainty_consent",
@@ -2984,7 +2984,7 @@
       "storagePath": "tts/v3/female/410906e8bd01e68862d4e83c5598f49664d5499d.mp3",
       "bundledAssetPath": "assets/tts/v3/female/410906e8bd01e68862d4e83c5598f49664d5499d.mp3",
       "bundled": true,
-      "bundledSha256": "1c81bbe16575cc4e1a589533bbaf0354c6ff57838a5f3792b1186541c8bf3fc1"
+      "bundledSha256": "9813b519be4ff26c3918fe65691396f8bc122305422818bb09f818384b1a59ea"
     },
     {
       "scenarioId": "passive_voice_accountability",
@@ -2998,7 +2998,7 @@
       "storagePath": "tts/v3/male/defc488f1a7087f55e836b71edbbfff769781170.mp3",
       "bundledAssetPath": "assets/tts/v3/male/defc488f1a7087f55e836b71edbbfff769781170.mp3",
       "bundled": true,
-      "bundledSha256": "ecc400f96bd671f82c50f3b23e2fe77dc21605b870da56e0c5f3210b89c16249"
+      "bundledSha256": "74142bd6b620e171881eb236df55a4a3c16144d1e6783de7c5dfab7711c84894"
     },
     {
       "scenarioId": "poll_question_framing",
@@ -3012,7 +3012,7 @@
       "storagePath": "tts/v3/female/19ff9377c35103ca4c5fe93430adbc765fac6a57.mp3",
       "bundledAssetPath": "assets/tts/v3/female/19ff9377c35103ca4c5fe93430adbc765fac6a57.mp3",
       "bundled": true,
-      "bundledSha256": "b4d6150c957c5c6684075a1467a2ce3f607084453dcbfd2a20555401c38be9a6"
+      "bundledSha256": "c04ae45a6f0f32e67be226cd5d10657a8ee03da52e65ec63a27b9925b948303d"
     },
     {
       "scenarioId": "protest_order_and_rights",
@@ -3026,7 +3026,7 @@
       "storagePath": "tts/v3/male/71ec8a9f16a9cd1adefc5ac7cc294efe2c14cf89.mp3",
       "bundledAssetPath": "assets/tts/v3/male/71ec8a9f16a9cd1adefc5ac7cc294efe2c14cf89.mp3",
       "bundled": true,
-      "bundledSha256": "3dc00a3caf3925de1f8dd8522263b69d950749c536b6ece132c001a03edf7412"
+      "bundledSha256": "82751a973660b3d31d20fe08ab59e7de9ddccf9ec31d93169dc595ba896e3a95"
     },
     {
       "scenarioId": "relationship_story_reframing",
@@ -3052,9 +3052,9 @@
       "normalizedText": "같은 절차로 했는데 효과가 안 나왔으니, 원 연구가 틀렸다고 발표해야 합니다.",
       "cacheHashSha1": "6ddf0f6aa42a1918e2d04765525b5fe2f56a0ab5",
       "storagePath": "tts/v3/female/6ddf0f6aa42a1918e2d04765525b5fe2f56a0ab5.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/female/6ddf0f6aa42a1918e2d04765525b5fe2f56a0ab5.mp3",
+      "bundled": true,
+      "bundledSha256": "ed1b963946dd54f360a10bd424e835ceb5fd4e6077d5895ef7ab644025092453"
     },
     {
       "scenarioId": "we_translation_identity",
@@ -3062,13 +3062,13 @@
       "sourceSha256": "8232ff1daec59467df17cd46b5b4c35a5f4f67bd34caaf0ad0224514f4deacc0",
       "firstDialogKo": "영어 자막에서는 ‘우리’를 계속 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?",
       "speakerRole": "daniel",
-      "voice": "male",
+      "voice": "daniel",
       "normalizedText": "영어 자막에서는 ‘우리’를 계속 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?",
-      "cacheHashSha1": "d3a23cd4674fea950f8b18dffa35243a038ae28c",
-      "storagePath": "tts/v3/male/d3a23cd4674fea950f8b18dffa35243a038ae28c.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "cacheHashSha1": "a390c2f5dcdb98ffaa49432732c3cb15136acad2",
+      "storagePath": "tts/v3/male/a390c2f5dcdb98ffaa49432732c3cb15136acad2.mp3",
+      "bundledAssetPath": "assets/tts/v3/male/a390c2f5dcdb98ffaa49432732c3cb15136acad2.mp3",
+      "bundled": true,
+      "bundledSha256": "7ea961ae7f0d5ae906ad83c6b26f2ae0ed2ecb4c4826401ff7f1dc1ea07501f2"
     },
     {
       "scenarioId": "welfare_fraud_presumption",
@@ -3082,7 +3082,7 @@
       "storagePath": "tts/v3/male/df0a1f6d8076bc887ee40e5b2eb80c2bfc3c4b2e.mp3",
       "bundledAssetPath": "assets/tts/v3/male/df0a1f6d8076bc887ee40e5b2eb80c2bfc3c4b2e.mp3",
       "bundled": true,
-      "bundledSha256": "865b3ac4a08bb4f98d481c57044f92615910078b675fb9d1babc309e3ba4f938"
+      "bundledSha256": "7d4b4a5187541c0c0408ae6f8e58886a1c8c641876cbe19f8ee7012ee9fc500a"
     }
   ]
 }

@@ -156,8 +156,27 @@ def gcloud_argv(*args):
     return [executable, *args]
 
 
+# Characters recorded in their own voice, with the Storage folder they live in.
+# Keep in sync with lib/services/tts_cast_voices.dart and elevenlabs_tts.CAST.
+CAST_VOICES = {
+    "maya": "female",
+    "hyuna": "female",
+    "andrea": "female",
+    "lena": "female",
+    "daniel": "male",
+    "minho": "male",
+    "dongsun": "female",
+    "byeongcheol": "male",
+}
+
+
 def normalize_voice(voice):
     return "male" if voice == "male" else "female"
+
+
+def voice_folder(voice):
+    """Storage folder of a voice. Characters share the female/male folders."""
+    return CAST_VOICES.get(voice) or normalize_voice(voice)
 
 
 def auto_voice(text):
@@ -170,15 +189,13 @@ def auto_voice(text):
 
 
 def cache_relative_path(voice, text):
-    voice_key = normalize_voice(voice)
-    normalized_text = str(text).strip()
-    digest = cache_sha1(voice_key, normalized_text)
-    return f"tts/{TTS_CACHE_REVISION}/{voice_key}/{digest}.mp3"
+    digest = cache_sha1(voice, text)
+    return f"tts/{TTS_CACHE_REVISION}/{voice_folder(voice)}/{digest}.mp3"
 
 
 def cache_sha1(voice, text):
     """Return the Dart/Cloud Function cache hash for one normalized request."""
-    voice_key = normalize_voice(voice)
+    voice_key = voice if voice in CAST_VOICES else normalize_voice(voice)
     normalized_text = str(text).strip()
     return hashlib.sha1(
         f"{voice_key}|{normalized_text}".encode("utf-8")
@@ -377,7 +394,7 @@ def build_first_line_manifest(project_root=ROOT):
             if speaker == "user"
             else speaker
         )
-        voice = character_voices.get(
+        voice = resolved if resolved in CAST_VOICES else character_voices.get(
             resolved,
             "female" if speaker == "user" else "male",
         )
@@ -385,7 +402,7 @@ def build_first_line_manifest(project_root=ROOT):
         storage_path = cache_relative_path(voice, normalized_text)
         bundled_path, bundled_sha256 = _bundled_first_line(
             root,
-            voice,
+            voice_folder(voice),
             digest,
             storage_path,
         )
@@ -624,7 +641,7 @@ def download_first_line_bundle(manifest_items, project_root=ROOT, chunk_size=50)
 
     by_voice = {}
     for item in unique_items:
-        by_voice.setdefault(item["voice"], []).append(item)
+        by_voice.setdefault(voice_folder(item["voice"]), []).append(item)
 
     downloaded = []
     for voice, voice_items in by_voice.items():
@@ -761,7 +778,9 @@ def build_upload_command(chunk, bucket, project):
             )
     sources = [item.local_path for item in chunk]
     destination = f"gs://{bucket}/tts/{TTS_CACHE_REVISION}/{voice}/"
-    return ["gcloud", "storage", "cp", *sources, destination, "--project", project]
+    # storage.rules only lets the app read objects marked canonical.
+    return ["gcloud", "storage", "cp", *sources, destination,
+            "--custom-metadata=canonical=true", "--project", project]
 
 
 def upload_chunks(

@@ -13,10 +13,13 @@
 단어·예문·글자, cast 는 시나리오 대사(등장인물은 각자
 목소리, 점원 같은 역할은 sehee/KO Calm), rest 는 나머지, all 은 전부다.
 CAST 의 id 가 None 인 인물(수진·크리스티안은 본인 목소리 예정)은 건너뛴다.
-등장인물 클립은 _elevenlabs/cast/{인물}/ 에 저장한다. 앱은 아직 여성·남성 키만
-알아서, 이 클립을 재생하려면 앱·함수에 인물별 키를 넣어야 한다.
---upload 는 합성하지 않는다. check_these.csv 에 적힌 것과 인물 전용 클립은 빼고,
+등장인물 클립은 _elevenlabs/cast/{인물}/ 에 저장하고, 앱 저장소에는
+sha1("{인물}|{문장}") 이름으로 여성·남성 폴더에 올린다.
+새 인물을 녹음하면 CAST 와 generate_tts.CAST_VOICES,
+lib/services/tts_cast_voices.dart 에 같이 넣고 manifest 를 다시 만든다.
+--upload 는 합성하지 않는다. check_these.csv 에 적힌 것은 빼고,
 이미 올린 파일은 uploaded.txt 를 보고 건너뛴다 (gcloud 로그인 사용).
+--mark 는 uploaded.txt 의 파일에 canonical=true 표시만 붙인다.
 끊겨도 같은 명령으로 이어서 하며, 있는 파일은 건너뛴다.
 API 키는 환경변수 ELEVENLABS_API_KEY 또는 .env. ffmpeg 필요.
 
@@ -283,13 +286,13 @@ def upload(pairs, runner=None):
     if os.path.exists(log):
         with open(log, encoding="utf-8") as fh:
             done = set(fh.read().split())
-    ready = [p for p in pairs if p[0] in VOICES and os.path.exists(out_path(p))]
+    ready = [p for p in pairs if os.path.exists(out_path(p))]
     held = [p for p in ready if p[1] in odd]
     items = []
     for pair in ready:
         key = G.cache_relative_path(*pair)
         if pair[1] not in odd and key not in done:
-            items.append(G.UploadItem(out_path(pair), key, pair[0]))
+            items.append(G.UploadItem(out_path(pair), key, G.voice_folder(pair[0])))
     sent = 0
     for chunk in G.chunk_uploads(items):
         G.upload_chunks([chunk], runner=runner)
@@ -300,6 +303,17 @@ def upload(pairs, runner=None):
     return sent, len(held)
 
 
+def mark(runner=None):
+    """이미 올린 파일에 canonical=true 를 붙인다. storage.rules 가 이 표시를 본다."""
+    with open(os.path.join(OUT, "uploaded.txt"), encoding="utf-8") as fh:
+        urls = [f"gs://{G.BUCKET}/{key}" for key in fh.read().split()]
+    (runner or subprocess.run)(
+        G.gcloud_argv("storage", "objects", "update", "--read-paths-from-stdin",
+                      "--update-custom-metadata=canonical=true", "--project", G.PROJECT),
+        input="\n".join(urls) + "\n", text=True, check=True)
+    return len(urls)
+
+
 def main(argv=None):
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -308,7 +322,11 @@ def main(argv=None):
     parser.add_argument("--go", action="store_true", help="실제로 합성 (크레딧 사용)")
     parser.add_argument("--max-chars", type=int, help="이번에 쓸 최대 글자 수")
     parser.add_argument("--upload", action="store_true", help="합성해 둔 클립을 앱 Storage 에 올린다")
+    parser.add_argument("--mark", action="store_true", help="이미 올린 파일에 canonical 표시를 붙인다")
     args = parser.parse_args(argv)
+    if args.mark:
+        print(f"표시 완료 {mark():,}개")
+        return 0
     if args.go and args.upload:
         parser.error("--go 와 --upload 는 따로 실행합니다")
     if args.go and not args.max_chars:
