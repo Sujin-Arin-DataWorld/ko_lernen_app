@@ -445,13 +445,13 @@
     },
     {
       "asset": "assets/illustrations/hanok_ruin/map.webp",
-      "sha256": "f9be15d2f1a98b057dc4a0c0e8236a28cfa9e12bfa4861960f2727337a2044d8",
-      "bytes": 293000
+      "sha256": "97df79c91af1bc715a6c9c503818fd7cc5fe3862887ff30b2b27837816a8c591",
+      "bytes": 288186
     },
     {
       "asset": "assets/illustrations/hanok_ruin/map2.webp",
-      "sha256": "f497dbbe9a745643f465a41d527f1fa11f9d29747451e576d229bd47865be5c5",
-      "bytes": 351186
+      "sha256": "325b17ffd75670aa2c5a4988ec8ba041f18c7fac108861983d2a40a56cba20e0",
+      "bytes": 303024
     },
     {
       "asset": "assets/illustrations/hanok_ruin/p01.webp",
