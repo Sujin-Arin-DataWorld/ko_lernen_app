@@ -443,7 +443,7 @@
       "backdrop": "office",
       "vocab": [
         {
-          "korean": "자동 자막이 짧고 읽기도 쉬워졌는데, 뭐가 문제야?",
+          "korean": "자동 자막이 짧아지고 읽기도 쉬워졌는데, 뭐가 문제예요?",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Die automatischen Untertitel sind kürzer und leichter zu lesen. Was ist denn das Problem?",
@@ -459,7 +459,7 @@
           }
         },
         {
-          "korean": "근데 자막은 ‘그렇습니다’로 끝나 있네.",
+          "korean": "근데 자막은 ‘그렇습니다’로 끝나 있네요.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Und im Untertitel steht einfach nur „So ist es“.",
@@ -475,7 +475,7 @@
           }
         },
         {
-          "korean": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어.",
+          "korean": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Dann kürzen wir Wiederholungen, behalten aber „gehört“ und „scheint so“ bei.",
@@ -513,7 +513,7 @@
       "dialog": [
         {
           "speaker": "user",
-          "ko": "자동 자막이 짧고 읽기도 쉬워졌는데, 뭐가 문제야?",
+          "ko": "자동 자막이 짧아지고 읽기도 쉬워졌는데, 뭐가 문제예요?",
           "de": "Die automatischen Untertitel sind kürzer und leichter zu lesen. Was ist denn das Problem?",
           "en": "The auto subtitles are shorter and easier to read now. So what's the problem?"
         },
@@ -525,7 +525,7 @@
         },
         {
           "speaker": "user",
-          "ko": "근데 자막은 ‘그렇습니다’로 끝나 있네.",
+          "ko": "근데 자막은 ‘그렇습니다’로 끝나 있네요.",
           "de": "Und im Untertitel steht einfach nur „So ist es“.",
           "en": "And the subtitle just ends with \"That's how it is.\""
         },
@@ -537,7 +537,7 @@
         },
         {
           "speaker": "user",
-          "ko": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어.",
+          "ko": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요.",
           "de": "Dann kürzen wir Wiederholungen, behalten aber „gehört“ und „scheint so“ bei.",
           "en": "Then we'll trim repetition but keep 'heard' and 'seems.'"
         },
@@ -583,13 +583,13 @@
             "promptEn": "The auto subtitles are shorter and easier to read now. So what's the problem?",
             "options": [
               {
-                "ko": "자동 자막이 짧고 읽기도 쉬워졌는데, 뭐가 문제야?"
+                "ko": "자동 자막이 짧아지고 읽기도 쉬워졌는데, 뭐가 문제예요?"
               },
               {
                 "ko": "원문에서는 ‘주민들한테 들었는데 그런 것 같아요’라고 했거든요."
               },
               {
-                "ko": "근데 자막은 ‘그렇습니다’로 끝나 있네."
+                "ko": "근데 자막은 ‘그렇습니다’로 끝나 있네요."
               },
               {
                 "ko": "문장 다듬는다고 본인이 직접 확인한 것처럼 바꾸면 안 되죠."
@@ -605,14 +605,14 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어.",
-            "audioKo": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어.",
+            "targetKo": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요.",
+            "audioKo": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요.",
             "promptDe": "Dann kürzen wir Wiederholungen, behalten aber „gehört“ und „scheint so“ bei.",
             "promptEn": "Then we'll trim repetition but keep 'heard' and 'seems.'",
             "distractors": [
-              "자동 자막이 짧고 읽기도 쉬워졌는데, 뭐가 문제야?",
+              "자동 자막이 짧아지고 읽기도 쉬워졌는데, 뭐가 문제예요?",
               "원문에서는 ‘주민들한테 들었는데 그런 것 같아요’라고 했거든요.",
-              "근데 자막은 ‘그렇습니다’로 끝나 있네."
+              "근데 자막은 ‘그렇습니다’로 끝나 있네요."
             ],
             "matchRecordingOrder": true
           }
@@ -906,11 +906,11 @@
           }
         },
         {
-          "korean": "아직은 처음 올린 계정, 원본 파일, 촬영 시점을 확인하고 있다는 정도예요.",
+          "korean": "아직 확인된 건 없어요. 처음 올린 계정이랑 원본 파일, 촬영 시점을 확인하는 중이에요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Bisher nur, dass wir das Konto des Erstposts, die Originaldatei und den Aufnahmezeitpunkt prüfen.",
-            "en": "So far, only that we're checking the account that first posted it, the original file and when it was filmed."
+            "de": "Noch nichts. Wir prüfen gerade das Konto, das es zuerst gepostet hat, die Originaldatei und den Aufnahmezeitpunkt.",
+            "en": "Nothing yet. We're checking the account that first posted it, the original file and when it was filmed."
           }
         }
       ],
@@ -966,9 +966,9 @@
         },
         {
           "speaker": "user",
-          "ko": "아직은 처음 올린 계정, 원본 파일, 촬영 시점을 확인하고 있다는 정도예요.",
-          "de": "Bisher nur, dass wir das Konto des Erstposts, die Originaldatei und den Aufnahmezeitpunkt prüfen.",
-          "en": "So far, only that we're checking the account that first posted it, the original file and when it was filmed."
+          "ko": "아직 확인된 건 없어요. 처음 올린 계정이랑 원본 파일, 촬영 시점을 확인하는 중이에요.",
+          "de": "Noch nichts. Wir prüfen gerade das Konto, das es zuerst gepostet hat, die Originaldatei und den Aufnahmezeitpunkt.",
+          "en": "Nothing yet. We're checking the account that first posted it, the original file and when it was filmed."
         }
       ],
       "quests": [
@@ -1028,10 +1028,10 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "아직은 처음 올린 계정, 원본 파일, 촬영 시점을 확인하고 있다는 정도예요.",
-            "audioKo": "아직은 처음 올린 계정, 원본 파일, 촬영 시점을 확인하고 있다는 정도예요.",
-            "promptDe": "Bisher nur, dass wir das Konto des Erstposts, die Originaldatei und den Aufnahmezeitpunkt prüfen.",
-            "promptEn": "So far, only that we're checking the account that first posted it, the original file and when it was filmed.",
+            "targetKo": "아직 확인된 건 없어요. 처음 올린 계정이랑 원본 파일, 촬영 시점을 확인하는 중이에요.",
+            "audioKo": "아직 확인된 건 없어요. 처음 올린 계정이랑 원본 파일, 촬영 시점을 확인하는 중이에요.",
+            "promptDe": "Noch nichts. Wir prüfen gerade das Konto, das es zuerst gepostet hat, die Originaldatei und den Aufnahmezeitpunkt.",
+            "promptEn": "Nothing yet. We're checking the account that first posted it, the original file and when it was filmed.",
             "distractors": [
               "영상이 이미 엄청 퍼졌으니까, 발언 내용 위주로 기사 내죠.",
               "영상이 퍼지고 있다는 것과 그 내용이 진짜라는 건 따로 봐야 합니다.",
@@ -1287,11 +1287,11 @@
           }
         },
         {
-          "korean": "자발적으로 했다고 해서 번역한 사람의 수고를 지워도 되는 건 아니죠.",
+          "korean": "자발적으로 했다고 해서 번역한 사람의 수고를 모른 척해도 되는 건 아니죠.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Nur weil es freiwillig war, darf die Arbeit der Übersetzenden nicht unsichtbar werden.",
-            "en": "Just because they volunteered doesn't mean the translators' work can be erased."
+            "de": "Nur weil es freiwillig war, dürfen wir die Arbeit der Übersetzenden nicht einfach übergehen.",
+            "en": "Just because they volunteered doesn't mean we can ignore the work the translators put in."
           }
         },
         {
@@ -1355,9 +1355,9 @@
         },
         {
           "speaker": "user",
-          "ko": "자발적으로 했다고 해서 번역한 사람의 수고를 지워도 되는 건 아니죠.",
-          "de": "Nur weil es freiwillig war, darf die Arbeit der Übersetzenden nicht unsichtbar werden.",
-          "en": "Just because they volunteered doesn't mean the translators' work can be erased."
+          "ko": "자발적으로 했다고 해서 번역한 사람의 수고를 모른 척해도 되는 건 아니죠.",
+          "de": "Nur weil es freiwillig war, dürfen wir die Arbeit der Übersetzenden nicht einfach übergehen.",
+          "en": "Just because they volunteered doesn't mean we can ignore the work the translators put in."
         },
         {
           "speaker": "editor",
@@ -1396,8 +1396,8 @@
                 "en": "Fans posted the translations voluntarily. Couldn't we use parts in the official subtitles?"
               },
               {
-                "de": "Nur weil es freiwillig war, darf die Arbeit der Übersetzenden nicht unsichtbar werden.",
-                "en": "Just because they volunteered doesn't mean the translators' work can be erased."
+                "de": "Nur weil es freiwillig war, dürfen wir die Arbeit der Übersetzenden nicht einfach übergehen.",
+                "en": "Just because they volunteered doesn't mean we can ignore the work the translators put in."
               },
               {
                 "de": "Einige möchten ihren echten Namen vermutlich nicht veröffentlichen.",
@@ -1415,11 +1415,11 @@
           "id": "quest_fan_translation_credit_02",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Nur weil es freiwillig war, darf die Arbeit der Übersetzenden nicht unsichtbar werden.",
-            "promptEn": "Just because they volunteered doesn't mean the translators' work can be erased.",
+            "promptDe": "Nur weil es freiwillig war, dürfen wir die Arbeit der Übersetzenden nicht einfach übergehen.",
+            "promptEn": "Just because they volunteered doesn't mean we can ignore the work the translators put in.",
             "options": [
               {
-                "ko": "자발적으로 했다고 해서 번역한 사람의 수고를 지워도 되는 건 아니죠."
+                "ko": "자발적으로 했다고 해서 번역한 사람의 수고를 모른 척해도 되는 건 아니죠."
               },
               {
                 "ko": "팬들이 자발적으로 올린 번역이니 공식 자막에 일부 활용해도 되지 않을까요?"
@@ -1447,7 +1447,7 @@
             "promptEn": "If an edit changes the meaning, we should check it with the translator before it goes up.",
             "distractors": [
               "팬들이 자발적으로 올린 번역이니 공식 자막에 일부 활용해도 되지 않을까요?",
-              "자발적으로 했다고 해서 번역한 사람의 수고를 지워도 되는 건 아니죠.",
+              "자발적으로 했다고 해서 번역한 사람의 수고를 모른 척해도 되는 건 아니죠.",
               "실명을 공개하고 싶지 않은 사람도 있을 텐데요."
             ],
             "matchRecordingOrder": true
@@ -1502,11 +1502,11 @@
           }
         },
         {
-          "korean": "손님이 늘어난 것도 성과지만, 그 사이에 오래된 가게가 밀려나는 일도 같이 일어날 수 있습니다.",
+          "korean": "손님이 늘어난 것도 성과지만, 그사이에 오래된 가게들은 밀려나고 있습니다.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Mehr Kundschaft ist ein Erfolg, aber gleichzeitig können alteingesessene Läden verdrängt werden.",
-            "en": "More customers is a success, but at the same time, long-standing shops can get pushed out."
+            "de": "Mehr Kundschaft ist ein Erfolg, aber gleichzeitig werden alteingesessene Läden verdrängt.",
+            "en": "More customers is a success, but in the meantime, long-standing shops are being pushed out."
           }
         },
         {
@@ -1568,9 +1568,9 @@
         },
         {
           "speaker": "user",
-          "ko": "손님이 늘어난 것도 성과지만, 그 사이에 오래된 가게가 밀려나는 일도 같이 일어날 수 있습니다.",
-          "de": "Mehr Kundschaft ist ein Erfolg, aber gleichzeitig können alteingesessene Läden verdrängt werden.",
-          "en": "More customers is a success, but at the same time, long-standing shops can get pushed out."
+          "ko": "손님이 늘어난 것도 성과지만, 그사이에 오래된 가게들은 밀려나고 있습니다.",
+          "de": "Mehr Kundschaft ist ein Erfolg, aber gleichzeitig werden alteingesessene Läden verdrängt.",
+          "en": "More customers is a success, but in the meantime, long-standing shops are being pushed out."
         },
         {
           "speaker": "official",
@@ -1607,8 +1607,8 @@
                 "en": "Sales went up, but the shop next door left last month because it couldn't afford the rent."
               },
               {
-                "de": "Mehr Kundschaft ist ein Erfolg, aber gleichzeitig können alteingesessene Läden verdrängt werden.",
-                "en": "More customers is a success, but at the same time, long-standing shops can get pushed out."
+                "de": "Mehr Kundschaft ist ein Erfolg, aber gleichzeitig werden alteingesessene Läden verdrängt.",
+                "en": "More customers is a success, but in the meantime, long-standing shops are being pushed out."
               },
               {
                 "de": "Bedeutet das, dass wir die Werbung zurückfahren sollten?",
@@ -1622,11 +1622,11 @@
           "id": "quest_gentrification_storefront_02",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Mehr Kundschaft ist ein Erfolg, aber gleichzeitig können alteingesessene Läden verdrängt werden.",
-            "promptEn": "More customers is a success, but at the same time, long-standing shops can get pushed out.",
+            "promptDe": "Mehr Kundschaft ist ein Erfolg, aber gleichzeitig werden alteingesessene Läden verdrängt.",
+            "promptEn": "More customers is a success, but in the meantime, long-standing shops are being pushed out.",
             "options": [
               {
-                "ko": "손님이 늘어난 것도 성과지만, 그 사이에 오래된 가게가 밀려나는 일도 같이 일어날 수 있습니다."
+                "ko": "손님이 늘어난 것도 성과지만, 그사이에 오래된 가게들은 밀려나고 있습니다."
               },
               {
                 "ko": "홍보를 시작한 뒤로 방문객도, 카드 매출도 다 늘었습니다."
@@ -1655,7 +1655,7 @@
             "distractors": [
               "홍보를 시작한 뒤로 방문객도, 카드 매출도 다 늘었습니다.",
               "매출은 늘었지만 옆 가게는 임대료를 못 견디고 지난달에 나갔어요.",
-              "손님이 늘어난 것도 성과지만, 그 사이에 오래된 가게가 밀려나는 일도 같이 일어날 수 있습니다."
+              "손님이 늘어난 것도 성과지만, 그사이에 오래된 가게들은 밀려나고 있습니다."
             ],
             "matchRecordingOrder": true
           }
@@ -1701,7 +1701,7 @@
           }
         },
         {
-          "korean": "가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때 이미 닫혀요.",
+          "korean": "가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때쯤이면 이미 닫혀 있어요.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Der nahe Raum ist nur über Treppen erreichbar, und der barrierefreie schließt, bevor ich dort sein kann.",
@@ -1769,7 +1769,7 @@
         },
         {
           "speaker": "resident",
-          "ko": "가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때 이미 닫혀요.",
+          "ko": "가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때쯤이면 이미 닫혀 있어요.",
           "de": "Der nahe Raum ist nur über Treppen erreichbar, und der barrierefreie schließt, bevor ich dort sein kann.",
           "en": "The nearby one only has stairs, and the accessible one closes before I can get there."
         },
@@ -1839,7 +1839,7 @@
                 "ko": "저희 구는 기준보다 무더위 쉼터를 더 많이 운영하고 있습니다."
               },
               {
-                "ko": "가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때 이미 닫혀요."
+                "ko": "가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때쯤이면 이미 닫혀 있어요."
               },
               {
                 "ko": "그럼 쉼터를 더 지정하는 방안부터 검토해 보겠습니다."
@@ -1861,7 +1861,7 @@
             "promptEn": "If we limit the discussion to the number of shelters, we miss when they close and how people actually get there.",
             "distractors": [
               "저희 구는 기준보다 무더위 쉼터를 더 많이 운영하고 있습니다.",
-              "가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때 이미 닫혀요.",
+              "가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때쯤이면 이미 닫혀 있어요.",
               "쉼터가 있는 것과 실제로 갈 수 있는 건 다른 얘기입니다."
             ],
             "matchRecordingOrder": true
@@ -1939,7 +1939,7 @@
           }
         },
         {
-          "korean": "좋습니다. 평균 시간만 보지 말고, 주문 포기율이 줄어드는지도 확인하겠습니다.",
+          "korean": "좋습니다. 평균 시간만 보지 않고, 주문 포기율이 줄어드는지도 확인하겠습니다.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Gut. Wir schauen nicht nur auf den Durchschnitt, sondern auch darauf, ob die Abbruchquote sinkt.",
@@ -1999,7 +1999,7 @@
         },
         {
           "speaker": "user",
-          "ko": "좋습니다. 평균 시간만 보지 말고, 주문 포기율이 줄어드는지도 확인하겠습니다.",
+          "ko": "좋습니다. 평균 시간만 보지 않고, 주문 포기율이 줄어드는지도 확인하겠습니다.",
           "de": "Gut. Wir schauen nicht nur auf den Durchschnitt, sondern auch darauf, ob die Abbruchquote sinkt.",
           "en": "Good. We won't just look at the average; we'll also check whether the drop-off rate goes down."
         }
@@ -2061,8 +2061,8 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "좋습니다. 평균 시간만 보지 말고, 주문 포기율이 줄어드는지도 확인하겠습니다.",
-            "audioKo": "좋습니다. 평균 시간만 보지 말고, 주문 포기율이 줄어드는지도 확인하겠습니다.",
+            "targetKo": "좋습니다. 평균 시간만 보지 않고, 주문 포기율이 줄어드는지도 확인하겠습니다.",
+            "audioKo": "좋습니다. 평균 시간만 보지 않고, 주문 포기율이 줄어드는지도 확인하겠습니다.",
             "promptDe": "Gut. Wir schauen nicht nur auf den Durchschnitt, sondern auch darauf, ob die Abbruchquote sinkt.",
             "promptEn": "Good. We won't just look at the average; we'll also check whether the drop-off rate goes down.",
             "distractors": [
@@ -2757,7 +2757,7 @@
           }
         },
         {
-          "korean": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 열어야 합니다.",
+          "korean": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 마련해야 합니다.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Statt nur die Frist zu verlängern, sollten wir auch Gesprächsrunden vor Ort und eine Telefonnummer für Rückmeldungen anbieten.",
@@ -2819,7 +2819,7 @@
         },
         {
           "speaker": "user",
-          "ko": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 열어야 합니다.",
+          "ko": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 마련해야 합니다.",
           "de": "Statt nur die Frist zu verlängern, sollten wir auch Gesprächsrunden vor Ort und eine Telefonnummer für Rückmeldungen anbieten.",
           "en": "Rather than just extending the deadline, we should also hold meetings on site and take feedback by phone."
         },
@@ -2887,8 +2887,8 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 열어야 합니다.",
-            "audioKo": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 열어야 합니다.",
+            "targetKo": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 마련해야 합니다.",
+            "audioKo": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 마련해야 합니다.",
             "promptDe": "Statt nur die Frist zu verlängern, sollten wir auch Gesprächsrunden vor Ort und eine Telefonnummer für Rückmeldungen anbieten.",
             "promptEn": "Rather than just extending the deadline, we should also hold meetings on site and take feedback by phone.",
             "distractors": [
@@ -3562,7 +3562,7 @@
           "korean": "그런데 특정 작가의 최근 작품이랑 너무 비슷하다는 의견이 있어요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Es gibt allerdings Stimmen, dass es den neueren Arbeiten einer bestimmten kunstschaffenden Person sehr ähnlich sieht.",
+            "de": "Manche finden allerdings, dass es den neueren Arbeiten eines bestimmten Künstlers zu ähnlich sieht.",
             "en": "But some people say it looks too similar to a particular artist's recent work."
           }
         },
@@ -3628,7 +3628,7 @@
         {
           "speaker": "user",
           "ko": "그런데 특정 작가의 최근 작품이랑 너무 비슷하다는 의견이 있어요.",
-          "de": "Es gibt allerdings Stimmen, dass es den neueren Arbeiten einer bestimmten kunstschaffenden Person sehr ähnlich sieht.",
+          "de": "Manche finden allerdings, dass es den neueren Arbeiten eines bestimmten Künstlers zu ähnlich sieht.",
           "en": "But some people say it looks too similar to a particular artist's recent work."
         },
         {
@@ -3668,7 +3668,7 @@
                 "en": "The draft is getting a good response, so we'd like to use this image in the final campaign."
               },
               {
-                "de": "Es gibt allerdings Stimmen, dass es den neueren Arbeiten einer bestimmten kunstschaffenden Person sehr ähnlich sieht.",
+                "de": "Manche finden allerdings, dass es den neueren Arbeiten eines bestimmten Künstlers zu ähnlich sieht.",
                 "en": "But some people say it looks too similar to a particular artist's recent work."
               },
               {
@@ -3687,7 +3687,7 @@
           "id": "quest_training_data_copyright_02",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Es gibt allerdings Stimmen, dass es den neueren Arbeiten einer bestimmten kunstschaffenden Person sehr ähnlich sieht.",
+            "promptDe": "Manche finden allerdings, dass es den neueren Arbeiten eines bestimmten Künstlers zu ähnlich sieht.",
             "promptEn": "But some people say it looks too similar to a particular artist's recent work.",
             "options": [
               {
@@ -5839,7 +5839,7 @@
         },
         {
           "speaker": "user",
-          "ko": "전체 구성이랑 근거 정리는 잘 됐어요.",
+          "ko": "전체 구성이랑 근거 정리는 잘됐어요.",
           "de": "Der Aufbau und die Belege sind gut gemacht.",
           "en": "The structure and the supporting evidence are well done."
         },
@@ -5863,9 +5863,9 @@
         },
         {
           "speaker": "user",
-          "ko": "그 수치만 바로잡으면 보고서 전체가 훨씬 믿을 만해질 거예요.",
-          "de": "Wenn diese eine Zahl korrigiert ist, wird der ganze Bericht viel belastbarer.",
-          "en": "Once that one figure is fixed, the whole report will be much more reliable."
+          "ko": "그 수치만 바로잡으면 보고서가 훨씬 탄탄해질 거예요.",
+          "de": "Wenn diese eine Zahl korrigiert ist, steht der Bericht noch viel solider da.",
+          "en": "Once that one figure is fixed, the report will be much stronger."
         },
         {
           "speaker": "maya",
@@ -5875,9 +5875,9 @@
         },
         {
           "speaker": "user",
-          "ko": "다음에 제출하기 전에는 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.",
-          "de": "Gleichen Sie die Tabellen vor der nächsten Abgabe noch mal mit den Quelldaten ab. Wenn Sie möchten, schauen wir zusammen drauf.",
-          "en": "Before your next submission, cross-check the tables against the source data once more. We can look at it together if you like."
+          "ko": "다음부터는 제출하기 전에 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.",
+          "de": "Gleichen Sie die Tabellen ab jetzt vor der Abgabe noch mal mit den Quelldaten ab. Wenn Sie möchten, schauen wir zusammen drauf.",
+          "en": "From now on, cross-check the tables against the source data once more before you submit. We can look at it together if you like."
         }
       ],
       "quests": [
@@ -5885,7 +5885,7 @@
           "id": "quest_c1_w10_facework_hear",
           "type": "hoerverstehen",
           "data": {
-            "audioKo": "전체 구성이랑 근거 정리는 잘 됐어요.",
+            "audioKo": "전체 구성이랑 근거 정리는 잘됐어요.",
             "options": [
               {
                 "de": "Der Aufbau und die Belege sind gut gemacht.",
@@ -5911,11 +5911,11 @@
           "id": "quest_c1_w10_facework_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Wenn diese eine Zahl korrigiert ist, wird der ganze Bericht viel belastbarer.",
-            "promptEn": "Once that one figure is fixed, the whole report will be much more reliable.",
+            "promptDe": "Wenn diese eine Zahl korrigiert ist, steht der Bericht noch viel solider da.",
+            "promptEn": "Once that one figure is fixed, the report will be much stronger.",
             "options": [
               {
-                "ko": "그 수치만 바로잡으면 보고서 전체가 훨씬 믿을 만해질 거예요."
+                "ko": "그 수치만 바로잡으면 보고서가 훨씬 탄탄해질 거예요."
               },
               {
                 "ko": "네, 어제 낸 캠페인 보고서 말씀이시죠?"
@@ -5934,14 +5934,14 @@
           "id": "quest_c1_w10_facework_build",
           "type": "satzBauen",
           "data": {
-            "targetKo": "다음에 제출하기 전에는 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.",
-            "promptDe": "Gleichen Sie die Tabellen vor der nächsten Abgabe noch mal mit den Quelldaten ab. Wenn Sie möchten, schauen wir zusammen drauf.",
-            "promptEn": "Before your next submission, cross-check the tables against the source data once more. We can look at it together if you like.",
+            "targetKo": "다음부터는 제출하기 전에 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.",
+            "promptDe": "Gleichen Sie die Tabellen ab jetzt vor der Abgabe noch mal mit den Quelldaten ab. Wenn Sie möchten, schauen wir zusammen drauf.",
+            "promptEn": "From now on, cross-check the tables against the source data once more before you submit. We can look at it together if you like.",
             "distractors": [
               "보고서",
               "수치"
             ],
-            "audioKo": "다음에 제출하기 전에는 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.",
+            "audioKo": "다음부터는 제출하기 전에 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.",
             "matchRecordingOrder": true
           }
         }
@@ -6351,7 +6351,7 @@
         },
         {
           "speaker": "hyuna",
-          "ko": "좋아. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.",
+          "ko": "그래. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.",
           "de": "Gut. Schreib einfach, dass Fan-Sein und das Privatleben der Person zwei verschiedene Dinge sind.",
           "en": "Good. Write that being a fan and that person's private life are two separate things."
         },
@@ -6416,14 +6416,14 @@
           "id": "quest_c1_w10_fandom_build",
           "type": "satzBauen",
           "data": {
-            "targetKo": "좋아. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.",
+            "targetKo": "그래. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.",
             "promptDe": "Gut. Schreib einfach, dass Fan-Sein und das Privatleben der Person zwei verschiedene Dinge sind.",
             "promptEn": "Good. Just say that being a fan and respecting someone's privacy are two separate things.",
             "distractors": [
               "침해",
               "이슈"
             ],
-            "audioKo": "좋아. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.",
+            "audioKo": "그래. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.",
             "matchRecordingOrder": true
           }
         }

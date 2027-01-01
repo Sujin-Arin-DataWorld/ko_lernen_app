@@ -189,7 +189,14 @@ def out_path(pair):
     return os.path.join(OUT, *G.cache_relative_path(*pair).split("/"))
 
 
+# 보기 문장 하나에 붙은 이름표. 화면에는 보이지만 소리로는 읽지 않는다.
+SOLO = {"직원", "안내", "반 대표", "친한 친구에게", "친구에게", "조사 보고서"}
+
+
 def spoken(text):
+    match = LABEL.match(text)
+    if match and match["who"] in SOLO:
+        text = match["line"]
     return text if text[-1] in ".?!…~" else text + "."
 
 

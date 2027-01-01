@@ -18,7 +18,7 @@ KP02:listening:03,053df203f7d14016e3d215835c0a96e34a66eeddc87f09ab29bcff1e06ec7f
 KP02:listening:04,ba7bcc514e0c8b4e600780d78e500619c06f8eb5867d8ea1d00c876ba7499a17,L02.U08,교실 변경 안내 방송,review_mission
 KP02:reading:02,2e8e42257244e2b178fdff387ffaffa39b4bc8ddea19cbc4a93f92f1e5935337,L02.U01,집 안 물건과 어제의 일,review_mission
 KP02:speaking:02,a7380a7364f46aae5144d9b906ba3d88267df23a150668bc8d41f55546b792ed,L02.U01,위치·일과를 확인하는 음성 메시지,review_mission
-KP03:listening:01,2157a7c0281bb20baae9c6e0412fb87aa6b0bc1952ce8621cd39df07ea62cbb2,L02.U02,원하는 것과 주문한 것,adapt_scene
+KP03:listening:01,fe9bf86e95af651b1020432ed15084ae8a45d3d73f3f26c42ab9925146ef41bc,L02.U02,원하는 것과 주문한 것,adapt_scene
 KP03:reading:01,24b6cb6b1d1b64f9f513de82f829f52367faca8120f0d831cb9899516f7946b5,L03.U04,메뉴와 예산 확인,adapt_scene
 KP03:writing:01,a4b7bcdb27f578886574718f462369b6f3b1a82d7a55362adec3ca9d36da8919,L02.U04,확정하지 않고 제안하기,review_mission
 KP03:speaking:01,45c05b1d5e9ad4e0ed6f2e317a4801ca0b813c20e60ddd2fc081334fbfeff8e4,L02.U04,가게에서 부탁하고 친구에게 제안하기,review_mission
@@ -56,7 +56,7 @@ KP06:writing:02,669630f5ed46fa2dd2064f7441812ea5196d70823fed1864d2f19c0f5333e3c8
 KP06:writing:03,8bd0d92ff6b4e32ad92ec425e9b6cad5440d02815dd79fe01f7744736458e1c6,L04.U01,미완료 경험을 이야기로 쓰기,adapt_scene
 KP06:reading:03,4f493d4b2c3fe9c3a2333a0e4082670af7d6d45e33bf062f2ecce713353e393b,L04.U02,축하·공감·초대의 답장,review_mission
 KP06:speaking:02,677364faaca8e2172af5d577ea6f802bf509c0721a1e9a6d14b6d5b05f90bd87,L04.U02,경험을 전하며 축하하고 위로하기,review_mission
-KP07:listening:01,9f4bcd50106a5ef96afdbc038b364d1b982e5705a663b71e4c888e28478e3168,L04.U02,전화 속 이유·결정·약속,review_mission
+KP07:listening:01,1b18792cd67c691253bea617bf3fb81b32d7e065f9321843bf6a2030e83e46c1,L04.U02,전화 속 이유·결정·약속,review_mission
 KP07:reading:01,17cc15ff07287bfce5acf514becb425a59ab6cf33ccbce8a8ad6ba3ec07a21e2,L04.U06,계획이 바뀐 계기와 결과,adapt_scene
 KP07:writing:01,34197b083183715b55d1ba31866e850801fe22ccb3a1a2e3e03d2586012809e4,L04.U02,오해를 바로잡는 일정 메시지,review_mission
 KP07:speaking:01,077cddf17dcc32c63675cf10d0bbfd187bc77a51b805f1c06163d85fdcebc165,L04.U02,동료와 충돌하는 일정 조정,review_mission
@@ -69,14 +69,14 @@ KP08:listening:01,91b4eb4a4f6139cbb844f94ac819b3d7b65d8ad01195d753020049c0ff1d26
 KP08:reading:01,caef2b606e46ff2959424ba8755d0e0d11cbaa1d4e127155512771c5d542d20f,L04.U04,공지 속 상태와 사용 순서,review_mission
 KP08:writing:01,b953c4c893a0e246cf1d3d35400f54ed5ec6f39f15b7dc736b6c61d4d8aab1d1,L05.U03,같은 공지를 두 독자에게,review_mission
 KP08:speaking:01,69fcdb8b38d3a0e07fcc1577c02f00a23d257fbd63ab571e6cfdb50678b58f7a,L05.U03,친구와 새 회원에게 안내하기,review_mission
-KP08:listening:02,62978a344543e4eb427bdf23a24314cece11bdb10e6880b71f12907ea21aa4d5,L04.U02,짧은 극 대사의 관계와 말투,adapt_scene
+KP08:listening:02,9893c31a7de7692d06e4f2fd48281a7876c8801753ed06d9654f33b113a2200f,L04.U02,짧은 극 대사의 관계와 말투,adapt_scene
 KP08:writing:02,2aaaaf16a434896578832c4ceeb20177828b866e0369d2742d85fba30f96f633,L08.U04,공개 게시글·댓글·친구 이메일,adapt_scene
 KP08:listening:03,60892cf040b8c27f54a249535ae416bbe9a4053359c5b4cdd0390947c5867755,L04.U06,남은 상태와 진행 동작 듣기,review_mission
 KP08:reading:02,8a922c24663cfc977798ede8b6010dfdc5768e4646475fe7ad49f86e52cc0a6d,L04.U06,공지 아래 문의와 공감,review_mission
 KP08:speaking:02,5dd825b40cd3f34751fb5309acfdea1f531e380dac84c72f0a1c2c3731f24292,L08.U04,상태·불편·출처를 세 청자에게 말하기,review_mission
 KP08:reading:03,8cdf5ccd0718c2dde4421110c35d55c3b4dea94d128a732e3c4e92396e8f9773,L04.U02,친밀함을 만드는 관계와 맥락,adapt_scene
-KP09:listening:01,b68d4034c880b1316985293fbd89ffb6331c3544c32fd29cd6eae167bac98eb4,L05.U01,옛집의 기억과 지금의 생활,review_mission
-KP09:listening:02,af368f93fc7267e7a63d300a4ec5e10b6f2e3d4e8adf4e8637098fb65143dda4,L05.U07,첫 활동을 돌아보는 짧은 강연,review_mission
+KP09:listening:01,90ab3bf62614d7b9f176d9bd6f2c3dfb41b6577485e3c2ac62db39517293ce49,L05.U01,옛집의 기억과 지금의 생활,review_mission
+KP09:listening:02,d72a6aed934d335aac2813df51382ae7ffa92817f8882ee2b3d778a0dc1e5cca,L05.U07,첫 활동을 돌아보는 짧은 강연,review_mission
 KP09:reading:01,c0e0f2fc99ab06d28779b7dfe64316dec3f3007eb210097ed3333b9bbffbee6f,L05.U01,회고 게시글과 공감 댓글,review_mission
 KP09:writing:01,982352b2ae16f51df4cfe70df366f84ae6218946354c1566540694dcc5b783cd,L05.U01,그때와 지금을 잇는 회고문,review_mission
 KP09:speaking:01,b0a9c3f897ea4c7f923de8bafd368c3924b85dce2c96e3a8dc911a9cbf89911d,L05.U01,친구의 기억에 호응하고 되묻기,review_mission
@@ -94,13 +94,13 @@ KP11:reading:03,0dcd68d577f2977008d8f8f612b68efc12c6d8df338bc84f6d89e77fcdaa798d
 KP11:writing:01,fc7bb6250d470f950a185053e14c2607bca25a3457f6d9adf5e1e9fc03126feb,L06.U04,근거와 대안을 갖춘 문화 리뷰,review_mission
 KP11:speaking:01,a17807948e0c76d5900fc1907553c08ed7b188d62df5fbbc38b12ac9efbe6b59,L06.U07,공통 기준으로 선택 제안하기,review_mission
 KP11:speaking:02,e0ce7da9e2b1c077aab2c21b15781eef557f5b846af6763840fe126ab0342ef2,L06.U04,비교 결과를 청중에게 발표,adapt_scene
-KP12:listening:01,86e57d5b0ca2866ac25c71bead98cbc45843fde1fc511d28c45497fd86931812,L06.U07,협의에서 조건과 약속 구분,adapt_scene
+KP12:listening:01,646dd640810e056cfc929a436ed699cf58d632a50e48c9645740c6f111014763,L06.U07,협의에서 조건과 약속 구분,adapt_scene
 KP12:reading:01,6298bf896c285baaa7890bb0fe9e3c7da7005e570483e9c082adbca0b8d32a84,L06.U07,공식 요청 메일의 부담과 대안,adapt_scene
 KP12:reading:02,fef622d52b06b357eee960b065b8d19c160cf1c3aaf3bd5f6a540e68ee3855c2,L06.U07,도움과 승인 권한이 다른 절차,adapt_scene
 KP12:writing:01,dab49038200eea194e36932238320c5e5ceebc90ab53bb793125216e45d77907,L06.U07,도움을 요청하고 범위를 정해 수락,adapt_scene
 KP12:speaking:01,794d92639a98b08a091877ab46fe119fe55b3650f0d973ee4ed04ca7ca2c7fe1,L06.U01,부탁의 부담을 협의하고 친구에게 공감,review_mission
 KP12:speaking:02,3b6c2cf580a2c5924bb2597df2abd603e158f635fa20bca3e3abbf2cb4cd5501,L06.U07,면접에서 가능한 조건 설명,adapt_scene
-KP13:listening:01,ace1836da7cbe647d8e70b70ca8d1830bf8e507fcb61b849052da2406d01d659,L06.U04,두 출처의 소식과 화면 관찰,review_mission
+KP13:listening:01,2a39804105ae0af59f151366afffb4c5a334589e177690d5eb28138c000b2775,L06.U04,두 출처의 소식과 화면 관찰,review_mission
 KP13:reading:01,36e565de531336d0386dec9fd0aa32574f41314cdf15d60a0594a1c2d540c205,L06.U04,기사의 인용과 작성자 판단,review_mission
 KP13:reading:02,58839d8ae15aa7dbf7c35cefd4570439338bd939f9ea0fbac07ec28000d1abc3,L06.U04,전달 메일의 원문과 덧붙인 추측,review_mission
 KP13:writing:01,23201c7fe45d9af4653a685d106d54c28536590973a9ebac716e6a0768bbe891,L06.U04,두 출처 요약과 확인 절차 설명,review_mission
@@ -111,7 +111,7 @@ KP14:reading:01,43997b5c35d768fb55cd9c06493c742616d90289fbec04459c49a9f7d0c15a58
 KP14:reading:02,64708ef1ef26de382fc9a160c7eed164363a315d8ebe42b84ac895ef75157b9d,L08.U04,약관의 정의·예외·책임,adapt_scene
 KP14:writing:01,03b527e56adcbc7f920d0068197c56232ca3ecacf40d46b8f4f595095cc37e24,L08.U04,자료를 정의하고 제안하는 보고서,review_mission
 KP14:speaking:01,c02fb7b148c7407dfc87de1ff3a5e1a0b6fcab78f2c81cf1ed2b89ed731de874,L08.U04,표를 설명하고 모르는 기준 묻기,review_mission
-KP15:listening:01,717780a80edcbb4ddaaa6c38fade4427792d1eca55f6ab60f3aed5182a0798ce,L08.U04,업무 보고의 원인과 불만,review_mission
+KP15:listening:01,0ac3be225dd75b22078f45205b5efc0738338fa0f1030902d0191fdd90cf8a42,L08.U04,업무 보고의 원인과 불만,review_mission
 KP15:reading:01,727a69cf67e6c2f611fb6492417b4a1d0f3b1818036863c29b29427d4dcffc5b,L07.U05,기사와 보고서의 주장 대조,review_mission
 KP15:writing:01,2a75dd79bb4aebe69b8064b6bf643bff16d619444f50671b36f8157ba68978c0,L08.U04,같은 사실의 보고서와 격식 이메일,review_mission
 KP15:speaking:01,479729f52133b98a3797bb757a2acf6424e9c0a09dc4844a79fdf9eb7a952c0a,L07.U05,영향과 미확인 책임을 구분해 보고,review_mission
@@ -120,7 +120,7 @@ KP16:reading:01,2fb7f0f829538cfcd09e95a258cbe2e5c920a0d1bd1de0d086ea2532f7099e97
 KP16:writing:01,6111a5b913394af6539ea81b44a06a69ea6ac5065420ae4f8ff365b7fc48c546,L08.U04,조건을 바꿔도 모순 없는 의견문,adapt_scene
 KP16:speaking:01,222ad896512a93af92ee04421e9baf1d3c6d972c25b9a15b45fd7b4ca388e05e,L08.U04,상충하는 조건의 협의와 회의 정리,review_mission
 KP17:listening:01,e5f0bf229656f36c5a6f125fee70d29afa058a748838e4c639f16d0798be347d,L08.U04,회의의 전언·관찰·결정,review_mission
-KP17:listening:02,c1a7b239acfcaa5f2fdc60c60f77cc01ee3f9555f9b15c8dbdf7c8b4468ad21f,L08.U04,창작 극에서 되묻기와 놀람 듣기,adapt_scene
+KP17:listening:02,fc419e93494c5c955d89dda916525ef7e7ee58f9389e0bda8bb8e250d79e4187,L08.U04,창작 극에서 되묻기와 놀람 듣기,adapt_scene
 KP17:reading:01,5a3316ea92df166e83fe64e69f25e5a5b015d96ed8224535d79ac9fc11985d62,L08.U04,문학의 시점과 회의 기록의 거리,adapt_scene
 KP17:writing:01,945db97a07f17809db97bcb6308317966aa2ce8501a26877ef1e5b59272e1ffc,L08.U04,사실을 기록하고 작품을 따로 평가,adapt_scene
 KP17:speaking:01,6eca5f8dfc3892172e3cbcdecb62aa6627965ab85bd9125c749818e9ab27d89d,L08.U04,두 발언을 중개하고 오해 수리,review_mission
@@ -152,7 +152,7 @@ KP23:listening:02,c934574bd24a1a9d2351c522bfb8d89f62faa86059ae476b3553c4ac2ba052
 KP23:reading:01,d2d5b61be510da9355c5f3a7fc45e55c7e5d98443f87c7ed9632578148a76560,L12.U07,기사 제목·인터뷰·검토 메모의 출처,adapt_scene
 KP23:writing:01,c4fb68e6aacd454c7f1c119f2cdeea9faf4daaa9c3bda2dab4ce9f63f31825b2,L12.U07,보고 연쇄가 복원되는 기록과 정정,adapt_scene
 KP23:speaking:01,f9f9f4ae8b5dab9756c0909e492a84a8b56fe6bd6cde3307b1fd94642e1426cb,L10.U07,출처와 같은 단어의 다른 뜻을 중개하기,adapt_scene
-KP24:listening:01,62d81729296f9f5403ac2a321d0de430d5e55538612f115292837d26c49795d3,L10.U07,같은 감탄의 다른 문맥,review_mission
+KP24:listening:01,2e928f0e3dbf6ca18aa403b4ccdb4c61649e799c48381cdcc17048f2639d9a4a,L10.U07,같은 감탄의 다른 문맥,review_mission
 KP24:listening:02,35f64a65ce3c59c65db37ff0022a65300ee575d6196fe4ebfe833d8453632ef6,L10.U07,문맥·서술자·문체의 효과 강연,review_mission
 KP24:reading:01,d0d2df734ac20f1e2d60538544f7c9166babc065cc9a5e9345bcc088c85996a1,L10.U07,문학의 여백과 번역이 더한 확신,review_mission
 KP24:writing:01,92199b86557571a69e25d7ab72653fa8da5cd8b57ccf713d662dff0ac728a65d,L10.U07,친밀한 성찰·공개 성찰·비평,review_mission
@@ -162,7 +162,7 @@ KP25:reading:01,9efb9c4e60556f92cc2e51da9539c298c326bbb06a805f516c5807ddfb3da7e9
 KP25:reading:02,079ca517134f820aed0ce04b4be4d02f327461b3ac89d9bcd4b0dbc31058f759,L11.U10,전문 정의·재현·인과의 경계,adapt_scene
 KP25:writing:01,e4907ecd1a267c3e0b442f19f002f138b92dbae542326c062224d8bbc2b65015,L11.U10,전문 요약과 제도 검토 보고서,adapt_scene
 KP25:speaking:01,f049311b8e4936840ca9e58797249d2a1d4a047c285e4466003748f5d1ac15cd,L11.U10,비전문 동료에게 조건과 예외 설명,adapt_scene
-KP26:listening:01,2a8d287e3a787d53b7170ac306d93a22624f48b4b22270b076da7b00309ccb75,L12.U09,서사 낭독과 일상 회고 비교,review_mission
+KP26:listening:01,1a933a12623798ad4a4a72a184d9cffe68049cb58565e9e63b2f48b623e697e1,L12.U09,서사 낭독과 일상 회고 비교,review_mission
 KP26:reading:01,1496fb30cf2a5f96fe7d42598790b53b5356f48c51175c4721d387cf0e167524,L12.U09,회고 순서·사건 순서·두 비평,review_mission
 KP26:reading:02,c7f087f9664c9747cd82cc5dd9efdedd74d190893669376cbac33b1c91ce3201,L12.U10,문화 기사의 관찰·인용·해석,review_mission
 KP26:writing:01,5e751f58cc69db77445fcf56a2e3e84118eaac304724a9718e72b87977444c50,L12.U10,문체를 바꾸며 사건을 보존하는 비평,review_mission
@@ -183,7 +183,7 @@ KP29:reading:01,5b7401149a1754acb156a055db1f1c29582ce17952f4a2ed232381f559a82fe9
 KP29:reading:02,e51229959c5e111591210de16b716aa32ab993deeaffe4b7e2a12df8e88eb351,L12.U10,상반된 전문 해석과 대중 비평의 과잉,review_mission
 KP29:writing:01,2493a8b4a2edc01dec4494838be0bccaec5235d4803a6cb033be62d3c739b209,L12.U10,전문 글·수사 논설·대중 비평,review_mission
 KP29:speaking:01,c0c0577ec882e60c63a130f3c8a79b51b8963b69f26a6149d3d0f4319efc4712,L12.U10,판단 유보와 청중에 맞는 목소리,review_mission
-KP30:listening:01,d6e34e9b86c65d21e985eddc2b871785923cd0f29241e4932a2d73f6916194c6,L12.U11,시대극·세대 간 대화·공개 안내,review_mission
+KP30:listening:01,7af0a11193f4e96411b99501a87e664f9b24b6cee51bc743c31afc6951002830,L12.U11,시대극·세대 간 대화·공개 안내,review_mission
 KP30:listening:02,246fabd6662aefdf2d77aa2d5942e114eda50ee7bccc8694e55bc6f3e692e361,L12.U11,말투·권한·출처를 구별하는 강연,review_mission
 KP30:reading:01,e8462a8bcc6b5f2156bcf45191fc5815950ff8951b06f7564717843d7b077a59,L12.U11,문학 대화의 거리와 화행,review_mission
 KP30:reading:02,dddd0fe2c39a37ed87d80cd6b09cf69f6db400ddbc952fc1b2324fccd6228d33,L12.U11,약정·안내·발표의 같은 명제,adapt_scene

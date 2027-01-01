@@ -1795,9 +1795,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "다행이에요. 들어오세요.",
-                "de": "Da bin ich froh. Kommen Sie herein.",
-                "en": "I’m glad. Please come in."
+                "ko": "네, 그럼 들어오세요.",
+                "de": "Gut, dann kommen Sie herein.",
+                "en": "All right, come on in, then."
               },
               "followUp": {
                 "ko": "네, 감사해요.",
@@ -1819,9 +1819,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "다행이에요. 들어오세요.",
-                "de": "Da bin ich froh. Kommen Sie herein.",
-                "en": "I’m glad. Please come in."
+                "ko": "네, 그럼 들어오세요.",
+                "de": "Gut, dann kommen Sie herein.",
+                "en": "All right, come on in, then."
               },
               "followUp": {
                 "ko": "네, 감사해요.",
@@ -3133,7 +3133,7 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "좋아요. 다음엔 꼭 같이 가요.",
+                "ko": "그래요. 다음엔 꼭 같이 가요.",
                 "de": "Gut. Nächstes Mal dann aber wirklich.",
                 "en": "Okay. Next time for sure."
               },
@@ -3157,7 +3157,7 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "좋아요. 다음엔 꼭 같이 가요.",
+                "ko": "그래요. 다음엔 꼭 같이 가요.",
                 "de": "Gut. Nächstes Mal dann aber wirklich.",
                 "en": "Okay. Next time for sure."
               },
@@ -3293,7 +3293,7 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "네, 조정해 볼게요. 언제가 괜찮으세요?",
+                "ko": "네, 조정해 볼게요. 언제가 좋을까요?",
                 "de": "Gut, ich schaue, was geht. Wann passt es Ihnen?",
                 "en": "All right, I’ll see what I can do. When would suit you?"
               },
@@ -3317,7 +3317,7 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "네, 조정해 볼게요. 언제가 괜찮으세요?",
+                "ko": "네, 조정해 볼게요. 언제가 좋을까요?",
                 "de": "Gut, ich schaue, was geht. Wann passt es Ihnen?",
                 "en": "All right, I’ll see what I can do. When would suit you?"
               },
@@ -3421,9 +3421,9 @@
           "en": "A contact at a client company calls. The amount in the quote you sent is wrong. Apologize formally on behalf of your company."
         },
         "prompt": {
-          "ko": "보내 주신 견적서 금액이 저희가 받은 것과 다릅니다.",
-          "de": "Der Betrag in Ihrem Angebot stimmt nicht mit unseren Unterlagen überein.",
-          "en": "The amount on the quote you sent doesn’t match what we were given."
+          "ko": "보내 주신 견적서 금액이 저희가 안내받은 금액과 다른데요.",
+          "de": "Der Betrag in Ihrem Angebot weicht von dem ab, der uns genannt wurde.",
+          "en": "The amount on the quote you sent doesn’t match the figure we were given."
         },
         "requiredIntentId": "formal"
       },
@@ -3781,9 +3781,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "네, 공유 감사합니다. 변경된 일정표는 참석자분들께 메일로 보내 주실 수 있을까요?",
-                "de": "Danke für die Information. Könnten Sie den geänderten Zeitplan allen Teilnehmenden per Mail schicken?",
-                "en": "Thank you for the update. Could you email the revised schedule to everyone on the call?"
+                "ko": "네, 공유 감사합니다. 변경된 일정표도 참석자분들께 보내 주실 수 있을까요?",
+                "de": "Danke für die Information. Könnten Sie allen Teilnehmenden auch den geänderten Zeitplan schicken?",
+                "en": "Thank you for the update. Could you also send everyone on the call the revised schedule?"
               },
               "followUp": {
                 "ko": "네, 오늘 중으로 보내 드리겠습니다.",
@@ -3805,9 +3805,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "네, 공유 감사합니다. 변경된 일정표는 참석자분들께 메일로 보내 주실 수 있을까요?",
-                "de": "Danke für die Information. Könnten Sie den geänderten Zeitplan allen Teilnehmenden per Mail schicken?",
-                "en": "Thank you for the update. Could you email the revised schedule to everyone on the call?"
+                "ko": "네, 공유 감사합니다. 변경된 일정표도 참석자분들께 보내 주실 수 있을까요?",
+                "de": "Danke für die Information. Könnten Sie allen Teilnehmenden auch den geänderten Zeitplan schicken?",
+                "en": "Thank you for the update. Could you also send everyone on the call the revised schedule?"
               },
               "followUp": {
                 "ko": "네, 오늘 중으로 보내 드리겠습니다.",
@@ -3880,9 +3880,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "그래, 마감이 겹치면 어쩔 수 없지.",
-                "de": "Na gut, wenn die Abgabe dazwischenkommt, geht es eben nicht.",
-                "en": "Okay, if it clashes with your deadline, there’s nothing to be done."
+                "ko": "그래, 바쁘면 어쩔 수 없지.",
+                "de": "Na gut, wenn du so viel zu tun hast, geht es eben nicht.",
+                "en": "Okay, if you’re that busy, it can’t be helped."
               },
               "followUp": {
                 "ko": "다음 기회에는 꼭 해 볼게요.",
@@ -3904,9 +3904,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "그래, 마감이 겹치면 어쩔 수 없지.",
-                "de": "Na gut, wenn die Abgabe dazwischenkommt, geht es eben nicht.",
-                "en": "Okay, if it clashes with your deadline, there’s nothing to be done."
+                "ko": "그래, 바쁘면 어쩔 수 없지.",
+                "de": "Na gut, wenn du so viel zu tun hast, geht es eben nicht.",
+                "en": "Okay, if you’re that busy, it can’t be helped."
               },
               "followUp": {
                 "ko": "다음 기회에는 꼭 해 볼게요.",
@@ -3996,14 +3996,14 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "아, 그것도 큰 도움이 되지. 그럼 자료 쪽을 부탁할게.",
-                "de": "Oh, das hilft auch schon sehr. Dann übernimm du die Unterlagen.",
-                "en": "Oh, that would be a big help too. Then I’ll leave the materials to you."
+                "ko": "아, 그래 주면 고맙지. 그럼 이번 발표는 다른 사람을 찾아볼게.",
+                "de": "Oh, das wäre nett von dir. Dann suche ich für den Vortrag diesmal jemand anderen.",
+                "en": "Oh, I’d appreciate that. Then I’ll find someone else for this talk."
               },
               "followUp": {
-                "ko": "네, 이번 주 안에 초안을 정리해서 보내 드릴게요.",
-                "de": "Gern, ich schicke Ihnen bis Ende der Woche einen Entwurf.",
-                "en": "Sure, I’ll put a draft together and send it to you this week."
+                "ko": "네, 제가 도울 일이 있으면 언제든지 말씀해 주세요.",
+                "de": "Gern. Sagen Sie jederzeit Bescheid, wenn ich helfen kann.",
+                "en": "Sure. Let me know any time if there’s something I can help with."
               }
             },
             {
@@ -4020,14 +4020,14 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "아, 그것도 큰 도움이 되지. 그럼 자료 쪽을 부탁할게.",
-                "de": "Oh, das hilft auch schon sehr. Dann übernimm du die Unterlagen.",
-                "en": "Oh, that would be a big help too. Then I’ll leave the materials to you."
+                "ko": "아, 그래 주면 고맙지. 그럼 이번 발표는 다른 사람을 찾아볼게.",
+                "de": "Oh, das wäre nett von dir. Dann suche ich für den Vortrag diesmal jemand anderen.",
+                "en": "Oh, I’d appreciate that. Then I’ll find someone else for this talk."
               },
               "followUp": {
-                "ko": "네, 이번 주 안에 초안을 정리해서 보내 드릴게요.",
-                "de": "Gern, ich schicke Ihnen bis Ende der Woche einen Entwurf.",
-                "en": "Sure, I’ll put a draft together and send it to you this week."
+                "ko": "네, 제가 도울 일이 있으면 언제든지 말씀해 주세요.",
+                "de": "Gern. Sagen Sie jederzeit Bescheid, wenn ich helfen kann.",
+                "en": "Sure. Let me know any time if there’s something I can help with."
               }
             }
           ]
@@ -4095,9 +4095,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "아, 그래? 너한테는 좀 짰구나.",
-                "de": "Ach so? Für dich war es wohl etwas zu salzig.",
-                "en": "Oh really? I guess it was a bit salty for you."
+                "ko": "아, 그래? 하긴, 거기가 좀 짜긴 해.",
+                "de": "Ach so? Stimmt, dort ist es schon etwas salzig.",
+                "en": "Oh, really? True, the food there is a bit salty."
               },
               "followUp": {
                 "ko": "응, 그래도 분위기는 진짜 좋았어.",
@@ -4119,9 +4119,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "아, 그래? 너한테는 좀 짰구나.",
-                "de": "Ach so? Für dich war es wohl etwas zu salzig.",
-                "en": "Oh really? I guess it was a bit salty for you."
+                "ko": "아, 그래? 하긴, 거기가 좀 짜긴 해.",
+                "de": "Ach so? Stimmt, dort ist es schon etwas salzig.",
+                "en": "Oh, really? True, the food there is a bit salty."
               },
               "followUp": {
                 "ko": "응, 그래도 분위기는 진짜 좋았어.",
@@ -5013,9 +5013,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "…응. 너 별로 안 기뻐 보인다?",
-                "de": "…Ja. Du wirkst nicht gerade begeistert?",
-                "en": "…Yeah. You don’t seem very happy for me?"
+                "ko": "…응. 근데 반응이 그게 다야?",
+                "de": "…Ja. Ist das alles, was du dazu sagst?",
+                "en": "…Yeah. Is that all you’ve got to say?"
               },
               "followUp": {
                 "ko": "아니, 너무 놀라서 그래. 진짜 축하해!",
@@ -5037,9 +5037,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "…응. 너 별로 안 기뻐 보인다?",
-                "de": "…Ja. Du wirkst nicht gerade begeistert?",
-                "en": "…Yeah. You don’t seem very happy for me?"
+                "ko": "…응. 근데 반응이 그게 다야?",
+                "de": "…Ja. Ist das alles, was du dazu sagst?",
+                "en": "…Yeah. Is that all you’ve got to say?"
               },
               "followUp": {
                 "ko": "아니, 너무 놀라서 그래. 진짜 축하해!",
@@ -5228,9 +5228,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "아직 모르겠어. 일단 계약서부터 보려고.",
-                "de": "Weiß ich noch nicht. Ich schaue erst mal in den Vertrag.",
-                "en": "Not sure yet. I’ll check the contract first."
+                "ko": "일단 계약서부터 보고 생각해 보려고.",
+                "de": "Ich schaue erst mal in den Vertrag und überlege dann.",
+                "en": "I’m going to check the contract first and then think about it."
               },
               "followUp": {
                 "ko": "그래, 보고 나서 다시 얘기하자.",
@@ -5252,9 +5252,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "아직 모르겠어. 일단 계약서부터 보려고.",
-                "de": "Weiß ich noch nicht. Ich schaue erst mal in den Vertrag.",
-                "en": "Not sure yet. I’ll check the contract first."
+                "ko": "일단 계약서부터 보고 생각해 보려고.",
+                "de": "Ich schaue erst mal in den Vertrag und überlege dann.",
+                "en": "I’m going to check the contract first and then think about it."
               },
               "followUp": {
                 "ko": "그래, 보고 나서 다시 얘기하자.",
@@ -5286,9 +5286,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "관리비랑 세금이 많이 올라서요. 계약서도 같이 봐요.",
-                "de": "Die Nebenkosten und Steuern sind stark gestiegen. Schauen wir gern zusammen in den Vertrag.",
-                "en": "Maintenance fees and taxes have gone up a lot. Let’s look at the contract together."
+                "ko": "네, 세금이랑 수리비가 많이 올라서요. 계약서도 같이 봐요.",
+                "de": "Ja, die Steuern und die Reparaturkosten sind stark gestiegen. Schauen wir auch zusammen in den Vertrag.",
+                "en": "Sure. Taxes and repair costs have gone up a lot. Let’s look at the contract together, too."
               },
               "followUp": {
                 "ko": "네, 확인해 보고 다시 말씀드릴게요.",
@@ -5310,9 +5310,9 @@
               },
               "grammarValid": true,
               "partnerReply": {
-                "ko": "관리비랑 세금이 많이 올라서요. 계약서도 같이 봐요.",
-                "de": "Die Nebenkosten und Steuern sind stark gestiegen. Schauen wir gern zusammen in den Vertrag.",
-                "en": "Maintenance fees and taxes have gone up a lot. Let’s look at the contract together."
+                "ko": "네, 세금이랑 수리비가 많이 올라서요. 계약서도 같이 봐요.",
+                "de": "Ja, die Steuern und die Reparaturkosten sind stark gestiegen. Schauen wir auch zusammen in den Vertrag.",
+                "en": "Sure. Taxes and repair costs have gone up a lot. Let’s look at the contract together, too."
               },
               "followUp": {
                 "ko": "네, 확인해 보고 다시 말씀드릴게요.",

@@ -193,9 +193,9 @@
     - DE: Bitte prüfen Sie, ob die Zahlungsfrist im Vertrag klar angegeben ist.
     - EN: Please check whether the payment deadline is clearly stated in the contract.
   - [casual]
-    - KO: 이번 달 월세는 계좌로 지불했어.
-    - DE: Die Miete für diesen Monat hab ich per Überweisung bezahlt.
-    - EN: I paid this month's rent by bank transfer.
+    - KO: 취소해도 이미 지불한 돈은 못 돌려받는대.
+    - DE: Auch wenn man storniert, bekommt man das schon bezahlte Geld wohl nicht zurück.
+    - EN: Apparently, even if you cancel, you can't get back the money you've already paid.
 
 **Jin 판정:**
 
@@ -310,9 +310,9 @@
     - DE: Ich habe der vermietenden Person mitgeteilt, dass ich bis zum Vertragsende ausziehen werde.
     - EN: I told the landlord that I plan to vacate by the end of the contract.
   - [casual]
-    - KO: 집주인이 다음 달까지 퇴거해 달래서 요즘 급하게 집 보러 다녀.
-    - DE: Mein Vermieter will, dass ich bis nächsten Monat ausziehe, deshalb schaue ich mir gerade auf die Schnelle Wohnungen an.
-    - EN: My landlord wants me out by next month, so I'm rushing around looking at places.
+    - KO: 집주인한테 다음 달까지 퇴거하라는 통보를 받아서 요즘 급하게 집 보러 다녀.
+    - DE: Mein Vermieter hat mir mitgeteilt, dass ich bis nächsten Monat ausziehen soll, deshalb schaue ich mir gerade auf die Schnelle Wohnungen an.
+    - EN: My landlord gave me notice to be out by next month, so I'm rushing around looking at places.
 
 **Jin 판정:**
 

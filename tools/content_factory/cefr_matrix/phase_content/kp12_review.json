@@ -341,7 +341,7 @@
     },
     {
       "taskId": "KP12:listening:01",
-      "sha256": "86e57d5b0ca2866ac25c71bead98cbc45843fde1fc511d28c45497fd86931812",
+      "sha256": "646dd640810e056cfc929a436ed699cf58d632a50e48c9645740c6f111014763",
       "status": "MODEL_QA_PASS",
       "reviewer": "Claude",
       "checks": [
@@ -350,7 +350,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "Defined equal colleagues: late location notice and travel burden, rejected full review, alternative day/minutes/title-number-only review, speaker 가 sends to teacher, staff approval separate, attendance a wish. Actors and permission preserved; required scope/sender/condition/wish/complaint criteria. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
+      "note": "Defined equal colleagues: late location notice and travel burden, rejected full review, alternative day/minutes/title-number-only review, speaker 가 sends to teacher, staff approval separate, attendance a wish. Actors and permission preserved; required scope/sender/condition/wish/complaint criteria. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변. 2027-01-01 Claude 재검수(KO/EN/DE·정답 기준 대조): 녹음용 듣기 지문을 귀로 듣는 말로 고치고, 이름표가 없이도 풀 수 있게 문항의 인물 표시를 맞췄다. 정답 번호와 목표 문법은 그대로다."
     },
     {
       "taskId": "KP12:reading:01",

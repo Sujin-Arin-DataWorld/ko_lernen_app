@@ -1280,7 +1280,7 @@
       "backdrop": "home",
       "vocab": [
         {
-          "korean": "아 맞다, 나 케이블 안 가져왔어. 큰일이야.",
+          "korean": "아 맞다, 나 케이블 안 가져왔어. 큰일 났다.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Ach Mist, ich hab das Kabel vergessen. Das ist echt blöd.",
@@ -1350,7 +1350,7 @@
       "dialog": [
         {
           "speaker": "user",
-          "ko": "아 맞다, 나 케이블 안 가져왔어. 큰일이야.",
+          "ko": "아 맞다, 나 케이블 안 가져왔어. 큰일 났다.",
           "de": "Ach Mist, ich hab das Kabel vergessen. Das ist echt blöd.",
           "en": "Oh shoot, I forgot the cable. This is bad."
         },
@@ -1420,7 +1420,7 @@
             "promptEn": "Oh shoot, I forgot the cable. This is bad.",
             "options": [
               {
-                "ko": "아 맞다, 나 케이블 안 가져왔어. 큰일이야."
+                "ko": "아 맞다, 나 케이블 안 가져왔어. 큰일 났다."
               },
               {
                 "ko": "헐, 기숙사에 있어?"
@@ -1447,7 +1447,7 @@
             "promptDe": "Ich frage die andere Gruppe.",
             "promptEn": "I'll ask the other group.",
             "distractors": [
-              "아 맞다, 나 케이블 안 가져왔어. 큰일이야.",
+              "아 맞다, 나 케이블 안 가져왔어. 큰일 났다.",
               "헐, 기숙사에 있어?",
               "응. 책상에 두고 왔어."
             ],
@@ -4328,9 +4328,9 @@
         },
         {
           "speaker": "user",
-          "ko": "네, 여기 제 번호 적을게요.",
-          "de": "Okay, ich schreibe meine Nummer hier auf.",
-          "en": "Okay, I'll write my number down here."
+          "ko": "네, 여기에 적을게요.",
+          "de": "Okay, ich schreibe sie hier auf.",
+          "en": "Okay, I'll write it down here."
         },
         {
           "speaker": "clerk",
@@ -4414,9 +4414,9 @@
             "concept_a2_home_money"
           ],
           "data": {
-            "targetKo": "네, 여기 제 번호 적을게요.",
-            "promptDe": "Okay, ich schreibe meine Nummer hier auf.",
-            "promptEn": "Okay, I'll write my number down here.",
+            "targetKo": "네, 여기에 적을게요.",
+            "promptDe": "Okay, ich schreibe sie hier auf.",
+            "promptEn": "Okay, I'll write it down here.",
             "distractors": [
               "여권을",
               "체크카드도"
@@ -4424,7 +4424,7 @@
             "acceptedOrders": [
               "네, 제 번호 여기 적을게요."
             ],
-            "audioKo": "네, 여기 제 번호 적을게요.",
+            "audioKo": "네, 여기에 적을게요.",
             "matchRecordingOrder": true
           }
         }
@@ -5062,9 +5062,9 @@
         },
         {
           "speaker": "sujin",
-          "ko": "아니야, 우리 부모님은 작은 선물 좋아하셔. 그리고 꼭 존댓말로 인사해.",
-          "de": "Nein, meine Eltern mögen kleine Geschenke. Und begrüß sie auf jeden Fall in der Höflichkeitsform.",
-          "en": "No, my parents like small gifts. And make sure to greet them in polite speech."
+          "ko": "아니야, 딱 좋아. 우리 부모님은 너무 큰 선물은 안 좋아하셔. 그리고 꼭 존댓말로 인사해.",
+          "de": "Nein, das ist genau richtig. Allzu große Geschenke mögen meine Eltern nicht. Und begrüß sie auf jeden Fall in der Höflichkeitsform.",
+          "en": "No, it's just right. My parents don't like gifts that are too big. And make sure to greet them in polite speech."
         },
         {
           "speaker": "user",
@@ -5087,15 +5087,15 @@
             "concept_a2_relationships"
           ],
           "data": {
-            "audioKo": "아니야, 우리 부모님은 작은 선물 좋아하셔. 그리고 꼭 존댓말로 인사해.",
+            "audioKo": "아니야, 딱 좋아. 우리 부모님은 너무 큰 선물은 안 좋아하셔. 그리고 꼭 존댓말로 인사해.",
             "options": [
               {
                 "de": "Kann ich ihnen dieses Geschenk geben?",
                 "en": "Can I give them this gift?"
               },
               {
-                "de": "Nein, meine Eltern mögen kleine Geschenke. Und begrüß sie auf jeden Fall in der Höflichkeitsform.",
-                "en": "No, my parents like small gifts. And make sure to greet them in polite speech."
+                "de": "Nein, das ist genau richtig. Allzu große Geschenke mögen meine Eltern nicht. Und begrüß sie auf jeden Fall in der Höflichkeitsform.",
+                "en": "No, it's just right. My parents don't like gifts that are too big. And make sure to greet them in polite speech."
               },
               {
                 "de": "Ja, gut. Mit beiden Händen wirkt es noch höflicher.",
@@ -7114,9 +7114,9 @@
         },
         {
           "speaker": "user",
-          "ko": "아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.",
-          "de": "Noch nicht. Ich habe es im Internet gesehen. Ich prüfe es noch einmal in den offiziellen Infos.",
-          "en": "Not yet. I saw it online. I'll check it again in the official information."
+          "ko": "아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.",
+          "de": "Noch nicht. Ich habe sie im Internet gesehen, deshalb prüfe ich sie noch einmal auf der offiziellen Website.",
+          "en": "Not yet. I saw it online, so I'll check it again on the official website."
         },
         {
           "speaker": "christian",
@@ -7180,11 +7180,11 @@
             "concept_a2_work_study"
           ],
           "data": {
-            "promptDe": "Noch nicht. Ich habe es im Internet gesehen. Ich prüfe es noch einmal in den offiziellen Infos.",
-            "promptEn": "Not yet. I saw it online. I'll check it again in the official information.",
+            "promptDe": "Noch nicht. Ich habe sie im Internet gesehen, deshalb prüfe ich sie noch einmal auf der offiziellen Website.",
+            "promptEn": "Not yet. I saw it online, so I'll check it again on the official website.",
             "options": [
               {
-                "ko": "아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요."
+                "ko": "아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요."
               },
               {
                 "ko": "준, 학교에서 보여 줄 사진 거의 다 골랐어?"
@@ -7307,9 +7307,9 @@
         },
         {
           "speaker": "user",
-          "ko": "매듭을 너무 세게 묶으면 열기 힘들어. 조금 느슨하게 묶자.",
-          "de": "Wenn wir den Knoten zu fest binden, lässt es sich schwer öffnen. Binden wir ihn etwas lockerer.",
-          "en": "If we tie the knot too tight, it's hard to open. Let's tie it a little looser."
+          "ko": "매듭을 너무 꽉 묶으면 풀기 힘들어. 조금 느슨하게 묶자.",
+          "de": "Wenn wir den Knoten zu fest binden, geht er schwer wieder auf. Binden wir ihn etwas lockerer.",
+          "en": "If we tie the knot too tight, it's hard to undo. Let's tie it a little looser."
         },
         {
           "speaker": "minho",
@@ -7367,11 +7367,11 @@
             "concept_proposal_casual"
           ],
           "data": {
-            "promptDe": "Wenn wir den Knoten zu fest binden, lässt es sich schwer öffnen. Binden wir ihn etwas lockerer.",
-            "promptEn": "If we tie the knot too tight, it's hard to open. Let's tie it a little looser.",
+            "promptDe": "Wenn wir den Knoten zu fest binden, geht er schwer wieder auf. Binden wir ihn etwas lockerer.",
+            "promptEn": "If we tie the knot too tight, it's hard to undo. Let's tie it a little looser.",
             "options": [
               {
-                "ko": "매듭을 너무 세게 묶으면 열기 힘들어. 조금 느슨하게 묶자."
+                "ko": "매듭을 너무 꽉 묶으면 풀기 힘들어. 조금 느슨하게 묶자."
               },
               {
                 "ko": "매듭을 더 세게 묶자."
@@ -7880,9 +7880,9 @@
         },
         {
           "speaker": "dongsun",
-          "ko": "아이고, 깜짝 놀랐어요. 진짜 급한 일 같았어요.",
-          "de": "Ach herrje, ich habe mich richtig erschrocken. Es klang so dringend.",
-          "en": "Oh my, that gave me a fright. It sounded really urgent."
+          "ko": "아이고, 그럴게요. 진짜 급한 일인 줄 알고 깜짝 놀랐어요.",
+          "de": "Ach herrje, das mache ich. Ich dachte, es wäre wirklich dringend, und habe mich richtig erschrocken.",
+          "en": "Oh my, I'll do that. I thought it was really urgent, and it gave me a fright."
         },
         {
           "speaker": "user",
@@ -7928,11 +7928,11 @@
             "concept_a2_services"
           ],
           "data": {
-            "promptDe": "Ach herrje, ich habe mich richtig erschrocken. Es klang so dringend.",
-            "promptEn": "Oh my, that gave me a fright. It sounded really urgent.",
+            "promptDe": "Ach herrje, das mache ich. Ich dachte, es wäre wirklich dringend, und habe mich richtig erschrocken.",
+            "promptEn": "Oh my, I'll do that. I thought it was really urgent, and it gave me a fright.",
             "options": [
               {
-                "ko": "아이고, 깜짝 놀랐어요. 진짜 급한 일 같았어요."
+                "ko": "아이고, 그럴게요. 진짜 급한 일인 줄 알고 깜짝 놀랐어요."
               },
               {
                 "ko": "크리스티안, 이 문자 좀 봐 줄래요? '배송 주소가 틀렸습니다. 링크에서 확인하세요.' 이렇게 왔어요."
@@ -8073,9 +8073,9 @@
         },
         {
           "speaker": "hyuna",
-          "ko": "그러니까요. 이런 날은 시간만 바꿔도 훨씬 편해요.",
-          "de": "Genau. An solchen Tagen hilft es schon viel, einfach die Uhrzeit zu ändern.",
-          "en": "Exactly. On days like this, just changing the time makes things much easier."
+          "ko": "좋아요. 이런 날은 시간만 바꿔도 훨씬 편해요.",
+          "de": "Klingt gut. An solchen Tagen hilft es schon viel, einfach die Uhrzeit zu ändern.",
+          "en": "Sounds good. On days like this, just changing the time makes things much easier."
         }
       ],
       "quests": [
@@ -8128,7 +8128,7 @@
                 "ko": "좋아요. 그럼 아침에 걷고 점심부터는 실내로 도망가요."
               },
               {
-                "ko": "그러니까요. 이런 날은 시간만 바꿔도 훨씬 편해요."
+                "ko": "좋아요. 이런 날은 시간만 바꿔도 훨씬 편해요."
               }
             ],
             "correctIndex": 0
@@ -8141,10 +8141,10 @@
             "concept_proposal_casual"
           ],
           "data": {
-            "targetKo": "그러니까요. 이런 날은 시간만 바꿔도 훨씬 편해요.",
-            "audioKo": "그러니까요. 이런 날은 시간만 바꿔도 훨씬 편해요.",
-            "promptDe": "Genau. An solchen Tagen hilft es schon viel, einfach die Uhrzeit zu ändern.",
-            "promptEn": "Exactly. On days like this, just changing the time makes things much easier.",
+            "targetKo": "좋아요. 이런 날은 시간만 바꿔도 훨씬 편해요.",
+            "audioKo": "좋아요. 이런 날은 시간만 바꿔도 훨씬 편해요.",
+            "promptDe": "Klingt gut. An solchen Tagen hilft es schon viel, einfach die Uhrzeit zu ändern.",
+            "promptEn": "Sounds good. On days like this, just changing the time makes things much easier.",
             "distractors": [
               "아마 다음에",
               "그냥 아무거나",

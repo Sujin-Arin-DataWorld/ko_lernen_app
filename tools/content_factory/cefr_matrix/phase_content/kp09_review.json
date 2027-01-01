@@ -289,7 +289,7 @@
     },
     {
       "taskId": "KP09:listening:01",
-      "sha256": "b68d4034c880b1316985293fbd89ffb6331c3544c32fd29cd6eae167bac98eb4",
+      "sha256": "90ab3bf62614d7b9f176d9bd6f2c3dfb41b6577485e3c2ac62db39517293ce49",
       "status": "MODEL_QA_PASS",
       "reviewer": "Claude",
       "checks": [
@@ -298,11 +298,11 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "Close-friend dialogue: former/current city, ongoing process, sibling unfulfilled wish, explicitly stated feeling and repair question. Reviewed generated option inflections; source and quoted people preserved. Pauses are practice, not automated prosody mastery. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
+      "note": "Close-friend dialogue: former/current city, ongoing process, sibling unfulfilled wish, explicitly stated feeling and repair question. Reviewed generated option inflections; source and quoted people preserved. Pauses are practice, not automated prosody mastery. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변. 2027-01-01 Claude 재검수(KO/EN/DE·정답 기준 대조): 녹음용 듣기 지문을 귀로 듣는 말로 고치고, 이름표가 없이도 풀 수 있게 문항의 인물 표시를 맞췄다. 정답 번호와 목표 문법은 그대로다."
     },
     {
       "taskId": "KP09:listening:02",
-      "sha256": "af368f93fc7267e7a63d300a4ec5e10b6f2e3d4e8adf4e8637098fb65143dda4",
+      "sha256": "d72a6aed934d335aac2813df51382ae7ffa92817f8882ee2b3d778a0dc1e5cca",
       "status": "MODEL_QA_PASS",
       "reviewer": "Claude",
       "checks": [
@@ -311,7 +311,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "Actual short orientation experience talk: year/place/role, former colleague quote, stated relief, current material creation, friend not yet registered. Timeline/source/emotion/limit required. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
+      "note": "Actual short orientation experience talk: year/place/role, former colleague quote, stated relief, current material creation, friend not yet registered. Timeline/source/emotion/limit required. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변. 2027-01-01 Claude 재검수(KO/EN/DE·정답 기준 대조): 녹음용 듣기 지문을 귀로 듣는 말로 고치고, 이름표가 없이도 풀 수 있게 문항의 인물 표시를 맞췄다. 정답 번호와 목표 문법은 그대로다."
     },
     {
       "taskId": "KP09:reading:01",

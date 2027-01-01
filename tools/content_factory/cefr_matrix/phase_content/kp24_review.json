@@ -315,7 +315,7 @@
     },
     {
       "taskId": "KP24:listening:01",
-      "sha256": "62d81729296f9f5403ac2a321d0de430d5e55538612f115292837d26c49795d3",
+      "sha256": "2e928f0e3dbf6ca18aa403b4ccdb4c61649e799c48381cdcc17048f2639d9a4a",
       "status": "MODEL_QA_PASS",
       "reviewer": "Claude",
       "checks": [
@@ -324,7 +324,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE: fictional mutually agreed casual adult friendship versus polite/formal public meeting,6Thursday versus9Friday. Same exclamation gets explicit support/thanks versus blank criticism and declared non-praise; assesses contextual support, not TTS emotional authenticity. Intention question followed by burden-sharing offer, repair without blaming listener. Understanding excludes work takeover, nod/silence not full assent. Teacher honorification and hearsay preserved. Six required context/scope/register criteria; actual intonation/inner feelings unverified. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
+      "note": "KO/EN/DE: fictional mutually agreed casual adult friendship versus polite/formal public meeting,6Thursday versus9Friday. Same exclamation gets explicit support/thanks versus blank criticism and declared non-praise; assesses contextual support, not TTS emotional authenticity. Intention question followed by burden-sharing offer, repair without blaming listener. Understanding excludes work takeover, nod/silence not full assent. Teacher honorification and hearsay preserved. Six required context/scope/register criteria; actual intonation/inner feelings unverified. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변. 2027-01-01 Claude 재검수(KO/EN/DE·정답 기준 대조): 녹음용 듣기 지문을 귀로 듣는 말로 고치고, 이름표가 없이도 풀 수 있게 문항의 인물 표시를 맞췄다. 정답 번호와 목표 문법은 그대로다."
     },
     {
       "taskId": "KP24:listening:02",
