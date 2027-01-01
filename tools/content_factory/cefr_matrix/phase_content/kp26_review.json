@@ -211,7 +211,7 @@
     },
     {
       "taskId": "KP26:listening:01",
-      "sha256": "2a8d287e3a787d53b7170ac306d93a22624f48b4b22270b076da7b00309ccb75",
+      "sha256": "1a933a12623798ad4a4a72a184d9cffe68049cb58565e9e63b2f48b623e697e1",
       "status": "MODEL_QA_PASS",
       "reviewer": "Claude",
       "checks": [
@@ -220,7 +220,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "KO/EN/DE checked: original narrative reading PLUS distinct everyday recollection, mutually agreed casual adult peers. Monday receipt3letters→Tuesday waiting→Wednesday morning versusThursday4→Friday→Saturday; internal morning order/time unknown. Narration begins present empty-chair memory then reverses; narrator evaluation not object property, habitual date omission not current proof, later regret explicit. Six required chronology/unknown/evaluation/habit/regret/voice criteria. Neutral TTS does not certify expressive-vs-restrained prosody or actual author anger; learner records comparative readings, those effects unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
+      "note": "KO/EN/DE checked: original narrative reading PLUS distinct everyday recollection, mutually agreed casual adult peers. Monday receipt3letters→Tuesday waiting→Wednesday morning versusThursday4→Friday→Saturday; internal morning order/time unknown. Narration begins present empty-chair memory then reverses; narrator evaluation not object property, habitual date omission not current proof, later regret explicit. Six required chronology/unknown/evaluation/habit/regret/voice criteria. Neutral TTS does not certify expressive-vs-restrained prosody or actual author anger; learner records comparative readings, those effects unscored. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변. 2027-01-01 Claude 재검수(KO/EN/DE·정답 기준 대조): 녹음용 듣기 지문을 귀로 듣는 말로 고치고, 이름표가 없이도 풀 수 있게 문항의 인물 표시를 맞췄다. 정답 번호와 목표 문법은 그대로다."
     },
     {
       "taskId": "KP26:reading:01",

@@ -78,6 +78,8 @@ class ElevenLabsTtsTest(unittest.TestCase):
         self.assertTrue(6 * .35 + 5 * E.PAUSE < seconds < 6 * .65 + 5 * E.PAUSE + .2, seconds)
         # 이름표가 하나뿐이거나 없으면 한 목소리로 읽는다.
         self.assertEqual(E.turns("시간: 세 시"), [])
+        self.assertEqual(E.spoken("반 대표: 같이 해요"), "같이 해요.")
+        self.assertEqual(E.spoken("시간: 세 시"), "시간: 세 시.")
         self.assertEqual(E.turns("혼자 말해요.\n계속 말해요."), [])
 
     def test_course_scope_starts_with_lines_that_have_no_audio(self):

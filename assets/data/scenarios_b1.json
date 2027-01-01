@@ -5148,15 +5148,15 @@
         },
         {
           "speaker": "official",
-          "ko": "기본적으로 여권하고 임대차 계약서 사본이 필요해요.",
-          "de": "Grundsätzlich brauchen Sie Ihren Pass und eine Kopie des Mietvertrags.",
-          "en": "Basically, you need your passport and a copy of your lease."
+          "ko": "기본적으로 여권하고 외국인등록증, 임대차 계약서 사본이 필요해요.",
+          "de": "Grundsätzlich brauchen Sie Ihren Pass, Ihre Ausländerregistrierungskarte und eine Kopie des Mietvertrags.",
+          "en": "Basically, you need your passport, your alien registration card and a copy of your lease."
         },
         {
           "speaker": "user",
-          "ko": "여권은 있는데 계약서 사본은 지금 없어요.",
-          "de": "Meinen Pass habe ich dabei, aber die Kopie des Mietvertrags habe ich gerade nicht.",
-          "en": "I have my passport, but I don't have a copy of the lease with me right now."
+          "ko": "여권하고 외국인등록증은 있는데 계약서 사본은 지금 없어요.",
+          "de": "Meinen Pass und meine Ausländerregistrierungskarte habe ich dabei, aber die Kopie des Mietvertrags habe ich gerade nicht.",
+          "en": "I have my passport and alien registration card, but I don't have a copy of the lease with me right now."
         },
         {
           "speaker": "official",
@@ -5224,7 +5224,7 @@
                 "ko": "주소 변경하려고 하는데요, 필요한 서류를 확인하고 싶어서요."
               },
               {
-                "ko": "여권은 있는데 계약서 사본은 지금 없어요."
+                "ko": "여권하고 외국인등록증은 있는데 계약서 사본은 지금 없어요."
               },
               {
                 "ko": "알겠어요. 서류 다 챙겨서 기한 안에 낼게요."
@@ -7719,9 +7719,9 @@
         },
         {
           "speaker": "christian",
-          "ko": "파일 올린 기록에 구분 정보 같은 거 있어?",
-          "de": "Steht im Upload-Verlauf irgendwas dazu, was was ist?",
-          "en": "Is there anything in the upload history that says which is which?"
+          "ko": "파일 올린 기록에는 그런 표시 없어?",
+          "de": "Steht im Upload-Verlauf auch nichts dazu?",
+          "en": "Doesn't the upload history say anything either?"
         },
         {
           "speaker": "user",
@@ -7743,7 +7743,7 @@
         },
         {
           "speaker": "christian",
-          "ko": "응. 보안 설정까지 봐야 되면, 추측하지 말고 제대로 알아보고 말해 줄게.",
+          "ko": "응. 보안 설정까지 봐야 되면, 추측으로 말하지 않고 제대로 알아보고 알려 줄게.",
           "de": "Okay. Falls wir auch die Sicherheitseinstellungen prüfen müssen, rate ich nicht, sondern informiere mich richtig und sag dir dann Bescheid.",
           "en": "Okay. If we need to check the security settings too, I won't guess. I'll look into it properly and tell you."
         }
@@ -7756,11 +7756,11 @@
             "concept_b1_life"
           ],
           "data": {
-            "audioKo": "파일 올린 기록에 구분 정보 같은 거 있어?",
+            "audioKo": "파일 올린 기록에는 그런 표시 없어?",
             "options": [
               {
-                "de": "Steht im Upload-Verlauf irgendwas dazu, was was ist?",
-                "en": "Is there anything in the upload history that says which is which?"
+                "de": "Steht im Upload-Verlauf auch nichts dazu?",
+                "en": "Doesn't the upload history say anything either?"
               },
               {
                 "de": "Bei ein paar älteren Dateien steht nicht dabei, ob sie mit KI erstellt wurden. Am Dateinamen kann ich's nicht erkennen.",
@@ -7798,7 +7798,7 @@
                 "ko": "최근 파일엔 있는데, 예전 파일엔 없어."
               },
               {
-                "ko": "응. 보안 설정까지 봐야 되면, 추측하지 말고 제대로 알아보고 말해 줄게."
+                "ko": "응. 보안 설정까지 봐야 되면, 추측으로 말하지 않고 제대로 알아보고 알려 줄게."
               }
             ],
             "correctIndex": 0
@@ -7811,8 +7811,8 @@
             "concept_b1_life"
           ],
           "data": {
-            "targetKo": "응. 보안 설정까지 봐야 되면, 추측하지 말고 제대로 알아보고 말해 줄게.",
-            "audioKo": "응. 보안 설정까지 봐야 되면, 추측하지 말고 제대로 알아보고 말해 줄게.",
+            "targetKo": "응. 보안 설정까지 봐야 되면, 추측으로 말하지 않고 제대로 알아보고 알려 줄게.",
+            "audioKo": "응. 보안 설정까지 봐야 되면, 추측으로 말하지 않고 제대로 알아보고 알려 줄게.",
             "promptDe": "Okay. Falls wir auch die Sicherheitseinstellungen prüfen müssen, rate ich nicht, sondern informiere mich richtig und sag dir dann Bescheid.",
             "promptEn": "Okay. If we need to check the security settings too, I won't guess. I'll look into it properly and tell you.",
             "distractors": [
@@ -7930,9 +7930,9 @@
         },
         {
           "speaker": "andrea",
-          "ko": "그래. 이유가 다르면 규칙도 달라도 되지.",
-          "de": "Genau. Wenn die Gründe andere sind, dürfen die Regeln auch anders sein.",
-          "en": "Right. If the reasons are different, the rules can be different too."
+          "ko": "그래, 필요한 연락은 봐야지. 집은 학교랑 다르니까.",
+          "de": "Klar, wichtige Nachrichten musst du ja sehen können. Zu Hause ist es eben anders als in der Schule.",
+          "en": "Sure, you need to see important messages. Home is different from school, after all."
         }
       ],
       "quests": [
@@ -7985,7 +7985,7 @@
                 "ko": "응. 집에서는 숙제하는 동안 알림만 꺼 두면 좋겠어."
               },
               {
-                "ko": "그래. 이유가 다르면 규칙도 달라도 되지."
+                "ko": "그래, 필요한 연락은 봐야지. 집은 학교랑 다르니까."
               }
             ],
             "correctIndex": 0
@@ -7998,10 +7998,10 @@
             "concept_b1_relationships"
           ],
           "data": {
-            "targetKo": "그래. 이유가 다르면 규칙도 달라도 되지.",
-            "audioKo": "그래. 이유가 다르면 규칙도 달라도 되지.",
-            "promptDe": "Genau. Wenn die Gründe andere sind, dürfen die Regeln auch anders sein.",
-            "promptEn": "Right. If the reasons are different, the rules can be different too.",
+            "targetKo": "그래, 필요한 연락은 봐야지. 집은 학교랑 다르니까.",
+            "audioKo": "그래, 필요한 연락은 봐야지. 집은 학교랑 다르니까.",
+            "promptDe": "Klar, wichtige Nachrichten musst du ja sehen können. Zu Hause ist es eben anders als in der Schule.",
+            "promptEn": "Sure, you need to see important messages. Home is different from school, after all.",
             "distractors": [
               "아마 다음에",
               "그냥 아무거나",
@@ -8304,9 +8304,9 @@
         },
         {
           "speaker": "sujin",
-          "ko": "와, 진짜 큰일 날 뻔했네. 고마워, 크리스티안, 사랑해! 택배 회사 고객센터에도 이메일 보내서 알려야겠다.",
-          "de": "Wow, das hätte echt schiefgehen können. Danke, Christian, ich hab dich lieb! Ich schreibe dem Kundenservice vom Paketdienst eine E-Mail und sage Bescheid.",
-          "en": "Wow, that was a close call. Thanks, Christian, love you! I'll email the delivery company's customer service and let them know."
+          "ko": "와, 진짜 큰일 날 뻔했네. 고마워, 사랑해! 엄마한테 그 문자 스팸 신고하라고 해야겠다.",
+          "de": "Wow, das hätte echt schiefgehen können. Danke, ich hab dich lieb! Ich sage Mama, sie soll die SMS als Spam melden.",
+          "en": "Wow, that was a close call. Thanks, love you! I'll tell Mom to report that text as spam."
         }
       ],
       "quests": [
@@ -8359,7 +8359,7 @@
                 "ko": "응. 그런 링크 잘못 누르면 개인정보가 털릴 수도 있으니까 진짜 조심해야 돼."
               },
               {
-                "ko": "와, 진짜 큰일 날 뻔했네. 고마워, 크리스티안, 사랑해! 택배 회사 고객센터에도 이메일 보내서 알려야겠다."
+                "ko": "와, 진짜 큰일 날 뻔했네. 고마워, 사랑해! 엄마한테 그 문자 스팸 신고하라고 해야겠다."
               }
             ],
             "correctIndex": 0
@@ -8372,10 +8372,10 @@
             "concept_b1_life"
           ],
           "data": {
-            "targetKo": "와, 진짜 큰일 날 뻔했네. 고마워, 크리스티안, 사랑해! 택배 회사 고객센터에도 이메일 보내서 알려야겠다.",
-            "audioKo": "와, 진짜 큰일 날 뻔했네. 고마워, 크리스티안, 사랑해! 택배 회사 고객센터에도 이메일 보내서 알려야겠다.",
-            "promptDe": "Wow, das hätte echt schiefgehen können. Danke, Christian, ich hab dich lieb! Ich schreibe dem Kundenservice vom Paketdienst eine E-Mail und sage Bescheid.",
-            "promptEn": "Wow, that was a close call. Thanks, Christian, love you! I'll email the delivery company's customer service and let them know.",
+            "targetKo": "와, 진짜 큰일 날 뻔했네. 고마워, 사랑해! 엄마한테 그 문자 스팸 신고하라고 해야겠다.",
+            "audioKo": "와, 진짜 큰일 날 뻔했네. 고마워, 사랑해! 엄마한테 그 문자 스팸 신고하라고 해야겠다.",
+            "promptDe": "Wow, das hätte echt schiefgehen können. Danke, ich hab dich lieb! Ich sage Mama, sie soll die SMS als Spam melden.",
+            "promptEn": "Wow, that was a close call. Thanks, love you! I'll tell Mom to report that text as spam.",
             "distractors": [
               "아마 다음에",
               "그냥 아무거나",
@@ -8666,9 +8666,9 @@
         },
         {
           "speaker": "user",
-          "ko": "그니까. 그래서 실제로 몇 개 없애자는 얘기가 나왔어. 금요일 오후 비면 준이랑 일찍 먹자.",
-          "de": "Eben. Genau darüber reden sie tatsächlich schon. Wenn der Freitagnachmittag frei wird, lass uns mit Jun früher essen.",
-          "en": "Exactly. That's actually what they're talking about: dropping a few of them. If Friday afternoon opens up, let's eat early with Jun."
+          "ko": "그니까. 그래서 실제로 몇 개 없애자는 얘기가 나왔어. 금요일 오후 비면 준이랑 저녁 일찍 먹자.",
+          "de": "Eben. Genau darüber reden sie tatsächlich schon. Wenn der Freitagnachmittag frei wird, lass uns mit Jun früher zu Abend essen.",
+          "en": "Exactly. That's actually what they're talking about: dropping a few of them. If Friday afternoon opens up, let's have an early dinner with Jun."
         },
         {
           "speaker": "minho",
@@ -8714,11 +8714,11 @@
             "concept_b1_relationships"
           ],
           "data": {
-            "promptDe": "Eben. Genau darüber reden sie tatsächlich schon. Wenn der Freitagnachmittag frei wird, lass uns mit Jun früher essen.",
-            "promptEn": "Exactly. That's actually what they're talking about: dropping a few of them. If Friday afternoon opens up, let's eat early with Jun.",
+            "promptDe": "Eben. Genau darüber reden sie tatsächlich schon. Wenn der Freitagnachmittag frei wird, lass uns mit Jun früher zu Abend essen.",
+            "promptEn": "Exactly. That's actually what they're talking about: dropping a few of them. If Friday afternoon opens up, let's have an early dinner with Jun.",
             "options": [
               {
-                "ko": "그니까. 그래서 실제로 몇 개 없애자는 얘기가 나왔어. 금요일 오후 비면 준이랑 일찍 먹자."
+                "ko": "그니까. 그래서 실제로 몇 개 없애자는 얘기가 나왔어. 금요일 오후 비면 준이랑 저녁 일찍 먹자."
               },
               {
                 "ko": "요즘 회사에서 금요일 오후를 어떻게 할지 얘기가 계속 나와."

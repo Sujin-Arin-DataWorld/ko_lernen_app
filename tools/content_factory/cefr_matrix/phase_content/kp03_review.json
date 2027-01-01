@@ -159,7 +159,7 @@
     },
     {
       "taskId": "KP03:listening:01",
-      "sha256": "2157a7c0281bb20baae9c6e0412fb87aa6b0bc1952ce8621cd39df07ea62cbb2",
+      "sha256": "fe9bf86e95af651b1020432ed15084ae8a45d3d73f3f26c42ab9925146ef41bc",
       "status": "MODEL_QA_PASS",
       "reviewer": "Claude",
       "checks": [
@@ -168,7 +168,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "Original wish/unavailability and actual quantity distinguished: juice unavailable, one water; milk unavailable, three teas. 2026-11-25 Claude 재검수(KO/EN/DE·정답 기준 대조, 원 검수 Astra): 교재 이름 민수→캐스트 현우, 같은 반 학습자 호칭 동료→친구, 어색한 연결·주문 대화 자연화, 정답·오답 판정 불변. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
+      "note": "Original wish/unavailability and actual quantity distinguished: juice unavailable, one water; milk unavailable, three teas. 2026-11-25 Claude 재검수(KO/EN/DE·정답 기준 대조, 원 검수 Astra): 교재 이름 민수→캐스트 현우, 같은 반 학습자 호칭 동료→친구, 어색한 연결·주문 대화 자연화, 정답·오답 판정 불변. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변. 2027-01-01 Claude 재검수(KO/EN/DE·정답 기준 대조): 녹음용 듣기 지문을 귀로 듣는 말로 고치고, 이름표가 없이도 풀 수 있게 문항의 인물 표시를 맞췄다. 정답 번호와 목표 문법은 그대로다."
     },
     {
       "taskId": "KP03:reading:01",

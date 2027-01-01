@@ -237,7 +237,7 @@
     },
     {
       "taskId": "KP08:listening:02",
-      "sha256": "62978a344543e4eb427bdf23a24314cece11bdb10e6880b71f12907ea21aa4d5",
+      "sha256": "9893c31a7de7692d06e4f2fd48281a7876c8801753ed06d9654f33b113a2200f",
       "status": "MODEL_QA_PASS",
       "reviewer": "Claude",
       "checks": [
@@ -246,7 +246,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "Original short dramatic scene specifies casual-speech agreement, realization and new audience; synthesized delivery does not certify natural dramatic prosody. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
+      "note": "Original short dramatic scene specifies casual-speech agreement, realization and new audience; synthesized delivery does not certify natural dramatic prosody. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변. 2027-01-01 Claude 재검수(KO/EN/DE·정답 기준 대조): 녹음용 듣기 지문을 귀로 듣는 말로 고치고, 이름표가 없이도 풀 수 있게 문항의 인물 표시를 맞췄다. 정답 번호와 목표 문법은 그대로다."
     },
     {
       "taskId": "KP08:writing:02",

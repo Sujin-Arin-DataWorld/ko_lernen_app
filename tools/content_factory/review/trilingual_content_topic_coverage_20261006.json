@@ -17,7 +17,7 @@
     "trackedItemCount": 21587,
     "mappedItemCount": 19004,
     "explicitUnmappedItemCount": 2583,
-    "unparsedDraftSourceCount": 85,
+    "unparsedDraftSourceCount": 86,
     "byKind": {
       "canonical_scenario_brief": {
         "total": 120,
@@ -385627,6 +385627,12 @@
     },
     {
       "sourcePath": "tools/content_factory/drafts/smalltalk_copy_review_20261224.json",
+      "approvalState": "draft_or_review_artifact",
+      "trackingStatus": "file_level_explicit_unmapped",
+      "unmappedReason": "legacy_or_batch_specific_draft_schema_not_registered_for_item_level_topic_mapping"
+    },
+    {
+      "sourcePath": "tools/content_factory/drafts/smalltalk_copy_review_20270101.json",
       "approvalState": "draft_or_review_artifact",
       "trackingStatus": "file_level_explicit_unmapped",
       "unmappedReason": "legacy_or_batch_specific_draft_schema_not_registered_for_item_level_topic_mapping"

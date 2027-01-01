@@ -270,11 +270,11 @@
           }
         },
         {
-          "korean": "이것만 지금 먹어요.",
+          "korean": "이것만 지금 먹을게요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Das hier esse ich gleich.",
-            "en": "I'll eat just this one now."
+            "de": "Nur das hier esse ich gleich.",
+            "en": "I'll just eat this one now."
           }
         },
         {
@@ -332,9 +332,9 @@
         },
         {
           "speaker": "user",
-          "ko": "이것만 지금 먹어요.",
-          "de": "Das hier esse ich gleich.",
-          "en": "I'll eat just this one now."
+          "ko": "이것만 지금 먹을게요.",
+          "de": "Nur das hier esse ich gleich.",
+          "en": "I'll just eat this one now."
         },
         {
           "speaker": "clerk",
@@ -400,10 +400,10 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "이것만 지금 먹어요.",
-            "audioKo": "이것만 지금 먹어요.",
-            "promptDe": "Das hier esse ich gleich.",
-            "promptEn": "I'll eat just this one now.",
+            "targetKo": "이것만 지금 먹을게요.",
+            "audioKo": "이것만 지금 먹을게요.",
+            "promptDe": "Nur das hier esse ich gleich.",
+            "promptEn": "I'll just eat this one now.",
             "distractors": [
               "봉투 필요하세요?",
               "아니요, 괜찮아요.",
@@ -2373,7 +2373,7 @@
           }
         },
         {
-          "korean": "죄송해요. 이름 한 번만 더 말해 주세요.",
+          "korean": "죄송해요. 이름 한 번만 더 말씀해 주세요.",
           "note": {
             "ko": "장면 핵심 표현",
             "de": "Entschuldigung, können Sie Ihren Namen bitte noch einmal sagen?",
@@ -2437,7 +2437,7 @@
         },
         {
           "speaker": "user",
-          "ko": "죄송해요. 이름 한 번만 더 말해 주세요.",
+          "ko": "죄송해요. 이름 한 번만 더 말씀해 주세요.",
           "de": "Entschuldigung, können Sie Ihren Namen bitte noch einmal sagen?",
           "en": "Sorry, could you say your name again, please?"
         },
@@ -2507,8 +2507,8 @@
           ],
           "type": "satzBauen",
           "data": {
-            "targetKo": "죄송해요. 이름 한 번만 더 말해 주세요.",
-            "audioKo": "죄송해요. 이름 한 번만 더 말해 주세요.",
+            "targetKo": "죄송해요. 이름 한 번만 더 말씀해 주세요.",
+            "audioKo": "죄송해요. 이름 한 번만 더 말씀해 주세요.",
             "promptDe": "Entschuldigung, können Sie Ihren Namen bitte noch einmal sagen?",
             "promptEn": "Sorry, could you say your name again, please?",
             "distractors": [
@@ -4493,7 +4493,7 @@
           "korean": "트렁크에 넣어 드릴게요.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Ich lege sie in den Kofferraum.",
+            "de": "Ich lege ihn in den Kofferraum.",
             "en": "I'll put it in the trunk."
           }
         },
@@ -4579,7 +4579,7 @@
         {
           "speaker": "driver",
           "ko": "트렁크에 넣어 드릴게요.",
-          "de": "Ich lege sie in den Kofferraum.",
+          "de": "Ich lege ihn in den Kofferraum.",
           "en": "I'll put it in the trunk."
         },
         {
@@ -4625,7 +4625,7 @@
                 "en": "Sure. It takes about thirty minutes from the airport to there."
               },
               {
-                "de": "Ich lege sie in den Kofferraum.",
+                "de": "Ich lege ihn in den Kofferraum.",
                 "en": "I'll put it in the trunk."
               },
               {
@@ -5180,7 +5180,7 @@
         "en": "Meeting your girlfriend's parents for the first time"
       },
       "intro": {
-        "ko": "수진의 집에서 어머니 동순에게 처음 인사드려요.",
+        "ko": "수진의 집에서 어머니 동선에게 처음 인사드려요.",
         "de": "Bei Sujin zu Hause begrüßt du ihre Mutter Dongsun zum ersten Mal.",
         "en": "At Sujin's home, you meet her mother Dongsun for the first time."
       },
@@ -5191,7 +5191,7 @@
         "sujin",
         "dongsun"
       ],
-      "relationshipContext": "수진의 어머니 동순에게 처음 인사드리는 크리스티안",
+      "relationshipContext": "수진의 어머니 동선에게 처음 인사드리는 크리스티안",
       "intent": "수진의 어머니에게 선물을 건네고 정중히 인사한다",
       "shelf": "a1_partner",
       "backdrop": "home",
@@ -5213,11 +5213,11 @@
           }
         },
         {
-          "korean": "이거 어머니한테 드리는 거야.",
+          "korean": "이거 어머니한테 드릴 선물이야.",
           "note": {
             "ko": "장면 핵심 표현",
-            "de": "Das hier ist für deine Mutter.",
-            "en": "This is for your mom."
+            "de": "Das hier ist ein Geschenk für deine Mutter.",
+            "en": "This is a gift for your mom."
           }
         },
         {
@@ -5287,9 +5287,9 @@
         },
         {
           "speaker": "user",
-          "ko": "이거 어머니한테 드리는 거야.",
-          "de": "Das hier ist für deine Mutter.",
-          "en": "This is for your mom."
+          "ko": "이거 어머니한테 드릴 선물이야.",
+          "de": "Das hier ist ein Geschenk für deine Mutter.",
+          "en": "This is a gift for your mom."
         },
         {
           "speaker": "dongsun",
@@ -5347,11 +5347,11 @@
           "id": "quest_a1_w10_partner_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Das hier ist für deine Mutter.",
-            "promptEn": "This is for your mom.",
+            "promptDe": "Das hier ist ein Geschenk für deine Mutter.",
+            "promptEn": "This is a gift for your mom.",
             "options": [
               {
-                "ko": "이거 어머니한테 드리는 거야."
+                "ko": "이거 어머니한테 드릴 선물이야."
               },
               {
                 "ko": "응, 좀 떨려."
@@ -6478,9 +6478,9 @@
         },
         {
           "speaker": "user",
-          "ko": "네. 제 아이디는 레나예요. 검색해 보세요.",
-          "de": "Ja. Meine ID ist Lena. Such einfach danach.",
-          "en": "Yes. My ID is Lena. Try searching for it."
+          "ko": "네. 저는 레나예요. 이게 제 아이디예요. 검색해 보세요.",
+          "de": "Ja. Ich bin Lena. Das hier ist meine ID. Such einfach danach.",
+          "en": "Yes. I'm Lena. This is my ID. Try searching for it."
         },
         {
           "speaker": "maya",
@@ -6532,11 +6532,11 @@
           "id": "quest_a1_message_contact_after_class_2026_translate",
           "type": "uebersetzen",
           "data": {
-            "promptDe": "Ja. Meine ID ist Lena. Such einfach danach.",
-            "promptEn": "Yes. My ID is Lena. Try searching for it.",
+            "promptDe": "Ja. Ich bin Lena. Das hier ist meine ID. Such einfach danach.",
+            "promptEn": "Yes. I'm Lena. This is my ID. Try searching for it.",
             "options": [
               {
-                "ko": "네. 제 아이디는 레나예요. 검색해 보세요."
+                "ko": "네. 저는 레나예요. 이게 제 아이디예요. 검색해 보세요."
               },
               {
                 "ko": "오늘 수업 어땠어요?"

@@ -172,7 +172,7 @@
     },
     {
       "taskId": "KP07:listening:01",
-      "sha256": "9f4bcd50106a5ef96afdbc038b364d1b982e5705a663b71e4c888e28478e3168",
+      "sha256": "1b18792cd67c691253bea617bf3fb81b32d7e065f9321843bf6a2030e83e46c1",
       "status": "MODEL_QA_PASS",
       "reviewer": "Claude",
       "checks": [
@@ -181,7 +181,7 @@
         "DE",
         "answer-rubric"
       ],
-      "note": "Phone: direct cause and decision distinguished; quoted speaker commitment assigned to colleague, not narrator. Fluent actor/quote options checked. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변."
+      "note": "Phone: direct cause and decision distinguished; quoted speaker commitment assigned to colleague, not narrator. Fluent actor/quote options checked. 2026-12-24 Claude 재검수(KO/EN/DE·정답 기준 대조): 2026년 한국어·독일어·영어 자연스러움 다듬기(어색한 대사·교재식 표현·안내문 정리), 정답·오답 판정과 목표 문법 불변. 2027-01-01 Claude 재검수(KO/EN/DE·정답 기준 대조): 녹음용 듣기 지문을 귀로 듣는 말로 고치고, 이름표가 없이도 풀 수 있게 문항의 인물 표시를 맞췄다. 정답 번호와 목표 문법은 그대로다."
     },
     {
       "taskId": "KP07:reading:01",

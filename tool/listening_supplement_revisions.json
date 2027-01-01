@@ -212,15 +212,15 @@
   "listening.a2.a2_jun_hwaseong_school_slide.meaning": {
     "sourceSha256": "17851d9d9528a003132c9785ba44a2230f9614f21e93248635ecd0e8de7c4d8b",
     "explanation": {
-      "ko": "“아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.”라는 말이 근거예요. 이 말과 같은 뜻의 문장을 골라요.",
-      "de": "Ein Beleg ist „아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.“. Wähle die Aussage mit derselben Bedeutung.",
-      "en": "One supporting line is “아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.”. Choose the statement with the same meaning."
+      "ko": "“아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.”라는 말이 근거예요. 이 말과 같은 뜻의 문장을 골라요.",
+      "de": "Ein Beleg ist „아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.“. Wähle die Aussage mit derselben Bedeutung.",
+      "en": "One supporting line is “아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.”. Choose the statement with the same meaning."
     },
-    "audioKo": "아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.",
-    "evidenceKo": "아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.",
+    "audioKo": "아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.",
+    "evidenceKo": "아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.",
     "options": {
       "0": {
-        "ko": "아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.",
+        "ko": "아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.",
         "de": "Noch nicht. Ich habe es im Internet gesehen. Ich prüfe es noch einmal in den offiziellen Infos.",
         "en": "Not yet. I saw it online. I'll check it again in the official information."
       }
@@ -229,15 +229,15 @@
   "listening.a2.a2_jun_hwaseong_school_slide.response": {
     "sourceSha256": "25bac1b0bc14751829f878d88a5b55492e45fb67e7c194be999abfcf8c8b912c",
     "explanation": {
-      "ko": "“아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.”라는 말이 근거예요. 이 응답은 과제의 목적을 이뤄요.",
-      "de": "Ein Beleg ist „아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.“. Diese Antwort erfüllt das Ziel der Aufgabe.",
-      "en": "One supporting line is “아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.”. This response fulfills the task's goal."
+      "ko": "“아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.”라는 말이 근거예요. 이 응답은 과제의 목적을 이뤄요.",
+      "de": "Ein Beleg ist „아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.“. Diese Antwort erfüllt das Ziel der Aufgabe.",
+      "en": "One supporting line is “아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.”. This response fulfills the task's goal."
     },
     "audioKo": "이 사진 멋있다. 근데 설명에 쓴 연도도 확인했어?",
-    "evidenceKo": "아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.",
+    "evidenceKo": "아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.",
     "options": {
       "0": {
-        "ko": "아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.",
+        "ko": "아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.",
         "de": "Noch nicht. Ich habe es im Internet gesehen. Ich prüfe es noch einmal in den offiziellen Infos.",
         "en": "Not yet. I saw it online. I'll check it again in the official information."
       }
@@ -263,15 +263,15 @@
   "listening.b2.b2_daniel_hyuna_hanji_filming_scope.response": {
     "sourceSha256": "dffded4547fc1a9af91c90d2bf8b450b96b9312165c94decb6feb4886171fd00",
     "explanation": {
-      "ko": "“네. 자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 말씀드릴게요.”라는 말이 근거예요. 이 응답은 과제의 목적을 이뤄요.",
-      "de": "Ein Beleg ist „네. 자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 말씀드릴게요.“. Diese Antwort erfüllt das Ziel der Aufgabe.",
-      "en": "One supporting line is “네. 자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 말씀드릴게요.”. This response fulfills the task's goal."
+      "ko": "“네. 자막 초안을 먼저 보내 드리고, 공개하고 싶지 않은 장면이 있으면 말씀해 달라고 부탁드릴게요.”라는 말이 근거예요. 이 응답은 과제의 목적을 이뤄요.",
+      "de": "Ein Beleg ist „네. 자막 초안을 먼저 보내 드리고, 공개하고 싶지 않은 장면이 있으면 말씀해 달라고 부탁드릴게요.“. Diese Antwort erfüllt das Ziel der Aufgabe.",
+      "en": "One supporting line is “네. 자막 초안을 먼저 보내 드리고, 공개하고 싶지 않은 장면이 있으면 말씀해 달라고 부탁드릴게요.”. This response fulfills the task's goal."
     },
     "audioKo": "좋아요. 제작 방법 설명은 우리가 추측해서 쓰지 말고 장인분께 확인받아요.",
-    "evidenceKo": "자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 말씀드릴게요.",
+    "evidenceKo": "자막 초안을 먼저 보내 드리고, 공개하고 싶지 않은 장면이 있으면 말씀해 달라고 부탁드릴게요.",
     "options": {
       "0": {
-        "ko": "자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 말씀드릴게요.",
+        "ko": "자막 초안을 먼저 보내 드리고, 공개하고 싶지 않은 장면이 있으면 말씀해 달라고 부탁드릴게요.",
         "de": "Ich schicke zuerst einen Untertitelentwurf und bitte sie, Szenen zu markieren, die nicht veröffentlicht werden sollen.",
         "en": "I'll send the draft captions first and ask them to flag any scenes they don't want published."
       }
@@ -280,15 +280,15 @@
   "listening.a2.a2_andrea_minho_bojagi_housewarming.meaning": {
     "sourceSha256": "eb30e467df2e541ba9c96a487a357efa76cde53b698b7331db237f8dcee70680",
     "explanation": {
-      "ko": "“매듭을 너무 세게 묶으면 열기 힘들어. 조금 느슨하게 묶자.”라는 말이 근거예요. 같은 뜻의 대사를 골라요.",
-      "de": "Ein Beleg ist „매듭을 너무 세게 묶으면 열기 힘들어. 조금 느슨하게 묶자.“. Wähle die Aussage mit derselben Bedeutung.",
-      "en": "One supporting line is “매듭을 너무 세게 묶으면 열기 힘들어. 조금 느슨하게 묶자.”. Choose the line with the same meaning."
+      "ko": "“매듭을 너무 꽉 묶으면 풀기 힘들어. 조금 느슨하게 묶자.”라는 말이 근거예요. 같은 뜻의 대사를 골라요.",
+      "de": "Ein Beleg ist „매듭을 너무 꽉 묶으면 풀기 힘들어. 조금 느슨하게 묶자.“. Wähle die Aussage mit derselben Bedeutung.",
+      "en": "One supporting line is “매듭을 너무 꽉 묶으면 풀기 힘들어. 조금 느슨하게 묶자.”. Choose the line with the same meaning."
     },
-    "audioKo": "매듭을 너무 세게 묶으면 열기 힘들어. 조금 느슨하게 묶자.",
-    "evidenceKo": "매듭을 너무 세게 묶으면 열기 힘들어. 조금 느슨하게 묶자.",
+    "audioKo": "매듭을 너무 꽉 묶으면 풀기 힘들어. 조금 느슨하게 묶자.",
+    "evidenceKo": "매듭을 너무 꽉 묶으면 풀기 힘들어. 조금 느슨하게 묶자.",
     "options": {
       "0": {
-        "ko": "매듭을 너무 세게 묶으면 열기 힘들어. 조금 느슨하게 묶자.",
+        "ko": "매듭을 너무 꽉 묶으면 풀기 힘들어. 조금 느슨하게 묶자.",
         "de": "Wenn wir den Knoten zu fest binden, lässt es sich schwer öffnen. Binden wir ihn etwas lockerer.",
         "en": "If we tie the knot too tight, it's hard to open. Let's tie it a little looser."
       },

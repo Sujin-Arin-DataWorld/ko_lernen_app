@@ -1163,7 +1163,7 @@
       "requirementKeys": [],
       "skill": "listening",
       "mode": "R",
-      "contentRevision": 3,
+      "contentRevision": 4,
       "rubricVersion": 1,
       "title": {
         "ko": "원하는 것과 주문한 것",
@@ -1180,7 +1180,7 @@
       "prerequisiteTaskIds": [],
       "practice": {
         "sourceKind": "audio",
-        "sourceKo": "손님: 주스 두 잔을 마시고 싶어요.\n직원: 죄송해요. 오늘은 주스가 없어요. 콜라는 있어요.\n손님: 그러면 콜라 한 잔 주세요.\n직원: 네, 콜라 한 잔이요.",
+        "sourceKo": "손님: 주스 있어요? 두 잔 마시고 싶어요.\n직원: 죄송해요. 오늘은 주스가 없어요. 콜라는 있어요.\n손님: 그러면 콜라 한 잔 주세요.\n직원: 네, 콜라 한 잔이요.",
         "questions": [
           {
             "id": "wish",
@@ -1274,7 +1274,7 @@
       },
       "assessment": {
         "sourceKind": "audio",
-        "sourceKo": "손님: 우유 두 잔을 마시고 싶어요.\n직원: 죄송해요. 오늘은 우유가 없어요. 차는 있어요.\n손님: 그러면 차 세 잔 주세요.\n직원: 네, 차 세 잔이요.",
+        "sourceKo": "손님: 우유 있어요? 두 잔 마시고 싶어요.\n직원: 죄송해요. 오늘은 우유가 없어요. 차는 있어요.\n손님: 그러면 차 세 잔 주세요.\n직원: 네, 차 세 잔이요.",
         "questions": [
           {
             "id": "wish",
