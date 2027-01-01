@@ -55,6 +55,22 @@ class ElevenLabsTtsTest(unittest.TestCase):
         with self.assertRaises(E.Budget):
             runner.run("v", "안녕하세요", [("female", "안녕하세요")])
 
+    def test_course_scope_starts_with_lines_that_have_no_audio(self):
+        from tool import build_course_audio_receipt as receipt
+        paths = [E.G.cache_relative_path("female", t) for t in ("새 문장이에요.", "있는 문장이에요.", "가")]
+        expected = dict(zip(paths, ("새 문장이에요.", "있는 문장이에요.", "가")))
+        with mock.patch.object(receipt, "expected_pairs", return_value=expected), \
+                mock.patch.object(receipt, "read_receipt", return_value=[{"cache_path": paths[1]}]):
+            self.assertEqual(E.select("course"),
+                             [("female", "새 문장이에요."), ("female", "있는 문장이에요.")])
+
+    def test_missing_scope_lists_only_lines_without_a_stored_clip(self):
+        pairs = [("female", "가방이에요."), ("jun", "나무예요.")]
+        with mock.patch.object(E.G, "runtime_pairs", return_value=pairs), \
+                mock.patch.object(E.G, "remote_cache_paths",
+                                  return_value={E.G.cache_relative_path(*pairs[0])}):
+            self.assertEqual(E.select("missing"), [pairs[1]])
+
     def test_upload_skips_flagged_and_finished_clips(self):
         pairs = [("female", "가방"), ("male", "나무"), ("female", "이상"), ("maya", "네")]
         for pair in pairs:

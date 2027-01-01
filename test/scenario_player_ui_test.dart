@@ -268,7 +268,7 @@ void main() {
       final profileVoice = scenario.voiceForSpeaker('user');
       expect(
         profileVoice,
-        'male',
+        'christian',
         reason: 'Christian must override the legacy user=female fallback',
       );
       final speakCalls = <({String text, String voice})>[];
