@@ -9,7 +9,7 @@
   ],
   "generatedFrom": {
     "assets/data/scenarios_a1.json": "9c82d26b64f29e32e5c27b282419d81662919b0edc525549da7241ddf42ac15d",
-    "assets/data/scenarios_a2.json": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+    "assets/data/scenarios_a2.json": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
     "assets/data/scenarios_b1.json": "d91fa595788413bbd2ce86e4ad5caf544f10cbc64a888203268a5b2f91cbe1be",
     "assets/data/scenarios_b2.json": "503f46bd5b4836b77e99d7f01d9104b1eef673c24bb1192bdde7d9e9c5de44e6",
     "assets/data/scenarios_c1.json": "68b65c5788445c484ca9c5d673269279e2ad03ce8358c8f8460b2bd0cba23622",
@@ -441,7 +441,7 @@
     {
       "scenarioId": "a2_andrea_minho_bojagi_housewarming",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "와, 보자기로 싸니까 훨씬 고급스럽다.",
       "speakerRole": "minho",
       "voice": "minho",
@@ -455,7 +455,7 @@
     {
       "scenarioId": "a2_byeongcheol_walk_break",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "여기서 조금 더 걸을까요?",
       "speakerRole": "byeongcheol",
       "voice": "byeongcheol",
@@ -469,7 +469,7 @@
     {
       "scenarioId": "a2_dongsun_christian_suspicious_delivery_text",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "크리스티안, 이 문자 좀 봐 줄래요? '배송 주소가 틀렸습니다. 링크에서 확인하세요.' 이렇게 왔어요.",
       "speakerRole": "dongsun",
       "voice": "dongsun",
@@ -483,7 +483,7 @@
     {
       "scenarioId": "a2_jun_game_time_change",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "오늘 숙제 때문에 좀 늦을 것 같아요.",
       "speakerRole": "jun",
       "voice": "jun",
@@ -497,7 +497,7 @@
     {
       "scenarioId": "a2_jun_hwaseong_school_slide",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "준, 학교에서 보여 줄 사진 거의 다 골랐어?",
       "speakerRole": "christian",
       "voice": "christian",
@@ -511,7 +511,7 @@
     {
       "scenarioId": "a2_jun_minho_class_phone_rule",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "아빠, 이번 학기부터 수업 중에는 핸드폰을 쓰면 안 된대.",
       "speakerRole": "user",
       "voice": "jun",
@@ -525,7 +525,7 @@
     {
       "scenarioId": "a2_lena_hyuna_heatwave_plan",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "현아 씨, 내일 오후에 한강 갈까요?",
       "speakerRole": "user",
       "voice": "lena",
@@ -539,7 +539,7 @@
     {
       "scenarioId": "a2_lena_maya_buchae_gift_choice",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "현아한테 작은 선물을 주고 싶은데, 이 부채 어때?",
       "speakerRole": "user",
       "voice": "lena",
@@ -553,7 +553,7 @@
     {
       "scenarioId": "a2_message_change_of_plan_2026",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "미안해. 버스가 너무 늦게 와서 여섯 시에는 못 갈 것 같아.",
       "speakerRole": "user",
       "voice": "lena",
@@ -567,7 +567,7 @@
     {
       "scenarioId": "a2_minho_weekend_cooking_plan",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "이번 토요일에 같이 요리할까?",
       "speakerRole": "minho",
       "voice": "minho",
@@ -581,7 +581,7 @@
     {
       "scenarioId": "a2_theme_park_date_break",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "수진아, 괜찮아? 많이 피곤해 보여.",
       "speakerRole": "christian",
       "voice": "christian",
@@ -595,7 +595,7 @@
     {
       "scenarioId": "a2_w10_apt",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "안녕하세요. 새로 이사 오셨죠?",
       "speakerRole": "neighbor",
       "voice": "male",
@@ -609,7 +609,7 @@
     {
       "scenarioId": "a2_w10_booking",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "네, 서울식당입니다.",
       "speakerRole": "server",
       "voice": "male",
@@ -623,7 +623,7 @@
     {
       "scenarioId": "a2_w10_buy",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "어서 오세요. 뭐 찾으세요?",
       "speakerRole": "clerk",
       "voice": "female",
@@ -637,7 +637,7 @@
     {
       "scenarioId": "a2_w10_enrolment",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "안녕하세요. 수업 등록하러 오셨어요?",
       "speakerRole": "instructor",
       "voice": "female",
@@ -651,7 +651,7 @@
     {
       "scenarioId": "a2_w10_fandom",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "우리 몇 번째야? 줄이 진짜 길다.",
       "speakerRole": "lena",
       "voice": "lena",
@@ -665,7 +665,7 @@
     {
       "scenarioId": "a2_w10_friends",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "밥 진짜 맛있었다. 이제 뭐 할까?",
       "speakerRole": "maya",
       "voice": "maya",
@@ -679,7 +679,7 @@
     {
       "scenarioId": "a2_w10_money",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "어서 오세요. 어떻게 오셨어요?",
       "speakerRole": "clerk",
       "voice": "female",
@@ -693,7 +693,7 @@
     {
       "scenarioId": "a2_w10_partner",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "수진아, 나 좀 떨려. 추석이라 부모님께 뭐라고 인사하면 좋을까?",
       "speakerRole": "user",
       "voice": "christian",
@@ -707,7 +707,7 @@
     {
       "scenarioId": "clothing_refund_size",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "어서 오세요. 뭐 도와드릴까요?",
       "speakerRole": "clerk",
       "voice": "female",
@@ -721,7 +721,7 @@
     {
       "scenarioId": "convenience_parcel_pickup",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "어서 오세요.",
       "speakerRole": "clerk",
       "voice": "female",
@@ -735,7 +735,7 @@
     {
       "scenarioId": "delivery_dinner_spicy",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "와, 생각보다 너무 매워요.",
       "speakerRole": "user",
       "voice": "christian",
@@ -749,7 +749,7 @@
     {
       "scenarioId": "email_attachment_twice",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "마야 씨, 메일에 첨부파일이 없어요.",
       "speakerRole": "coworker",
       "voice": "female",
@@ -763,7 +763,7 @@
     {
       "scenarioId": "favorite_drama_chat",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "한국에 온 지 얼마나 됐어요?",
       "speakerRole": "sujin",
       "voice": "sujin",
@@ -777,7 +777,7 @@
     {
       "scenarioId": "forgot_house_key",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "나 큰일 났어. 열쇠를 방에 두고 왔어.",
       "speakerRole": "user",
       "voice": "christian",
@@ -791,7 +791,7 @@
     {
       "scenarioId": "forgot_presentation_cable",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "아 맞다, 나 케이블 안 가져왔어. 큰일 났다.",
       "speakerRole": "user",
       "voice": "christian",
@@ -805,7 +805,7 @@
     {
       "scenarioId": "friend_cancelled_plan",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "갑자기 취소해서 미안해.",
       "speakerRole": "user",
       "voice": "maya",
@@ -819,7 +819,7 @@
     {
       "scenarioId": "group_chat_photo_permission",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "이 사진 올려도 돼?",
       "speakerRole": "maya",
       "voice": "maya",
@@ -833,7 +833,7 @@
     {
       "scenarioId": "gym_class_cancel",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "안녕하세요. 뭐 도와드릴까요?",
       "speakerRole": "clerk",
       "voice": "female",
@@ -847,7 +847,7 @@
     {
       "scenarioId": "jeju_bus_missed",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "다니엘, 우리 막차 놓쳤어.",
       "speakerRole": "user",
       "voice": "lena",
@@ -861,7 +861,7 @@
     {
       "scenarioId": "library_card_problem",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "저기요. 카드가 안 돼요.",
       "speakerRole": "user",
       "voice": "lena",
@@ -875,7 +875,7 @@
     {
       "scenarioId": "package_wrong_door",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "네, 무슨 일이세요?",
       "speakerRole": "neighbor",
       "voice": "male",
@@ -889,7 +889,7 @@
     {
       "scenarioId": "pharmacy_cold_medicine",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "어디가 불편하세요?",
       "speakerRole": "pharmacist",
       "voice": "female",
@@ -903,7 +903,7 @@
     {
       "scenarioId": "plans_with_friend",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "토요일에 이 전시 보러 갈래요?",
       "speakerRole": "user",
       "voice": "christian",
@@ -917,7 +917,7 @@
     {
       "scenarioId": "running_late",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "지하철이 늦어서 십 분쯤 늦을 것 같아.",
       "speakerRole": "user",
       "voice": "lena",
@@ -931,7 +931,7 @@
     {
       "scenarioId": "samgyeopsal_first_time",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "이제 먹어도 돼요?",
       "speakerRole": "user",
       "voice": "christian",
@@ -945,7 +945,7 @@
     {
       "scenarioId": "taxi_slow_down",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "기사님, 좀 천천히 가 주실 수 있을까요?",
       "speakerRole": "user",
       "voice": "lena",
@@ -959,7 +959,7 @@
     {
       "scenarioId": "train_seat_swap",
       "sourceShard": "scenarios_a2.json",
-      "sourceSha256": "85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9",
+      "sourceSha256": "2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5",
       "firstDialogKo": "저기, 죄송한데 여기 제 자리인 것 같아요.",
       "speakerRole": "customer",
       "voice": "male",
