@@ -120,16 +120,49 @@
       <array><string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string></array>
     </dict>
 
-    <!-- 사진: 교재 페이지 촬영/선택. OCR 은 온디바이스 ML Kit,
-         이미지는 앱 전용 저장소에 남고 업로드하지 않는다. -->
+    <!-- 전화번호: 사용자가 SMS 인증을 선택한 경우 Firebase Authentication 에 저장. -->
     <dict>
       <key>NSPrivacyCollectedDataType</key>
-      <string>NSPrivacyCollectedDataTypePhotosorVideos</string>
+      <string>NSPrivacyCollectedDataTypePhoneNumber</string>
       <key>NSPrivacyCollectedDataTypeLinked</key><true/>
       <key>NSPrivacyCollectedDataTypeTracking</key><false/>
       <key>NSPrivacyCollectedDataTypePurposes</key>
       <array><string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string></array>
     </dict>
+
+    <!-- 연락처: 사용자가 친구 찾기를 선택하면 전화번호 해시만 전송(이름 제외). -->
+    <dict>
+      <key>NSPrivacyCollectedDataType</key>
+      <string>NSPrivacyCollectedDataTypeContacts</string>
+      <key>NSPrivacyCollectedDataTypeLinked</key><true/>
+      <key>NSPrivacyCollectedDataTypeTracking</key><false/>
+      <key>NSPrivacyCollectedDataTypePurposes</key>
+      <array><string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string></array>
+    </dict>
+
+    <!-- 녹음: 별도 동의 후 최대 10초를 Azure Speech 로 전송. 서버에서 꺼져 있어도
+         코드와 권한이 들어 있으므로 선언한다. -->
+    <dict>
+      <key>NSPrivacyCollectedDataType</key>
+      <string>NSPrivacyCollectedDataTypeAudioData</string>
+      <key>NSPrivacyCollectedDataTypeLinked</key><true/>
+      <key>NSPrivacyCollectedDataTypeTracking</key><false/>
+      <key>NSPrivacyCollectedDataTypePurposes</key>
+      <array><string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string></array>
+    </dict>
+
+    <!-- FCM 등록 토큰: 사용자가 알림을 켠 경우. -->
+    <dict>
+      <key>NSPrivacyCollectedDataType</key>
+      <string>NSPrivacyCollectedDataTypeDeviceID</string>
+      <key>NSPrivacyCollectedDataTypeLinked</key><true/>
+      <key>NSPrivacyCollectedDataTypeTracking</key><false/>
+      <key>NSPrivacyCollectedDataTypePurposes</key>
+      <array><string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string></array>
+    </dict>
+
+    <!-- 사진은 선언하지 않는다: OCR 은 온디바이스 ML Kit 이고 이미지는 앱 전용
+         저장소에만 남는다(docs/store/data-safety.md 와 동일). -->
 
     <!-- Crashlytics — 기본 off, 명시적 동의 후에만 전송 -->
     <dict>

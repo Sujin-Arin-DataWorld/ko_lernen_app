@@ -84,12 +84,12 @@
 
   <section class="section active" id="lang-en" lang="en" role="tabpanel">
     <h1>Privacy Policy</h1>
-    <p class="meta"><strong>Last updated:</strong> 6 September 2026</p>
+    <p class="meta"><strong>Last updated:</strong> 1 January 2027</p>
 
     <h2>1. Who is responsible</h2>
     <p>The operator of <strong>Hangul Sori</strong> is responsible for the processing described here. Privacy and support contact: <a href="mailto:hello@hangul-sori.com">hello@hangul-sori.com</a>. The legally required operator details are provided in the <a href="impressum.html">Impressum</a>.</p>
 
-    <div class="notice"><strong>Local-first promise.</strong> Learning progress, custom packs, bookshelf content, and their managed photos stay on the device for an anonymous-only user. Learning-data cloud backup starts only after the user deliberately links a Google or Apple account.</div>
+    <div class="notice"><strong>Local-first promise.</strong> Learning progress, custom packs, bookshelf content, and their managed photos stay on the device for an anonymous-only user. Learning-data cloud backup starts only after the user deliberately links a Google, Apple, or Facebook account.</div>
 
     <h2>2. Processing that can occur at app startup</h2>
     <h3>Anonymous Firebase identity and Remote Config</h3>
@@ -100,7 +100,7 @@
 
     <h2>3. Local data and optional cloud backup</h2>
     <p>The app stores learning progress, SRS state, game results, streaks, preferences, custom packs, bookshelf entries, notes, and managed book/word photos locally. Local storage remains the source of truth.</p>
-    <p>When the user explicitly links a Google or Apple account, Firestore backup/sync becomes eligible under that durable account's Firebase UID. Backup can include learning progress, game and streak data, SRS state, custom packs, and bookshelf text. Google or Apple sign-in can also provide the provider association and, when supplied by the provider, email address and display name.</p>
+    <p>When the user explicitly links a Google, Apple, or Facebook account, Firestore backup/sync becomes eligible under that durable account's Firebase UID. Backup can include learning progress, game and streak data, SRS state, custom packs, and bookshelf text. Google, Apple, or Facebook sign-in can also provide the provider association and, when supplied by the provider, email address and display name.</p>
     <p>Managed photo references and image bytes are removed from portable Firestore and shared payloads. Linking an account does not upload book or word photos.</p>
 
     <h2>4. Optional features</h2>
@@ -113,37 +113,40 @@
     <h3>Notifications</h3>
     <p>Firebase Cloud Messaging automatic initialization is off. The app requests notification permission and an FCM registration token only when the notification feature is enabled. The token is associated with the current Firebase UID for delivery. Disabling the feature invalidates the local token and attempts server removal; remote cleanup is retryable and is not guaranteed to be instantaneous.</p>
 
+    <h3>Phone number and contacts</h3>
+    <p>If the user verifies a phone number, Firebase Authentication processes it to send the SMS code and stores it with the account. Contact matching is separate and optional. Only after Contacts permission does the app read address-book phone numbers; it sends hashes of the numbers and never contact names. Hashed phone numbers are pseudonymous, not anonymous. They are used for that match and are not stored. Other users can find the account only after a separate opt-in, which stores a keyed lookup value derived from the user's own verified number. Turning it off or deleting the account removes that value.</p>
+
     <h3>Study groups (Gye)</h3>
     <p>Gye is optional community functionality protected by a local, year-only, self-attested age gate. The entered birth year stays on the device; it is not identity or age verification. When used, the app can process the Firebase UID, nickname, membership and role, group metadata, level/streak and contribution summaries, fixed feed events, fixed reactions/stickers/cheers, report reasons and optional report notes, block lists, moderation and cleanup markers, and notification-outbox data. The feature is presented for users who pass the app's 16+ gate.</p>
 
     <h3>Photos, OCR, analysis, and translation</h3>
-    <p>Camera/gallery access is optional. The selected or captured image is cropped and recognized on-device with ML Kit and remains in app-managed local storage. Image bytes are not sent in the analysis or portable-backup payloads. When the user requests analysis, OCR-extracted text, including manual corrections, and the requested target language are sent over HTTPS to the configured analysis function. Text segments can be sent to DeepL for translation. The analysis service can store source segments and translations in a server-side translation cache; its live location and retention follow the deployed Firebase/Google project configuration.</p>
+    <p>Camera/gallery access is optional. The selected or captured image is cropped and recognized on-device with ML Kit and remains in app-managed local storage. Image bytes are not sent in the analysis or portable-backup payloads. When the user requests analysis, OCR-extracted text, including manual corrections, and the requested target language are sent over HTTPS to the configured analysis function. Text segments can be sent to DeepL for translation. The server-side translation cache stores the translation and target language under a one-way key for up to 30 days; it does not store the source text in a field.</p>
 
     <h3>Pronunciation audio</h3>
     <p>Built-in audio may be downloaded from Firebase Storage. When the user requests pronunciation for dynamic or user-entered Korean text, that text is sent over HTTPS to the configured TTS function and Google Cloud Text-to-Speech. Generated audio may be cached in Firebase Storage and on the device.</p>
     <p>The optional pronunciation assessment is separate from playback and starts only after explicit voice-processing consent and microphone permission. A microphone recording of no more than 10 seconds and the displayed Korean reference phrase are sent through an authenticated, App Check-protected Firebase callable in <code>europe-west3</code> to Microsoft Azure Speech in <code>germanywestcentral</code>. Hangul Sori does not write the recording, reference phrase, recognized words, or Gye-member identities to its server storage or logs. The callable returns only aggregate pronunciation, accuracy, fluency, and completeness scores plus a client-generated duplicate-prevention ID. The device stores those scores, the count of passed assessments, and bounded duplicate-prevention IDs as learning progress. A per-account rate-limit document stores only counters and time buckets under the Firebase UID. Azure acts as a processor for the transient assessment request under its configured service terms. Turning voice assessment off prevents future recordings; listen-and-repeat remains available.</p>
 
     <h3>Sharing</h3>
-    <p>If the user deliberately shares a pack, a portable payload without local image references is uploaded for the sharing function. The Firebase UID can be stored as its creator identifier.</p>
+    <p>If the user deliberately shares a pack, a portable payload without local image references is uploaded for the sharing function. The Firebase UID can be stored as its creator identifier. Anyone who knows the code can open the pack; it expires after 30 days. A Dancheong artwork the user publishes, including its text and signature, is visible to anyone with the link until the user revokes it.</p>
 
     <h2>5. Purposes and recipients</h2>
     <table>
       <thead><tr><th>Recipient/service</th><th>Purpose and relevant data</th></tr></thead>
       <tbody>
-        <tr><td>Google Firebase / Google Cloud</td><td>Authentication UID; Remote Config; optional Firestore backup, tester feedback, Gye, sharing, FCM, Analytics, Crashlytics, Storage, analysis, and TTS functions.</td></tr>
-        <tr><td>Google / Apple sign-in</td><td>Optional durable account link; provider association and any email/display name supplied by the provider.</td></tr>
+        <tr><td>Google Firebase / Google Cloud</td><td>Authentication UID; optional phone-number verification and contact matching; Remote Config; optional Firestore backup, tester feedback, Gye, sharing, FCM, Analytics, Crashlytics, Storage, analysis, and TTS functions.</td></tr>
+        <tr><td>Google / Apple / Facebook (Meta) sign-in</td><td>Optional durable account link; provider association and any email/display name supplied by the provider.</td></tr>
         <tr><td>DeepL</td><td>Translation of user-requested OCR/text content through the analysis backend.</td></tr>
         <tr><td>Microsoft Azure Speech</td><td>Optional pronunciation assessment in Germany West Central: a recording of up to 10 seconds and the displayed Korean phrase, processed only after separate consent.</td></tr>
       </tbody>
     </table>
-    <p>The app has no advertising SDK enabled, does not request advertising identifiers, and does not use data for cross-app tracking. It does not request location or contacts. Microphone access is optional and requested only for the separately consented pronunciation assessment. Android gallery selection uses the system picker, so no broad photo-library permission is requested.</p>
+    <p>The app has no advertising SDK enabled, does not request advertising identifiers, and does not use data for cross-app tracking. It does not request location. Contacts access is optional and requested only when the user chooses to find friends. Microphone access is optional and requested only for the separately consented pronunciation assessment. Android gallery selection uses the system picker, so no broad photo-library permission is requested.</p>
 
     <h2>6. Security, locations, and retention</h2>
     <p>Network data is encrypted in transit using HTTPS/TLS. The repository configures the Gye and TTS functions for <code>europe-west3</code>, and the documented default analysis endpoint also uses <code>europe-west3</code>. This does not prove that every Firebase, Google, DeepL, or Apple service or every datum is stored in the EU. Firestore, Authentication, Analytics, Crashlytics, Storage, integration, and retention settings must be verified in the live consoles. If an older app version created a store transaction or former billing-provider record, that historical record follows the applicable store/provider settings and accounting, tax, fraud-prevention, or other legal retention duties; the current app creates no new billing records. We do not state fixed retention periods where the repository does not prove them.</p>
 
     <h2>7. Choices, access, and deletion</h2>
     <ul>
-      <li>Keep learning data local by not linking Google or Apple.</li>
+      <li>Keep learning data local by not linking Google, Apple, or Facebook.</li>
       <li>Withdraw Analytics, Crashlytics, notification, or voice-assessment opt-ins in Settings.</li>
       <li>Reset local learning data, delete cloud backup while keeping the account, or delete the full account in the app.</li>
       <li>Request access, correction, export, or help locating a historical store or former billing-provider record at <a href="mailto:hello@hangul-sori.com">hello@hangul-sori.com</a>.</li>
@@ -157,12 +160,12 @@
 
   <section class="section" id="lang-de" lang="de" role="tabpanel">
     <h1>Datenschutzerklärung</h1>
-    <p class="meta"><strong>Zuletzt aktualisiert:</strong> 6. September 2026</p>
+    <p class="meta"><strong>Zuletzt aktualisiert:</strong> 1. Januar 2027</p>
 
     <h2>1. Verantwortliche Stelle</h2>
     <p>Für die hier beschriebene Verarbeitung ist der Betreiber von <strong>Hangul Sori</strong> verantwortlich. Datenschutz- und Supportkontakt: <a href="mailto:hello@hangul-sori.com">hello@hangul-sori.com</a>. Die gesetzlich erforderlichen Betreiberangaben stehen im <a href="impressum.html">Impressum</a>.</p>
 
-    <div class="notice"><strong>Local-first.</strong> Bei ausschließlich anonymer Nutzung bleiben Lernfortschritt, eigene Lernpakete, Bücherregal-Inhalte und verwaltete Fotos auf dem Gerät. Ein Cloud-Backup der Lerndaten beginnt erst, wenn der Nutzer bewusst ein Google- oder Apple-Konto verknüpft.</div>
+    <div class="notice"><strong>Local-first.</strong> Bei ausschließlich anonymer Nutzung bleiben Lernfortschritt, eigene Lernpakete, Bücherregal-Inhalte und verwaltete Fotos auf dem Gerät. Ein Cloud-Backup der Lerndaten beginnt erst, wenn der Nutzer bewusst ein Google-, Apple- oder Facebook-Konto verknüpft.</div>
 
     <h2>2. Verarbeitung beim App-Start</h2>
     <h3>Anonyme Firebase-Identität und Remote Config</h3>
@@ -173,7 +176,7 @@
 
     <h2>3. Lokale Daten und optionales Cloud-Backup</h2>
     <p>Lernfortschritt, SRS-Status, Spielergebnisse, Streaks, Einstellungen, eigene Lernpakete, Bücherregal-Einträge, Notizen sowie verwaltete Buch-/Wortfotos werden lokal gespeichert. Der lokale Speicher bleibt die maßgebliche Datenquelle.</p>
-    <p>Erst nach einer ausdrücklichen Google- oder Apple-Verknüpfung ist Firestore-Backup/Sync unter der Firebase-UID dieses dauerhaften Kontos zulässig. Gesichert werden können Lernfortschritt, Spiele und Streaks, SRS, eigene Lernpakete und Bücherregal-Text. Google/Apple können außerdem die Anbieterzuordnung und, soweit bereitgestellt, E-Mail-Adresse und Anzeigename liefern.</p>
+    <p>Erst nach einer ausdrücklichen Google-, Apple- oder Facebook-Verknüpfung ist Firestore-Backup/Sync unter der Firebase-UID dieses dauerhaften Kontos zulässig. Gesichert werden können Lernfortschritt, Spiele und Streaks, SRS, eigene Lernpakete und Bücherregal-Text. Google, Apple und Facebook können außerdem die Anbieterzuordnung und, soweit bereitgestellt, E-Mail-Adresse und Anzeigename liefern.</p>
     <p>Verwaltete Fotoreferenzen und Bildbytes werden aus portablen Firestore- und Teilen-Payloads entfernt. Eine Kontoverknüpfung lädt keine Buch- oder Wortfotos hoch.</p>
 
     <h2>4. Optionale Funktionen</h2>
@@ -186,37 +189,40 @@
     <h3>Benachrichtigungen</h3>
     <p>Die automatische FCM-Initialisierung ist aus. Systemberechtigung und FCM-Registrierungstoken werden erst beim Aktivieren der Benachrichtigungsfunktion angefordert. Der Token wird für die Zustellung der aktuellen Firebase-UID zugeordnet. Beim Deaktivieren wird der lokale Token ungültig gemacht und die Serverentfernung versucht; die entfernte Bereinigung ist wiederholbar, aber nicht garantiert sofort.</p>
 
+    <h3>Telefonnummer und Kontakte</h3>
+    <p>Bestätigt ein Nutzer seine Telefonnummer, verarbeitet Firebase Authentication sie für den SMS-Code und speichert sie am Konto. Der Kontaktabgleich ist davon getrennt und optional. Erst nach der Kontaktfreigabe liest die App Telefonnummern aus dem Adressbuch; übertragen werden Hashwerte der Nummern, niemals Namen. Hashwerte von Telefonnummern sind pseudonym, nicht anonym. Sie dienen nur diesem Abgleich und werden nicht gespeichert. Andere können das Konto erst nach einem gesonderten Opt-in finden; dafür wird ein mit einem geheimen Schlüssel abgeleiteter Suchwert der eigenen bestätigten Nummer gespeichert. Ausschalten oder Kontolöschung entfernt diesen Wert.</p>
+
     <h3>Lerngruppen (Gye)</h3>
     <p>Gye ist eine optionale Community-Funktion mit einer lokal gespeicherten, jahresgenauen Selbstauskunft zum Alter. Das eingegebene Geburtsjahr bleibt auf dem Gerät; die Abfrage ist keine Identitäts- oder Altersverifikation. Verarbeitet werden können Firebase-UID, Spitzname, Mitgliedschaft/Rolle, Gruppenmetadaten, Level-/Streak- und Beitragszusammenfassungen, feste Feed-Ereignisse, feste Reaktionen/Sticker/Cheers, Meldegründe und optionale Meldungsnotizen, Blocklisten, Moderations-/Bereinigungsmarker und Benachrichtigungs-Outbox-Daten. Die Funktion wird Nutzern angeboten, die das appinterne 16+-Gate passieren.</p>
 
     <h3>Fotos, OCR, Analyse und Übersetzung</h3>
-    <p>Kamera/Galerie sind optional. Das Bild wird auf dem Gerät zugeschnitten und mit ML Kit erkannt und verbleibt im verwalteten lokalen App-Speicher. Bildbytes sind nicht Teil von Analyse- oder portablen Backup-Payloads. Bei einer angeforderten Analyse werden OCR-Text einschließlich manueller Korrekturen und Zielsprache über HTTPS an die konfigurierte Analysefunktion gesendet. Textteile können zur Übersetzung an DeepL gehen. Der Analysedienst kann Quellsegmente und Übersetzungen in einem serverseitigen Übersetzungs-Cache speichern; Live-Speicherort und Aufbewahrung richten sich nach der eingesetzten Firebase-/Google-Projektkonfiguration.</p>
+    <p>Kamera/Galerie sind optional. Das Bild wird auf dem Gerät zugeschnitten und mit ML Kit erkannt und verbleibt im verwalteten lokalen App-Speicher. Bildbytes sind nicht Teil von Analyse- oder portablen Backup-Payloads. Bei einer angeforderten Analyse werden OCR-Text einschließlich manueller Korrekturen und Zielsprache über HTTPS an die konfigurierte Analysefunktion gesendet. Textteile können zur Übersetzung an DeepL gehen. Der serverseitige Übersetzungs-Cache speichert Übersetzung und Zielsprache unter einem Einweg-Schlüssel für höchstens 30 Tage; der Ausgangstext wird nicht als Feld gespeichert.</p>
 
     <h3>Aussprache-Audio</h3>
     <p>Vorproduziertes Audio kann aus Firebase Storage geladen werden. Bei angeforderter Aussprache dynamischer oder selbst eingegebener koreanischer Texte wird der Text über HTTPS an die konfigurierte TTS-Funktion und Google Cloud Text-to-Speech gesendet. Erzeugtes Audio kann in Firebase Storage und lokal zwischengespeichert werden.</p>
     <p>Die optionale Aussprachebewertung ist von der Wiedergabe getrennt und beginnt nur nach einer ausdrücklichen Einwilligung in die Sprachverarbeitung und der Mikrofonberechtigung. Eine Aufnahme von höchstens 10 Sekunden und der angezeigte koreanische Referenzsatz werden über eine authentifizierte und durch App Check geschützte Firebase-Callable-Funktion in <code>europe-west3</code> an Microsoft Azure Speech in <code>germanywestcentral</code> gesendet. Hangul Sori schreibt weder Aufnahme noch Referenzsatz, erkannte Wörter oder Identitäten von Gye-Mitgliedern in Serverspeicher oder Logs. Zurückgegeben werden nur zusammengefasste Werte für Aussprache, Genauigkeit, Sprechfluss und Vollständigkeit sowie eine vom Client erzeugte ID gegen Doppelzählung. Auf dem Gerät werden diese Werte, die Zahl bestandener Bewertungen und eine begrenzte Liste der Doppelzählungs-IDs als Lernfortschritt gespeichert. Ein nutzerbezogenes Rate-Limit-Dokument speichert unter der Firebase-UID nur Zähler und Zeitfenster. Azure verarbeitet die vorübergehende Bewertungsanfrage als Auftragsverarbeiter gemäß der konfigurierten Dienstbedingungen. Das Ausschalten der Sprachbewertung verhindert weitere Aufnahmen; Anhören und Nachsprechen bleiben verfügbar.</p>
 
     <h3>Teilen</h3>
-    <p>Wenn ein Nutzer bewusst ein Lernpaket teilt, wird ein portables Payload ohne lokale Bildreferenzen hochgeladen. Die Firebase-UID kann als Erstellerkennung gespeichert werden.</p>
+    <p>Wenn ein Nutzer bewusst ein Lernpaket teilt, wird ein portables Payload ohne lokale Bildreferenzen hochgeladen. Die Firebase-UID kann als Erstellerkennung gespeichert werden. Wer den Code kennt, kann das Paket öffnen; es läuft nach 30 Tagen ab. Ein vom Nutzer veröffentlichtes Dancheong-Bild ist mit Text und Signatur für alle mit dem Link sichtbar, bis er es zurückzieht.</p>
 
     <h2>5. Zwecke und Empfänger</h2>
     <table>
       <thead><tr><th>Empfänger/Dienst</th><th>Zweck und relevante Daten</th></tr></thead>
       <tbody>
-        <tr><td>Google Firebase / Google Cloud</td><td>Authentication-UID; Remote Config; optional Firestore-Backup, Testfeedback, Gye, Teilen, FCM, Analytics, Crashlytics, Storage, Analyse- und TTS-Funktionen.</td></tr>
-        <tr><td>Google-/Apple-Anmeldung</td><td>Optionale dauerhafte Kontoverknüpfung; Anbieterzuordnung und ggf. bereitgestellte E-Mail/Anzeigename.</td></tr>
+        <tr><td>Google Firebase / Google Cloud</td><td>Authentication-UID; optionale Telefonbestätigung und optionaler Kontaktabgleich; Remote Config; optional Firestore-Backup, Testfeedback, Gye, Teilen, FCM, Analytics, Crashlytics, Storage, Analyse- und TTS-Funktionen.</td></tr>
+        <tr><td>Google-/Apple-/Facebook-Anmeldung (Meta)</td><td>Optionale dauerhafte Kontoverknüpfung; Anbieterzuordnung und ggf. bereitgestellte E-Mail/Anzeigename.</td></tr>
         <tr><td>DeepL</td><td>Übersetzung nutzerangeforderter OCR-/Textinhalte über das Analyse-Backend.</td></tr>
         <tr><td>Microsoft Azure Speech</td><td>Optionale Aussprachebewertung in Deutschland West-Mitte: eine Aufnahme von höchstens 10 Sekunden und der angezeigte koreanische Satz, nur nach gesonderter Einwilligung.</td></tr>
       </tbody>
     </table>
-    <p>Die App enthält kein aktives Werbe-SDK, fordert keine Werbekennung an und betreibt kein appübergreifendes Tracking. Sie fordert weder Standort noch Kontakte an. Der Mikrofonzugriff ist optional und wird nur für die gesondert eingewilligte Aussprachebewertung angefordert. Unter Android wird kein breiter Medienzugriff verlangt, weil die Galerie den System-Picker nutzt.</p>
+    <p>Die App enthält kein aktives Werbe-SDK, fordert keine Werbekennung an und betreibt kein appübergreifendes Tracking. Sie fordert keinen Standort an. Der Kontaktzugriff ist optional und wird nur angefordert, wenn der Nutzer Freunde finden möchte. Der Mikrofonzugriff ist optional und wird nur für die gesondert eingewilligte Aussprachebewertung angefordert. Unter Android wird kein breiter Medienzugriff verlangt, weil die Galerie den System-Picker nutzt.</p>
 
     <h2>6. Sicherheit, Orte und Aufbewahrung</h2>
     <p>Netzwerkdaten werden per HTTPS/TLS während der Übertragung verschlüsselt. Das Repository konfiguriert Gye- und TTS-Funktionen für <code>europe-west3</code>; auch der dokumentierte Standard-Endpunkt der Analyse nutzt <code>europe-west3</code>. Daraus folgt nicht, dass jeder Firebase-, Google-, DeepL- oder Apple-Dienst oder jedes Datum in der EU gespeichert wird. Firestore, Authentication, Analytics, Crashlytics, Storage, Integrationen und Aufbewahrung sind in den Live-Konsolen zu prüfen. Falls eine ältere App-Version einen Store-Transaktionsdatensatz oder Datensatz eines früheren Zahlungsdienstleisters erzeugt hat, richtet sich dessen Aufbewahrung nach den jeweiligen Store-/Provider-Einstellungen und nach Buchhaltungs-, Steuer-, Betrugspräventions- oder anderen gesetzlichen Pflichten; die aktuelle App erstellt keine neuen Abrechnungsdatensätze. Wo das Repository keine Frist belegt, nennen wir keine feste Aufbewahrungsdauer.</p>
 
     <h2>7. Wahlmöglichkeiten, Auskunft und Löschung</h2>
     <ul>
-      <li>Ohne Google-/Apple-Verknüpfung bleiben Lerndaten lokal.</li>
+      <li>Ohne Google-, Apple- oder Facebook-Verknüpfung bleiben Lerndaten lokal.</li>
       <li>Analytics, Crashlytics, Benachrichtigungen und die Sprachbewertung können in den Einstellungen widerrufen werden.</li>
       <li>Lokale Lerndaten können zurückgesetzt, das Cloud-Backup bei fortbestehendem Konto oder das vollständige Konto in der App gelöscht werden.</li>
       <li>Auskunft, Berichtigung, Export oder Hilfe beim Auffinden historischer Store-Daten bzw. Daten eines früheren Zahlungsdienstleisters: <a href="mailto:hello@hangul-sori.com">hello@hangul-sori.com</a>.</li>
@@ -230,12 +236,12 @@
 
   <section class="section" id="lang-ko" lang="ko" role="tabpanel">
     <h1>개인정보 처리방침</h1>
-    <p class="meta"><strong>최종 갱신:</strong> 2026년 9월 6일</p>
+    <p class="meta"><strong>최종 갱신:</strong> 2027년 1월 1일</p>
 
     <h2>1. 개인정보 처리 책임자</h2>
     <p><strong>한글소리(Hangul Sori)</strong> 운영자가 이 문서에 설명된 처리를 책임집니다. 개인정보 및 지원 문의: <a href="mailto:hello@hangul-sori.com">hello@hangul-sori.com</a>. 법적으로 필요한 운영자 정보는 <a href="impressum.html">Impressum</a>에서 확인할 수 있습니다.</p>
 
-    <div class="notice"><strong>로컬 우선 원칙.</strong> 익명 계정만 사용하는 동안 학습 진도, 사용자 단어장, 책장 내용과 관리 사진은 기기에 남습니다. 사용자가 Google 또는 Apple 계정을 명시적으로 연결한 뒤에만 학습 데이터 클라우드 백업이 시작됩니다.</div>
+    <div class="notice"><strong>로컬 우선 원칙.</strong> 익명 계정만 사용하는 동안 학습 진도, 사용자 단어장, 책장 내용과 관리 사진은 기기에 남습니다. 사용자가 Google, Apple 또는 Facebook 계정을 명시적으로 연결한 뒤에만 학습 데이터 클라우드 백업이 시작됩니다.</div>
 
     <h2>2. 앱 시작 시 처리될 수 있는 데이터</h2>
     <h3>익명 Firebase 식별자와 Remote Config</h3>
@@ -246,7 +252,7 @@
 
     <h2>3. 로컬 데이터와 선택적 클라우드 백업</h2>
     <p>학습 진도, SRS 상태, 게임 결과, 연속 학습, 설정, 사용자 단어장, 책장 항목, 메모와 책/단어 사진은 로컬에 저장되며 로컬 저장소가 기준 데이터입니다.</p>
-    <p>사용자가 Google 또는 Apple 계정을 명시적으로 연결한 경우에만 해당 지속 계정의 Firebase UID로 Firestore 백업/동기화가 허용됩니다. 학습 진도, 게임/연속 학습, SRS, 사용자 단어장과 책장 텍스트가 포함될 수 있습니다. Google/Apple 로그인은 공급자 연결 정보와 공급자가 제공한 경우 이메일 및 표시 이름도 제공할 수 있습니다.</p>
+    <p>사용자가 Google, Apple 또는 Facebook 계정을 명시적으로 연결한 경우에만 해당 지속 계정의 Firebase UID로 Firestore 백업/동기화가 허용됩니다. 학습 진도, 게임/연속 학습, SRS, 사용자 단어장과 책장 텍스트가 포함될 수 있습니다. Google, Apple, Facebook 로그인은 공급자 연결 정보와 공급자가 제공한 경우 이메일 및 표시 이름도 제공할 수 있습니다.</p>
     <p>관리 사진 참조와 이미지 바이트는 이동 가능한 Firestore/공유 데이터에서 제거됩니다. 계정을 연결해도 책이나 단어 사진은 업로드되지 않습니다.</p>
 
     <h2>4. 선택 기능</h2>
@@ -259,37 +265,40 @@
     <h3>알림</h3>
     <p>FCM 자동 초기화는 꺼져 있습니다. 알림 기능을 켤 때만 시스템 권한과 FCM 등록 토큰을 요청하며, 토큰은 전송을 위해 현재 Firebase UID에 연결됩니다. 기능을 끄면 로컬 토큰을 무효화하고 서버 삭제를 시도합니다. 원격 정리는 재시도되지만 즉시 완료를 보장하지 않습니다.</p>
 
+    <h3>전화번호와 연락처</h3>
+    <p>사용자가 전화번호를 인증하면 Firebase Authentication이 SMS 코드 발송에 사용하고 계정에 저장합니다. 연락처 비교는 이와 별개인 선택 기능입니다. 연락처 권한을 받은 뒤에만 주소록의 전화번호를 읽으며, 번호의 해시값만 전송하고 이름은 전송하지 않습니다. 전화번호 해시값은 익명 정보가 아니라 가명 정보입니다. 이 비교에만 사용하고 저장하지 않습니다. 다른 사용자가 계정을 찾을 수 있게 하려면 별도로 동의해야 하며, 이때 본인의 인증된 번호에서 비밀 키로 만든 검색값을 저장합니다. 기능을 끄거나 계정을 삭제하면 이 값을 삭제합니다.</p>
+
     <h3>학습 그룹(Gye)</h3>
     <p>Gye는 연도만 입력하는 로컬 자기진술 연령 게이트를 거치는 선택적 커뮤니티 기능입니다. 입력한 출생 연도는 기기에만 남으며, 이는 신원이나 연령 검증이 아닙니다. 이용 시 Firebase UID, 닉네임, 멤버십/역할, 그룹 메타데이터, 레벨/연속 학습/기여 요약, 고정 피드 이벤트, 고정 반응·스티커·응원, 신고 사유와 선택적 신고 메모, 차단 목록, 관리·정리 마커와 알림 아웃박스 데이터가 처리될 수 있습니다. 앱의 16세 이상 게이트를 통과한 사용자에게 제공됩니다.</p>
 
     <h3>사진, OCR, 분석 및 번역</h3>
-    <p>카메라/갤러리는 선택 사항입니다. 선택하거나 촬영한 이미지는 기기에서 자르고 ML Kit으로 인식하며 앱 관리 로컬 저장소에 남습니다. 이미지 바이트는 분석 또는 이동 가능한 백업 데이터에 포함되지 않습니다. 사용자가 분석을 요청하면 수동 수정이 포함된 OCR 추출 텍스트와 대상 언어가 HTTPS로 설정된 분석 함수에 전송됩니다. 텍스트 일부는 번역을 위해 DeepL에 전송될 수 있습니다. 분석 서비스는 원문 일부와 번역을 서버 측 번역 캐시에 저장할 수 있으며, 실제 저장 위치와 보관 기간은 배포된 Firebase/Google 프로젝트 설정을 따릅니다.</p>
+    <p>카메라/갤러리는 선택 사항입니다. 선택하거나 촬영한 이미지는 기기에서 자르고 ML Kit으로 인식하며 앱 관리 로컬 저장소에 남습니다. 이미지 바이트는 분석 또는 이동 가능한 백업 데이터에 포함되지 않습니다. 사용자가 분석을 요청하면 수동 수정이 포함된 OCR 추출 텍스트와 대상 언어가 HTTPS로 설정된 분석 함수에 전송됩니다. 텍스트 일부는 번역을 위해 DeepL에 전송될 수 있습니다. 서버 측 번역 캐시는 번역과 대상 언어를 단방향 키로 최대 30일 동안 저장하며 원문은 필드로 저장하지 않습니다.</p>
 
     <h3>발음 음성</h3>
     <p>내장 음성은 Firebase Storage에서 내려받을 수 있습니다. 동적 또는 사용자 입력 한국어의 발음을 요청하면 텍스트가 HTTPS로 설정된 TTS 함수와 Google Cloud Text-to-Speech에 전송됩니다. 생성 음성은 Firebase Storage와 기기에 캐시될 수 있습니다.</p>
     <p>선택적 발음 평가는 음성 재생과 분리되어 있으며, 별도의 음성 처리 동의와 마이크 권한을 받은 뒤에만 시작됩니다. 최대 10초의 마이크 녹음과 화면에 표시된 한국어 기준 문장은 인증 및 App Check로 보호된 <code>europe-west3</code> Firebase callable 함수를 거쳐 <code>germanywestcentral</code>의 Microsoft Azure Speech로 전송됩니다. Hangul Sori는 녹음, 기준 문장, 인식된 단어 또는 Gye 계원의 신원을 서버 저장소나 로그에 기록하지 않습니다. 함수는 종합 발음·정확도·유창성·완성도 점수와 클라이언트가 만든 중복 방지 ID만 반환합니다. 기기에는 해당 점수, 통과한 평가 횟수, 제한된 중복 방지 ID 목록이 학습 진도로 저장됩니다. Firebase UID 아래의 사용량 제한 문서에는 횟수와 시간 구간만 저장됩니다. Azure는 설정된 서비스 조건에 따라 일시적인 평가 요청을 처리합니다. 발음 평가 동의를 끄면 이후 녹음은 중단되며 듣고 따라 말하기는 계속 사용할 수 있습니다.</p>
 
     <h3>공유</h3>
-    <p>사용자가 단어장을 직접 공유하면 로컬 이미지 참조를 제거한 이동 가능 데이터가 업로드됩니다. Firebase UID가 생성자 식별자로 저장될 수 있습니다.</p>
+    <p>사용자가 단어장을 직접 공유하면 로컬 이미지 참조를 제거한 이동 가능 데이터가 업로드됩니다. Firebase UID가 생성자 식별자로 저장될 수 있습니다. 코드를 아는 사람은 단어장을 열 수 있으며 30일 뒤 만료됩니다. 사용자가 공개한 단청 작품은 글과 서명을 포함해 철회할 때까지 링크를 가진 누구나 볼 수 있습니다.</p>
 
     <h2>5. 목적 및 수신자</h2>
     <table>
       <thead><tr><th>수신자/서비스</th><th>목적과 관련 데이터</th></tr></thead>
       <tbody>
-        <tr><td>Google Firebase / Google Cloud</td><td>Authentication UID, Remote Config, 선택적 Firestore 백업, 테스터 피드백, Gye, 공유, FCM, Analytics, Crashlytics, Storage, 분석 및 TTS 함수.</td></tr>
-        <tr><td>Google / Apple 로그인</td><td>선택적 지속 계정 연결, 공급자 연결 정보 및 공급자가 제공한 이메일/표시 이름.</td></tr>
+        <tr><td>Google Firebase / Google Cloud</td><td>Authentication UID, 선택적 전화번호 인증과 연락처 비교, Remote Config, 선택적 Firestore 백업, 테스터 피드백, Gye, 공유, FCM, Analytics, Crashlytics, Storage, 분석 및 TTS 함수.</td></tr>
+        <tr><td>Google / Apple / Facebook(Meta) 로그인</td><td>선택적 지속 계정 연결, 공급자 연결 정보 및 공급자가 제공한 이메일/표시 이름.</td></tr>
         <tr><td>DeepL</td><td>분석 백엔드를 통한 사용자 요청 OCR/텍스트 번역.</td></tr>
         <tr><td>Microsoft Azure Speech</td><td>독일 서중부 리전의 선택적 발음 평가: 별도 동의 후 최대 10초 녹음과 화면에 표시된 한국어 문장을 처리합니다.</td></tr>
       </tbody>
     </table>
-    <p>활성 광고 SDK가 없고 광고 식별자를 요청하지 않으며 앱 간 추적을 하지 않습니다. 위치나 연락처 권한은 요청하지 않습니다. 마이크 권한은 별도로 동의한 발음 평가에만 선택적으로 요청합니다. Android 갤러리는 시스템 선택기를 사용하므로 광범위한 미디어 권한도 요청하지 않습니다.</p>
+    <p>활성 광고 SDK가 없고 광고 식별자를 요청하지 않으며 앱 간 추적을 하지 않습니다. 위치 권한은 요청하지 않습니다. 연락처 권한은 사용자가 친구 찾기를 선택할 때만 요청합니다. 마이크 권한은 별도로 동의한 발음 평가에만 선택적으로 요청합니다. Android 갤러리는 시스템 선택기를 사용하므로 광범위한 미디어 권한도 요청하지 않습니다.</p>
 
     <h2>6. 보안, 위치 및 보관</h2>
     <p>네트워크 데이터는 HTTPS/TLS로 전송 중 암호화됩니다. 저장소는 Gye 및 TTS 함수를 <code>europe-west3</code>로 설정하고, 문서화된 기본 분석 엔드포인트도 <code>europe-west3</code>를 사용합니다. 이것이 모든 Firebase, Google, DeepL, Apple 서비스나 모든 데이터가 EU에 저장됨을 뜻하지는 않습니다. Firestore, Authentication, Analytics, Crashlytics, Storage, 연동 및 보관 설정은 실제 콘솔에서 확인해야 합니다. 이전 앱 버전에서 스토어 거래 기록이나 과거 결제 공급자 기록을 만든 경우 해당 역사적 기록은 관련 스토어/공급자 설정과 회계, 세금, 사기 방지 또는 기타 법적 보관 의무를 따르며, 현재 앱은 새로운 결제 기록을 만들지 않습니다. 저장소가 증명하지 않는 고정 보관 기간은 명시하지 않습니다.</p>
 
     <h2>7. 선택, 열람 및 삭제</h2>
     <ul>
-      <li>Google/Apple 계정을 연결하지 않으면 학습 데이터가 로컬에 남습니다.</li>
+      <li>Google, Apple, Facebook 계정을 연결하지 않으면 학습 데이터가 로컬에 남습니다.</li>
       <li>설정에서 Analytics, Crashlytics, 알림, 발음 평가 동의를 철회할 수 있습니다.</li>
       <li>앱에서 로컬 학습 데이터 초기화, 계정을 유지한 클라우드 백업 삭제, 전체 계정 삭제를 선택할 수 있습니다.</li>
       <li>열람, 정정, 내보내기 또는 역사적 스토어·과거 결제 공급자 기록 확인 지원: <a href="mailto:hello@hangul-sori.com">hello@hangul-sori.com</a>.</li>

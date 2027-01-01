@@ -158,6 +158,12 @@
       "indexes": []
     },
     {
+      "collectionGroup": "shared_packs",
+      "fieldPath": "expiresAt",
+      "ttl": true,
+      "indexes": []
+    },
+    {
       "collectionGroup": "usage",
       "fieldPath": "expiresAt",
       "ttl": true,

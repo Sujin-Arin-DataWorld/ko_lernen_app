@@ -86,8 +86,21 @@ function GermanPrivacy() {
 
     <div className="legal-card">
       <h2>6. Datenschutz in der App</h2>
-      <p>Lernfortschritt, SRS-Status, Spielergebnisse, Einstellungen, eigene Lernpakete, Notizen sowie verwaltete Buch- oder Wortfotos bleiben grundsätzlich lokal auf deinem Gerät. Die App kann eine zufällige Firebase-UID erstellen und Remote Config abrufen. Cloud-Backup, Analytics, Crashlytics, Benachrichtigungen und Teilen-Funktionen werden nur im Umfang der von dir aktivierten Funktion genutzt.</p>
-      <p>Ausgewählte Bilder werden auf dem Gerät zugeschnitten und mit ML Kit erkannt. Bilddateien werden nicht an die Textanalyse oder ein portables Backup gesendet. Wenn du ausdrücklich Analyse oder Übersetzung anforderst, können extrahierter Text und Zielsprache per HTTPS an die hierfür genannten Anbieter, darunter DeepL, übertragen werden. Gye-Lernkreise sind für Personen ab 16 Jahren.</p>
+      <p>Lernfortschritt, SRS-Status, Spielergebnisse, Einstellungen, eigene Lernpakete, Notizen sowie Buch- oder Wortfotos bleiben grundsätzlich lokal auf deinem Gerät. Beim Start erstellt die App eine zufällige Firebase-UID und ruft Einstellungen über Firebase Remote Config ab. Die folgenden Daten werden nur verarbeitet, wenn du die jeweilige Funktion nutzt:</p>
+      <ul>
+        <li><b>Konto und Cloud-Backup:</b> Bei der Anmeldung mit Google, Apple oder Facebook erhalten wir die Anbieterzuordnung und, soweit der Anbieter sie übermittelt, E-Mail-Adresse und Anzeigename. Erst danach können Lernfortschritt, eigene Lernpakete und Bücherregal-Text in Firebase gesichert werden.</li>
+        <li><b>Telefonnummer:</b> Wenn du deine Nummer bestätigst, verarbeitet Firebase Authentication sie für den SMS-Code und speichert sie an deinem Konto.</li>
+        <li><b>Kontakte:</b> Nur nach deiner Freigabe liest die App Telefonnummern aus deinem Adressbuch, um Freunde zu finden. Übertragen werden ausschließlich Hashwerte der Nummern, keine Namen. Hashwerte von Telefonnummern sind pseudonym, nicht anonym. Wir nutzen sie nur für diesen Abgleich und speichern sie nicht. Andere können dich nur finden, wenn du das gesondert einschaltest; dafür speichern wir einen verschlüsselt abgeleiteten Suchwert deiner eigenen Nummer, bis du die Funktion ausschaltest oder dein Konto löschst.</li>
+        <li><b>Mikrofon:</b> Die Aussprachebewertung startet, soweit sie angeboten wird, nur nach gesonderter Einwilligung und Mikrofonfreigabe. Eine Aufnahme von höchstens 10 Sekunden und der angezeigte Satz gehen an Microsoft Azure Speech (Region Deutschland West-Mitte). Wir speichern die Aufnahme nicht auf unseren Servern.</li>
+        <li><b>Fotos und Übersetzung:</b> Bilder werden auf dem Gerät zugeschnitten und mit ML Kit erkannt und nicht hochgeladen. Forderst du eine Analyse oder Übersetzung an, werden der erkannte Text und die Zielsprache übertragen und Textteile an DeepL gesendet. Übersetzungen werden ohne den Ausgangstext bis zu 30 Tage zwischengespeichert.</li>
+        <li><b>Sprachausgabe:</b> Koreanischer Text, den du anhören möchtest, kann an Google Cloud Text-to-Speech gesendet werden. Audio zu eigenen Texten ist nur deinem Konto zugeordnet und läuft nach 24 Stunden ab.</li>
+        <li><b>Gye-Lernkreise (ab 16 Jahren):</b> Wir verarbeiten UID, Spitzname, Rolle, Lernbeiträge, Reaktionen, Meldungen und Blockierungen. Andere Mitglieder sehen deinen Spitznamen und deine Beiträge.</li>
+        <li><b>Teilen:</b> Geteilte Lernpakete sind für alle abrufbar, die den Code kennen, und laufen nach 30 Tagen ab. Ein veröffentlichtes Dancheong-Bild ist mit Text und Signatur für alle mit dem Link sichtbar, bis du es zurückziehst.</li>
+        <li><b>Testfeedback:</b> Deine Bewertung, ein freiwilliger Freitext und wenige technische Angaben werden mit deiner UID gespeichert.</li>
+        <li><b>Benachrichtigungen, Analytics und Crashlytics:</b> Diese Funktionen sind standardmäßig aus. Nach deiner Aktivierung werden ein Geräte-Token für Mitteilungen beziehungsweise Nutzungs- und Absturzdaten verarbeitet.</li>
+      </ul>
+      <p>Rechtsgrundlage für die von dir angeforderten Funktionen ist Art. 6 Abs. 1 lit. b DSGVO. Analytics, Crashlytics, Kontaktabgleich und Aussprachebewertung beruhen auf deiner Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO. Die Abwehr von Missbrauch beruht auf Art. 6 Abs. 1 lit. f DSGVO.</p>
+      <p>Empfänger sind Google (Firebase und Google Cloud), DeepL und Microsoft sowie bei der Anmeldung Google, Apple oder Meta. Eine Verarbeitung außerhalb des EWR kann nicht ausgeschlossen werden. Die App enthält keine Werbung, verwendet keine Werbe-ID und fragt keinen Standort ab. Kontodaten bleiben gespeichert, bis du sie oder dein Konto löschst, soweit oben keine kürzere Frist genannt ist.</p>
       <p><a className="text-link" href="/account-deletion">Konto und Daten löschen</a></p>
     </div>
 
@@ -135,8 +148,21 @@ function EnglishPrivacy() {
 
     <div className="legal-card">
       <h2>6. Privacy in the app</h2>
-      <p>Learning progress, SRS state, game results, settings, your own learning packs, notes, and managed book or word photos normally stay on your device. The app may create a random Firebase UID and fetch Remote Config. Cloud backup, Analytics, Crashlytics, notifications, and sharing features are used only to the extent of the feature you enable.</p>
-      <p>Selected images are cropped and recognized on the device with ML Kit. Image files are not sent to text analysis or a portable backup. If you expressly request analysis or translation, extracted text and the target language may be sent by HTTPS to the named providers, including DeepL. Gye learning circles are for people aged 16 and older.</p>
+      <p>Learning progress, SRS state, game results, settings, your own learning packs, notes, and book or word photos normally stay on your device. At startup the app creates a random Firebase UID and fetches settings through Firebase Remote Config. The following data is processed only when you use the feature concerned:</p>
+      <ul>
+        <li><b>Account and cloud backup:</b> When you sign in with Google, Apple, or Facebook, we receive the provider association and, where the provider supplies them, your email address and display name. Only then can learning progress, your own packs, and bookshelf text be backed up to Firebase.</li>
+        <li><b>Phone number:</b> If you verify your number, Firebase Authentication processes it to send the SMS code and stores it with your account.</li>
+        <li><b>Contacts:</b> Only after you allow access does the app read phone numbers from your address book to find friends. It sends hashes of the numbers and never names. Hashed phone numbers are pseudonymous, not anonymous. We use them only for that match and do not store them. Others can find you only if you turn this on separately; we then store a keyed lookup value derived from your own number until you turn it off or delete your account.</li>
+        <li><b>Microphone:</b> Where pronunciation assessment is offered, it starts only after separate consent and microphone permission. A recording of up to 10 seconds and the displayed phrase are sent to Microsoft Azure Speech (Germany West Central region). We do not store the recording on our servers.</li>
+        <li><b>Photos and translation:</b> Images are cropped and recognized on the device with ML Kit and are not uploaded. If you request analysis or translation, the recognized text and target language are transmitted and text segments are sent to DeepL. Translations are cached for up to 30 days without the source text.</li>
+        <li><b>Speech playback:</b> Korean text you ask to hear may be sent to Google Cloud Text-to-Speech. Audio for your own text is tied to your account only and expires after 24 hours.</li>
+        <li><b>Gye learning circles (16 and older):</b> We process UID, nickname, role, learning contributions, reactions, reports, and blocks. Other members see your nickname and contributions.</li>
+        <li><b>Sharing:</b> A shared learning pack can be opened by anyone who knows its code and expires after 30 days. A published Dancheong artwork, including its text and signature, is visible to anyone with the link until you revoke it.</li>
+        <li><b>Tester feedback:</b> Your rating, optional free text, and limited technical context are stored with your UID.</li>
+        <li><b>Notifications, Analytics, and Crashlytics:</b> These are off by default. Once you turn them on, a device token for messages, or usage and crash data, is processed.</li>
+      </ul>
+      <p>The legal basis for features you request is Article 6(1)(b) GDPR. Analytics, Crashlytics, contact matching, and pronunciation assessment are based on your consent under Article 6(1)(a) GDPR. Abuse prevention is based on Article 6(1)(f) GDPR.</p>
+      <p>Recipients are Google (Firebase and Google Cloud), DeepL, and Microsoft, and for sign-in Google, Apple, or Meta. Processing outside the EEA cannot be ruled out. The app has no advertising, does not use an advertising ID, and does not request your location. Account data is kept until you delete it or your account unless a shorter period is stated above.</p>
       <p><a className="text-link" href="/account-deletion?lang=en">Delete account and data</a></p>
     </div>
 
@@ -184,8 +210,21 @@ function KoreanPrivacy() {
 
     <div className="legal-card">
       <h2>6. 앱 안의 데이터</h2>
-      <p>학습 진도, SRS 상태, 게임 결과, 설정, 개인 학습팩, 메모, 관리 중인 책·단어 사진은 원칙적으로 기기에 저장됩니다. 앱은 임의의 Firebase UID를 만들고 Remote Config를 불러올 수 있습니다. 클라우드 백업, Analytics, Crashlytics, 알림과 공유는 사용자가 활성화한 기능 범위에서만 사용합니다.</p>
-      <p>선택 이미지는 기기에서 자르고 ML Kit으로 인식합니다. 이미지 파일은 텍스트 분석이나 이동식 백업으로 전송하지 않습니다. 사용자가 분석이나 번역을 요청하면 추출 텍스트와 대상 언어가 DeepL 등 고지된 제공자에게 HTTPS로 전송될 수 있습니다. Gye 학습 모임은 만 16세 이상을 위한 기능입니다.</p>
+      <p>학습 진도, SRS 상태, 게임 결과, 설정, 개인 학습팩, 메모, 책·단어 사진은 원칙적으로 기기에 저장됩니다. 앱을 시작하면 임의의 Firebase UID를 만들고 Firebase Remote Config에서 설정을 불러옵니다. 아래 데이터는 해당 기능을 사용할 때만 처리합니다.</p>
+      <ul>
+        <li><b>계정과 클라우드 백업:</b> Google, Apple 또는 Facebook으로 로그인하면 제공자 연결 정보와 제공자가 전달한 이메일 주소, 표시 이름을 받습니다. 로그인한 뒤에만 학습 진도, 개인 학습팩, 책장 텍스트를 Firebase에 백업할 수 있습니다.</li>
+        <li><b>전화번호:</b> 번호를 인증하면 Firebase Authentication이 SMS 코드 발송에 사용하고 계정에 저장합니다.</li>
+        <li><b>연락처:</b> 사용자가 허용한 경우에만 친구를 찾기 위해 주소록의 전화번호를 읽습니다. 번호의 해시값만 전송하고 이름은 전송하지 않습니다. 전화번호 해시값은 익명 정보가 아니라 가명 정보입니다. 이 비교에만 사용하고 저장하지 않습니다. 다른 사용자가 나를 찾을 수 있게 하려면 별도로 켜야 하며, 이때 내 번호에서 비밀 키로 만든 검색값을 기능을 끄거나 계정을 삭제할 때까지 저장합니다.</li>
+        <li><b>마이크:</b> 발음 평가가 제공되는 경우 별도 동의와 마이크 권한을 받은 뒤에만 시작합니다. 최대 10초 녹음과 화면의 문장을 Microsoft Azure Speech(독일 서중부 리전)로 전송합니다. 녹음은 당사 서버에 저장하지 않습니다.</li>
+        <li><b>사진과 번역:</b> 이미지는 기기에서 자르고 ML Kit으로 인식하며 업로드하지 않습니다. 분석이나 번역을 요청하면 인식된 텍스트와 대상 언어를 전송하고 텍스트 일부를 DeepL로 보냅니다. 번역 결과는 원문 없이 최대 30일 동안 캐시합니다.</li>
+        <li><b>음성 재생:</b> 듣기를 요청한 한국어 텍스트는 Google Cloud Text-to-Speech로 전송될 수 있습니다. 직접 입력한 텍스트의 음성은 본인 계정에만 연결되며 24시간 뒤 만료됩니다.</li>
+        <li><b>Gye 학습 모임(만 16세 이상):</b> UID, 닉네임, 역할, 학습 기여, 반응, 신고와 차단 정보를 처리합니다. 다른 구성원은 닉네임과 기여를 볼 수 있습니다.</li>
+        <li><b>공유:</b> 공유한 학습팩은 코드를 아는 사람이 열 수 있으며 30일 뒤 만료됩니다. 공개한 단청 작품은 글과 서명을 포함해 철회할 때까지 링크를 가진 누구나 볼 수 있습니다.</li>
+        <li><b>테스터 피드백:</b> 평가, 선택 입력한 글, 최소한의 기술 정보를 UID와 함께 저장합니다.</li>
+        <li><b>알림, Analytics, Crashlytics:</b> 기본적으로 꺼져 있습니다. 켜면 알림용 기기 토큰 또는 이용·오류 데이터를 처리합니다.</li>
+      </ul>
+      <p>사용자가 요청한 기능의 법적 근거는 GDPR 제6조 제1항 b호입니다. Analytics, Crashlytics, 연락처 비교와 발음 평가는 제6조 제1항 a호의 동의에 근거합니다. 오용 방지는 제6조 제1항 f호에 근거합니다.</p>
+      <p>수신자는 Google(Firebase 및 Google Cloud), DeepL, Microsoft이며 로그인 시에는 Google, Apple 또는 Meta입니다. EEA 밖에서 처리될 가능성을 배제할 수 없습니다. 앱에는 광고가 없고 광고 ID를 사용하지 않으며 위치를 요청하지 않습니다. 위에 더 짧은 기간이 없는 계정 데이터는 사용자가 데이터나 계정을 삭제할 때까지 보관합니다.</p>
       <p><a className="text-link" href="/account-deletion?lang=ko">계정 및 데이터 삭제</a></p>
     </div>
 
@@ -198,9 +237,9 @@ function KoreanPrivacy() {
 }
 
 const heading = {
-  de: { eyebrow: "Stand: 12. August 2026", title: "Datenschutz", intro: "Hier erklären wir, welche Daten die Website, das Testerformular und die Hangul Sori App verarbeiten, warum das geschieht und welche Rechte du hast." },
-  en: { eyebrow: "Updated 12 August 2026", title: "Privacy", intro: "This notice explains what the website, tester form, and Hangul Sori app process, why we do so, and the rights available to you." },
-  ko: { eyebrow: "2026년 8월 12일 기준", title: "개인정보처리방침", intro: "웹사이트, 테스터 신청 폼과 Hangul Sori 앱에서 어떤 데이터를 왜 처리하는지, 사용자가 어떤 권리를 갖는지 설명합니다." },
+  de: { eyebrow: "Stand: 1. Januar 2027", title: "Datenschutz", intro: "Hier erklären wir, welche Daten die Website, das Testerformular und die Hangul Sori App verarbeiten, warum das geschieht und welche Rechte du hast." },
+  en: { eyebrow: "Updated 1 January 2027", title: "Privacy", intro: "This notice explains what the website, tester form, and Hangul Sori app process, why we do so, and the rights available to you." },
+  ko: { eyebrow: "2027년 1월 1일 기준", title: "개인정보처리방침", intro: "웹사이트, 테스터 신청 폼과 Hangul Sori 앱에서 어떤 데이터를 왜 처리하는지, 사용자가 어떤 권리를 갖는지 설명합니다." },
 } as const;
 
 export default async function Privacy({ searchParams }: { searchParams: Promise<{ lang?: string }> }) {

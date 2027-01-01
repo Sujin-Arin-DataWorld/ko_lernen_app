@@ -175,3 +175,42 @@ test("weekly_goal_rollover requests every member's account_deletions read " +
     "all member account_deletions reads must be in flight before the first " +
     "one resolves — a serial for-loop would interleave request/resolve pairs");
 });
+
+test("push delivery refuses an outbox document outside gye/{gyeId}", async () => {
+  const db = getFirestore();
+  const originalRunTransaction = db.runTransaction.bind(db);
+  const reads = [];
+  const updates = [];
+  let stored = {
+    uid: "victim", eventKey: "e", title: "phishing", body: "phishing",
+    state: "pending",
+  };
+  const forgedParent = {
+    get: async () => { reads.push("meta"); return {exists: true, data: () => ({})}; },
+    collection: () => ({doc: () => ({
+      get: async () => {
+        reads.push("member");
+        return {exists: true, data: () => ({status: "active"})};
+      },
+    })}),
+  };
+  const ref = {
+    path: "users/mallory/notification_outbox/m",
+    parent: {parent: forgedParent},
+  };
+  db.runTransaction = async (run) => run({
+    get: async () => ({exists: true, data: () => stored}),
+    update: (_, update) => {
+      updates.push(update);
+      stored = {...stored, ...update};
+    },
+  });
+  try {
+    await deployed.on_notification_outbox_created.run({data: {ref}});
+  } finally {
+    db.runTransaction = originalRunTransaction;
+  }
+  assert.deepEqual(reads, [], "no membership or token lookup may happen");
+  assert.equal(updates.at(-1).state, "skipped");
+  assert.equal(updates.at(-1).skipReason, "malformed");
+});

@@ -404,6 +404,7 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
 .legal-card, .support-grid article { margin-top: 24px; padding: 28px; border: 1px solid var(--border); border-radius: 22px; background: var(--paper); }
 .legal-card h2 { margin-top: 0; font-size: 27px; }
 .legal-card p, .legal-card li, .support-grid p { color: var(--muted); line-height: 1.7; }
+.legal-card ul { display: grid; gap: 10px; margin: 14px 0; padding-left: 20px; list-style: disc; }
 .legal-card table { width: 100%; border-collapse: collapse; font-size: 13px; }
 .legal-card th, .legal-card td { padding: 13px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
 .cookie-inventory { margin-top: 20px; overflow-x: auto; }

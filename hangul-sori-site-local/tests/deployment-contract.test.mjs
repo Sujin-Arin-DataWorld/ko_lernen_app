@@ -102,7 +102,7 @@ test("keeps all quality gates and deployment in one command", () => {
   assert.deepEqual(packageJson.allowScripts, {
     "esbuild@0.28.2": true,
     "unrs-resolver@1.11.1": true,
-    "workerd@1.20261023.1": true,
+    "workerd@1.20261217.1": true,
   });
   assert.equal(
     packageJson.scripts.deploy,

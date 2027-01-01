@@ -5,7 +5,7 @@
 > - ✅ 업로드 keystore 서명됨 (SHA1: `C0:81:AA:E0:...:78:AA:2E`)
 > - ✅ Firebase Auth + Firestore 작동 확인
 > - ✅ Store description DE/EN/KO 작성 완료 (`STORE_LISTING.md`)
-> - ✅ Privacy Policy 초안 완료 (`PRIVACY_POLICY.md`)
+> - ✅ Privacy Policy 게시 주소: `https://hangul-sori.com/privacy`
 > - ⏳ Play Console 계정 등록 — **본인 작업**
 > - ⏳ Privacy Policy 호스팅 — **본인 작업**
 > - ⏳ Feature graphic + 스크린샷 8장 — **본인 작업**
@@ -58,7 +58,7 @@
 
 ### 3.1 Privacy Policy
 - URL: `https://hangul-sori.com/privacy` (Cloudflare Pages 호스팅 예정)
-- → `PRIVACY_POLICY.md`를 HTML로 변환 후 호스팅
+- 소스: `hangul-sori-site-local/app/privacy/page.tsx` (변경 시 `docs/store/data-safety.md`와 함께 수정)
 
 ### 3.2 App access
 - ✅ "All functionality available without special access"

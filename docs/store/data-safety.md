@@ -1,6 +1,6 @@
 # Store privacy disclosure worksheet
 
-Last repository review: **2026-08-15**
+Last repository review: **2027-01-01**
 
 This is a release-owner worksheet for Google Play Data Safety and Apple App
 Privacy. It is not a console export and is not a substitute for reviewing the
@@ -29,8 +29,8 @@ and production consoles.
   sharing, and push data, but does **not** authorize automatic learning-progress
   or bookshelf backup.
 - Pack progress, bookshelf sync, and manual whole-app backup/restore use
-  Firestore only after the user deliberately links a durable Google or Apple
-  provider to a non-empty Firebase UID.
+  Firestore only after the user deliberately links a durable Google, Apple, or
+  Facebook provider to a non-empty Firebase UID.
 - Local storage remains the learning source of truth.
 - The release-candidate app contains no purchase SDK, subscription product,
   paywall, or paid learning gate. All learning content is open without a build
@@ -79,7 +79,7 @@ provider exception or a configured integration must be checked.
 | Contacts | Phone-number digests are sent when a user requests contact discovery | Optional | Request digests are used for matching. A separate opt-in stores an account-linked lookup digest of the verified phone number | App functionality | Verify the Contacts declaration, processor treatment, and the published disclosure before enabling contact discovery |
 | User IDs — Firebase UID and provider association | Yes | Anonymous UID is automatic after cloud startup; durable provider link is optional | No | Authentication; account management; Gye/sharing/push ownership; durable cloud-backup key | Provisional No for provider/service processing; verify live provider configuration and contracts |
 | Financial info — Purchase history / transaction state | No in the current app | — | — | No purchase or subscription flow | Do not carry forward this declaration solely because an older release or retired provider project may retain historical transaction records |
-| App activity — Learning progress, game/SRS/streak data | Yes only after Google/Apple durable link | Optional cloud-backup feature; required within backup/sync | No | App functionality; account sync/restore | Provisional No; Firebase service-provider/configuration review required |
+| App activity — Learning progress, game/SRS/streak data | Yes only after Google/Apple/Facebook durable link | Optional cloud-backup feature; required within backup/sync | No | App functionality; account sync/restore | Provisional No; Firebase service-provider/configuration review required |
 | App activity / User-generated content — Gye group data | Yes only when Gye is used | Optional 16+ self-attested feature; required within Gye | No | Community app functionality; fraud/abuse prevention; moderation; notifications | Includes UID, nickname, membership/role, contributions, fixed feed events, reactions/stickers/cheers, reports/optional report notes, blocks, moderation/cleanup markers, and notification-outbox data |
 | User-generated content / Other info — Shared-pack payload | Yes only when the user shares | Optional sharing feature; required within sharing | No | App functionality | Portable payload strips local image references; creator Firebase UID can be retained |
 | User-generated content / Other info — OCR-extracted or user-entered Korean text | Yes only for requested analysis/translation/TTS | Optional feature; required within requested operation | Not always: translated output can be cached for up to 30 days and generated audio can be cached; the release-candidate translation cache does not store an OCR source field | App functionality | Processed by Google Cloud/Firebase, DeepL for translation, and Google Cloud TTS as applicable. Verify deployment, TTL ACTIVE, legacy source cleanup, and processor/service-provider treatment |
@@ -88,7 +88,7 @@ provider exception or a configured integration must be checked.
 | Device or other IDs — Firebase installation/SDK identifiers | Potentially yes through initialized Firebase services; Analytics-specific collection remains opt-in | Core Remote Config/auth startup and optional SDK features | Verify per SDK | App functionality; analytics where opted in | **Console blocker:** compare the signed build’s Firebase SDK disclosures and live settings |
 | Device or other IDs — FCM registration token | Yes only after notification enable/permission | Optional notification feature; required within push | No while registered | App functionality (notification delivery) | Associated with Firebase UID; server deletion is retryable, not guaranteed instantaneous |
 | Photos and videos — book/word photos | **No** in current app/server payloads | Local optional feature | Local only | On-device OCR and local customization | Not uploaded; do not declare broad photo collection solely because the system picker/camera is used |
-| Audio files / voice recordings | No | — | — | App does not record the user | Text can be sent for TTS; that is text processing, not collection of a user audio recording |
+| Audio files / voice recordings | **Yes if the submitted build or backend enables pronunciation assessment** (currently server-disabled) | Optional; separate voice consent and microphone permission | Yes in Hangul Sori systems: not written to storage or logs. Verify Azure retention terms | App functionality | Up to 10 seconds goes to Microsoft Azure Speech. The release build still requests `RECORD_AUDIO`, so declare it before the feature is enabled. TTS alone is text processing, not audio collection |
 | Advertising ID | No | — | — | No ads/tracking | Android manifest removes `AD_ID` and AdServices Ad ID |
 | Location, calendar, health, browsing history | No repository evidence of collection | — | — | — | Re-check the signed build and newly added SDKs before submission |
 
@@ -96,7 +96,7 @@ provider exception or a configured integration must be checked.
 
 - **Encrypted in transit:** Yes — repository network endpoints use HTTPS/TLS.
 - **Users can request deletion:** Provisional Yes — the release-candidate code
-  has an in-app path for guest/anonymous and Google/Apple-linked accounts, and
+  has an in-app path for guest/anonymous and Google/Apple/Facebook-linked accounts, and
   `https://hangul-sori.com/account-deletion` provides instructions and an
   email fallback. Confirm the signed build and public page before submitting
   this answer.
@@ -125,6 +125,8 @@ to a billing provider because no purchase SDK is present.
 | Contact Info — Email Address | Google/Apple sign-in when supplied | App functionality; account management |
 | Contact Info — Name | Provider display name when supplied | App functionality |
 | Contact Info — Phone Number | Firebase SMS verification and optional discoverability | App functionality; account management |
+| User Content — Audio Data | Optional pronunciation assessment (server-disabled until release): up to 10 seconds sent to Microsoft Azure Speech after separate consent | App functionality |
+| Contacts | Phone-number digests sent with an authenticated contact-matching request | App functionality |
 | Identifiers — User ID | Firebase UID and provider association | App functionality; account management; developer analytics as applicable |
 | User Content — Other User Content | Durable cloud-backup text/custom learning content; Gye UGC; shared packs; requested OCR/text processing | App functionality; moderation |
 | Usage Data — Product Interaction | Learning backup when linked; Analytics only after opt-in | App functionality; analytics |
@@ -136,13 +138,12 @@ to a billing provider because no purchase SDK is present.
 | Identifiers — Device ID | Firebase installation/SDK identifiers and FCM token behavior must be checked against the exact signed SDK versions and live configuration |
 | Diagnostics — Crash Data / Performance Data | Crashlytics is opt-in, but current Firebase Apple disclosure and project configuration determine the final linked/not-linked answer |
 | Usage Data — Product Interaction | Analytics is opt-in; verify whether current Firebase configuration links it to any account/user identifier |
-| Contacts | Phone-number digests are sent with an authenticated request when a user chooses contact discovery. Review Apple's collection and retention definitions against the production function and privacy disclosure. |
+| Contacts (declared as linked above) | Match digests are not stored by the function. Review Apple's collection and retention definitions against the production function and privacy disclosure. |
 
 ### Not collected by the app as an off-device Apple category
 
 - Photos/Videos: book and word images stay on-device and are stripped from
   portable payloads.
-- Audio Data: the app does not record user audio.
 - Precise or coarse location, health/fitness, browsing history, and
   advertising identifier: no release-code collection identified.
 

@@ -2154,3 +2154,62 @@ test("commercial authority, cost and personal results are server-only at every d
     }
   }
 });
+
+test("owner subtree cannot host documents that server collection-group workers trust", async () => {
+  const uid = "forger";
+  await seedUser(uid, []);
+  const db = client(uid);
+  const payload = {
+    uid: "victim", status: "revoked", state: "pending", cleanupRequired: true,
+    imageObjectPath: "tts/v3/female/any.mp3", title: "phishing", body: "phishing",
+  };
+  const reserved = [
+    "notification_outbox", "members", "bans", "departures", "reports", "feed",
+    "stickers", "processed_packs", "decor_dedications",
+    "decor_dedication_mutations", "weekly_contributions",
+    "spielprofil_discovery", "dancheong_publications",
+  ];
+  for (const name of reserved) {
+    await assertFails(setDoc(doc(db, `users/${uid}/${name}/doc`), payload));
+    await assertFails(setDoc(doc(db, `users/${uid}/notes/a/${name}/doc`), payload));
+    await assertFails(setDoc(doc(db, `users/${uid}/quests/a/${name}/doc`), payload));
+  }
+});
+
+test("shared packs are code lookups, never an enumerable directory", async () => {
+  const expiresAt = (days) => Timestamp.fromMillis(Date.now() + days * 86400000);
+  const pack = (overrides = {}) => ({
+    schema: 1, name: "Reise", words: [{ korean: "역" }], wordCount: 1,
+    createdBy: "sharer", createdAt: serverTimestamp(), expiresAt: expiresAt(30),
+    ...overrides,
+  });
+  const sharer = client("sharer");
+  await assertSucceeds(setDoc(doc(sharer, "shared_packs/ABC234"), pack()));
+  await assertSucceeds(getDoc(doc(client("friend"), "shared_packs/ABC234")));
+  await assertSucceeds(getDoc(doc(client("friend"), "shared_packs/ZZZZ99")));
+  await assertFails(getDocs(collection(client("friend"), "shared_packs")));
+  await assertFails(getDoc(doc(
+    environment.unauthenticatedContext().firestore(), "shared_packs/ABC234",
+  )));
+  const rejected = {
+    AAAA22: { createdBy: "someone-else" },
+    AAAA23: { wordCount: 2 },
+    AAAA24: { words: "not-a-list" },
+    AAAA25: { words: [], wordCount: 0 },
+    AAAA26: { name: "x".repeat(501) },
+    AAAA27: { expiresAt: expiresAt(365) },
+    AAAA28: { expiresAt: expiresAt(-1) },
+    AAAA29: { createdAt: expiresAt(-1) },
+    AAAA32: { injected: true },
+    AAAA33: {
+      words: Array.from({ length: 101 }, () => ({ korean: "역" })),
+      wordCount: 101,
+    },
+  };
+  for (const [code, overrides] of Object.entries(rejected)) {
+    await assertFails(setDoc(doc(sharer, `shared_packs/${code}`), pack(overrides)));
+  }
+  await assertFails(setDoc(doc(sharer, "shared_packs/not-a-code"), pack()));
+  await assertFails(setDoc(doc(sharer, "shared_packs/ABC234"), pack()));
+  await assertFails(deleteDoc(doc(sharer, "shared_packs/ABC234")));
+});
