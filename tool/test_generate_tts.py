@@ -978,7 +978,7 @@ class TtsGeneratorContractTest(unittest.TestCase):
         pairs = [("female", "안녕하세요")]
         remote_path = generate_tts.cache_relative_path("female", "안녕하세요")
         with (
-            patch.object(generate_tts, "collect", return_value=pairs),
+            patch.object(generate_tts, "runtime_pairs", return_value=pairs),
             patch.object(generate_tts, "_auth") as auth,
             patch.object(generate_tts, "synth") as synth,
             patch.object(generate_tts.shutil, "which", return_value="gcloud"),
@@ -998,6 +998,14 @@ class TtsGeneratorContractTest(unittest.TestCase):
         synth.assert_not_called()
         run.assert_not_called()
 
+    def test_storage_check_asks_for_the_voice_that_speaks_the_line(self):
+        line = "아빠, 이번 학기부터 수업 중에는 핸드폰을 쓰면 안 된대."
+        pairs = set(generate_tts.runtime_pairs())
+        self.assertIn(("jun", line), pairs)
+        self.assertNotIn(("male", line), pairs)
+        # Everything outside scene dialogue stays required as before.
+        self.assertLessEqual(set(generate_tts.collect(scene_dialog=False)), pairs)
+
     def test_delete_stale_requires_verify_storage(self):
         with patch("builtins.print"), patch("sys.stderr"):
             with self.assertRaises(SystemExit) as ctx:
@@ -1009,7 +1017,7 @@ class TtsGeneratorContractTest(unittest.TestCase):
         remote_path = generate_tts.cache_relative_path("female", "안녕하세요")
         stale_path = "tts/v3/female/deadbeef00000000000000000000000000000000.mp3"
         with (
-            patch.object(generate_tts, "collect", return_value=pairs),
+            patch.object(generate_tts, "runtime_pairs", return_value=pairs),
             patch.object(generate_tts.shutil, "which", return_value="gcloud"),
             patch.object(
                 generate_tts, "remote_cache_objects",
@@ -1041,7 +1049,7 @@ class TtsGeneratorContractTest(unittest.TestCase):
         remote_path = generate_tts.cache_relative_path("female", "안녕하세요")
         stale_path = "tts/v3/female/deadbeef00000000000000000000000000000000.mp3"
         with (
-            patch.object(generate_tts, "collect", return_value=pairs),
+            patch.object(generate_tts, "runtime_pairs", return_value=pairs),
             patch.object(generate_tts.shutil, "which", return_value="gcloud"),
             patch.object(
                 generate_tts, "remote_cache_objects",
@@ -1091,7 +1099,7 @@ class TtsGeneratorContractTest(unittest.TestCase):
         remote_path = generate_tts.cache_relative_path("female", "안녕하세요")
         stale_path = "tts/v3/female/deadbeef00000000000000000000000000000000.mp3"
         with (
-            patch.object(generate_tts, "collect", return_value=pairs),
+            patch.object(generate_tts, "runtime_pairs", return_value=pairs),
             patch.object(generate_tts.shutil, "which", return_value="gcloud"),
             patch.object(
                 generate_tts, "remote_cache_objects",

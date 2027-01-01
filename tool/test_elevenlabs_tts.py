@@ -64,6 +64,13 @@ class ElevenLabsTtsTest(unittest.TestCase):
             self.assertEqual(E.select("course"),
                              [("female", "새 문장이에요."), ("female", "있는 문장이에요.")])
 
+    def test_missing_scope_lists_only_lines_without_a_stored_clip(self):
+        pairs = [("female", "가방이에요."), ("jun", "나무예요.")]
+        with mock.patch.object(E.G, "runtime_pairs", return_value=pairs), \
+                mock.patch.object(E.G, "remote_cache_paths",
+                                  return_value={E.G.cache_relative_path(*pairs[0])}):
+            self.assertEqual(E.select("missing"), [pairs[1]])
+
     def test_upload_skips_flagged_and_finished_clips(self):
         pairs = [("female", "가방"), ("male", "나무"), ("female", "이상"), ("maya", "네")]
         for pair in pairs:

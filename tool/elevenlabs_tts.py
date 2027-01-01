@@ -13,6 +13,7 @@
 단어·예문·글자, cast 는 시나리오 대사(등장인물은 각자
 목소리, 점원 같은 역할은 sehee/KO Calm), rest 는 나머지, all 은 전부다.
 course 는 수업 문장이고, 아직 음성이 없는 문장부터 만든다.
+missing 은 앱이 쓰는데 Storage 에 아직 없는 것만이다 (gcloud 로그인 사용).
 CAST 의 id 가 None 인 인물은 건너뛴다.
 등장인물 클립은 _elevenlabs/cast/{인물}/ 에 저장하고, 앱 저장소에는
 sha1("{인물}|{문장}") 이름으로 여성·남성 폴더에 올린다.
@@ -152,6 +153,9 @@ def select(scope):
         return sorted(cast)
     if scope == "course":
         return course_pairs()
+    if scope == "missing":
+        stored = G.remote_cache_paths()
+        return [p for p in G.runtime_pairs() if G.cache_relative_path(*p) not in stored]
     pairs = sorted(set(G.collect()))
     if scope in ("word", "example"):
         order = vocab_texts(("korean",) if scope == "word" else ("example_korean",))
@@ -333,7 +337,7 @@ def main(argv=None):
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description="ElevenLabs v4 로컬 합성")
-    parser.add_argument("--scope", choices=("word", "example", "stable", "cast", "rest", "course", "all"), default="stable")
+    parser.add_argument("--scope", choices=("word", "example", "stable", "cast", "rest", "course", "missing", "all"), default="stable")
     parser.add_argument("--go", action="store_true", help="실제로 합성 (크레딧 사용)")
     parser.add_argument("--max-chars", type=int, help="이번에 쓸 최대 글자 수")
     parser.add_argument("--upload", action="store_true", help="합성해 둔 클립을 앱 Storage 에 올린다")
