@@ -58,7 +58,7 @@ SHA-256 바이트를 요구하며 런타임 폴백으로 사용한다.
 ## 생성 근거 SHA-256
 
 - `assets/data/scenarios_a1.json`: `9c82d26b64f29e32e5c27b282419d81662919b0edc525549da7241ddf42ac15d`
-- `assets/data/scenarios_a2.json`: `85ba4238e4306885a3bd5abdf8833609ffb024037a22fe19ba8559cde2609ca9`
+- `assets/data/scenarios_a2.json`: `2671b2ec2d654d9df4b256f79c9cfe6fdc0141304cb6f91c1dd72e873401b5a5`
 - `assets/data/scenarios_b1.json`: `d91fa595788413bbd2ce86e4ad5caf544f10cbc64a888203268a5b2f91cbe1be`
 - `assets/data/scenarios_b2.json`: `503f46bd5b4836b77e99d7f01d9104b1eef673c24bb1192bdde7d9e9c5de44e6`
 - `assets/data/scenarios_c1.json`: `68b65c5788445c484ca9c5d673269279e2ad03ce8358c8f8460b2bd0cba23622`
