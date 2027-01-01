@@ -49,7 +49,7 @@ from tool import generate_tts as G  # noqa: E402
 
 VOICES = {"female": "jtpXJKfc8wz06n9OW6cG", "male": "L4az9Gb378GIycFl2nAB"}
 CAST = {
-    "sujin": None,  # Jin 본인 목소리 예정
+    "sujin": "PdwcibZFGlropGmH6jtM",  # JADU - Gentle & Expressive
     "christian": "HrAPO433QYkPmU4F4CHw",  # Jun Ho - Friendly & Drama Actor
     "maya": "bQlkYuipD5BHEhntA5iz",  # JY Trendy
     "hyuna": "y5f7HlwtZW6hFLxr7puu",  # Jin - Natural & Friendly
@@ -59,7 +59,7 @@ CAST = {
     "minho": "pb3lVZVjdFWbkhPKlelB",  # Harry Kim
     "dongsun": "qNaZx6wRiQJf4VSKTneI",  # Mrs. Kim
     "byeongcheol": "FQ3MuLxZh0jHcZmA5vW1",  # Do Hyeon
-    "jun": None,  # 후보를 다시 듣는 중
+    "jun": "vn80HZNY7EsdYzoFRYZm",  # SK - Friendly & Mid-High Pitch
 }
 MODEL = "eleven_v4"
 OUT = os.path.join(G.OUT, "_elevenlabs")
