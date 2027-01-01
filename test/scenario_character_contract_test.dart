@@ -82,8 +82,8 @@ void main() {
     expect(scenario.playerCharacterId, 'christian');
     expect(scenario.participantIds, ['christian', 'sujin']);
     expect(scenario.resolvedCharacterIdForSpeaker('user'), 'christian');
-    expect(scenario.voiceForSpeaker('user'), 'male');
-    expect(scenario.voiceForSpeaker('sujin'), 'female');
+    expect(scenario.voiceForSpeaker('user'), 'christian');
+    expect(scenario.voiceForSpeaker('sujin'), 'sujin');
     expect(
       scenario.speakerDisplayName(
         'user',
@@ -116,7 +116,7 @@ void main() {
         scenario.playerRoleDisplayName(languageCode: lang, fallbackYou: 'Du'),
         'Christian',
       );
-      expect(scenario.voiceForSpeaker('user'), 'male');
+      expect(scenario.voiceForSpeaker('user'), 'christian');
     }
   });
 

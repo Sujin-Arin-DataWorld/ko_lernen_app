@@ -12,7 +12,9 @@
 --scope word 는 단어, example 은 예문(둘 다 낮은 레벨부터), stable(기본)은
 단어·예문·글자, cast 는 시나리오 대사(등장인물은 각자
 목소리, 점원 같은 역할은 sehee/KO Calm), rest 는 나머지, all 은 전부다.
-CAST 의 id 가 None 인 인물(수진·크리스티안은 본인 목소리 예정)은 건너뛴다.
+course 는 수업 문장이고, 아직 음성이 없는 문장부터 만든다.
+missing 은 앱이 쓰는데 Storage 에 아직 없는 것만이다 (gcloud 로그인 사용).
+CAST 의 id 가 None 인 인물은 건너뛴다.
 등장인물 클립은 _elevenlabs/cast/{인물}/ 에 저장하고, 앱 저장소에는
 sha1("{인물}|{문장}") 이름으로 여성·남성 폴더에 올린다.
 새 인물을 녹음하면 CAST 와 generate_tts.CAST_VOICES,
@@ -35,6 +37,7 @@ import json
 import math
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -47,8 +50,8 @@ from tool import generate_tts as G  # noqa: E402
 
 VOICES = {"female": "jtpXJKfc8wz06n9OW6cG", "male": "L4az9Gb378GIycFl2nAB"}
 CAST = {
-    "sujin": None,  # Jin 본인 목소리 예정
-    "christian": None,  # Christian 본인 목소리 예정
+    "sujin": "PdwcibZFGlropGmH6jtM",  # JADU - Gentle & Expressive
+    "christian": "HrAPO433QYkPmU4F4CHw",  # Jun Ho - Friendly & Drama Actor
     "maya": "bQlkYuipD5BHEhntA5iz",  # JY Trendy
     "hyuna": "y5f7HlwtZW6hFLxr7puu",  # Jin - Natural & Friendly
     "andrea": "HCCfthU951yGEv1opAki",  # Soyeon
@@ -57,7 +60,7 @@ CAST = {
     "minho": "pb3lVZVjdFWbkhPKlelB",  # Harry Kim
     "dongsun": "qNaZx6wRiQJf4VSKTneI",  # Mrs. Kim
     "byeongcheol": "FQ3MuLxZh0jHcZmA5vW1",  # Do Hyeon
-    "jun": None,  # 후보를 다시 듣는 중
+    "jun": "vn80HZNY7EsdYzoFRYZm",  # SK - Friendly & Mid-High Pitch
 }
 MODEL = "eleven_v4"
 OUT = os.path.join(G.OUT, "_elevenlabs")
@@ -133,10 +136,26 @@ def cast_pairs():
     return {pair for pair in spoken_by if pair[1]}
 
 
+def course_pairs():
+    """수업에서 듣는 문장. 음성 목록(receipt)에 아직 없는 것이 먼저 온다."""
+    if G.ROOT not in sys.path:
+        sys.path.insert(0, G.ROOT)
+    from tool import build_course_audio_receipt as receipt
+    listed = {row["cache_path"] for row in receipt.read_receipt()}
+    letters = hangul_texts()
+    paths = sorted(receipt.expected_pairs().items(), key=lambda p: (p[0] in listed, p[0]))
+    return [(path.split("/")[2], text) for path, text in paths if text not in letters]
+
+
 def select(scope):
     cast = cast_pairs()
     if scope == "cast":
         return sorted(cast)
+    if scope == "course":
+        return course_pairs()
+    if scope == "missing":
+        stored = G.remote_cache_paths()
+        return [p for p in G.runtime_pairs() if G.cache_relative_path(*p) not in stored]
     pairs = sorted(set(G.collect()))
     if scope in ("word", "example"):
         order = vocab_texts(("korean",) if scope == "word" else ("example_korean",))
@@ -318,7 +337,7 @@ def main(argv=None):
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description="ElevenLabs v4 로컬 합성")
-    parser.add_argument("--scope", choices=("word", "example", "stable", "cast", "rest", "all"), default="stable")
+    parser.add_argument("--scope", choices=("word", "example", "stable", "cast", "rest", "course", "missing", "all"), default="stable")
     parser.add_argument("--go", action="store_true", help="실제로 합성 (크레딧 사용)")
     parser.add_argument("--max-chars", type=int, help="이번에 쓸 최대 글자 수")
     parser.add_argument("--upload", action="store_true", help="합성해 둔 클립을 앱 Storage 에 올린다")
@@ -354,6 +373,8 @@ def main(argv=None):
     key = api_key()
     if not key:
         raise SystemExit("ELEVENLABS_API_KEY 가 없습니다 (.env 에 넣어 주세요)")
+    if not shutil.which("ffmpeg"):  # 다듬지 못하면 크레딧만 쓰고 저장하지 못한다
+        raise SystemExit("ffmpeg 를 찾을 수 없습니다. 크레딧은 쓰지 않았습니다.")
     runner = Runner(key, args.max_chars)
     try:
         for i, job in enumerate(jobs, 1):

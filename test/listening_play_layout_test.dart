@@ -291,13 +291,13 @@ void main() {
 
       await tester.tap(find.text(t.listeningDialogueStart));
       await tester.pump();
-      expect(voices, ['female']);
+      expect(voices, ['sujin']);
       expect(find.text('Sujin'), findsOneWidget);
 
       pending.first.complete(true);
       await tester.pump();
 
-      expect(voices, ['female', 'daniel']);
+      expect(voices, ['sujin', 'daniel']);
       expect(find.text('Sujin'), findsOneWidget);
       expect(find.text('Daniel'), findsOneWidget);
       pending.last.complete(false);

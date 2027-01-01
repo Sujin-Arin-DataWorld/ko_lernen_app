@@ -114,7 +114,7 @@ void main() {
       );
 
       expect(legacy?.voice, 'female');
-      expect(canonical?.voice, 'male');
+      expect(canonical?.voice, 'christian');
     },
   );
 
