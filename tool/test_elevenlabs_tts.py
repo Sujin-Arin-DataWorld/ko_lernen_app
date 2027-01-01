@@ -55,6 +55,31 @@ class ElevenLabsTtsTest(unittest.TestCase):
         with self.assertRaises(E.Budget):
             runner.run("v", "안녕하세요", [("female", "안녕하세요")])
 
+    @needs_ffmpeg
+    def test_a_dialog_is_joined_from_one_request_per_turn(self):
+        text = ("두 사람은 동료예요.\n가: 시간 있어요?\n나: 네, 있어요.\n"
+                "가: 그럼 갈까요?\n녹음 1. 민서: 좋아요.")
+        calls = []
+
+        def synth(key, vid, line, stable):
+            calls.append((vid, line))
+            return fake_audio()
+
+        runner = E.Runner("k", 100, synth)
+        runner.run("v", text, [("female", text)])
+        women, men = E.SPEAKERS["female"], E.SPEAKERS["male"]
+        self.assertEqual(calls, [
+            (E.NARRATOR, "두 사람은 동료예요."), (women[0], "시간 있어요?"),
+            (men[0], "네, 있어요."), (women[0], "그럼 갈까요?"),
+            (E.NARRATOR, "녹음 1."), (women[1], "좋아요.")])
+        self.assertEqual(runner.used, sum(len(line) for _, line in calls))
+        self.assertEqual(runner.used, E.cost(text))
+        seconds = len(E.loudness(E.out_path(("female", text)))) / 100
+        self.assertTrue(6 * .35 + 5 * E.PAUSE < seconds < 6 * .65 + 5 * E.PAUSE + .2, seconds)
+        # 이름표가 하나뿐이거나 없으면 한 목소리로 읽는다.
+        self.assertEqual(E.turns("시간: 세 시"), [])
+        self.assertEqual(E.turns("혼자 말해요.\n계속 말해요."), [])
+
     def test_course_scope_starts_with_lines_that_have_no_audio(self):
         from tool import build_course_audio_receipt as receipt
         paths = [E.G.cache_relative_path("female", t) for t in ("새 문장이에요.", "있는 문장이에요.", "가")]

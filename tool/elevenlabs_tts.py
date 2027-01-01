@@ -62,6 +62,14 @@ CAST = {
     "byeongcheol": "FQ3MuLxZh0jHcZmA5vW1",  # Do Hyeon
     "jun": "vn80HZNY7EsdYzoFRYZm",  # SK - Friendly & Mid-High Pitch
 }
+# 여러 사람이 나오는 듣기 지문. 이름이 적힌 줄은 그 사람 목소리로, 나머지는
+# 해설 목소리로 한 줄씩 합성해 순서대로 이어 붙인다. 이름표는 읽지 않는다.
+NARRATOR = "Ke7lBQC9SLN4LTm3dcNO"  # Yona - Natural, Warm and Clear
+SPEAKERS = {"female": (VOICES["female"], CAST["lena"]), "male": (VOICES["male"], CAST["jun"])}
+GENDER = {**dict.fromkeys(("민서", "지수", "서연", "하린", "유나", "민지", "윤서"), "female"),
+          **dict.fromkeys(("준호", "도윤", "지후", "도하", "현우", "지호"), "male")}
+LABEL = re.compile(r"^(?:(?P<lead>[^:\n]{1,40}\.) )?(?P<who>[가-힣]+(?: [가-힣]+)?): (?P<line>.+)$")
+PAUSE = .45
 MODEL = "eleven_v4"
 OUT = os.path.join(G.OUT, "_elevenlabs")
 SHORT = 8  # 이 길이 이하는 stability 를 높여 또박또박 읽힌다
@@ -185,6 +193,33 @@ def spoken(text):
     return text if text[-1] in ".?!…~" else text + "."
 
 
+def turns(text):
+    """[(목소리 id, 읽을 말)]. 두 번 이상 이름표가 나오는 대화가 아니면 빈 목록."""
+    lines = [line.strip() for line in text.split("\n") if line.strip()]
+    found = [LABEL.match(line) for line in lines]
+    if sum(map(bool, found)) < 2:
+        return []
+    voices, result, last = {}, [], "male"
+    for line, match in zip(lines, found):
+        if not match or match["who"] in ("내레이션", "해설"):
+            result.append((NARRATOR, match["line"] if match else line))
+            continue
+        who = match["who"]
+        if who not in voices:
+            gender = GENDER.get(who) or ("male" if last == "female" else "female")
+            pool = [v for v in SPEAKERS[gender] if v not in voices.values()]
+            voices[who] = (pool or SPEAKERS[gender])[0]
+            last = gender
+        if match["lead"]:
+            result.append((NARRATOR, match["lead"]))
+        result.append((voices[who], match["line"]))
+    return result
+
+
+def cost(text):
+    return sum(len(spoken(line)) for _, line in turns(text) or [("", text)])
+
+
 def plan(pairs):
     """[(목소리 id, 문장, [저장할 pair, …])]. 클립마다 요청 하나."""
     letters = hangul_texts()
@@ -252,6 +287,19 @@ def write_clip(source, target, start, end):
     os.replace(partial, target)
 
 
+def join(parts, target):
+    """따로 합성한 줄 [(파일, 시작, 끝, 평균 크기)] 을 쉼을 넣어 한 파일로 잇는다."""
+    command, chain = ["ffmpeg", "-v", "error", "-y"], []
+    for i, (source, start, end, level) in enumerate(parts):
+        command += ["-i", source]
+        pad = f",apad=pad_dur={PAUSE}" if i < len(parts) - 1 else ""
+        chain.append(f"[{i}:a]atrim={start:.3f}:{end:.3f},asetpts=PTS-STARTPTS,"
+                     f"volume={parts[0][3] - level:.2f}dB{pad}[p{i}]")
+    graph = ";".join(chain) + ";" + "".join(f"[p{i}]" for i in range(len(parts)))
+    subprocess.run(command + ["-filter_complex", f"{graph}concat=n={len(parts)}:v=0:a=1[out]",
+                              "-map", "[out]", "-b:a", "128k", target], check=True)
+
+
 class Runner:
     def __init__(self, key, limit, synth_fn=synth):
         self.key, self.limit, self.synth = key, limit, synth_fn
@@ -259,9 +307,13 @@ class Runner:
         self.odd = []
 
     def run(self, vid, text, pairs):
-        line = spoken(text)
-        if self.used + len(line) > self.limit:
+        dialog = turns(text)
+        if self.used + cost(text) > self.limit:
             raise Budget
+        if dialog:
+            self.run_dialog(dialog, text, pairs)
+            return
+        line = spoken(text)
         self.used += len(line)
         audio = self.synth(self.key, vid, line, len(text) <= SHORT)
         with tempfile.TemporaryDirectory() as tmp:
@@ -280,6 +332,30 @@ class Runner:
             for pair in pairs:
                 write_clip(source, out_path(pair), max(0, a - .05),
                            min(len(levels) / 100, b + .12))
+                self.saved += 1
+
+
+    def run_dialog(self, dialog, text, pairs):
+        with tempfile.TemporaryDirectory() as tmp:
+            parts = []
+            for i, (vid, line) in enumerate(dialog):
+                line = spoken(line)
+                self.used += len(line)
+                source = os.path.join(tmp, f"{i}.mp3")
+                with open(source, "wb") as fh:
+                    fh.write(self.synth(self.key, vid, line, len(line) <= SHORT))
+                levels = loudness(source)
+                span = speech(levels)
+                if not span:
+                    self.odd.append((text, f"소리 없음: {line}"))
+                    return
+                loud = [level for level in levels if level > -45]
+                parts.append((source, max(0, span[0] - .05), span[1] + .12, sum(loud) / len(loud)))
+            whole = os.path.join(tmp, "dialog.mp3")
+            join(parts, whole)
+            for pair in pairs:
+                os.makedirs(os.path.dirname(out_path(pair)), exist_ok=True)
+                shutil.copyfile(whole, out_path(pair))
                 self.saved += 1
 
 
@@ -361,7 +437,7 @@ def main(argv=None):
     selected = [p for p in selected if p not in skip]
     todo = [p for p in selected if not os.path.exists(out_path(p))]
     jobs = plan(todo)
-    chars = sum(len(spoken(text)) for _, text, _ in jobs)
+    chars = sum(cost(text) for _, text, _ in jobs)
     print(f"범위 {args.scope}: 클립 {len(selected):,}개, 남은 클립 {len(todo):,}개")
     print(f"요청 {len(jobs):,}번, 약 {chars:,}자, API 단가로 약 ${chars * RATE_USD:.2f}")
     if waiting:
