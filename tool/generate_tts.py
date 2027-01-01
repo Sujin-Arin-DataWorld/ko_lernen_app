@@ -57,6 +57,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import time
 from typing import NamedTuple
@@ -159,6 +160,9 @@ def gcloud_argv(*args):
 # Characters recorded in their own voice, with the Storage folder they live in.
 # Keep in sync with lib/services/tts_cast_voices.dart and elevenlabs_tts.CAST.
 CAST_VOICES = {
+    "sujin": "female",
+    "jun": "male",
+    "christian": "male",
     "maya": "female",
     "hyuna": "female",
     "andrea": "female",
@@ -575,6 +579,15 @@ def remote_cache_objects():
     return objects
 
 
+def canonical_cache_paths():
+    """Every path the shipped canonical manifest lets the app play."""
+    with open(os.path.join(ROOT, "assets/data/tts_canonical_manifest.json"),
+              encoding="utf-8") as handle:
+        voices = json.load(handle)["voices"]
+    return {f"tts/{TTS_CACHE_REVISION}/{voice}/{digest}.mp3"
+            for voice, digests in voices.items() for digest in digests}
+
+
 def remote_cache_paths():
     """Return non-empty immutable v3 paths already present in Storage."""
     return {
@@ -907,7 +920,18 @@ def collect_course_study_pairs(course, first_syllable):
     return sorted(pairs)
 
 
-def collect():
+def runtime_pairs():
+    """What the app plays today: collect(), with each scene line in the voice
+    that speaks it. Characters use their own clip, so the plain copy of their
+    line is not required, but the character clip is."""
+    if ROOT not in sys.path:  # also when run as `python tool/generate_tts.py`
+        sys.path.insert(0, ROOT)
+    from tool import elevenlabs_tts
+
+    return sorted(set(collect(scene_dialog=False)) | elevenlabs_tts.cast_pairs())
+
+
+def collect(scene_dialog=True):
     """(voice, text) 쌍을 dedup 수집.
 
     모든 **고정 학습 콘텐츠**를 사전생성 대상으로 모은다. 여기 빠진 소스는
@@ -952,7 +976,7 @@ def collect():
     # 2. 시나리오 대화 — 캐릭터별 음성. `user`는 실제 플레이어 인물 ID로
     #    해석한다. 프로필이 없는 구형 장면만 기존 성별 매핑을 유지한다.
     character_voices = load_scenario_character_voices(ROOT)
-    for sc in _load_scenarios():
+    for sc in _load_scenarios() if scene_dialog else []:
         for line in sc.get("dialog", []):
             t = (line.get("ko") or "").strip()
             if t:
@@ -1825,6 +1849,8 @@ def main(argv=None):
             )
         except (OSError, json.JSONDecodeError, ValueError) as error:
             raise SystemExit(f"TTS 실행 중단: 시나리오 대기 목록이 잘못되었습니다: {error}")
+    elif args.verify_storage:
+        pairs = runtime_pairs()
     else:
         pairs = collect()
     print(f"발화 {len(pairs)}개 (dedup 후)")
@@ -1851,7 +1877,8 @@ def main(argv=None):
             if size >= MIN_REMOTE_MP3_BYTES
         }
         missing = sorted(expected - remote_paths)
-        unexpected = sorted(remote_paths - expected)
+        # Plain copies of character lines are still the app's fallback.
+        unexpected = sorted(remote_paths - expected - canonical_cache_paths())
         if scenario_manifest is not None and args.verification_output:
             receipt, receipt_missing = build_storage_verification_receipt(
                 scenario_manifest,

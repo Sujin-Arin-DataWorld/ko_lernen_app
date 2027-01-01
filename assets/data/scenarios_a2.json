@@ -7669,9 +7669,9 @@
       "dialog": [
         {
           "speaker": "user",
-          "ko": "아빠, 이번 학기부터 수업 중에는 휴대폰 쓰면 안 돼.",
-          "de": "Papa, ab diesem Halbjahr dürfen wir im Unterricht keine Handys benutzen.",
-          "en": "Dad, starting this semester we're not allowed to use our phones during class."
+          "ko": "아빠, 이번 학기부터 수업 중에는 핸드폰을 쓰면 안 된대.",
+          "de": "Papa, in der Schule heißt es, dass wir ab diesem Halbjahr im Unterricht keine Handys benutzen dürfen.",
+          "en": "Dad, they said we're not allowed to use our phones during class starting this semester."
         },
         {
           "speaker": "minho",
@@ -7719,8 +7719,8 @@
                 "en": "Not at all?"
               },
               {
-                "de": "Papa, ab diesem Halbjahr dürfen wir im Unterricht keine Handys benutzen.",
-                "en": "Dad, starting this semester we're not allowed to use our phones during class."
+                "de": "Papa, in der Schule heißt es, dass wir ab diesem Halbjahr im Unterricht keine Handys benutzen dürfen.",
+                "en": "Dad, they said we're not allowed to use our phones during class starting this semester."
               },
               {
                 "de": "Nee, ganz so ist es nicht. Wenn wir es für den Unterricht brauchen, erlaubt die Lehrkraft es. Heute im Englischunterricht haben wir es auch benutzt.",
@@ -7748,7 +7748,7 @@
                 "ko": "응. 쉬는 시간 규칙도 반마다 좀 달라."
               },
               {
-                "ko": "아빠, 이번 학기부터 수업 중에는 휴대폰 쓰면 안 돼."
+                "ko": "아빠, 이번 학기부터 수업 중에는 핸드폰을 쓰면 안 된대."
               },
               {
                 "ko": "아니, 그건 아니고. 수업에 필요하면 선생님이 허락해 줘. 오늘 영어 시간에도 썼어."
