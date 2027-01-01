@@ -1,0 +1,1162 @@
+{
+  "schema": "hangulsori-building-copy/1.0",
+  "status": "candidate_native_review_pending",
+  "date": "2027-01-01",
+  "script": "ANCHAE_SCENES.md",
+  "building": {
+    "id": "anchae",
+    "name": {
+      "ko": "안채",
+      "de": "Anchae · Haupthaus",
+      "en": "Anchae · main house"
+    },
+    "stages": 14
+  },
+  "rules": {
+    "address": {
+      "ko": "안내는 해요체, 공정 완성 문구는 사랑채와 같은 합니다체",
+      "de": "du (여럿이 함께 하면 ihr)",
+      "en": "you"
+    },
+    "paid": "paid=true인 재료 화면만 엽전을 쓴다. {cost}에는 앱의 기존 가격을 넣는다.",
+    "terms": "용어는 그림과 소리로 보여 준다. 읽기 시험으로 내지 않는다.",
+    "playerView": "번호는 PLAYER_PICTURES.md. 빈 목록이면 주인공을 보이지 않는다.",
+    "guess": "guess=true인 화면은 정본이나 후보 대사에 없던 문구다. guessNote에 무엇을 짐작했는지 적었다. 세 언어 모두 검수가 필요하다."
+  },
+  "screens": [
+    {
+      "id": "anchae_hello",
+      "title": {
+        "ko": "불러도 대답이 없어요",
+        "de": "Keine Antwort",
+        "en": "Nobody answers"
+      },
+      "body": {
+        "ko": "안마당 쪽에서 분명히 웃음소리가 났어요. 그런데 아무도 안 보여요.",
+        "de": "Eben hat hier doch noch jemand gelacht. Aber es ist niemand zu sehen.",
+        "en": "Someone was laughing here a moment ago. But there’s no one in sight."
+      },
+      "button": {
+        "ko": "풀 살펴보기",
+        "de": "Im Gras nachsehen",
+        "en": "Look in the grass"
+      },
+      "term": "계세요?",
+      "gloss": {
+        "ko": "계세요?",
+        "de": "Hallo, ist jemand da?",
+        "en": "Hello, is anyone here?"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [],
+      "guess": true,
+      "guessNote": "장면 전체가 새로 쓴 것. “계세요?”는 남의 집에 들어설 때 하는 말"
+    },
+    {
+      "id": "anchae_grass",
+      "title": {
+        "ko": "풀과 쓰러진 나무뿐이에요",
+        "de": "Nur Gras und umgestürzte Balken",
+        "en": "Just grass and fallen timbers"
+      },
+      "body": {
+        "ko": "안채가 서 있던 자리예요. 풀을 베고 나무를 옮겨요.",
+        "de": "Hier stand das Haupthaus. Schneid das Gras und räum die Balken weg.",
+        "en": "The main house stood here. Cut the grass and clear the timbers away."
+      },
+      "button": {
+        "ko": "터 치우기",
+        "de": "Platz freiräumen",
+        "en": "Clear the site"
+      },
+      "term": "안마당",
+      "gloss": {
+        "ko": "안마당",
+        "de": "Innenhof",
+        "en": "inner yard"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 장면"
+    },
+    {
+      "id": "anchae_ready",
+      "title": {
+        "ko": "집에서 가장 긴 건물",
+        "de": "Das längste Haus im Hof",
+        "en": "The longest house here"
+      },
+      "body": {
+        "ko": "우물에서 안마당 끝까지 길게 비었어요. 안채가 들어설 자리예요.",
+        "de": "Vom Brunnen bis ans Ende des Hofs ist jetzt alles frei. Hier kommt das Haupthaus hin.",
+        "en": "It’s clear now, from the well to the far end of the yard. The main house goes here."
+      },
+      "button": {
+        "ko": "다음 수업",
+        "de": "Nächste Lektion",
+        "en": "Next lesson"
+      },
+      "term": "집터",
+      "gloss": {
+        "ko": "집터",
+        "de": "Bauplatz",
+        "en": "building site"
+      },
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_1_material",
+      "title": {
+        "ko": "말뚝과 새끼줄",
+        "de": "Pflöcke und Strohseil",
+        "en": "Pegs and straw rope"
+      },
+      "body": {
+        "ko": "앞면만 여덟 칸이에요. 지금까지 가운데 가장 길게 쳐요.",
+        "de": "Allein die Vorderseite hat acht Felder. So lang war noch keine Schnur.",
+        "en": "The front alone is eight bays wide. This will be your longest line yet."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 1,
+      "processId": "ildu.anchae-site-household",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_1_done",
+      "title": {
+        "ko": "줄이 끝도 없이 갑니다",
+        "de": "Die Schnur nimmt kein Ende",
+        "en": "The line goes on and on"
+      },
+      "body": {
+        "ko": "기둥과 기둥 사이가 한 칸입니다. 앞에서 세면 여덟 칸입니다.",
+        "de": "Zwischen zwei Stützen liegt ein Feld. Vorn zählst du acht.",
+        "en": "The space between two posts is one bay. Count eight along the front."
+      },
+      "button": {
+        "ko": "소리 듣기",
+        "de": "Genau hinhören",
+        "en": "Listen closely"
+      },
+      "term": "여덟 칸",
+      "gloss": {
+        "ko": "여덟 칸",
+        "de": "acht Felder",
+        "en": "eight bays"
+      },
+      "paid": false,
+      "stage": 1,
+      "processId": "ildu.anchae-site-household",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_laugh",
+      "title": {
+        "ko": "아이가 웃고 있어요",
+        "de": "Ein Kind lacht",
+        "en": "A child is laughing"
+      },
+      "body": {
+        "ko": "작은 발소리가 마당을 가로질러요. 누구인지는 아직 몰라요.",
+        "de": "Kleine Schritte laufen über den Hof. Wer das ist, wisst ihr noch nicht.",
+        "en": "Small footsteps run across the yard. You don’t know yet whose they are."
+      },
+      "button": {
+        "ko": "들은 대로 말하기",
+        "de": "Sagen, was du hörst",
+        "en": "Say what you hear"
+      },
+      "term": "웃음소리가 들려요.",
+      "gloss": {
+        "ko": "웃음소리가 들려요.",
+        "de": "Ich höre jemanden lachen.",
+        "en": "I can hear laughter."
+      },
+      "paid": false,
+      "stage": 1,
+      "processId": "ildu.anchae-site-household",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "안내 문구는 새로 씀. 웃음과 발소리는 정본"
+    },
+    {
+      "id": "anchae_slow",
+      "title": {
+        "ko": "아이가 웃고 있어요",
+        "de": "Ein Kind lacht",
+        "en": "A child is laughing"
+      },
+      "body": {
+        "ko": "“웃음은 들렸어. 누군지는 천천히 알아보자.” 수진이 말해요.",
+        "de": "„Das Lachen haben wir gehört. Wer es war, finden wir mit der Zeit heraus“, sagt Sujin.",
+        "en": "“We heard laughter,” says Sujin. “We can learn whose it was in time.”"
+      },
+      "button": {
+        "ko": "계속",
+        "de": "Weiter",
+        "en": "Continue"
+      },
+      "term": "누군지 몰라요.",
+      "gloss": {
+        "ko": "누군지 몰라요.",
+        "de": "Ich weiß nicht, wer das ist.",
+        "en": "I don’t know who it is."
+      },
+      "paid": false,
+      "stage": 1,
+      "processId": "ildu.anchae-site-household",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "플레이어 문장은 새로 씀. 수진의 말은 후보 대사 그대로"
+    },
+    {
+      "id": "anchae_2_material",
+      "title": {
+        "ko": "둥글둥글한 자연석",
+        "de": "Runde Natursteine",
+        "en": "Rounded natural stones"
+      },
+      "body": {
+        "ko": "낮게 두 줄만 쌓아요. 안채는 땅에 가깝게 앉은 집이에요.",
+        "de": "Zwei flache Reihen genügen. Das Haupthaus steht dicht am Boden.",
+        "en": "Two low rows are enough. The main house sits close to the ground."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 2,
+      "processId": "ildu.anchae-stone-foundation",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_2_done",
+      "title": {
+        "ko": "신을 벗어 둘 자리",
+        "de": "Ein Platz für die Schuhe",
+        "en": "A place for shoes"
+      },
+      "body": {
+        "ko": "낮은 기단 앞에 넓적한 댓돌이 놓였습니다.",
+        "de": "Vor dem niedrigen Sockel liegen breite Trittsteine.",
+        "en": "Broad stepping stones lie in front of the low base."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "댓돌",
+      "gloss": {
+        "ko": "댓돌",
+        "de": "Trittstein",
+        "en": "stepping stone"
+      },
+      "paid": false,
+      "stage": 2,
+      "processId": "ildu.anchae-stone-foundation",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_3_material",
+      "title": {
+        "ko": "네모나게 깎은 기둥감",
+        "de": "Kantige Hölzer für die Stützen",
+        "en": "Squared timbers for the posts"
+      },
+      "body": {
+        "ko": "안채에는 둥근 기둥이 없어요. 모두 네모예요.",
+        "de": "Runde Stützen gibt es hier nicht. Alle sind viereckig.",
+        "en": "There are no round posts here. They’re all square."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 3,
+      "processId": "ildu.anchae-posts",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_3_done",
+      "title": {
+        "ko": "기둥이 줄지어 섰습니다",
+        "de": "Stütze an Stütze",
+        "en": "Post after post"
+      },
+      "body": {
+        "ko": "어디가 방이고 어디가 마루인지 벌써 짐작이 갑니다.",
+        "de": "Man ahnt schon, wo Zimmer hinkommen und wo es offen bleibt.",
+        "en": "You can already guess which parts will be rooms and which will stay open."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "네모기둥",
+      "gloss": {
+        "ko": "네모기둥",
+        "de": "viereckige Stütze",
+        "en": "square post"
+      },
+      "paid": false,
+      "stage": 3,
+      "processId": "ildu.anchae-posts",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_4_material",
+      "title": {
+        "ko": "굵은 보와 둥근 도리",
+        "de": "Dicke Balken und runde Pfetten",
+        "en": "Thick beams and round purlins"
+      },
+      "body": {
+        "ko": "보는 앞뒤로, 도리는 옆으로 길게 놓아요.",
+        "de": "Die Balken liegen quer zum Haus, die Pfetten längs.",
+        "en": "The beams run front to back, the purlins along the house."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 4,
+      "processId": "ildu.anchae-beams-purlins",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_4_done",
+      "title": {
+        "ko": "가장 굵은 나무가 올라갔습니다",
+        "de": "Das dickste Holz liegt oben",
+        "en": "The thickest timber is up"
+      },
+      "body": {
+        "ko": "대청 위를 가로지르는 대들보는 조금 휘어 있습니다.",
+        "de": "Der Hauptbalken über der Halle ist leicht gebogen.",
+        "en": "The main beam across the hall is slightly curved."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "대들보",
+      "gloss": {
+        "ko": "대들보",
+        "de": "Hauptbalken",
+        "en": "main beam"
+      },
+      "paid": false,
+      "stage": 4,
+      "processId": "ildu.anchae-beams-purlins",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_5_material",
+      "title": {
+        "ko": "휘어진 나무 네 개",
+        "de": "Vier gebogene Hölzer",
+        "en": "Four curved timbers"
+      },
+      "body": {
+        "ko": "지붕 네 귀퉁이에 하나씩 써요. 굽은 쪽이 위로 가요.",
+        "de": "Für jede Ecke des Dachs eines. Die Wölbung zeigt nach oben.",
+        "en": "One for each corner of the roof, with the curve facing up."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 5,
+      "processId": "ildu.anchae-hip-frame",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "추녀 틀 가운데 중도리의 자리와 굵기는 도면을 보지 못해 짐작"
+    },
+    {
+      "id": "anchae_5_done",
+      "title": {
+        "ko": "네 귀퉁이가 정해졌습니다",
+        "de": "Vier Ecken fürs Dach",
+        "en": "The roof has its corners"
+      },
+      "body": {
+        "ko": "위에는 긴 나무가 한 줄 더 지나가고, 귀퉁이에서는 추녀가 바깥으로 뻗습니다.",
+        "de": "Oben läuft eine weitere Reihe Holz entlang, an den Ecken ragen Gratsparren nach außen.",
+        "en": "Another row of timber runs along the top, and hip rafters reach out at the corners."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "귀퉁이",
+      "gloss": {
+        "ko": "귀퉁이",
+        "de": "Ecke",
+        "en": "corner"
+      },
+      "paid": false,
+      "stage": 5,
+      "processId": "ildu.anchae-hip-frame",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "추녀 틀 가운데 중도리의 자리와 굵기는 도면을 보지 못해 짐작"
+    },
+    {
+      "id": "anchae_6_material",
+      "title": {
+        "ko": "곧은 통나무 한 더미",
+        "de": "Ein Stapel gerader Rundhölzer",
+        "en": "A stack of straight logs"
+      },
+      "body": {
+        "ko": "처마가 기둥 밖으로 나오도록 길게 걸어요.",
+        "de": "Sie sind lang genug, um vorn über die Stützen hinauszuragen.",
+        "en": "They’re long enough to reach out past the posts."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 6,
+      "processId": "ildu.anchae-rafters-eaves",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_6_done",
+      "title": {
+        "ko": "처마 밑에 서 볼까요",
+        "de": "Stell dich unter die Traufe",
+        "en": "Stand under the eaves"
+      },
+      "body": {
+        "ko": "서까래가 한 겹인 처마를 홑처마라고 합니다.",
+        "de": "Hier liegt nur eine Lage Sparren. Das nennt man 홑처마.",
+        "en": "There’s just one layer of rafters. That’s called 홑처마."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "홑처마",
+      "gloss": {
+        "ko": "홑처마",
+        "de": "einfache Traufe",
+        "en": "single eaves"
+      },
+      "paid": false,
+      "stage": 6,
+      "processId": "ildu.anchae-rafters-eaves",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_7_material",
+      "title": {
+        "ko": "얇게 켠 널",
+        "de": "Dünne Bretter",
+        "en": "Thin boards"
+      },
+      "body": {
+        "ko": "서까래 위에 이어서 깔아요. 지붕이 길어서 꽤 많이 들어요.",
+        "de": "Sie kommen auf die Sparren. Das Dach ist lang, also brauchst du viele.",
+        "en": "They go on top of the rafters. It’s a long roof, so you’ll need plenty."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 7,
+      "processId": "ildu.anchae-roof-bed",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_7_done",
+      "title": {
+        "ko": "지붕 밑이 조용해졌습니다",
+        "de": "Unter dem Dach wird es still",
+        "en": "It’s quiet under the roof"
+      },
+      "body": {
+        "ko": "널이 경사를 따라 이어지자 바람 소리가 멀어집니다.",
+        "de": "Die Bretter folgen dem Gefälle, und der Wind klingt auf einmal fern.",
+        "en": "Boards follow the slope, and the wind suddenly sounds far away."
+      },
+      "button": {
+        "ko": "기억 보기",
+        "de": "Die Erinnerung ansehen",
+        "en": "See the memory"
+      },
+      "term": "경사",
+      "gloss": {
+        "ko": "경사",
+        "de": "Gefälle",
+        "en": "slope"
+      },
+      "paid": false,
+      "stage": 7,
+      "processId": "ildu.anchae-roof-bed",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_sun",
+      "title": {
+        "ko": "햇살이 가득한 마루",
+        "de": "Sonne auf dem Holzboden",
+        "en": "Sunlight on the wooden floor"
+      },
+      "body": {
+        "ko": "어린아이가 여기서 글을 배워요. 도깨비와 태고, 조이도 함께 장난쳐요.",
+        "de": "Ein kleines Kind lernt hier schreiben. Dokkaebi, Taego und Joy albern mit ihm herum.",
+        "en": "A small child is learning to write here. Dokkaebi, Taego and Joy are joking around too."
+      },
+      "button": {
+        "ko": "도깨비에게 묻기",
+        "de": "Dokkaebi fragen",
+        "en": "Ask Dokkaebi"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": 7,
+      "processId": "ildu.anchae-roof-bed",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "장면은 정본, 문장은 새로 씀. 이름은 아직 밝히지 않음"
+    },
+    {
+      "id": "anchae_ask",
+      "title": {
+        "ko": "“낯설지 않구나”",
+        "de": "„Das kenne ich doch“",
+        "en": "“It sounds familiar”"
+      },
+      "body": {
+        "ko": "도깨비가 마당 쪽으로 고개를 돌려요. 전에 들은 소리인지 물어봐요.",
+        "de": "Dokkaebi schaut zum Hof. Frag ihn, ob er das Lachen schon einmal gehört hat.",
+        "en": "Dokkaebi looks toward the yard. Ask whether he’s heard that laugh before."
+      },
+      "button": {
+        "ko": "물어보기",
+        "de": "Fragen",
+        "en": "Ask"
+      },
+      "term": "들은 적이 있어요?",
+      "gloss": {
+        "ko": "들은 적이 있어요?",
+        "de": "Hast du das schon einmal gehört?",
+        "en": "Have you heard it before?"
+      },
+      "paid": false,
+      "stage": 7,
+      "processId": "ildu.anchae-roof-bed",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "질문은 LQ-08의 문법(-(으)ㄴ 적이 있다)에 맞춰 새로 씀. 도깨비 말은 후보 대사를 줄임"
+    },
+    {
+      "id": "anchae_sorry",
+      "title": {
+        "ko": "“낯설지 않구나”",
+        "de": "„Das kenne ich doch“",
+        "en": "“It sounds familiar”"
+      },
+      "body": {
+        "ko": "조이는 아이가 도깨비를 놀린다고 했어요. 다시 들으니 둘이 함께 웃고 있었어요.",
+        "de": "Joy dachte, das Kind lacht Dokkaebi aus. Beim zweiten Hören lachen beide zusammen.",
+        "en": "Joy said the child was laughing at Dokkaebi. On a second listen, they’re laughing together."
+      },
+      "button": {
+        "ko": "바로잡기",
+        "de": "Richtigstellen",
+        "en": "Set it right"
+      },
+      "term": "제가 잘못 말했어요.",
+      "gloss": {
+        "ko": "제가 잘못 말했어요.",
+        "de": "Da habe ich etwas Falsches gesagt.",
+        "en": "What I said was wrong."
+      },
+      "paid": false,
+      "stage": 7,
+      "processId": "ildu.anchae-roof-bed",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "조이가 무엇을 오해했는지는 정본에 없어 지어 냄. “제가 잘못 말했어요”는 LQ-08에 지정된 표현"
+    },
+    {
+      "id": "anchae_8_material",
+      "title": {
+        "ko": "기와 여러 줄",
+        "de": "Viele Reihen Ziegel",
+        "en": "Row after row of tiles"
+      },
+      "body": {
+        "ko": "처마에서 시작해 꼭대기까지 올라가요.",
+        "de": "Fang an der Traufe an und arbeite dich bis ganz nach oben.",
+        "en": "Start at the eaves and work your way to the top."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 8,
+      "processId": "ildu.anchae-tiles",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_8_done",
+      "title": {
+        "ko": "옆모습까지 지붕입니다",
+        "de": "Ein Dach mit zwei Gesichtern",
+        "en": "A roof with two faces"
+      },
+      "body": {
+        "ko": "위쪽 옆면은 세모로 서고, 아래는 네 방향으로 흘러내립니다.",
+        "de": "Oben an den Seiten steht ein Dreieck, unten fällt das Dach nach allen vier Seiten ab.",
+        "en": "A triangle stands at each end, and below it the roof slopes down on all four sides."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "팔작지붕",
+      "gloss": {
+        "ko": "팔작지붕",
+        "de": "Fußwalmdach",
+        "en": "hip-and-gable roof"
+      },
+      "paid": false,
+      "stage": 8,
+      "processId": "ildu.anchae-tiles",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_9_material",
+      "title": {
+        "ko": "흙과 회, 가는 나무",
+        "de": "Lehm, Kalk und dünne Stäbe",
+        "en": "Earth, lime and thin sticks"
+      },
+      "body": {
+        "ko": "방과 부엌 사이에도 벽을 세워요. 문 자리는 비워 둬요.",
+        "de": "Auch zwischen den Zimmern und der Küche kommt eine Wand hin. Die Türen lässt du frei.",
+        "en": "A wall goes between the rooms and the kitchen too. Leave the doorways open."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 9,
+      "processId": "ildu.anchae-walls-kitchen",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_9_done",
+      "title": {
+        "ko": "흰 벽 끝에 부엌이 있습니다",
+        "de": "Hinter der weißen Wand die Küche",
+        "en": "A kitchen past the white walls"
+      },
+      "body": {
+        "ko": "부엌 앞은 회벽 대신 두꺼운 널로 막았습니다.",
+        "de": "Vorn hat die Küche dicke Bretter statt einer weißen Wand.",
+        "en": "At the front, the kitchen has thick boards instead of white plaster."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "부엌",
+      "gloss": {
+        "ko": "부엌",
+        "de": "Küche",
+        "en": "kitchen"
+      },
+      "paid": false,
+      "stage": 9,
+      "processId": "ildu.anchae-walls-kitchen",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_10_material",
+      "title": {
+        "ko": "솥과 돌, 널",
+        "de": "Kessel, Steine und Bretter",
+        "en": "A pot, stones and boards"
+      },
+      "body": {
+        "ko": "돌로는 부뚜막을 쌓고 널로는 다락을 만들어요.",
+        "de": "Aus den Steinen wird die Feuerstelle, aus den Brettern die Dachkammer.",
+        "en": "The stones make the hearth, the boards the loft."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 10,
+      "processId": "ildu.anchae-kitchen-loft",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "다락의 크기와 안쪽은 확인하지 못함. 그림은 부엌 위 살창만 보여 줌"
+    },
+    {
+      "id": "anchae_10_done",
+      "title": {
+        "ko": "부엌 위에 작은 방이 생겼습니다",
+        "de": "Eine kleine Kammer über der Küche",
+        "en": "A little room above the kitchen"
+      },
+      "body": {
+        "ko": "낮은 살창으로 연기가 나가고, 안에는 살림을 넣어 둡니다.",
+        "de": "Durch das niedrige Gitterfenster zieht der Rauch ab. Drinnen ist Platz für Vorräte.",
+        "en": "Smoke drifts out through the low lattice window. Inside, there’s room for supplies."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "다락",
+      "gloss": {
+        "ko": "다락",
+        "de": "Dachkammer",
+        "en": "loft"
+      },
+      "paid": false,
+      "stage": 10,
+      "processId": "ildu.anchae-kitchen-loft",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "다락의 크기와 안쪽은 확인하지 못함. 그림은 부엌 위 살창만 보여 줌"
+    },
+    {
+      "id": "anchae_11_material",
+      "title": {
+        "ko": "구들장과 장판지",
+        "de": "Steinplatten und Bodenpapier",
+        "en": "Stone slabs and floor paper"
+      },
+      "body": {
+        "ko": "부엌에서 땐 불이 이 돌 밑을 지나가요.",
+        "de": "Das Feuer aus der Küche zieht später unter diesen Steinen durch.",
+        "en": "Heat from the kitchen fire will pass under these stones."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 11,
+      "processId": "ildu.anchae-ondol",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_11_done",
+      "title": {
+        "ko": "가장 따뜻한 자리",
+        "de": "Der wärmste Platz im Zimmer",
+        "en": "The warmest spot in the room"
+      },
+      "body": {
+        "ko": "부엌에서 가까운 쪽이 먼저 따뜻해집니다. 그곳이 아랫목입니다.",
+        "de": "Nah an der Küche wird der Boden zuerst warm. Diese Stelle heißt 아랫목.",
+        "en": "The floor warms up first on the kitchen side. That spot is called 아랫목."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "아랫목",
+      "gloss": {
+        "ko": "아랫목",
+        "de": "der wärmste Platz am Boden",
+        "en": "warmest spot on the floor"
+      },
+      "paid": false,
+      "stage": 11,
+      "processId": "ildu.anchae-ondol",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_12_material",
+      "title": {
+        "ko": "넓은 마룻널",
+        "de": "Breite Dielen",
+        "en": "Wide floorboards"
+      },
+      "body": {
+        "ko": "방과 방 사이, 벽이 없는 넓은 자리에 깔아요.",
+        "de": "Sie kommen in den großen offenen Raum zwischen den Zimmern.",
+        "en": "They’re for the big open space between the rooms."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 12,
+      "processId": "ildu.anchae-daecheong-maru",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_12_done",
+      "title": {
+        "ko": "모두 앉을 수 있습니다",
+        "de": "Platz für alle",
+        "en": "Room for everyone"
+      },
+      "body": {
+        "ko": "방과 방 사이에 넓은 마루가 생겼습니다. 안마당이 한눈에 보입니다.",
+        "de": "Zwischen den Zimmern liegt jetzt ein großer Holzboden. Von hier siehst du den ganzen Innenhof.",
+        "en": "A wide wooden floor now lies between the rooms. You can see the whole inner yard from here."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "대청",
+      "gloss": {
+        "ko": "대청",
+        "de": "offene Holzhalle",
+        "en": "open wooden hall"
+      },
+      "paid": false,
+      "stage": 12,
+      "processId": "ildu.anchae-daecheong-maru",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_13_material",
+      "title": {
+        "ko": "창살 달린 문짝들",
+        "de": "Fenster und Türen mit Gitter",
+        "en": "Lattice doors and windows"
+      },
+      "body": {
+        "ko": "방에는 한지 바른 문을, 대청 뒤에는 널문을 달아요.",
+        "de": "Die Zimmer bekommen Papiertüren, die Halle hinten Brettertüren.",
+        "en": "Paper doors go on the rooms, board doors at the back of the hall."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 13,
+      "processId": "ildu.anchae-changho",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_13_done",
+      "title": {
+        "ko": "닫아도 환합니다",
+        "de": "Zu und trotzdem hell",
+        "en": "Closed, but still bright"
+      },
+      "body": {
+        "ko": "한지가 볕을 머금어 방 안이 부드럽게 밝습니다.",
+        "de": "Das Papier lässt die Sonne sanft ins Zimmer.",
+        "en": "The paper lets a soft light into the rooms."
+      },
+      "button": {
+        "ko": "이어서 배우기",
+        "de": "Weiterlernen",
+        "en": "Keep learning"
+      },
+      "term": "한지",
+      "gloss": {
+        "ko": "한지",
+        "de": "koreanisches Papier",
+        "en": "Korean paper"
+      },
+      "paid": false,
+      "stage": 13,
+      "processId": "ildu.anchae-changho",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 문구"
+    },
+    {
+      "id": "anchae_14_material",
+      "title": {
+        "ko": "긴 나무 두 개와 비",
+        "de": "Zwei lange Stangen und ein Besen",
+        "en": "Two long poles and a broom"
+      },
+      "body": {
+        "ko": "처마 밑에 시렁을 걸어요. 소반을 올려 두는 선반이에요.",
+        "de": "Daraus wird ein Bord unter der Traufe. Dort stehen später die kleinen Tische.",
+        "en": "They make a shelf under the eaves. That’s where the small tables go."
+      },
+      "button": {
+        "ko": "엽전 {cost}개로 가져오기",
+        "de": "Für {cost} Yeopjeon holen",
+        "en": "Get them for {cost} yeopjeon"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": true,
+      "stage": 14,
+      "processId": "ildu.anchae-complete-use",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "대청의 소반은 창작"
+    },
+    {
+      "id": "anchae_14_done",
+      "title": {
+        "ko": "안채가 완성됐습니다",
+        "de": "Dein Haupthaus ist fertig",
+        "en": "Your main house is complete"
+      },
+      "body": {
+        "ko": "시렁을 걸고 대청에 소반을 내놓았습니다. 집안의 한가운데가 다시 생겼습니다.",
+        "de": "Das Bord hängt, und in der Halle steht schon ein kleiner Tisch. Jetzt hat das Anwesen wieder eine Mitte.",
+        "en": "The shelf is up, and a small table waits in the hall. The home has its heart back."
+      },
+      "button": {
+        "ko": "기억 듣기",
+        "de": "Der Erinnerung zuhören",
+        "en": "Listen to the memory"
+      },
+      "term": "안채",
+      "gloss": {
+        "ko": "안채",
+        "de": "Haupthaus",
+        "en": "main house"
+      },
+      "paid": false,
+      "stage": 14,
+      "processId": "ildu.anchae-complete-use",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "대청의 소반은 창작"
+    },
+    {
+      "id": "anchae_family",
+      "title": {
+        "ko": "기억이 또렷해졌어요",
+        "de": "Jetzt ist alles ganz klar",
+        "en": "The memory is clear now"
+      },
+      "body": {
+        "ko": "아이가 도깨비에게 물어요. “나는 수호신이라 그런 건 없어도 된다!”",
+        "de": "Das fragt das Mädchen Dokkaebi. „Ich bin ein Schutzgeist. So etwas brauche ich nicht!“",
+        "en": "That’s what the girl asks Dokkaebi. “I’m a guardian. I don’t need one!”"
+      },
+      "button": {
+        "ko": "대답 듣기",
+        "de": "Ihre Antwort hören",
+        "en": "Hear what she says"
+      },
+      "term": "너는 가족이 있어?",
+      "gloss": {
+        "ko": "너는 가족이 있어?",
+        "de": "Hast du eine Familie?",
+        "en": "Do you have a family?"
+      },
+      "paid": false,
+      "stage": 14,
+      "processId": "ildu.anchae-complete-use",
+      "playerView": [],
+      "revealsClue": "S1-E06",
+      "guess": true,
+      "guessNote": "대사는 정본. 안내 문구만 새로 씀"
+    },
+    {
+      "id": "anchae_promise",
+      "title": {
+        "ko": "기억이 또렷해졌어요",
+        "de": "Jetzt ist alles ganz klar",
+        "en": "The memory is clear now"
+      },
+      "body": {
+        "ko": "그렇게 말하고 아이가 활짝 웃어요.",
+        "de": "Das sagt sie und strahlt übers ganze Gesicht.",
+        "en": "She says it with a big smile."
+      },
+      "button": {
+        "ko": "계속",
+        "de": "Weiter",
+        "en": "Continue"
+      },
+      "term": "그럼 내가 네 가족 하면 되겠다.",
+      "gloss": {
+        "ko": "그럼 내가 네 가족 하면 되겠다.",
+        "de": "Dann bin ich eben deine Familie.",
+        "en": "Then I’ll be your family."
+      },
+      "paid": false,
+      "stage": 14,
+      "processId": "ildu.anchae-complete-use",
+      "playerView": [],
+      "revealsClue": "S1-E06",
+      "guess": true,
+      "guessNote": "대사는 정본. 독일어와 영어 옮김은 검수 필요"
+    },
+    {
+      "id": "anchae_name",
+      "title": {
+        "ko": "“그 아이의 이름이 연이였구나”",
+        "de": "„Yeoni. So hieß sie.“",
+        "en": "“Yeoni. That was her name.”"
+      },
+      "body": {
+        "ko": "도깨비가 마당에 한참 서 있어요. 연이가 왜 떠났는지 함께 알아보기로 해요.",
+        "de": "Dokkaebi steht lange im Hof. Ihr wollt gemeinsam herausfinden, warum Yeoni fortgegangen ist.",
+        "en": "Dokkaebi stands in the yard for a long time. Together, you decide to find out why Yeoni left."
+      },
+      "button": {
+        "ko": "계속",
+        "de": "Weiter",
+        "en": "Continue"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": 14,
+      "processId": "ildu.anchae-complete-use",
+      "playerView": [],
+      "guess": true,
+      "guessNote": "제목은 정본 대사를 줄임. 이름 표기 Yeoni는 후보 대사의 영어 표기를 따름"
+    },
+    {
+      "id": "anchae_next",
+      "title": {
+        "ko": "연이를 떠올린 집",
+        "de": "Das Haus, das sich an Yeoni erinnert",
+        "en": "The house that remembers Yeoni"
+      },
+      "body": {
+        "ko": "다음은 안채곳간채예요. 안채 살림을 넣어 두던 곳이에요.",
+        "de": "Als Nächstes: 안채곳간채, der Speicher des Haupthauses.",
+        "en": "Next up: 안채곳간채, the storehouse of the main house."
+      },
+      "button": {
+        "ko": "계속",
+        "de": "Weiter",
+        "en": "Continue"
+      },
+      "term": null,
+      "gloss": null,
+      "paid": false,
+      "stage": null,
+      "processId": null,
+      "playerView": [],
+      "guess": true,
+      "guessNote": "새로 쓴 제목. 선물이나 보낸 사람은 미리 알리지 않음"
+    }
+  ]
+}

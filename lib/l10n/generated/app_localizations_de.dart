@@ -15457,4 +15457,433 @@ class AppL10nDe extends AppL10n {
   @override
   String get hanokBuildLine57 =>
       'Nach dieser Einheit stellst du das Toilettenhäuschen fertig.';
+
+  @override
+  String get hanokAnchaeHelloTitle => 'Keine Antwort';
+
+  @override
+  String get hanokAnchaeHelloBody =>
+      'Eben hat hier doch noch jemand gelacht. Aber es ist niemand zu sehen.';
+
+  @override
+  String get hanokAnchaeHelloButton => 'Im Gras nachsehen';
+
+  @override
+  String get hanokAnchaeHelloGloss => 'Hallo, ist jemand da?';
+
+  @override
+  String get hanokAnchaeGrassTitle => 'Nur Gras und umgestürzte Balken';
+
+  @override
+  String get hanokAnchaeGrassBody =>
+      'Hier stand das Haupthaus. Schneid das Gras und räum die Balken weg.';
+
+  @override
+  String get hanokAnchaeGrassButton => 'Platz freiräumen';
+
+  @override
+  String get hanokAnchaeGrassGloss => 'Innenhof';
+
+  @override
+  String get hanokAnchaeReadyTitle => 'Das längste Haus im Hof';
+
+  @override
+  String get hanokAnchaeReadyBody =>
+      'Vom Brunnen bis ans Ende des Hofs ist jetzt alles frei. Hier kommt das Haupthaus hin.';
+
+  @override
+  String get hanokAnchaeReadyGloss => 'Bauplatz';
+
+  @override
+  String get hanokAnchaeLaughGo => 'Genau hinhören';
+
+  @override
+  String get hanokAnchaeLaughTitle => 'Ein Kind lacht';
+
+  @override
+  String get hanokAnchaeLaughBody =>
+      'Kleine Schritte laufen über den Hof. Wer das ist, wisst ihr noch nicht.';
+
+  @override
+  String get hanokAnchaeLaughButton => 'Sagen, was du hörst';
+
+  @override
+  String get hanokAnchaeLaughGloss => 'Ich höre jemanden lachen.';
+
+  @override
+  String get hanokAnchaeSlowBody =>
+      '„Das Lachen haben wir gehört. Wer es war, finden wir mit der Zeit heraus“, sagt Sujin.';
+
+  @override
+  String get hanokAnchaeSlowGloss => 'Ich weiß nicht, wer das ist.';
+
+  @override
+  String get hanokAnchaeSunGo => 'Die Erinnerung ansehen';
+
+  @override
+  String get hanokAnchaeSunTitle => 'Sonne auf dem Holzboden';
+
+  @override
+  String get hanokAnchaeSunBody =>
+      'Ein kleines Kind lernt hier schreiben. Dokkaebi, Taego und Joy albern mit ihm herum.';
+
+  @override
+  String get hanokAnchaeSunButton => 'Dokkaebi fragen';
+
+  @override
+  String get hanokAnchaeAskGo => 'Zu Dokkaebi gehen';
+
+  @override
+  String get hanokAnchaeAskTitle => '„Das kenne ich doch“';
+
+  @override
+  String get hanokAnchaeAskBody =>
+      'Dokkaebi schaut zum Hof. Frag ihn, ob er das Lachen schon einmal gehört hat.';
+
+  @override
+  String get hanokAnchaeAskButton => 'Fragen';
+
+  @override
+  String get hanokAnchaeAskGloss => 'Hast du das schon einmal gehört?';
+
+  @override
+  String get hanokAnchaeSorryBody =>
+      'Joy dachte, das Kind lacht Dokkaebi aus. Beim zweiten Hören lachen beide zusammen.';
+
+  @override
+  String get hanokAnchaeSorryButton => 'Richtigstellen';
+
+  @override
+  String get hanokAnchaeSorryGloss => 'Da habe ich etwas Falsches gesagt.';
+
+  @override
+  String get hanokAnchaeFamilyGo => 'Der Erinnerung zuhören';
+
+  @override
+  String get hanokAnchaeFamilyTitle => 'Jetzt ist alles ganz klar';
+
+  @override
+  String get hanokAnchaeFamilyBody =>
+      'Das fragt das Mädchen Dokkaebi. „Ich bin ein Schutzgeist. So etwas brauche ich nicht!“';
+
+  @override
+  String get hanokAnchaeFamilyButton => 'Ihre Antwort hören';
+
+  @override
+  String get hanokAnchaeFamilyGloss => 'Hast du eine Familie?';
+
+  @override
+  String get hanokAnchaePromiseBody =>
+      'Das sagt sie und strahlt übers ganze Gesicht.';
+
+  @override
+  String get hanokAnchaePromiseGloss => 'Dann bin ich eben deine Familie.';
+
+  @override
+  String get hanokAnchaeNameTitle => '„Yeoni. So hieß sie.“';
+
+  @override
+  String get hanokAnchaeNameBody =>
+      'Dokkaebi steht lange im Hof. Ihr wollt gemeinsam herausfinden, warum Yeoni fortgegangen ist.';
+
+  @override
+  String get hanokAnchaeNextTitle => 'Das Haus, das sich an Yeoni erinnert';
+
+  @override
+  String get hanokAnchaeNextBody =>
+      'Als Nächstes: 안채곳간채, der Speicher des Haupthauses.';
+
+  @override
+  String get hanokAnchaeMaterial1Title => 'Pflöcke und Strohseil';
+
+  @override
+  String get hanokAnchaeMaterial1Body =>
+      'Allein die Vorderseite hat acht Felder. So lang war noch keine Schnur.';
+
+  @override
+  String get hanokAnchaeMaterial2Title => 'Runde Natursteine';
+
+  @override
+  String get hanokAnchaeMaterial2Body =>
+      'Zwei flache Reihen genügen. Das Haupthaus steht dicht am Boden.';
+
+  @override
+  String get hanokAnchaeMaterial3Title => 'Kantige Hölzer für die Stützen';
+
+  @override
+  String get hanokAnchaeMaterial3Body =>
+      'Runde Stützen gibt es hier nicht. Alle sind viereckig.';
+
+  @override
+  String get hanokAnchaeMaterial4Title => 'Dicke Balken und runde Pfetten';
+
+  @override
+  String get hanokAnchaeMaterial4Body =>
+      'Die Balken liegen quer zum Haus, die Pfetten längs.';
+
+  @override
+  String get hanokAnchaeMaterial5Title => 'Vier gebogene Hölzer';
+
+  @override
+  String get hanokAnchaeMaterial5Body =>
+      'Für jede Ecke des Dachs eines. Die Wölbung zeigt nach oben.';
+
+  @override
+  String get hanokAnchaeMaterial6Title => 'Ein Stapel gerader Rundhölzer';
+
+  @override
+  String get hanokAnchaeMaterial6Body =>
+      'Sie sind lang genug, um vorn über die Stützen hinauszuragen.';
+
+  @override
+  String get hanokAnchaeMaterial7Title => 'Dünne Bretter';
+
+  @override
+  String get hanokAnchaeMaterial7Body =>
+      'Sie kommen auf die Sparren. Das Dach ist lang, also brauchst du viele.';
+
+  @override
+  String get hanokAnchaeMaterial8Title => 'Viele Reihen Ziegel';
+
+  @override
+  String get hanokAnchaeMaterial8Body =>
+      'Fang an der Traufe an und arbeite dich bis ganz nach oben.';
+
+  @override
+  String get hanokAnchaeMaterial9Title => 'Lehm, Kalk und dünne Stäbe';
+
+  @override
+  String get hanokAnchaeMaterial9Body =>
+      'Auch zwischen den Zimmern und der Küche kommt eine Wand hin. Die Türen lässt du frei.';
+
+  @override
+  String get hanokAnchaeMaterial10Title => 'Kessel, Steine und Bretter';
+
+  @override
+  String get hanokAnchaeMaterial10Body =>
+      'Aus den Steinen wird die Feuerstelle, aus den Brettern die Dachkammer.';
+
+  @override
+  String get hanokAnchaeMaterial11Title => 'Steinplatten und Bodenpapier';
+
+  @override
+  String get hanokAnchaeMaterial11Body =>
+      'Das Feuer aus der Küche zieht später unter diesen Steinen durch.';
+
+  @override
+  String get hanokAnchaeMaterial12Title => 'Breite Dielen';
+
+  @override
+  String get hanokAnchaeMaterial12Body =>
+      'Sie kommen in den großen offenen Raum zwischen den Zimmern.';
+
+  @override
+  String get hanokAnchaeMaterial13Title => 'Fenster und Türen mit Gitter';
+
+  @override
+  String get hanokAnchaeMaterial13Body =>
+      'Die Zimmer bekommen Papiertüren, die Halle hinten Brettertüren.';
+
+  @override
+  String get hanokAnchaeMaterial14Title => 'Zwei lange Stangen und ein Besen';
+
+  @override
+  String get hanokAnchaeMaterial14Body =>
+      'Daraus wird ein Bord unter der Traufe. Dort stehen später die kleinen Tische.';
+
+  @override
+  String get hanokAnchaeResult1Gloss => 'acht Felder';
+
+  @override
+  String get hanokAnchaeResult1Title => 'Die Schnur nimmt kein Ende';
+
+  @override
+  String get hanokAnchaeResult1Body =>
+      'Zwischen zwei Stützen liegt ein Feld. Vorn zählst du acht.';
+
+  @override
+  String get hanokAnchaeResult2Gloss => 'Trittstein';
+
+  @override
+  String get hanokAnchaeResult2Title => 'Ein Platz für die Schuhe';
+
+  @override
+  String get hanokAnchaeResult2Body =>
+      'Vor dem niedrigen Sockel liegen breite Trittsteine.';
+
+  @override
+  String get hanokAnchaeResult3Gloss => 'viereckige Stütze';
+
+  @override
+  String get hanokAnchaeResult3Title => 'Stütze an Stütze';
+
+  @override
+  String get hanokAnchaeResult3Body =>
+      'Man ahnt schon, wo Zimmer hinkommen und wo es offen bleibt.';
+
+  @override
+  String get hanokAnchaeResult4Gloss => 'Hauptbalken';
+
+  @override
+  String get hanokAnchaeResult4Title => 'Das dickste Holz liegt oben';
+
+  @override
+  String get hanokAnchaeResult4Body =>
+      'Der Hauptbalken über der Halle ist leicht gebogen.';
+
+  @override
+  String get hanokAnchaeResult5Gloss => 'Ecke';
+
+  @override
+  String get hanokAnchaeResult5Title => 'Vier Ecken fürs Dach';
+
+  @override
+  String get hanokAnchaeResult5Body =>
+      'Oben läuft eine weitere Reihe Holz entlang, an den Ecken ragen Gratsparren nach außen.';
+
+  @override
+  String get hanokAnchaeResult6Gloss => 'einfache Traufe';
+
+  @override
+  String get hanokAnchaeResult6Title => 'Stell dich unter die Traufe';
+
+  @override
+  String get hanokAnchaeResult6Body =>
+      'Hier liegt nur eine Lage Sparren. Das nennt man 홑처마.';
+
+  @override
+  String get hanokAnchaeResult7Gloss => 'Gefälle';
+
+  @override
+  String get hanokAnchaeResult7Title => 'Unter dem Dach wird es still';
+
+  @override
+  String get hanokAnchaeResult7Body =>
+      'Die Bretter folgen dem Gefälle, und der Wind klingt auf einmal fern.';
+
+  @override
+  String get hanokAnchaeResult8Gloss => 'Fußwalmdach';
+
+  @override
+  String get hanokAnchaeResult8Title => 'Ein Dach mit zwei Gesichtern';
+
+  @override
+  String get hanokAnchaeResult8Body =>
+      'Oben an den Seiten steht ein Dreieck, unten fällt das Dach nach allen vier Seiten ab.';
+
+  @override
+  String get hanokAnchaeResult9Gloss => 'Küche';
+
+  @override
+  String get hanokAnchaeResult9Title => 'Hinter der weißen Wand die Küche';
+
+  @override
+  String get hanokAnchaeResult9Body =>
+      'Vorn hat die Küche dicke Bretter statt einer weißen Wand.';
+
+  @override
+  String get hanokAnchaeResult10Gloss => 'Dachkammer';
+
+  @override
+  String get hanokAnchaeResult10Title => 'Eine kleine Kammer über der Küche';
+
+  @override
+  String get hanokAnchaeResult10Body =>
+      'Durch das niedrige Gitterfenster zieht der Rauch ab. Drinnen ist Platz für Vorräte.';
+
+  @override
+  String get hanokAnchaeResult11Gloss => 'der wärmste Platz am Boden';
+
+  @override
+  String get hanokAnchaeResult11Title => 'Der wärmste Platz im Zimmer';
+
+  @override
+  String get hanokAnchaeResult11Body =>
+      'Nah an der Küche wird der Boden zuerst warm. Diese Stelle heißt 아랫목.';
+
+  @override
+  String get hanokAnchaeResult12Gloss => 'offene Holzhalle';
+
+  @override
+  String get hanokAnchaeResult12Title => 'Platz für alle';
+
+  @override
+  String get hanokAnchaeResult12Body =>
+      'Zwischen den Zimmern liegt jetzt ein großer Holzboden. Von hier siehst du den ganzen Innenhof.';
+
+  @override
+  String get hanokAnchaeResult13Gloss => 'koreanisches Papier';
+
+  @override
+  String get hanokAnchaeResult13Title => 'Zu und trotzdem hell';
+
+  @override
+  String get hanokAnchaeResult13Body =>
+      'Das Papier lässt die Sonne sanft ins Zimmer.';
+
+  @override
+  String get hanokAnchaeResult14Gloss => 'Haupthaus';
+
+  @override
+  String get hanokAnchaeResult14Title => 'Dein Haupthaus ist fertig';
+
+  @override
+  String get hanokAnchaeResult14Body =>
+      'Das Bord hängt, und in der Halle steht schon ein kleiner Tisch. Jetzt hat das Anwesen wieder eine Mitte.';
+
+  @override
+  String get hanokBuildLine58 =>
+      'Nach dieser Einheit steckst du ab, wo das Haupthaus hinkommt.';
+
+  @override
+  String get hanokBuildLine59 =>
+      'Nach dieser Einheit legst du den steinernen Sockel des Haupthauses.';
+
+  @override
+  String get hanokBuildLine60 =>
+      'Nach dieser Einheit stellst du die Stützen des Haupthauses auf.';
+
+  @override
+  String get hanokBuildLine61 =>
+      'Nach dieser Einheit legst du Balken und Pfetten auf das Haupthaus.';
+
+  @override
+  String get hanokBuildLine62 =>
+      'Nach dieser Einheit baust du die vier Dachecken des Haupthauses.';
+
+  @override
+  String get hanokBuildLine63 =>
+      'Nach dieser Einheit bringst du die Dachsparren am Haupthaus an.';
+
+  @override
+  String get hanokBuildLine64 =>
+      'Nach dieser Einheit deckst du die Sparren am Haupthaus mit Brettern ab.';
+
+  @override
+  String get hanokBuildLine65 =>
+      'Nach dieser Einheit deckst du das Haupthaus mit Ziegeln.';
+
+  @override
+  String get hanokBuildLine66 =>
+      'Nach dieser Einheit bekommt das Haupthaus Wände und eine Küche.';
+
+  @override
+  String get hanokBuildLine67 =>
+      'Nach dieser Einheit baust du Feuerstelle und Dachkammer im Haupthaus.';
+
+  @override
+  String get hanokBuildLine68 =>
+      'Nach dieser Einheit bekommen die Zimmer im Haupthaus einen warmen Boden.';
+
+  @override
+  String get hanokBuildLine69 =>
+      'Nach dieser Einheit legst du den Holzboden der offenen Halle.';
+
+  @override
+  String get hanokBuildLine70 =>
+      'Nach dieser Einheit hängst du Türen und Fenster am Haupthaus ein.';
+
+  @override
+  String get hanokBuildLine71 =>
+      'Nach dieser Einheit stellst du das Haupthaus fertig.';
 }

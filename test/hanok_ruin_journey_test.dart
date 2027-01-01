@@ -32,6 +32,7 @@ int revealed(String name) {
     ('jungmun_', HanokEstateBuilding.jungmunganchae),
     ('arae_', HanokEstateBuilding.araechae),
     ('privy_', HanokEstateBuilding.southPrivy),
+    ('anchae_', HanokEstateBuilding.anchae),
   ]) {
     if (!name.startsWith(prefix)) {
       continue;
@@ -44,6 +45,8 @@ int revealed(String name) {
           'k' => number - 1,
           // The memory comes in the middle of the lower house.
           'g' when building == HanokEstateBuilding.araechae => 6,
+          // So does the sunny one of the main house; it shows the old house.
+          'g' when building == HanokEstateBuilding.anchae => 7,
           'e' || 'g' => building.stageCount,
           _ => 0,
         };
@@ -200,7 +203,8 @@ void main() {
             (step == site.wall.lastOrNull ||
                 step == HanokRuinStep.jungmunRest ||
                 step == HanokRuinStep.araeRest ||
-                step == HanokRuinStep.privyRest);
+                step == HanokRuinStep.privyRest ||
+                step == HanokRuinStep.anchaeName);
       } else if (showResult) {
         showResult = false;
         if (now.phase != HanokRuinPhase.result) {
@@ -312,6 +316,29 @@ void main() {
     );
   });
 
+  test('the main house keeps one view apart from its memory', () {
+    final done = [HanokRuinStep.privyKnock, HanokRuinStep.privyRest];
+    String two(int stage) => '$stage'.padLeft(2, '0');
+    expect(play(HanokRuinSite.anchae, done), [
+      'clearing:anchae_n0',
+      'clearing:anchae_n0',
+      for (var stage = 1; stage <= 14; stage++) ...[
+        'material:anchae_k${two(stage)}',
+        'result:anchae_c${two(stage)}',
+        if (stage == 1) 'moment:anchae_c01',
+        if (stage == 7) ...['moment:anchae_g1', 'moment:anchae_c07'],
+      ],
+      'moment:anchae_g1',
+      'moment:anchae_c14',
+      'finished:anchae_c14',
+    ]);
+    expect(
+      done.where((step) => step.id.startsWith('anchae_')).toSet(),
+      hasLength(7),
+    );
+    expect(HanokRuinArt.fallback('anchae_g1'), 'anchae_c07');
+  });
+
   test('a plot opens only after the wall and moments before it', () {
     final wall = [...HanokRuinSite.changgo.wall];
     expect(journey(steps: wall, owned: 24).site, HanokRuinSite.changgo);
@@ -344,7 +371,8 @@ void main() {
           <= 24 => HanokRuinSite.changgo,
           <= 36 => HanokRuinSite.jungmunganchae,
           <= 48 => HanokRuinSite.araechae,
-          _ => HanokRuinSite.southPrivy,
+          <= 57 => HanokRuinSite.southPrivy,
+          _ => HanokRuinSite.anchae,
         },
       );
       expect(now.phase, HanokRuinPhase.result);
@@ -371,7 +399,7 @@ void main() {
     }
     expect(offset, 128);
     expect(HanokEstate.stageCount, 112);
-    expect(HanokEstate.readyStage, 41);
+    expect(HanokEstate.readyStage, 55);
     expect(HanokRuinSite.values.last.building, HanokEstate.readyBuilding);
   });
 
@@ -413,6 +441,13 @@ void main() {
       'privy_advice',
       'privy_knock',
       'privy_rest',
+      'anchae_hello',
+      'anchae_grass',
+      'anchae_laugh',
+      'anchae_sun',
+      'anchae_ask',
+      'anchae_family',
+      'anchae_name',
     ]);
   });
 

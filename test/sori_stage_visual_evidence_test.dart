@@ -342,6 +342,11 @@ void main() {
       ('arae-3-complete', ['arae_talk', 'arae_rest'], 32, 32),
       ('privy-0-hurry', ['arae_talk', 'arae_rest'], 32, 32),
       ('privy-1-complete', ['privy_knock', 'privy_rest'], 41, 41),
+      ('anchae-0-hello', ['privy_knock', 'privy_rest'], 41, 41),
+      ('anchae-1-material', ['anchae_laugh'], 46, 47),
+      ('anchae-2-memory', ['anchae_laugh'], 48, 48),
+      ('anchae-3-promise', ['anchae_ask'], 55, 55),
+      ('anchae-4-complete', ['anchae_family', 'anchae_name'], 55, 55),
     ]) {
       testWidgets('capture $fixture $language', skip: !_captureEvidence, (
         tester,
