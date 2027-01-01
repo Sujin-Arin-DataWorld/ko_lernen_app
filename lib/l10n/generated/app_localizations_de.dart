@@ -7989,9 +7989,7 @@ class AppL10nDe extends AppL10n {
   String get ilduWorldDecorPlace => 'Platzieren';
 
   @override
-  String ilduWorldDecorRequires(Object level) {
-    return 'Ab $level';
-  }
+  String get ilduWorldDecorAfterEstate => 'Nach allen elf Gebäuden';
 
   @override
   String get ilduWorldSaveError =>
@@ -8041,6 +8039,14 @@ class AppL10nDe extends AppL10n {
   @override
   String get sarangbangFurnishBody =>
       'Du erhältst neue Gegenstände als klar gekennzeichnete Belohnungen.';
+
+  @override
+  String get sarangbangFurnishLockedTitle =>
+      'Erst das Sarangchae, dann die Einrichtung';
+
+  @override
+  String get sarangbangFurnishLockedBody =>
+      'Deine Gegenstände sind gut aufgehoben. Sobald das Sarangchae fertig gebaut ist, kannst du sie hier aufstellen.';
 
   @override
   String get sarangbangStoredTitle => 'Heute gesammelt';
@@ -15151,4 +15157,304 @@ class AppL10nDe extends AppL10n {
   @override
   String get hanokBuildLine48 =>
       'Nach dieser Einheit stellst du das untere Haus fertig.';
+
+  @override
+  String get hanokPrivyHurryTitle => 'Joy muss mal';
+
+  @override
+  String get hanokPrivyHurryBody =>
+      'Aber hier gibt es noch keine. Joy ist schnell in den Wald geflogen.';
+
+  @override
+  String get hanokPrivyHurryButton => 'Platz suchen';
+
+  @override
+  String get hanokPrivyHurryGloss => 'Wo ist die Toilette?';
+
+  @override
+  String get hanokPrivyGrassTitle => 'Die Ecke im vorderen Hof';
+
+  @override
+  String get hanokPrivyGrassBody =>
+      'Weit weg von den Zimmern, nah an der Mauer. Zuerst muss das Gras weg.';
+
+  @override
+  String get hanokPrivyGrassButton => 'Gras schneiden';
+
+  @override
+  String get hanokPrivyGrassGloss => 'Ecke';
+
+  @override
+  String get hanokPrivyReadyTitle => 'Hier kommt das Häuschen hin';
+
+  @override
+  String get hanokPrivyReadyBody =>
+      'Es ist nicht weit vom großen Tor. So finden es auch Gäste leicht.';
+
+  @override
+  String get hanokPrivyReadyGloss => 'vorderer Hof';
+
+  @override
+  String get hanokPrivyBoastGo => 'Zu Dokkaebi gehen';
+
+  @override
+  String get hanokPrivyBoastTitle => '„So etwas brauche ich nicht!“';
+
+  @override
+  String get hanokPrivyBoastBody =>
+      'Ein Schutzgeist sei immer gesund, sagt Dokkaebi. Hinter seinem Rücken versteckt er weiche Kakis.';
+
+  @override
+  String get hanokPrivyBoastButton => 'Nachfragen';
+
+  @override
+  String get hanokPrivyBoastGloss => 'Alles in Ordnung?';
+
+  @override
+  String get hanokPrivyAdviceGo => 'Dokkaebi helfen';
+
+  @override
+  String get hanokPrivyAdviceTitle => 'Dokkaebi hat Bauchweh';
+
+  @override
+  String get hanokPrivyAdviceBody =>
+      'Er hat heimlich zu viele Kakis gegessen. Was könnte ihm helfen?';
+
+  @override
+  String get hanokPrivyAdviceButton => 'Rat geben';
+
+  @override
+  String get hanokPrivyAdviceGloss => 'Trink mal warmes Wasser.';
+
+  @override
+  String get hanokPrivyColdBody =>
+      '„Warmes Wasser … das klingt nicht schlecht.“ Joy hat auch noch einen Rat.';
+
+  @override
+  String get hanokPrivyColdGloss => 'Du darfst nichts Kaltes essen.';
+
+  @override
+  String get hanokPrivyKnockGo => 'An die Tür klopfen';
+
+  @override
+  String get hanokPrivyKnockTitle => 'Klopf, klopf';
+
+  @override
+  String get hanokPrivyKnockBody =>
+      'Joy ist zurück, aber die Tür ist zu. Klopf zweimal leise und frag nach.';
+
+  @override
+  String get hanokPrivyKnockButton => 'Fragen';
+
+  @override
+  String get hanokPrivyKnockGloss => 'Ist da jemand?';
+
+  @override
+  String get hanokPrivyBusyBody =>
+      'Das ist Dokkaebi. Ein Schutzgeist braucht so etwas wohl doch.';
+
+  @override
+  String get hanokPrivyBusyGloss => 'Besetzt!';
+
+  @override
+  String get hanokPrivyRestTitle => '„Dein Rat war ganz brauchbar.“';
+
+  @override
+  String get hanokPrivyRestBody =>
+      'Dokkaebi räumt still seinen Becher weg. Den Rücken dreht er euch nicht mehr zu.';
+
+  @override
+  String get hanokPrivyNextTitle => 'Im inneren Hof lacht jemand';
+
+  @override
+  String get hanokPrivyNextBody =>
+      'Als Nächstes: 안채, das Haupthaus der Familie. Dabei ist dort niemand.';
+
+  @override
+  String get hanokPrivyMaterial1Title => 'Ein Haufen flacher Steine';
+
+  @override
+  String get hanokPrivyMaterial1Body =>
+      'Für einen niedrigen Sockel und die Steine unter den Stützen.';
+
+  @override
+  String get hanokPrivyMaterial2Title => 'Kurze Hölzer für die Stützen';
+
+  @override
+  String get hanokPrivyMaterial2Body =>
+      'Das Häuschen ist klein, also sind auch die Stützen kurz. Sechs brauchst du.';
+
+  @override
+  String get hanokPrivyMaterial3Title => 'Holz für Balken und Pfetten';
+
+  @override
+  String get hanokPrivyMaterial3Body =>
+      'Leg es auf die Stützen und füg die Enden ineinander.';
+
+  @override
+  String get hanokPrivyMaterial4Title => 'Dünne Rundhölzer';
+
+  @override
+  String get hanokPrivyMaterial4Body =>
+      'Das Dach fällt nach vier Seiten ab. Deshalb kommen Sparren an alle vier.';
+
+  @override
+  String get hanokPrivyMaterial5Title => 'Bretter fürs Dach';
+
+  @override
+  String get hanokPrivyMaterial5Body =>
+      'Leg sie dicht an dicht, bis keine Lücke mehr zu sehen ist.';
+
+  @override
+  String get hanokPrivyMaterial6Title => 'Ein Stapel Ziegel';
+
+  @override
+  String get hanokPrivyMaterial6Body =>
+      'Fang unten an der Traufe an und arbeite dich nach oben.';
+
+  @override
+  String get hanokPrivyMaterial7Title => 'Lehm, Stroh und weißer Kalk';
+
+  @override
+  String get hanokPrivyMaterial7Body =>
+      'Mit einer Wand in der Mitte werden zwei Kabinen daraus.';
+
+  @override
+  String get hanokPrivyMaterial8Title => 'Zwei Brettertüren';
+
+  @override
+  String get hanokPrivyMaterial8Body =>
+      'Diesmal ohne Papier. Hier soll ja niemand hineinschauen.';
+
+  @override
+  String get hanokPrivyMaterial9Title => 'Besen und übrige Ziegel';
+
+  @override
+  String get hanokPrivyMaterial9Body =>
+      'Feg noch vor den Türen. Dann darfst du Joy rufen.';
+
+  @override
+  String get hanokPrivyResult1Gloss => 'Fundamentstein';
+
+  @override
+  String get hanokPrivyResult1Title => 'Niedrig, aber fest';
+
+  @override
+  String get hanokPrivyResult1Body =>
+      'Wo gleich eine Stütze steht, liegt jetzt ein Stein.';
+
+  @override
+  String get hanokPrivyResult2Gloss => 'sechs Stück';
+
+  @override
+  String get hanokPrivyResult2Title => 'Alle Stützen stehen';
+
+  @override
+  String get hanokPrivyResult2Body => 'Drei vorn und drei hinten.';
+
+  @override
+  String get hanokPrivyResult3Gloss => 'Holzverbindung';
+
+  @override
+  String get hanokPrivyResult3Title => 'Holz greift in Holz';
+
+  @override
+  String get hanokPrivyResult3Body =>
+      'Oben auf den Stützen greifen Balken und Pfetten ineinander.';
+
+  @override
+  String get hanokPrivyResult4Gloss => 'Gratsparren';
+
+  @override
+  String get hanokPrivyResult4Title => 'Vier Ecken zeigen nach oben';
+
+  @override
+  String get hanokPrivyResult4Body =>
+      'An jeder Ecke trägt ein dicker Gratsparren die Traufe.';
+
+  @override
+  String get hanokPrivyResult5Gloss => 'Brett';
+
+  @override
+  String get hanokPrivyResult5Title => 'Kein Himmel mehr zu sehen';
+
+  @override
+  String get hanokPrivyResult5Body =>
+      'Alle vier Dachflächen sind jetzt mit Brettern gedeckt.';
+
+  @override
+  String get hanokPrivyResult6Gloss => 'Walmdach';
+
+  @override
+  String get hanokPrivyResult6Title => 'Ein Dach nach vier Seiten';
+
+  @override
+  String get hanokPrivyResult6Body =>
+      'Wenn es regnet, läuft das Wasser nach allen Seiten ab.';
+
+  @override
+  String get hanokPrivyResult7Gloss => 'Trennwand';
+
+  @override
+  String get hanokPrivyResult7Title => 'Zwei Kabinen, ein Dach';
+
+  @override
+  String get hanokPrivyResult7Body =>
+      'Hinter den weißen Wänden steht eine Trennwand. Jetzt fehlen nur noch die Türen.';
+
+  @override
+  String get hanokPrivyResult8Gloss => 'Türangel';
+
+  @override
+  String get hanokPrivyResult8Title => 'Jetzt gehen die Türen zu';
+
+  @override
+  String get hanokPrivyResult8Body =>
+      'Beide Brettertüren hängen in eisernen Angeln.';
+
+  @override
+  String get hanokPrivyResult9Gloss => 'Toilettenhäuschen';
+
+  @override
+  String get hanokPrivyResult9Title => 'Das Häuschen ist fertig';
+
+  @override
+  String get hanokPrivyResult9Body =>
+      'In der Ecke des vorderen Hofs stehen jetzt zwei Kabinen. Heute sagt man 화장실.';
+
+  @override
+  String get hanokBuildLine49 =>
+      'Nach dieser Einheit setzt du den Sockel für das Toilettenhäuschen.';
+
+  @override
+  String get hanokBuildLine50 =>
+      'Nach dieser Einheit stellst du die sechs Stützen des Toilettenhäuschens auf.';
+
+  @override
+  String get hanokBuildLine51 =>
+      'Nach dieser Einheit legst du Balken und Pfetten auf das Toilettenhäuschen.';
+
+  @override
+  String get hanokBuildLine52 =>
+      'Nach dieser Einheit bringst du die Dachsparren am Toilettenhäuschen an.';
+
+  @override
+  String get hanokBuildLine53 =>
+      'Nach dieser Einheit deckst du die Sparren am Toilettenhäuschen mit Brettern ab.';
+
+  @override
+  String get hanokBuildLine54 =>
+      'Nach dieser Einheit deckst du das Toilettenhäuschen mit Ziegeln.';
+
+  @override
+  String get hanokBuildLine55 =>
+      'Nach dieser Einheit bekommt das Toilettenhäuschen Wände und zwei Kabinen.';
+
+  @override
+  String get hanokBuildLine56 =>
+      'Nach dieser Einheit hängst du die Türen am Toilettenhäuschen ein.';
+
+  @override
+  String get hanokBuildLine57 =>
+      'Nach dieser Einheit stellst du das Toilettenhäuschen fertig.';
 }

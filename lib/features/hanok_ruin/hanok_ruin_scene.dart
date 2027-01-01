@@ -154,100 +154,15 @@ class _HanokRuinPictureState extends State<HanokRuinPicture>
   );
 }
 
-/// The rebuilt gate. Two painted leaves open, then the camera walks through.
-class HanokRuinGateScene extends StatelessWidget {
-  const HanokRuinGateScene({
-    super.key,
-    required this.motion,
-    required this.semanticLabel,
-  });
+/// One scene without a transition, cropped like every other state.
+class HanokRuinStill extends StatelessWidget {
+  const HanokRuinStill({super.key, required this.name});
 
-  final Animation<double> motion;
-  final String semanticLabel;
-
-  static const duration = Duration(milliseconds: 2750);
-
-  static double _part(double value, int from, int to, [Curve? curve]) {
-    final total = duration.inMilliseconds;
-    final t = ((value * total - from) / (to - from)).clamp(0.0, 1.0);
-    return (curve ?? Curves.linear).transform(t);
-  }
-
-  /// The yard behind the gate settles forward while the camera goes in.
-  static double yardScale(double value) =>
-      .9 + .1 * _part(value, 1250, 2750, Curves.easeInOutCubic);
+  final String name;
 
   @override
-  Widget build(BuildContext context) => Semantics(
-    container: true,
-    image: true,
-    label: semanticLabel,
-    child: LayoutBuilder(
-      builder: (context, bounds) {
-        final scale = math.max(
-          bounds.maxWidth / 1080,
-          bounds.maxHeight / 1680,
-        );
-        final width = 1080 * scale;
-        final height = 1680 * scale;
-        return AnimatedBuilder(
-          animation: motion,
-          builder: (context, _) {
-            final value = motion.value;
-            return Opacity(
-              opacity: 1 - _part(value, 2000, 2750),
-              child: Stack(
-                clipBehavior: Clip.hardEdge,
-                children: [
-                  Positioned(
-                    left: (bounds.maxWidth - width) / 2,
-                    top: (bounds.maxHeight - height) * .52,
-                    width: width,
-                    height: height,
-                    child: Transform.scale(
-                      scale:
-                          1 +
-                          3.6 *
-                              _part(value, 1250, 2750, Curves.easeInOutCubic),
-                      alignment: const Alignment(.02, .18),
-                      child: Stack(
-                        fit: StackFit.expand,
-                        children: [
-                          _sceneImage(context, 'g0', Alignment.center),
-                          for (final (index, name)
-                              in HanokRuinArt.gateFrames.indexed)
-                            Positioned(
-                              left: width * .33,
-                              top: height * .34,
-                              width: width * .34,
-                              height: height * .41,
-                              child: Opacity(
-                                opacity: _part(
-                                  value,
-                                  150 * index + 10,
-                                  150 * index + 170,
-                                ),
-                                child: Image.asset(
-                                  HanokRuinArt.path(name),
-                                  fit: BoxFit.fill,
-                                  excludeFromSemantics: true,
-                                  errorBuilder: (_, _, _) =>
-                                      const SizedBox.shrink(),
-                                ),
-                              ),
-                            ),
-                        ],
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-            );
-          },
-        );
-      },
-    ),
-  );
+  Widget build(BuildContext context) =>
+      _sceneImage(context, name, HanokRuinPicture.alignment);
 }
 
 /// The opened book. Letters land on the visible part of its right page.

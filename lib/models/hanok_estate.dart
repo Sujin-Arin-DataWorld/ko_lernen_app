@@ -23,7 +23,7 @@ enum HanokEstateBuilding {
     'jungmun_path',
   }),
   araechae(12, {'arae_well', 'arae_grass'}),
-  southPrivy(9),
+  southPrivy(9, {'privy_hurry', 'privy_grass'}),
   anchae(14),
   anchaeStore(11),
   northPrivy(9),
@@ -59,14 +59,25 @@ abstract final class HanokEstate {
   /// app that opens more buildings never writes an unreadable wallet.
   static const stageCount = 112;
 
+  /// Season stages of all eleven buildings together.
+  static const seasonStageCount = SarangchaeConstruction.stageCount + stageCount;
+
   /// Last building whose pictures and texts are delivered. Learning credits
   /// stop here.
-  static const readyBuilding = HanokEstateBuilding.araechae;
+  static const readyBuilding = HanokEstateBuilding.southPrivy;
 
   static final int readySeasonStage =
       readyBuilding.offset + readyBuilding.stageCount;
   static final int readyStage =
       readySeasonStage - SarangchaeConstruction.stageCount;
+
+  /// Rooms of the Sarangchae are furnished once the house itself stands.
+  static bool roomsOpen(int seasonStage) =>
+      seasonStage >= SarangchaeConstruction.stageCount;
+
+  /// Trees, jars and everything else in the yards wait for the last building.
+  /// The construction pictures therefore never show them.
+  static bool yardsOpen(int seasonStage) => seasonStage >= seasonStageCount;
 
   /// The building and its own stage number for a season stage.
   static (HanokEstateBuilding, int) at(int seasonStage) {

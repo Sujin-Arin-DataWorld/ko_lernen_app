@@ -35,7 +35,13 @@ enum HanokRuinStep {
   araeSchedule('arae_schedule'),
   araeMemory('arae_memory'),
   araeTalk('arae_talk'),
-  araeRest('arae_rest');
+  araeRest('arae_rest'),
+  privyHurry('privy_hurry'),
+  privyGrass('privy_grass'),
+  privyBoast('privy_boast'),
+  privyAdvice('privy_advice'),
+  privyKnock('privy_knock'),
+  privyRest('privy_rest');
 
   const HanokRuinStep(this.id);
   final String id;
@@ -114,6 +120,19 @@ enum HanokRuinSite {
       12: [HanokRuinStep.araeTalk, HanokRuinStep.araeRest],
     },
     momentPictures: {HanokRuinStep.araeMemory: 'arae_g1'},
+  ),
+  southPrivy(
+    HanokEstateBuilding.southPrivy,
+    clearing: [
+      (HanokRuinStep.privyHurry, 'privy_n0'),
+      (HanokRuinStep.privyGrass, 'privy_n0'),
+    ],
+    cleared: 'privy_n3',
+    after: {
+      1: [HanokRuinStep.privyBoast],
+      5: [HanokRuinStep.privyAdvice],
+      9: [HanokRuinStep.privyKnock, HanokRuinStep.privyRest],
+    },
   );
 
   const HanokRuinSite(
@@ -386,12 +405,11 @@ abstract final class HanokRuinArt {
   static String _prefix(HanokEstateBuilding building) => switch (building) {
     HanokEstateBuilding.jungmunganchae => 'jungmun',
     HanokEstateBuilding.araechae => 'arae',
+    HanokEstateBuilding.southPrivy => 'privy',
     _ => building.name,
   };
 
   static String _two(int number) => number.toString().padLeft(2, '0');
-
-  static const gateFrames = ['g1', 'g2', 'g3', 'g4', 'g5'];
 
   static final List<String> names = List.unmodifiable(<String>{
     for (final site in HanokRuinSite.values) ...[
@@ -405,7 +423,6 @@ abstract final class HanokRuinArt {
       ],
     ],
     result(0),
-    ...gateFrames,
     'map',
     'map2',
     'book',

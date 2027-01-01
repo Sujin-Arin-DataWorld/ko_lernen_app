@@ -13,6 +13,16 @@ void main() {
     expect(result.isAvailable(IlDuWorldEra.a1), isFalse);
   });
 
+  test('only the finished estate opens the yards, never a level', () {
+    final c2 = _projection(
+      era: HanokGrowthEra.transmit,
+      verified: const {'can-do-verified'},
+    );
+    expect(adapter.fromExperience(c2).yardsOpen, isFalse);
+    expect(adapter.fromExperience(c2, seasonOwnedStage: 127).yardsOpen, isFalse);
+    expect(adapter.fromExperience(c2, seasonOwnedStage: 128).yardsOpen, isTrue);
+  });
+
   test('maps all six canonical growth eras from verified evidence', () {
     const cases = <HanokGrowthEra, IlDuWorldEra>{
       HanokGrowthEra.build: IlDuWorldEra.a1,
