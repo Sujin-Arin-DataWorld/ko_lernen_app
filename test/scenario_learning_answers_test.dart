@@ -242,7 +242,7 @@ void main() {
     testWidgets(
       '$lang sentence tiles share a shape and allow the alternative word order',
       (t) async {
-        final data = quests['quest_a2_w10_money_build']!;
+        final data = quests['quest_a1_w10_partner_build']!;
         final results = <QuestResult>[];
         await render(
           t,
@@ -251,7 +251,7 @@ void main() {
         );
         final tiles = t.widgetList<SoriWordTile>(find.byType(SoriWordTile));
         expect(tiles.every((tile) => !tile.label.contains(' ')), isTrue);
-        for (final token in ['네', '제', '번호', '여기', '적을게요']) {
+        for (final token in ['괜찮아', '여기서', '신발은', '벗어']) {
           await tap(
             t,
             find

@@ -4421,9 +4421,6 @@
               "여권을",
               "체크카드도"
             ],
-            "acceptedOrders": [
-              "네, 제 번호 여기 적을게요."
-            ],
             "audioKo": "네, 여기에 적을게요.",
             "matchRecordingOrder": true
           }
