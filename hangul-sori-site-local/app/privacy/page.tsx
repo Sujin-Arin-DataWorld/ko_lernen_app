@@ -92,10 +92,10 @@ function GermanPrivacy() {
         <li><b>Telefonnummer:</b> Wenn du deine Nummer bestätigst, verarbeitet Firebase Authentication sie für den SMS-Code und speichert sie an deinem Konto.</li>
         <li><b>Kontakte:</b> Nur nach deiner Freigabe liest die App Telefonnummern aus deinem Adressbuch, um Freunde zu finden. Übertragen werden ausschließlich Hashwerte der Nummern, keine Namen. Hashwerte von Telefonnummern sind pseudonym, nicht anonym. Wir nutzen sie nur für diesen Abgleich und speichern sie nicht. Andere können dich nur finden, wenn du das gesondert einschaltest; dafür speichern wir einen verschlüsselt abgeleiteten Suchwert deiner eigenen Nummer, bis du die Funktion ausschaltest oder dein Konto löschst.</li>
         <li><b>Mikrofon:</b> Die Aussprachebewertung startet, soweit sie angeboten wird, nur nach gesonderter Einwilligung und Mikrofonfreigabe. Eine Aufnahme von höchstens 10 Sekunden und der angezeigte Satz gehen an Microsoft Azure Speech (Region Deutschland West-Mitte). Wir speichern die Aufnahme nicht auf unseren Servern.</li>
-        <li><b>Fotos und Übersetzung:</b> Bilder werden auf dem Gerät zugeschnitten und mit ML Kit erkannt und nicht hochgeladen. Forderst du eine Analyse oder Übersetzung an, werden der erkannte Text und die Zielsprache übertragen und Textteile an DeepL gesendet. Übersetzungen werden ohne den Ausgangstext bis zu 30 Tage zwischengespeichert.</li>
-        <li><b>Sprachausgabe:</b> Koreanischer Text, den du anhören möchtest, kann an Google Cloud Text-to-Speech gesendet werden. Audio zu eigenen Texten ist nur deinem Konto zugeordnet und läuft nach 24 Stunden ab.</li>
+        <li><b>Fotos und Übersetzung:</b> Bilder werden auf dem Gerät zugeschnitten und mit ML Kit erkannt und nicht hochgeladen. Forderst du eine Analyse oder Übersetzung an, werden der erkannte Text und die Zielsprache übertragen und Textteile an DeepL gesendet. Übersetzungen können auf unseren Servern zwischengespeichert werden.</li>
+        <li><b>Sprachausgabe:</b> Koreanischer Text, den du anhören möchtest, kann an Google Cloud Text-to-Speech gesendet werden. Das erzeugte Audio kann auf unseren Servern und auf deinem Gerät zwischengespeichert werden.</li>
         <li><b>Gye-Lernkreise (ab 16 Jahren):</b> Wir verarbeiten UID, Spitzname, Rolle, Lernbeiträge, Reaktionen, Meldungen und Blockierungen. Andere Mitglieder sehen deinen Spitznamen und deine Beiträge.</li>
-        <li><b>Teilen:</b> Geteilte Lernpakete sind für alle abrufbar, die den Code kennen, und laufen nach 30 Tagen ab. Ein veröffentlichtes Dancheong-Bild ist mit Text und Signatur für alle mit dem Link sichtbar, bis du es zurückziehst.</li>
+        <li><b>Teilen:</b> Geteilte Lernpakete sind für alle abrufbar, die den Code kennen, und lassen sich in der App 30 Tage lang öffnen. Ein veröffentlichtes Dancheong-Bild ist mit Text und Signatur für alle mit dem Link sichtbar, bis du es zurückziehst.</li>
         <li><b>Testfeedback:</b> Deine Bewertung, ein freiwilliger Freitext und wenige technische Angaben werden mit deiner UID gespeichert.</li>
         <li><b>Benachrichtigungen, Analytics und Crashlytics:</b> Diese Funktionen sind standardmäßig aus. Nach deiner Aktivierung werden ein Geräte-Token für Mitteilungen beziehungsweise Nutzungs- und Absturzdaten verarbeitet.</li>
       </ul>
@@ -154,10 +154,10 @@ function EnglishPrivacy() {
         <li><b>Phone number:</b> If you verify your number, Firebase Authentication processes it to send the SMS code and stores it with your account.</li>
         <li><b>Contacts:</b> Only after you allow access does the app read phone numbers from your address book to find friends. It sends hashes of the numbers and never names. Hashed phone numbers are pseudonymous, not anonymous. We use them only for that match and do not store them. Others can find you only if you turn this on separately; we then store a keyed lookup value derived from your own number until you turn it off or delete your account.</li>
         <li><b>Microphone:</b> Where pronunciation assessment is offered, it starts only after separate consent and microphone permission. A recording of up to 10 seconds and the displayed phrase are sent to Microsoft Azure Speech (Germany West Central region). We do not store the recording on our servers.</li>
-        <li><b>Photos and translation:</b> Images are cropped and recognized on the device with ML Kit and are not uploaded. If you request analysis or translation, the recognized text and target language are transmitted and text segments are sent to DeepL. Translations are cached for up to 30 days without the source text.</li>
-        <li><b>Speech playback:</b> Korean text you ask to hear may be sent to Google Cloud Text-to-Speech. Audio for your own text is tied to your account only and expires after 24 hours.</li>
+        <li><b>Photos and translation:</b> Images are cropped and recognized on the device with ML Kit and are not uploaded. If you request analysis or translation, the recognized text and target language are transmitted and text segments are sent to DeepL. Translations may be cached on our servers.</li>
+        <li><b>Speech playback:</b> Korean text you ask to hear may be sent to Google Cloud Text-to-Speech. The generated audio may be cached on our servers and on your device.</li>
         <li><b>Gye learning circles (16 and older):</b> We process UID, nickname, role, learning contributions, reactions, reports, and blocks. Other members see your nickname and contributions.</li>
-        <li><b>Sharing:</b> A shared learning pack can be opened by anyone who knows its code and expires after 30 days. A published Dancheong artwork, including its text and signature, is visible to anyone with the link until you revoke it.</li>
+        <li><b>Sharing:</b> A shared learning pack can be opened by anyone who knows its code, and the app opens it for 30 days. A published Dancheong artwork, including its text and signature, is visible to anyone with the link until you revoke it.</li>
         <li><b>Tester feedback:</b> Your rating, optional free text, and limited technical context are stored with your UID.</li>
         <li><b>Notifications, Analytics, and Crashlytics:</b> These are off by default. Once you turn them on, a device token for messages, or usage and crash data, is processed.</li>
       </ul>
@@ -216,10 +216,10 @@ function KoreanPrivacy() {
         <li><b>전화번호:</b> 번호를 인증하면 Firebase Authentication이 SMS 코드 발송에 사용하고 계정에 저장합니다.</li>
         <li><b>연락처:</b> 사용자가 허용한 경우에만 친구를 찾기 위해 주소록의 전화번호를 읽습니다. 번호의 해시값만 전송하고 이름은 전송하지 않습니다. 전화번호 해시값은 익명 정보가 아니라 가명 정보입니다. 이 비교에만 사용하고 저장하지 않습니다. 다른 사용자가 나를 찾을 수 있게 하려면 별도로 켜야 하며, 이때 내 번호에서 비밀 키로 만든 검색값을 기능을 끄거나 계정을 삭제할 때까지 저장합니다.</li>
         <li><b>마이크:</b> 발음 평가가 제공되는 경우 별도 동의와 마이크 권한을 받은 뒤에만 시작합니다. 최대 10초 녹음과 화면의 문장을 Microsoft Azure Speech(독일 서중부 리전)로 전송합니다. 녹음은 당사 서버에 저장하지 않습니다.</li>
-        <li><b>사진과 번역:</b> 이미지는 기기에서 자르고 ML Kit으로 인식하며 업로드하지 않습니다. 분석이나 번역을 요청하면 인식된 텍스트와 대상 언어를 전송하고 텍스트 일부를 DeepL로 보냅니다. 번역 결과는 원문 없이 최대 30일 동안 캐시합니다.</li>
-        <li><b>음성 재생:</b> 듣기를 요청한 한국어 텍스트는 Google Cloud Text-to-Speech로 전송될 수 있습니다. 직접 입력한 텍스트의 음성은 본인 계정에만 연결되며 24시간 뒤 만료됩니다.</li>
+        <li><b>사진과 번역:</b> 이미지는 기기에서 자르고 ML Kit으로 인식하며 업로드하지 않습니다. 분석이나 번역을 요청하면 인식된 텍스트와 대상 언어를 전송하고 텍스트 일부를 DeepL로 보냅니다. 번역 결과는 서버에 캐시될 수 있습니다.</li>
+        <li><b>음성 재생:</b> 듣기를 요청한 한국어 텍스트는 Google Cloud Text-to-Speech로 전송될 수 있습니다. 생성된 음성은 서버와 기기에 캐시될 수 있습니다.</li>
         <li><b>Gye 학습 모임(만 16세 이상):</b> UID, 닉네임, 역할, 학습 기여, 반응, 신고와 차단 정보를 처리합니다. 다른 구성원은 닉네임과 기여를 볼 수 있습니다.</li>
-        <li><b>공유:</b> 공유한 학습팩은 코드를 아는 사람이 열 수 있으며 30일 뒤 만료됩니다. 공개한 단청 작품은 글과 서명을 포함해 철회할 때까지 링크를 가진 누구나 볼 수 있습니다.</li>
+        <li><b>공유:</b> 공유한 학습팩은 코드를 아는 사람이 앱에서 30일 동안 열 수 있습니다. 공개한 단청 작품은 글과 서명을 포함해 철회할 때까지 링크를 가진 누구나 볼 수 있습니다.</li>
         <li><b>테스터 피드백:</b> 평가, 선택 입력한 글, 최소한의 기술 정보를 UID와 함께 저장합니다.</li>
         <li><b>알림, Analytics, Crashlytics:</b> 기본적으로 꺼져 있습니다. 켜면 알림용 기기 토큰 또는 이용·오류 데이터를 처리합니다.</li>
       </ul>
