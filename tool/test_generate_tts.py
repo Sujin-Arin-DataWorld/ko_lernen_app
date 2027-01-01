@@ -1006,6 +1006,18 @@ class TtsGeneratorContractTest(unittest.TestCase):
         # Everything outside scene dialogue stays required as before.
         self.assertLessEqual(set(generate_tts.collect(scene_dialog=False)), pairs)
 
+    def test_storage_check_runs_as_a_script_like_ci_does(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            result = subprocess.run(
+                [sys.executable, "-X", "utf8",
+                 os.path.join(generate_tts.ROOT, "tool", "generate_tts.py"), "--verify-storage"],
+                cwd=generate_tts.ROOT, capture_output=True, text=True, encoding="utf-8",
+                env={**os.environ, "PATH": tmp},
+            )
+        # No gcloud on PATH: it must get past collecting and stop there.
+        self.assertIn("gcloud", result.stderr)
+        self.assertNotIn("Traceback", result.stderr)
+
     def test_delete_stale_requires_verify_storage(self):
         with patch("builtins.print"), patch("sys.stderr"):
             with self.assertRaises(SystemExit) as ctx:

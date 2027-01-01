@@ -57,6 +57,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import time
 from typing import NamedTuple
@@ -923,6 +924,8 @@ def runtime_pairs():
     """What the app plays today: collect(), with each scene line in the voice
     that speaks it. Characters use their own clip, so the plain copy of their
     line is not required, but the character clip is."""
+    if ROOT not in sys.path:  # also when run as `python tool/generate_tts.py`
+        sys.path.insert(0, ROOT)
     from tool import elevenlabs_tts
 
     return sorted(set(collect(scene_dialog=False)) | elevenlabs_tts.cast_pairs())
