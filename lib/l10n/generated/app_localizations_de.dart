@@ -16180,45 +16180,45 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hanokBuildLine72 =>
-      'Nach dieser Einheit steckst du ab, wo der Speicher des Haupthauses hinkommt.';
+      'Nach dieser Einheit steckst du ab, wo der zweite Speicher hinkommt.';
 
   @override
   String get hanokBuildLine73 =>
-      'Nach dieser Einheit legst du den steinernen Sockel des Speichers.';
+      'Nach dieser Einheit legst du den steinernen Sockel des zweiten Speichers.';
 
   @override
   String get hanokBuildLine74 =>
-      'Nach dieser Einheit stellst du die Stützen des Speichers auf.';
+      'Nach dieser Einheit stellst du die Stützen des zweiten Speichers auf.';
 
   @override
   String get hanokBuildLine75 =>
-      'Nach dieser Einheit legst du Balken und Pfetten auf den Speicher.';
+      'Nach dieser Einheit legst du Balken und Pfetten auf den zweiten Speicher.';
 
   @override
   String get hanokBuildLine76 =>
-      'Nach dieser Einheit bringst du die Dachsparren am Speicher an.';
+      'Nach dieser Einheit bringst du die Dachsparren am zweiten Speicher an.';
 
   @override
   String get hanokBuildLine77 =>
-      'Nach dieser Einheit deckst du die Sparren am Speicher mit Brettern ab.';
+      'Nach dieser Einheit deckst du die Sparren am zweiten Speicher mit Brettern ab.';
 
   @override
   String get hanokBuildLine78 =>
-      'Nach dieser Einheit deckst du den Speicher mit Ziegeln.';
+      'Nach dieser Einheit deckst du den zweiten Speicher mit Ziegeln.';
 
   @override
   String get hanokBuildLine79 =>
-      'Nach dieser Einheit stampfst du den Boden des Speichers fest.';
+      'Nach dieser Einheit stampfst du den Boden des zweiten Speichers fest.';
 
   @override
   String get hanokBuildLine80 =>
-      'Nach dieser Einheit bekommt der Speicher seine Wände.';
+      'Nach dieser Einheit bekommt der zweite Speicher seine Wände.';
 
   @override
   String get hanokBuildLine81 =>
-      'Nach dieser Einheit hängst du die Türen am Speicher ein.';
+      'Nach dieser Einheit hängst du die Türen am zweiten Speicher ein.';
 
   @override
   String get hanokBuildLine82 =>
-      'Nach dieser Einheit stellst du den Speicher fertig.';
+      'Nach dieser Einheit stellst du den zweiten Speicher fertig.';
 }

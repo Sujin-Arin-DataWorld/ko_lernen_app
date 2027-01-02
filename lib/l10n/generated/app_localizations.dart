@@ -27585,67 +27585,67 @@ abstract class AppL10n {
   /// No description provided for @hanokBuildLine72.
   ///
   /// In de, this message translates to:
-  /// **'Nach dieser Einheit steckst du ab, wo der Speicher des Haupthauses hinkommt.'**
+  /// **'Nach dieser Einheit steckst du ab, wo der zweite Speicher hinkommt.'**
   String get hanokBuildLine72;
 
   /// No description provided for @hanokBuildLine73.
   ///
   /// In de, this message translates to:
-  /// **'Nach dieser Einheit legst du den steinernen Sockel des Speichers.'**
+  /// **'Nach dieser Einheit legst du den steinernen Sockel des zweiten Speichers.'**
   String get hanokBuildLine73;
 
   /// No description provided for @hanokBuildLine74.
   ///
   /// In de, this message translates to:
-  /// **'Nach dieser Einheit stellst du die Stützen des Speichers auf.'**
+  /// **'Nach dieser Einheit stellst du die Stützen des zweiten Speichers auf.'**
   String get hanokBuildLine74;
 
   /// No description provided for @hanokBuildLine75.
   ///
   /// In de, this message translates to:
-  /// **'Nach dieser Einheit legst du Balken und Pfetten auf den Speicher.'**
+  /// **'Nach dieser Einheit legst du Balken und Pfetten auf den zweiten Speicher.'**
   String get hanokBuildLine75;
 
   /// No description provided for @hanokBuildLine76.
   ///
   /// In de, this message translates to:
-  /// **'Nach dieser Einheit bringst du die Dachsparren am Speicher an.'**
+  /// **'Nach dieser Einheit bringst du die Dachsparren am zweiten Speicher an.'**
   String get hanokBuildLine76;
 
   /// No description provided for @hanokBuildLine77.
   ///
   /// In de, this message translates to:
-  /// **'Nach dieser Einheit deckst du die Sparren am Speicher mit Brettern ab.'**
+  /// **'Nach dieser Einheit deckst du die Sparren am zweiten Speicher mit Brettern ab.'**
   String get hanokBuildLine77;
 
   /// No description provided for @hanokBuildLine78.
   ///
   /// In de, this message translates to:
-  /// **'Nach dieser Einheit deckst du den Speicher mit Ziegeln.'**
+  /// **'Nach dieser Einheit deckst du den zweiten Speicher mit Ziegeln.'**
   String get hanokBuildLine78;
 
   /// No description provided for @hanokBuildLine79.
   ///
   /// In de, this message translates to:
-  /// **'Nach dieser Einheit stampfst du den Boden des Speichers fest.'**
+  /// **'Nach dieser Einheit stampfst du den Boden des zweiten Speichers fest.'**
   String get hanokBuildLine79;
 
   /// No description provided for @hanokBuildLine80.
   ///
   /// In de, this message translates to:
-  /// **'Nach dieser Einheit bekommt der Speicher seine Wände.'**
+  /// **'Nach dieser Einheit bekommt der zweite Speicher seine Wände.'**
   String get hanokBuildLine80;
 
   /// No description provided for @hanokBuildLine81.
   ///
   /// In de, this message translates to:
-  /// **'Nach dieser Einheit hängst du die Türen am Speicher ein.'**
+  /// **'Nach dieser Einheit hängst du die Türen am zweiten Speicher ein.'**
   String get hanokBuildLine81;
 
   /// No description provided for @hanokBuildLine82.
   ///
   /// In de, this message translates to:
-  /// **'Nach dieser Einheit stellst du den Speicher fertig.'**
+  /// **'Nach dieser Einheit stellst du den zweiten Speicher fertig.'**
   String get hanokBuildLine82;
 }
 

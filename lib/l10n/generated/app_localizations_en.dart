@@ -16102,45 +16102,45 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get hanokBuildLine72 =>
-      'After this unit, you’ll mark out where the storehouse goes.';
+      'After this unit, you’ll mark out where the second storehouse goes.';
 
   @override
   String get hanokBuildLine73 =>
-      'After this unit, you’ll lay the stone base of the storehouse.';
+      'After this unit, you’ll lay the stone base of the second storehouse.';
 
   @override
   String get hanokBuildLine74 =>
-      'After this unit, you’ll raise the posts of the storehouse.';
+      'After this unit, you’ll raise the posts of the second storehouse.';
 
   @override
   String get hanokBuildLine75 =>
-      'After this unit, you’ll set the beams and purlins of the storehouse.';
+      'After this unit, you’ll set the beams and purlins of the second storehouse.';
 
   @override
   String get hanokBuildLine76 =>
-      'After this unit, you’ll put up the rafters of the storehouse.';
+      'After this unit, you’ll put up the rafters of the second storehouse.';
 
   @override
   String get hanokBuildLine77 =>
-      'After this unit, you’ll cover the rafters of the storehouse with boards.';
+      'After this unit, you’ll cover the rafters of the second storehouse with boards.';
 
   @override
   String get hanokBuildLine78 =>
-      'After this unit, you’ll tile the roof of the storehouse.';
+      'After this unit, you’ll tile the roof of the second storehouse.';
 
   @override
   String get hanokBuildLine79 =>
-      'After this unit, you’ll pack down the earth floor of the storehouse.';
+      'After this unit, you’ll pack down the earth floor of the second storehouse.';
 
   @override
   String get hanokBuildLine80 =>
-      'After this unit, you’ll give the storehouse its walls.';
+      'After this unit, you’ll give the second storehouse its walls.';
 
   @override
   String get hanokBuildLine81 =>
-      'After this unit, you’ll hang the doors of the storehouse.';
+      'After this unit, you’ll hang the doors of the second storehouse.';
 
   @override
   String get hanokBuildLine82 =>
-      'After this unit, you’ll finish the storehouse.';
+      'After this unit, you’ll finish the second storehouse.';
 }
