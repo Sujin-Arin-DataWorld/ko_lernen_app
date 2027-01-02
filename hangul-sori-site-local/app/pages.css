@@ -139,3 +139,22 @@
   .form-grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .tester-submit .spin { animation: none; } }
+
+/* Short explanations behind the "?" next to Korean words */
+.hsj .cultural-help-trigger { width: 44px; height: 44px; display: inline-grid; place-items: center; margin: -12px -9px -12px -11px; color: #8a4b14; font: 700 17px/1 Source, Georgia, serif; vertical-align: middle; }
+.hsj .cultural-help-trigger:hover { color: #0b5c45; }
+.cultural-dialog { --brown: #4a200c; --green: #0d3a2e; position: fixed; inset: 0; width: min(640px, calc(100% - 24px)); max-width: none; max-height: calc(100dvh - 32px); margin: auto; padding: 0; overflow: visible; border: 0; background: none; color: var(--brown); font: 500 18px/1.55 Source, Maru, Georgia, serif; word-break: keep-all; }
+.cultural-dialog::backdrop { background: #04231ecc; }
+.cultural-dialog-card { position: relative; max-height: calc(100dvh - 32px); overflow: auto; padding: 32px 38px 34px; border: 6px solid #f6dfb6; border-radius: 20px; background: #f7ecd8; box-shadow: 0 0 0 1.5px #a8763a, 0 20px 40px #0009; }
+.cultural-dialog-card header { padding-right: 48px; }
+.cultural-dialog-card h2 { margin: 0; color: var(--green); font: 400 40px/1.15 MaruB, serif; }
+.cultural-dialog-card :is(header p, section p) { margin: 4px 0 0; }
+.cultural-dialog-close { position: absolute; right: 8px; top: 8px; width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border: 0; background: none; color: inherit; font-size: 30px; line-height: 1; cursor: pointer; }
+.cultural-dialog-copy { display: grid; gap: 18px; margin-top: 20px; }
+.cultural-dialog-copy section { padding-top: 16px; border-top: 1px solid #b98d5488; }
+.cultural-dialog-copy h3 { margin: 0; color: #8a4b14; font: 700 17px/1.4 Source, MaruB, Georgia, serif; }
+.cultural-dialog-languages { display: flex; gap: 6px; margin-top: 20px; }
+.cultural-dialog-languages a { min-width: 48px; min-height: 44px; display: grid; place-items: center; font-weight: 700; }
+.cultural-dialog-languages a[aria-current="page"] { box-shadow: inset 0 -3px 0 #c8892b; }
+.cultural-dialog :focus-visible { outline: 3px solid #b0781f; outline-offset: 2px; border-radius: 8px; }
+@media (max-width: 760px) { .cultural-dialog-card { padding: 24px 22px 26px; } .cultural-dialog-card h2 { font-size: 34px; } }

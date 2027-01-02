@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { LegalShell } from "../legal";
-import { languageAlternates, localeFrom, sharedPage } from "../share";
+import { localeFrom, sharedPage } from "../share";
 
 
 type Locale = "de" | "en" | "ko";
@@ -246,7 +246,7 @@ const description = {
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<{ lang?: string }> }): Promise<Metadata> {
   const locale = localeFrom((await searchParams).lang);
-  return { ...sharedPage(locale, heading[locale].title, description[locale]), alternates: languageAlternates("/privacy", locale) };
+  return { ...sharedPage(locale, heading[locale].title, description[locale]), alternates: { canonical: "/privacy" } };
 }
 
 export default async function Privacy({ searchParams }: { searchParams: Promise<{ lang?: string }> }) {

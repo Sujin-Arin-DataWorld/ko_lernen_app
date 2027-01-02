@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { createRequire } from "node:module";
 import { runInThisContext } from "node:vm";
@@ -40,7 +40,7 @@ function loadTsx(filePath) {
     if (specifier === "./site") return siteStub;
     if (specifier.startsWith(".")) {
       const target = resolve(dirname(absolutePath), specifier);
-      return loadTsx(target.endsWith(".tsx") ? target : `${target}.tsx`);
+      return loadTsx([target, `${target}.tsx`, `${target}.ts`].find(path => /\.tsx?$/.test(path) && existsSync(path)));
     }
     return requireDependency(specifier);
   }
