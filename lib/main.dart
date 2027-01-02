@@ -313,6 +313,49 @@ Future<void> _finishStartupInBackground() async {
   _recordStartupDiagnostics(migration);
 }
 
+/// Set once the first streak update is done, so a resume cannot run ahead of
+/// the local migration.
+bool _resumeMaintenanceReady = false;
+
+Future<void> _recordStreakDay() async {
+  final streakBefore = Storage.streakDays;
+  await Storage.touchStreak();
+  final streakAfter = Storage.streakDays;
+  if (streakAfter > streakBefore) {
+    Analytics.streakExtended(streakAfter);
+    if (const {3, 7, 14, 30, 50, 100}.contains(streakAfter)) {
+      Analytics.streakMilestone(streakAfter);
+    }
+  }
+}
+
+/// Work that used to happen only on a cold start.
+///
+/// The system can keep the app suspended for days. Without this, those days
+/// did not count towards the streak, nothing was backed up, and an app first
+/// opened offline had no account until it was killed and reopened.
+@visibleForTesting
+Future<void> runResumeMaintenance({
+  bool Function()? hasUser,
+  Future<void> Function()? startCloudServices,
+  Future<void> Function()? backup,
+}) async {
+  if (!_resumeMaintenanceReady) return;
+  try {
+    await _recordStreakDay();
+    if (_cloudStartup != null) return;
+    if (!(hasUser ?? () => AuthService.current != null)()) {
+      await (startCloudServices ?? _startCloudServices)();
+      return;
+    }
+    await (backup ?? CloudAutoSync.runResumeBackup)();
+  } catch (error, stack) {
+    unawaited(
+      DiagnosticsService.reportSwallowed('app.resume_maintenance', error, stack),
+    );
+  }
+}
+
 /// Production post-migration sequence; platform effects are injectable for
 /// a deterministic native-recovery liveness test.
 @visibleForTesting
@@ -332,15 +375,8 @@ Future<void> finishPostMigrationStartup(
   unawaited(Storage.retrySrsRecovery());
   await runPostMigrationStudyLogMaintenance(migration);
 
-  final streakBefore = Storage.streakDays;
-  await Storage.touchStreak();
-  final streakAfter = Storage.streakDays;
-  if (streakAfter > streakBefore) {
-    Analytics.streakExtended(streakAfter);
-    if (const {3, 7, 14, 30, 50, 100}.contains(streakAfter)) {
-      Analytics.streakMilestone(streakAfter);
-    }
-  }
+  await _recordStreakDay();
+  _resumeMaintenanceReady = true;
   // SFX 전역 오디오 세션: 타 앱 음악과 mix + 무음 스위치 존중 (ADR-002 §5-3).
   // §정리#2: applyPlatformAudioContext() 는 (기존과 동일하게) 가드되지 않는다
   // — 여기서 던지면 finally 가 markReady() 를 보장해, 스플래시가 예외로
@@ -461,7 +497,13 @@ Future<void> _recordStartupDiagnostics(DataMigrationResult? migration) async {
   }
 }
 
-Future<void> _startCloudServices() async {
+Future<void>? _cloudStartup;
+
+/// Single flight: a resume during startup joins the run already in progress.
+Future<void> _startCloudServices() => _cloudStartup ??= _runCloudStartup()
+    .whenComplete(() => _cloudStartup = null);
+
+Future<void> _runCloudStartup() async {
   final coordinator = AppStartupCoordinator(
     initializeFirebase: () async {
       final available = await _initFirebase();
@@ -720,6 +762,13 @@ class _KoLernenAppState extends State<KoLernenApp> with WidgetsBindingObserver {
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.resumed) {
+      unawaited(runResumeMaintenance());
+    }
   }
 
   @override

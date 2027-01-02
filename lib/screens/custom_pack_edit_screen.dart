@@ -867,10 +867,10 @@ class _WordEditorSheetState extends State<_WordEditorSheet> {
           rethrow;
         }
       }
+      final mediaStore = await BookImageService.store;
       if (!mounted) {
         return;
       }
-      final mediaStore = await BookImageService.store;
       setState(() {
         _pendingLease = lease;
         _pendingPreview = mediaStore.pendingFile(lease);

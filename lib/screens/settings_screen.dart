@@ -2179,7 +2179,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
     try {
       await AuthService.signOut();
     } catch (_) {
-      // signOut bricht still ab, wenn Firebase nicht verfügbar ist.
+      // Signed out already: only the new anonymous session is missing, and
+      // the next start or resume creates it.
+      if (mounted && AuthService.isDurableLinked) {
+        soriToast(context, AppL10n.of(context).accountOperationRetryBody);
+      }
     }
     if (mounted) setState(() {});
   }

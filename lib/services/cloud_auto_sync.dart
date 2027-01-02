@@ -19,6 +19,8 @@ import 'local_data_lifetime.dart';
 /// serial `CloudBackupDeletionAuthGate`).
 class CloudAutoSync {
   static const lastAutoSyncDayPreferenceKey = 'kl_last_auto_sync_day_v1';
+  static const lastResumeBackupDayPreferenceKey =
+      'kl_last_resume_backup_day_v1';
 
   /// Returns true when a full restore+backup round completed. The daily
   /// throttle is only consumed by a completed backup, so blocked or failed
@@ -67,6 +69,44 @@ class CloudAutoSync {
       return marked && localLifetime.isCurrent;
     } catch (error) {
       AccountFailureDiagnostics.log('autoSync.failed', error);
+      return false;
+    }
+  }
+
+  /// Backs up once on a day the app was only brought back to the foreground.
+  ///
+  /// iOS can keep the app suspended for days, so [runStartupSync] alone would
+  /// leave that learning only on the phone. This never restores: changing
+  /// local data while a lesson is open could drop the answer being saved.
+  static Future<bool> runResumeBackup({
+    String? Function()? currentUid,
+    Future<CloudWriteResult> Function()? backup,
+    DateTime Function()? now,
+    SharedPreferences? preferences,
+  }) async {
+    final localLifetime = LocalDataLifetime.capture();
+    try {
+      final uid = (currentUid ?? (() => AuthService.cloudBackupUid))();
+      if (uid == null || uid.trim().isEmpty) return false;
+      final prefs = preferences ?? await SharedPreferences.getInstance();
+      final today = _dayStamp((now ?? DateTime.now)());
+      if (!localLifetime.isCurrent ||
+          prefs.getString(lastAutoSyncDayPreferenceKey) == today ||
+          prefs.getString(lastResumeBackupDayPreferenceKey) == today) {
+        return false;
+      }
+      final result =
+          await (backup ??
+              () => CloudSync.backupWithResult(
+                localDataLifetime: localLifetime,
+              ))();
+      if (result != CloudWriteResult.completed || !localLifetime.isCurrent) {
+        return false;
+      }
+      return await prefs.setString(lastResumeBackupDayPreferenceKey, today) &&
+          localLifetime.isCurrent;
+    } catch (error) {
+      AccountFailureDiagnostics.log('autoSync.resumeFailed', error);
       return false;
     }
   }

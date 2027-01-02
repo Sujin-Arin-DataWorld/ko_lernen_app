@@ -69,6 +69,35 @@ void main() {
     );
   });
 
+  test('a resumed app backs up once on a day without a cold start', () async {
+    final preferences = await SharedPreferences.getInstance();
+    await preferences.setString(
+      CloudAutoSync.lastAutoSyncDayPreferenceKey,
+      '2026-08-10',
+    );
+    var calls = 0;
+    var result = CloudWriteResult.blocked;
+    Future<bool> resume(int day, {String? uid = 'durable-uid'}) =>
+        CloudAutoSync.runResumeBackup(
+          currentUid: () => uid,
+          backup: () async {
+            calls++;
+            return result;
+          },
+          now: () => DateTime(2026, 8, day, 9),
+          preferences: preferences,
+        );
+
+    expect(await resume(10), isFalse);
+    expect(await resume(11, uid: null), isFalse);
+    expect(calls, 0);
+    expect(await resume(11), isFalse);
+    result = CloudWriteResult.completed;
+    expect(await resume(11), isTrue);
+    expect(await resume(11), isFalse);
+    expect(calls, 2);
+  });
+
   test('throttles to one successful sync per calendar day', () async {
     final events = <String>[];
     final preferences = await SharedPreferences.getInstance();

@@ -14,6 +14,8 @@
 목소리, 점원 같은 역할은 sehee/KO Calm), rest 는 나머지, all 은 전부다.
 course 는 수업 문장이고, 아직 음성이 없는 문장부터 만든다.
 missing 은 앱이 쓰는데 Storage 에 아직 없는 것만이다 (gcloud 로그인 사용).
+old 는 앱이 쓰는데 아직 예전 목소리인 것이다. 장면·듣기 대사를 쉬운 레벨부터,
+그다음 빈칸 문장, 나머지, 글자 순서라서 크레딧이 모자라면 중요한 것부터 끝난다.
 CAST 의 id 가 None 인 인물은 건너뛴다.
 등장인물 클립은 _elevenlabs/cast/{인물}/ 에 저장하고, 앱 저장소에는
 sha1("{인물}|{문장}") 이름으로 여성·남성 폴더에 올린다.
@@ -38,6 +40,7 @@ import math
 import os
 import re
 import shutil
+import socket
 import subprocess
 import sys
 import tempfile
@@ -144,6 +147,31 @@ def cast_pairs():
     return {pair for pair in spoken_by if pair[1]}
 
 
+def uploaded():
+    """ElevenLabs 로 만들어 이미 올린 파일의 Storage 경로."""
+    path = os.path.join(OUT, "uploaded.txt")
+    if not os.path.exists(path):
+        return set()
+    with open(path, encoding="utf-8") as fh:
+        return set(fh.read().split())
+
+
+def old_pairs():
+    """앱이 쓰는데 아직 예전 목소리인 것. 먼저 바꿀 것부터."""
+    order = {}
+    for i, level in enumerate(("a1", "a2", "b1", "b2", "c1", "c2")):
+        lessons = [x for x in _load("listening_lessons.json")["lessons"] if x["level"] == level]
+        for text in _strings([_load(f"scenarios_{level}.json"), lessons]):
+            order.setdefault(text.strip(), (0, i))
+    for i, item in enumerate(_load("cloze.json")["items"]):
+        order.setdefault(item["fullKo"].strip(), (1, i))
+    for text in hangul_texts():
+        order[text] = (3, 0)
+    done = uploaded()
+    return sorted((p for p in G.runtime_pairs() if G.cache_relative_path(*p) not in done),
+                  key=lambda p: (order.get(p[1], (2, 0)), p))
+
+
 def course_pairs():
     """수업에서 듣는 문장. 음성 목록(receipt)에 아직 없는 것이 먼저 온다."""
     if G.ROOT not in sys.path:
@@ -164,6 +192,8 @@ def select(scope):
     if scope == "missing":
         stored = G.remote_cache_paths()
         return [p for p in G.runtime_pairs() if G.cache_relative_path(*p) not in stored]
+    if scope == "old":
+        return old_pairs()
     pairs = sorted(set(G.collect()))
     if scope in ("word", "example"):
         order = vocab_texts(("korean",) if scope == "word" else ("example_korean",))
@@ -257,8 +287,10 @@ def synth(key, vid, text, stable):
             if error.code not in (429, 500, 502, 503, 504) or "quota" in detail:
                 raise SystemExit(f"ElevenLabs {error.code}: {detail}")
         except (urllib.error.URLError, TimeoutError) as error:
-            # 응답을 못 받은 요청은 과금됐을 수 있어 한 번만 다시 보낸다.
-            if attempt:
+            # 주소를 못 찾은 요청은 서버에 닿지 않아 과금되지 않는다. 계속 기다려 본다.
+            # 그 밖에 응답을 못 받은 요청은 과금됐을 수 있어 한 번만 다시 보낸다.
+            offline = isinstance(getattr(error, "reason", None), socket.gaierror)
+            if attempt and not offline:
                 raise SystemExit(f"연결 실패: {error}")
         time.sleep(min(60, 3 * 2 ** attempt))
     raise SystemExit("요청 제한이 계속됩니다. 잠시 뒤 같은 명령으로 이어서 하세요.")
@@ -381,13 +413,10 @@ def api_key():
 def upload(pairs, runner=None):
     """합성해 둔 앱 키 클립을 Storage 에 올린다. (올린 수, 듣고 정할 수)"""
     report, log = (os.path.join(OUT, n) for n in ("check_these.csv", "uploaded.txt"))
-    odd, done = set(), set()
+    odd, done = set(), uploaded()
     if os.path.exists(report):
         with open(report, encoding="utf-8-sig", newline="") as fh:
             odd = {row[0] for row in csv.reader(fh) if row}
-    if os.path.exists(log):
-        with open(log, encoding="utf-8") as fh:
-            done = set(fh.read().split())
     ready = [p for p in pairs if os.path.exists(out_path(p))]
     held = [p for p in ready if p[1] in odd]
     items = []
@@ -420,7 +449,7 @@ def main(argv=None):
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description="ElevenLabs v4 로컬 합성")
-    parser.add_argument("--scope", choices=("word", "example", "stable", "cast", "rest", "course", "missing", "all"), default="stable")
+    parser.add_argument("--scope", choices=("word", "example", "stable", "cast", "rest", "course", "missing", "old", "all"), default="stable")
     parser.add_argument("--go", action="store_true", help="실제로 합성 (크레딧 사용)")
     parser.add_argument("--max-chars", type=int, help="이번에 쓸 최대 글자 수")
     parser.add_argument("--upload", action="store_true", help="합성해 둔 클립을 앱 Storage 에 올린다")
