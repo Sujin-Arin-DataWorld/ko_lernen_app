@@ -17,6 +17,7 @@ bool hanokRuinSeveralPieces(int stage) =>
     HanokEstateBuilding.araechae => _araeMaterial(t, own),
     HanokEstateBuilding.southPrivy => _privyMaterial(t, own),
     HanokEstateBuilding.anchae => _anchaeMaterial(t, own),
+    HanokEstateBuilding.anchaeStore => _storeMaterial(t, own),
     _ => _sarangchaeMaterial(t, own),
   };
 }
@@ -51,6 +52,9 @@ HanokStageCopy? hanokRuinResultCopy(
   }
   if (building == HanokEstateBuilding.anchae) {
     return _anchaeResult(t, own);
+  }
+  if (building == HanokEstateBuilding.anchaeStore) {
+    return _storeResult(t, own);
   }
   final entry = construction?.stage(own);
   return entry == null
@@ -494,5 +498,88 @@ HanokStageCopy _anchaeResult(AppL10n t, int stage) => switch (stage) {
     gloss: t.hanokAnchaeResult14Gloss,
     title: t.hanokAnchaeResult14Title,
     body: t.hanokAnchaeResult14Body,
+  ),
+};
+
+(String, String) _storeMaterial(AppL10n t, int stage) => switch (stage) {
+  1 => (t.hanokStoreMaterial1Title, t.hanokStoreMaterial1Body),
+  2 => (t.hanokStoreMaterial2Title, t.hanokStoreMaterial2Body),
+  3 => (t.hanokStoreMaterial3Title, t.hanokStoreMaterial3Body),
+  4 => (t.hanokStoreMaterial4Title, t.hanokStoreMaterial4Body),
+  5 => (t.hanokStoreMaterial5Title, t.hanokStoreMaterial5Body),
+  6 => (t.hanokStoreMaterial6Title, t.hanokStoreMaterial6Body),
+  7 => (t.hanokStoreMaterial7Title, t.hanokStoreMaterial7Body),
+  8 => (t.hanokStoreMaterial8Title, t.hanokStoreMaterial8Body),
+  9 => (t.hanokStoreMaterial9Title, t.hanokStoreMaterial9Body),
+  10 => (t.hanokStoreMaterial10Title, t.hanokStoreMaterial10Body),
+  _ => (t.hanokStoreMaterial11Title, t.hanokStoreMaterial11Body),
+};
+
+HanokStageCopy _storeResult(AppL10n t, int stage) => switch (stage) {
+  1 => (
+    term: '네 칸',
+    gloss: t.hanokStoreResult1Gloss,
+    title: t.hanokStoreResult1Title,
+    body: t.hanokStoreResult1Body,
+  ),
+  2 => (
+    term: '막돌',
+    gloss: t.hanokStoreResult2Gloss,
+    title: t.hanokStoreResult2Title,
+    body: t.hanokStoreResult2Body,
+  ),
+  3 => (
+    term: '기둥',
+    gloss: t.hanokStoreResult3Gloss,
+    title: t.hanokStoreResult3Title,
+    body: t.hanokStoreResult3Body,
+  ),
+  4 => (
+    term: '보',
+    gloss: t.hanokStoreResult4Gloss,
+    title: t.hanokStoreResult4Title,
+    body: t.hanokStoreResult4Body,
+  ),
+  5 => (
+    term: '맞배지붕',
+    gloss: t.hanokStoreResult5Gloss,
+    title: t.hanokStoreResult5Title,
+    body: t.hanokStoreResult5Body,
+  ),
+  6 => (
+    term: '지붕',
+    gloss: t.hanokStoreResult6Gloss,
+    title: t.hanokStoreResult6Title,
+    body: t.hanokStoreResult6Body,
+  ),
+  7 => (
+    term: '기왓골',
+    gloss: t.hanokStoreResult7Gloss,
+    title: t.hanokStoreResult7Title,
+    body: t.hanokStoreResult7Body,
+  ),
+  8 => (
+    term: '흙바닥',
+    gloss: t.hanokStoreResult8Gloss,
+    title: t.hanokStoreResult8Title,
+    body: t.hanokStoreResult8Body,
+  ),
+  9 => (
+    term: '판벽',
+    gloss: t.hanokStoreResult9Gloss,
+    title: t.hanokStoreResult9Title,
+    body: t.hanokStoreResult9Body,
+  ),
+  10 => (
+    term: '널문',
+    gloss: t.hanokStoreResult10Gloss,
+    title: t.hanokStoreResult10Title,
+    body: t.hanokStoreResult10Body,
+  ),
+  _ => (
+    term: '안채곳간채',
+    gloss: t.hanokStoreResult11Gloss,
+    title: t.hanokStoreResult11Title,
+    body: t.hanokStoreResult11Body,
   ),
 };

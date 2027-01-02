@@ -15884,4 +15884,341 @@ class AppL10nDe extends AppL10n {
   @override
   String get hanokBuildLine71 =>
       'Nach dieser Einheit stellst du das Haupthaus fertig.';
+
+  @override
+  String get hanokStoreGrassTitle => 'Hier fehlt noch etwas';
+
+  @override
+  String get hanokStoreGrassBody =>
+      'Im hohen Gras liegen Steine und alte Balken. Räum den Platz frei.';
+
+  @override
+  String get hanokStoreGrassButton => 'Platz freiräumen';
+
+  @override
+  String get hanokStoreGrassGloss => 'gegenüber';
+
+  @override
+  String get hanokStoreReadyTitle => 'Ein schmaler, langer Platz';
+
+  @override
+  String get hanokStoreReadyBody =>
+      'Hier kommt der Speicher des Haupthauses hin.';
+
+  @override
+  String get hanokStoreReadyGloss => 'Speicher';
+
+  @override
+  String get hanokStoreMaterial1Title => 'Schnur für vier Felder';
+
+  @override
+  String get hanokStoreMaterial1Body =>
+      'Schlag die Pflöcke ein und spann die Schnur. Vorn werden es vier Felder.';
+
+  @override
+  String get hanokStoreResult1Title => 'Mit Blick aufs Haupthaus';
+
+  @override
+  String get hanokStoreResult1Body =>
+      'Innerhalb der Schnur entsteht der Speicher. Seine Vorderseite zeigt zum Haupthaus.';
+
+  @override
+  String get hanokStoreResult1Gloss => 'vier Felder';
+
+  @override
+  String get hanokStoreKnotTitle => 'Den Knoten kennst du';
+
+  @override
+  String get hanokStoreKnotBody =>
+      'Joy hat die Spur eines Samenbeutels gefunden. Er war genauso zugebunden wie der leere Beutel.';
+
+  @override
+  String get hanokStoreKnotButton => 'Sagen, was du nicht weißt';
+
+  @override
+  String get hanokStoreKnotGloss => 'Das ist der gleiche Knoten.';
+
+  @override
+  String get hanokStoreSenderBody =>
+      'Der gleiche Knoten heißt noch nicht, dass es dieselbe Person war.';
+
+  @override
+  String get hanokStoreSenderGloss => 'Wer ihn geschickt hat, weiß ich nicht.';
+
+  @override
+  String get hanokStoreMaterial2Title => 'Feldsteine in allen Größen';
+
+  @override
+  String get hanokStoreMaterial2Body =>
+      'Die großen kommen an die Ecken, die kleinen in die Lücken.';
+
+  @override
+  String get hanokStoreResult2Title => 'Eine Stufe über dem Boden';
+
+  @override
+  String get hanokStoreResult2Body =>
+      'Auf dem niedrigen Sockel zieht weniger Feuchtigkeit von unten hoch.';
+
+  @override
+  String get hanokStoreResult2Gloss => 'Feldstein';
+
+  @override
+  String get hanokStoreMaterial3Title => 'Zehn Stützen';
+
+  @override
+  String get hanokStoreMaterial3Body =>
+      'Fünf kommen nach vorn, fünf nach hinten.';
+
+  @override
+  String get hanokStoreResult3Title => 'Jetzt siehst du die Felder';
+
+  @override
+  String get hanokStoreResult3Body =>
+      'Zähl die Abstände zwischen den Stützen. Es sind vier.';
+
+  @override
+  String get hanokStoreResult3Gloss => 'Stütze';
+
+  @override
+  String get hanokStoreMaterial4Title => 'Holz für Balken und Pfetten';
+
+  @override
+  String get hanokStoreMaterial4Body =>
+      'Die Balken sind leicht gebogen, so wie der Baum gewachsen ist.';
+
+  @override
+  String get hanokStoreResult4Title => 'Das Gerüst steht';
+
+  @override
+  String get hanokStoreResult4Body =>
+      'Die Balken verbinden vorn und hinten, die Pfetten laufen längs.';
+
+  @override
+  String get hanokStoreResult4Gloss => 'Balken';
+
+  @override
+  String get hanokStoreMaterial5Title => 'Rundhölzer für die Sparren';
+
+  @override
+  String get hanokStoreMaterial5Body =>
+      'Sie laufen vom First schräg nach vorn und nach hinten.';
+
+  @override
+  String get hanokStoreResult5Title => 'Nur zwei Dachflächen';
+
+  @override
+  String get hanokStoreResult5Body =>
+      'Anders als beim Haupthaus fällt das Dach an den Seiten nicht ab.';
+
+  @override
+  String get hanokStoreResult5Gloss => 'Satteldach';
+
+  @override
+  String get hanokStoreMaterial6Title => 'Bretter fürs Dach';
+
+  @override
+  String get hanokStoreMaterial6Body => 'Sie decken die Sparren lückenlos ab.';
+
+  @override
+  String get hanokStoreResult6Title => 'Drinnen wird es kühl';
+
+  @override
+  String get hanokStoreResult6Body =>
+      'Unter den Brettern liegt jetzt Schatten.';
+
+  @override
+  String get hanokStoreResult6Gloss => 'Dach';
+
+  @override
+  String get hanokStoreSeedsTitle => 'Jeden Frühling';
+
+  @override
+  String get hanokStoreSeedsBody =>
+      'Nachdem Yeoni fort war, kam ein paarmal eine kurze Nachricht: Es geht ihr gut.';
+
+  @override
+  String get hanokStoreSeedsButton => 'Hören, was dann kam';
+
+  @override
+  String get hanokStoreSeedsGloss => 'Am Anfang kamen noch Nachrichten.';
+
+  @override
+  String get hanokStoreSpringBody =>
+      'Jeden Frühling legte jemand sie vors Tor. Wer, weiß auch Dokkaebi nicht.';
+
+  @override
+  String get hanokStoreSpringGloss => 'Danach kamen nur noch Blumensamen.';
+
+  @override
+  String get hanokStoreMaterial7Title => 'Zwei Arten Ziegel';
+
+  @override
+  String get hanokStoreMaterial7Body =>
+      'Die breiten bilden Rinnen, die runden decken die Fugen ab.';
+
+  @override
+  String get hanokStoreResult7Title => 'Jetzt darf es regnen';
+
+  @override
+  String get hanokStoreResult7Body =>
+      'Das Wasser läuft in den Rinnen nach vorn und nach hinten ab.';
+
+  @override
+  String get hanokStoreResult7Gloss => 'Ziegelrinne';
+
+  @override
+  String get hanokStoreMaterial8Title => 'Erde für den Boden';
+
+  @override
+  String get hanokStoreMaterial8Body =>
+      'Verteil sie in dünnen Schichten und stampf sie fest.';
+
+  @override
+  String get hanokStoreResult8Title => 'Fest gestampft';
+
+  @override
+  String get hanokStoreResult8Body =>
+      'Hier gibt es weder beheizten Boden noch Dielen, nur gestampfte Erde.';
+
+  @override
+  String get hanokStoreResult8Gloss => 'Boden aus Erde';
+
+  @override
+  String get hanokStoreMaterial9Title => 'Bretter für die Wände';
+
+  @override
+  String get hanokStoreMaterial9Body =>
+      'Unten kommen Bretter hin, oben Lehm. Auch innen wird in der Mitte abgeteilt.';
+
+  @override
+  String get hanokStoreResult9Title => 'Innen sind es zwei Räume';
+
+  @override
+  String get hanokStoreResult9Body => 'Nur drei Türöffnungen sind noch frei.';
+
+  @override
+  String get hanokStoreResult9Gloss => 'Bretterwand';
+
+  @override
+  String get hanokStoreMaterial10Title => 'Türen aus Brettern';
+
+  @override
+  String get hanokStoreMaterial10Body =>
+      'Häng drei Paare ein. In die Seitenwände kommen kleine Fenster.';
+
+  @override
+  String get hanokStoreResult10Title => 'Alle drei Türen sind zu';
+
+  @override
+  String get hanokStoreResult10Body =>
+      'Durch die kleinen Fenster kommt trotzdem Luft hinein.';
+
+  @override
+  String get hanokStoreResult10Gloss => 'Brettertür';
+
+  @override
+  String get hanokStoreMaterial11Title => 'Strohsäcke und ein Krug';
+
+  @override
+  String get hanokStoreMaterial11Body =>
+      'Leg Hölzer unter. Die Säcke sollen nicht direkt auf der Erde liegen.';
+
+  @override
+  String get hanokStoreResult11Title => 'Dein Speicher ist fertig';
+
+  @override
+  String get hanokStoreResult11Body =>
+      'Eine Tür steht offen. Drinnen siehst du die Strohsäcke.';
+
+  @override
+  String get hanokStoreResult11Gloss => 'Speicher des Haupthauses';
+
+  @override
+  String get hanokStoreBloomTitle => 'Bis die Blumen blühen';
+
+  @override
+  String get hanokStoreBloomBody =>
+      'Dokkaebi ist schwach geworden und pflanzt Samen im verfallenen Hof. Erzähl der Reihe nach.';
+
+  @override
+  String get hanokStoreBloomButton => 'Weitererzählen';
+
+  @override
+  String get hanokStoreBloomGloss =>
+      'Erst hat er die Samen gepflanzt, dann gegossen.';
+
+  @override
+  String get hanokStoreFlowerBody =>
+      'Dokkaebi murmelt: „Wenn sie blühen, sieht es hier wenigstens ein bisschen schöner aus.“';
+
+  @override
+  String get hanokStoreFlowerGloss =>
+      'Kaum war es Frühling, blühten die Blumen.';
+
+  @override
+  String get hanokStoreWonderTitle => '„Erst dachte ich, es wäre Yeoni“';
+
+  @override
+  String get hanokStoreWonderBody =>
+      'Er lief hinaus und rief, wer da sei. Aber niemand konnte ihn sehen oder hören.';
+
+  @override
+  String get hanokStoreNextTitle => 'Ein Speicher, der auf den Frühling wartet';
+
+  @override
+  String get hanokStoreNextBody =>
+      'Als Nächstes: 북측 측간, das kleine Toilettenhäuschen beim Innenhof.';
+
+  @override
+  String get hanokStoreKnotGo => 'Den Knoten ansehen';
+
+  @override
+  String get hanokStoreSeedsGo => 'Die Erinnerung ansehen';
+
+  @override
+  String get hanokStoreBloomGo => 'Der Erinnerung zuhören';
+
+  @override
+  String get hanokBuildLine72 =>
+      'Nach dieser Einheit steckst du ab, wo der Speicher des Haupthauses hinkommt.';
+
+  @override
+  String get hanokBuildLine73 =>
+      'Nach dieser Einheit legst du den steinernen Sockel des Speichers.';
+
+  @override
+  String get hanokBuildLine74 =>
+      'Nach dieser Einheit stellst du die Stützen des Speichers auf.';
+
+  @override
+  String get hanokBuildLine75 =>
+      'Nach dieser Einheit legst du Balken und Pfetten auf den Speicher.';
+
+  @override
+  String get hanokBuildLine76 =>
+      'Nach dieser Einheit bringst du die Dachsparren am Speicher an.';
+
+  @override
+  String get hanokBuildLine77 =>
+      'Nach dieser Einheit deckst du die Sparren am Speicher mit Brettern ab.';
+
+  @override
+  String get hanokBuildLine78 =>
+      'Nach dieser Einheit deckst du den Speicher mit Ziegeln.';
+
+  @override
+  String get hanokBuildLine79 =>
+      'Nach dieser Einheit stampfst du den Boden des Speichers fest.';
+
+  @override
+  String get hanokBuildLine80 =>
+      'Nach dieser Einheit bekommt der Speicher seine Wände.';
+
+  @override
+  String get hanokBuildLine81 =>
+      'Nach dieser Einheit hängst du die Türen am Speicher ein.';
+
+  @override
+  String get hanokBuildLine82 =>
+      'Nach dieser Einheit stellst du den Speicher fertig.';
 }
