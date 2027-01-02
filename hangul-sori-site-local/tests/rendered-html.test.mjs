@@ -42,7 +42,7 @@ test("renders finished site metadata", async () => {
   const html = await response.text();
   const visibleText = html.replace(/<[^>]+>/g, "").replace(/\s+/g, " ");
   assert.match(visibleText, /Learn Korean now\. Your hanok\?? ?opens later\./i);
-  assert.match(visibleText, /Learn Korean and rebuild a forgotten house/);
+  assert.match(visibleText, /Say “아” and wake a sleeping house/);
   assert.match(visibleText, /Who do you want to be\?/);
   assert.doesNotMatch(html, /data-ko=/);
   assert.match(html, /name=["']theme-color["'][^>]*content=["']#1f7a6b["']/i);
@@ -362,9 +362,9 @@ test("renders every public route with the expected launch content", async () => 
   workerUrl.searchParams.set("routes", `${process.pid}-${Date.now()}`);
   const { default: worker } = await import(workerUrl.href);
   const routes = new Map([
-    ["/de", "Lerne Koreanisch und bau ein vergessenes Haus wieder auf"],
-    ["/en", "Learn Korean and rebuild a forgotten house"],
-    ["/ko", "당신이 배우면, 집이 다시 섭니다"],
+    ["/de", "Sag „아“ und weck ein schlafendes Haus"],
+    ["/en", "Say “아” and wake a sleeping house"],
+    ["/ko", "“아” 하면, 집이 깨어나요"],
     ["/features", "Alle Funktionen"],
     ["/features?lang=en", "Everything in Hangul Sori"],
     ["/features?lang=ko", "한글소리의 모든 기능"],

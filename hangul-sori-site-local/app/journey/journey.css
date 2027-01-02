@@ -2382,3 +2382,355 @@ html:has(.hsj) {
 .hsj #toast {
   pointer-events: none;
 }
+
+/* Opening: one calm picture instead of parts that pop up one by one. */
+@property --p {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+#opening {
+  --p: 0.08;
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 26px;
+  background: radial-gradient(circle at 50% 45%, #0e5345, #06302a 62%);
+  transition: --p 0.45s ease-out;
+  /* if the script never arrives, the page still opens */
+  animation: opening-gives-way 0.5s 9s forwards;
+}
+#opening svg {
+  width: min(46vw, 230px);
+  overflow: visible;
+}
+#opening path {
+  fill: none;
+  stroke: #ffe3a8;
+  stroke-width: 34;
+  stroke-linecap: round;
+}
+#opening .trace path {
+  stroke: #ffffff14;
+}
+#opening .ink path {
+  --i: 0;
+  stroke-dasharray: 1 2;
+  stroke-dashoffset: clamp(0, 1 - (var(--p) * 3 - var(--i)), 1);
+  visibility: var(--shown, visible);
+}
+#opening .ink path:nth-child(2) {
+  --i: 1;
+}
+#opening .ink path:nth-child(3) {
+  --i: 2;
+}
+#opening p {
+  margin: 0;
+  padding: 0 24px;
+  color: #f3e3c4;
+  font:
+    500 17px/1.5 system-ui,
+    sans-serif;
+  text-align: center;
+}
+#opening.open {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    --p 0.35s ease-out,
+    opacity 0.55s 0.35s,
+    visibility 0s 0.9s;
+}
+@keyframes opening-gives-way {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+/* backgrounds of later sections must not compete with the first screen */
+#opening:not(.open) ~ .hsj section:not(#tor) *,
+#opening:not(.open) ~ .hsj section:not(#tor) *::before,
+#opening:not(.open) ~ .hsj section:not(#tor) *::after,
+.hsj section.wait:not(.near) *,
+.hsj section.wait:not(.near) *::before,
+.hsj section.wait:not(.near) *::after {
+  background-image: none !important;
+  border-image-source: none !important;
+}
+.hsj section > .in {
+  transition: opacity 0.6s;
+}
+.hsj section.wait {
+  position: relative;
+}
+.hsj section.wait > .in {
+  opacity: 0;
+}
+.hsj section.wait::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 180px;
+  width: 92px;
+  aspect-ratio: 2;
+  translate: -50%;
+  background: url(/journey/a/fog.webp) center/contain no-repeat;
+  animation: cloud-waits 1.6s ease-in-out infinite alternate;
+}
+@keyframes cloud-waits {
+  from {
+    transform: translateX(-16px);
+    opacity: 0.45;
+  }
+  to {
+    transform: translateX(16px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #opening,
+  #opening.open,
+  .hsj section > .in {
+    transition-duration: 0s;
+    transition-delay: 0s;
+  }
+  .hsj section.wait::after {
+    animation: none;
+  }
+}
+
+/* Reading sizes: nothing that has to be read is smaller than 17px. */
+.hsj {
+  font-size: 20px;
+  font-weight: 560;
+}
+.hsj .sub {
+  font-size: 21px;
+}
+.hsj #tor .poster h1 {
+  font-size: clamp(36px, 8.6cqw, 52px);
+}
+.hsj #tor .poster p {
+  font-size: clamp(19px, 4.5cqw, 23px);
+}
+.hsj #tor .poster .plain {
+  font-size: 20px;
+}
+.hsj .who .hanji > span {
+  font-size: 18px;
+  line-height: 1.35;
+}
+.hsj .who .hanji > .ko {
+  font-size: 20px;
+}
+.hsj .nmf small,
+.hsj #chat small,
+.hsj footer {
+  font-size: 18px;
+}
+.hsj footer p {
+  color: #f3e3c4;
+}
+.hsj .lgs a,
+.hsj .locale-switch a {
+  opacity: 0.9;
+}
+.hsj #rd {
+  font-size: clamp(17px, 2.6cqw, 21px);
+  line-height: 1.25;
+  font-weight: 650;
+}
+@media (max-width: 860px) {
+  .hsj {
+    font-size: 19px;
+  }
+  .hsj .sub {
+    font-size: 20px;
+  }
+  .hsj .who .hanji > span {
+    font-size: 17px;
+  }
+  .hsj .who .hanji > .ko {
+    font-size: 18px;
+  }
+  .hsj #snd {
+    font-size: 17px;
+  }
+  .hsj #cast button > span {
+    font-size: 16.5px;
+  }
+  .hsj .pvt,
+  .hsj #pnl {
+    font-size: 19px;
+  }
+}
+
+/* The page keeps breathing while nobody touches it. */
+.petals {
+  position: fixed;
+  inset: 0;
+  z-index: 1201;
+  overflow: clip;
+  pointer-events: none;
+}
+#opening.open ~ .petals {
+  z-index: 30;
+}
+.petals i {
+  position: absolute;
+  top: -30px;
+  left: var(--x);
+  width: var(--s);
+  aspect-ratio: 1.15;
+  border-radius: 78% 12% 72% 30%;
+  background: radial-gradient(circle at 30% 30%, #fff4f2, #f6c3c4 70%, #e9999f);
+  opacity: 0.85;
+  animation:
+    petal-falls var(--t) var(--d) linear infinite,
+    petal-sways 3.6s var(--d) ease-in-out infinite alternate;
+}
+.petals i:nth-child(1) { --x: 6%; --s: 15px; --t: 15s; --d: -2s; }
+.petals i:nth-child(2) { --x: 21%; --s: 11px; --t: 19s; --d: -11s; }
+.petals i:nth-child(3) { --x: 38%; --s: 13px; --t: 17s; --d: -6s; }
+.petals i:nth-child(4) { --x: 55%; --s: 10px; --t: 22s; --d: -17s; }
+.petals i:nth-child(5) { --x: 69%; --s: 15px; --t: 16s; --d: -9s; }
+.petals i:nth-child(6) { --x: 83%; --s: 12px; --t: 20s; --d: -4s; }
+.petals i:nth-child(7) { --x: 94%; --s: 14px; --t: 18s; --d: -14s; }
+@keyframes petal-falls {
+  to {
+    translate: -60px calc(100vh + 60px);
+    rotate: 540deg;
+  }
+}
+@keyframes petal-sways {
+  from {
+    transform: translateX(-26px) rotateX(0);
+  }
+  to {
+    transform: translateX(34px) rotateX(70deg);
+  }
+}
+#opening svg {
+  animation: letter-breathes 2.4s ease-in-out infinite;
+}
+#opening .ink {
+  filter: drop-shadow(0 0 14px #ffcf7099);
+}
+#opening p {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff1d2;
+}
+#opening::before,
+#opening::after {
+  content: "";
+  position: absolute;
+  width: 190px;
+  aspect-ratio: 2;
+  background: url(/journey/a/fog.webp) center/contain no-repeat;
+  opacity: 0.5;
+  animation: clouds-drift 7s ease-in-out infinite alternate;
+}
+#opening::before {
+  left: 4%;
+  top: 20%;
+}
+#opening::after {
+  right: 2%;
+  bottom: 17%;
+  animation-duration: 9s;
+  animation-direction: alternate-reverse;
+}
+@keyframes letter-breathes {
+  50% {
+    scale: 1.035;
+  }
+}
+@keyframes clouds-drift {
+  from {
+    translate: -24px 0;
+  }
+  to {
+    translate: 30px -8px;
+  }
+}
+.hsj::before,
+.hsj::after {
+  animation: clouds-drift 13s ease-in-out infinite alternate;
+}
+.hsj::after {
+  animation-direction: alternate-reverse;
+}
+.hsj .who > img,
+.hsj #fig,
+.hsj #ci,
+.hsj img[src$="/sujin.webp"],
+.hsj .tr0 {
+  transform-origin: 50% 100%;
+  animation: character-breathes 3.8s ease-in-out infinite;
+}
+.hsj .who.calls > img {
+  animation: character-hops 0.7s ease-in-out;
+}
+@keyframes character-breathes {
+  50% {
+    scale: 1.008 1.02;
+  }
+}
+@keyframes character-hops {
+  30% {
+    translate: 0 -14px;
+  }
+  60% {
+    translate: 0 0;
+  }
+  78% {
+    translate: 0 -5px;
+  }
+}
+.hsj #tor:not(.open) #openB {
+  animation: plank-glints 4.5s 3s ease-in-out infinite;
+}
+@keyframes plank-glints {
+  12% {
+    filter: drop-shadow(0 0 12px #ffd76acc) brightness(1.14);
+  }
+  26% {
+    filter: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .petals {
+    display: none;
+  }
+  #opening,
+  #opening *,
+  #opening::before,
+  #opening::after,
+  .hsj::before,
+  .hsj::after {
+    animation: none !important;
+  }
+}
+@media (max-width: 860px) {
+  .hsj #cast {
+    gap: 2px;
+    width: calc(100% + 24px);
+    margin-inline: -12px;
+    padding-inline: 16px;
+  }
+  .hsj #cast button {
+    flex: 1 1 auto;
+  }
+  .hsj #cast button > span {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .hsj #tor .who .hanji {
+    padding-left: 26px;
+  }
+}

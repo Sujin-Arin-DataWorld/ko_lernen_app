@@ -16,5 +16,8 @@ export function renderJourney(locale: Locale) {
     / (alt|aria-label)="([^"]+)"/g,
     (_match, name: string, german: string) => ` ${name}="${escape(english[german] ?? german)}"`,
   );
-  return labelled.replace(`<a href="/${locale}"`, `<a aria-current="page" href="/${locale}"`);
+  // Everything below the first screen loads when the visitor gets near it. The bottom bar is part of the first screen.
+  const below = labelled.indexOf('<section id="figur"'), bar = labelled.indexOf("<nav");
+  const eager = labelled.slice(0, below) + labelled.slice(below, bar).replaceAll("<img ", '<img loading="lazy" ') + labelled.slice(bar);
+  return eager.replace(`<a href="/${locale}"`, `<a aria-current="page" href="/${locale}"`);
 }

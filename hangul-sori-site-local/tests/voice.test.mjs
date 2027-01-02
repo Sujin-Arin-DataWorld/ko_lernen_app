@@ -53,7 +53,7 @@ test("only fetches texts of the homepage and answers byte ranges for Safari", as
   const unknown = await ask("아무 말", {});
   assert.equal(unknown.response.status, 404);
   assert.equal(unknown.asked.length, 0);
-  const { response } = await ask("아", { [`tts/v3/female/${sha("female", "아")}.mp3`]: recorded }, { range: "bytes=0-1" });
+  const { response } = await ask("어", { [`tts/v3/female/${sha("female", "어")}.mp3`]: recorded }, { range: "bytes=0-1" });
   assert.equal(response.status, 206);
   assert.equal(response.headers.get("content-range"), "bytes 0-1/6");
   assert.equal((await response.arrayBuffer()).byteLength, 2);
@@ -62,4 +62,21 @@ test("only fetches texts of the homepage and answers byte ranges for Safari", as
 test("never falls back to the voice of the device", async () => {
   const source = await readFile(new URL("../app/journey/start.js", import.meta.url), "utf8");
   assert.doesNotMatch(source, /speechSynthesis|SpeechSynthesisUtterance/);
+});
+
+test("plays the site's own takes of 아, 마 and 하 instead of the stored ones", async () => {
+  const own = JSON.parse(await readFile(new URL("../app/journey/own-voices.json", import.meta.url), "utf8"));
+  assert.deepEqual(Object.keys(own), ["아", "마", "하"]);
+  for (const [text, name] of Object.entries(own)) {
+    const file = await readFile(new URL(`../public/journey/v/${name}.mp3`, import.meta.url));
+    const asked = [];
+    const response = await worker.fetch(
+      new Request(`http://localhost/api/voice?t=${encodeURIComponent(text)}`, { headers: { range: "bytes=0-1" } }),
+      { ASSETS: { fetch: async request => { asked.push(new URL(request.url).pathname); return new Response(file); } } },
+      { waitUntil() {}, passThroughOnException() {} },
+    );
+    assert.equal(response.status, 206);
+    assert.equal(response.headers.get("content-range"), `bytes 0-1/${file.length}`);
+    assert.deepEqual(asked, [`/journey/v/${name}.mp3`]);
+  }
 });
