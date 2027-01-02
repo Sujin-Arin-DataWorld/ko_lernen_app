@@ -47,7 +47,7 @@ FAMILIES = (
     Family('dokkaebi-art', 'docs/assets/DOKKAEBI_ART_ANDROID_ARTWORK_20261124.json',
            'assets/illustrations/dokkaebi_intro/', 17),
     Family('hanok-art', 'docs/assets/HANOK_ANDROID_ARTWORK_20261130.json',
-           'assets/illustrations/hanok/', 14),
+           'assets/illustrations/hanok/', 11),
 )
 
 

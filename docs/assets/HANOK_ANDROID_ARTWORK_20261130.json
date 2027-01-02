@@ -23,24 +23,9 @@
       "bytes": 344926
     },
     {
-      "asset": "assets/illustrations/hanok/gate_door_left.png",
-      "sha256": "d24d077b45343d92d21624166473e9f83c83989ec63165eaf156d150e80bd283",
-      "bytes": 223496
-    },
-    {
-      "asset": "assets/illustrations/hanok/gate_door_right.png",
-      "sha256": "00b40566e3b4f98ad14a624aabdc440866f778f3f9c2b1d6a628e8949fafd0fd",
-      "bytes": 212681
-    },
-    {
       "asset": "assets/illustrations/hanok/gate_final.png",
       "sha256": "3e80ac618b97f5d7d79a8eff3a3ac3961acf3f89c08415aea46e0057dfdd2fd5",
       "bytes": 663576
-    },
-    {
-      "asset": "assets/illustrations/hanok/gate_frame.png",
-      "sha256": "87402f40b075b9f7d547299167ecf97b377d5f82716f67a28fad3900148bf62c",
-      "bytes": 106602
     },
     {
       "asset": "assets/illustrations/hanok/ildu_v3_preview.png",

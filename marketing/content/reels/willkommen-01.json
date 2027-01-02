@@ -14,7 +14,7 @@
   "background": {
     "crossfade": 0.5,
     "sequence": [
-      { "path": "assets/video/intro_gate_to_madang.mp4", "duration": 4.8, "fit": "cover", "anchor": [0.5,  0.40] },
+      { "path": "assets_unused/video/intro_gate_to_madang.mp4", "duration": 4.8, "fit": "cover", "anchor": [0.5,  0.40] },
       { "path": "assets/video/loops/hanok_jongga.mp4",   "duration": 7.2, "fit": "cover", "anchor": [0.42, 0.50] }
     ]
   },

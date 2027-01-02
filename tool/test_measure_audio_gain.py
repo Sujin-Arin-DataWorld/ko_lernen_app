@@ -175,7 +175,7 @@ class AudioGainAuditTest(unittest.TestCase):
             for relative in (
                 "assets/video/loops/z_loop.mp4",
                 "assets/sfx/correct.wav",
-                "assets/video/intro_gate_to_madang.mp4",
+                "assets/video/hanok/gate_open.mp4",
                 "assets/video/character/tiger_rest.mp4",
             ):
                 path = root / relative
@@ -191,7 +191,7 @@ class AudioGainAuditTest(unittest.TestCase):
         self.assertEqual(by_path["assets/video/character/tiger_rest.mp4"].channel, "companion")
         self.assertIsNone(by_path["assets/video/character/tiger_rest.mp4"].target_db)
         self.assertEqual(by_path["assets/video/loops/z_loop.mp4"].target_db, -40.0)
-        self.assertEqual(by_path["assets/video/intro_gate_to_madang.mp4"].target_db, -29.0)
+        self.assertEqual(by_path["assets/video/hanok/gate_open.mp4"].target_db, -29.0)
 
     def test_report_render_is_sorted_byte_stable_and_check_detects_drift(self) -> None:
         rows = [
