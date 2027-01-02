@@ -66,6 +66,7 @@ const {
   isAccountDeletionTombstoneOldEnough,
   isDurableReporterAuth,
   memberDeleteTriggerPlan,
+  isGyeNotificationOutboxPath,
   notificationOutboxBelongsToUid,
   notificationOutboxMaintenanceAction,
   notificationRetryDelayMillis,
@@ -1473,7 +1474,9 @@ async function deliverNotificationOutboxDocument(outboxRef) {
   const { claimId, data } = claim;
   const gref = outboxRef.parent.parent;
   const uid = data.uid;
-  if (!gref || !uid || typeof data.eventKey !== "string" ||
+  if (!isGyeNotificationOutboxPath(outboxRef.path) ||
+      !gref || typeof uid !== "string" || !uid ||
+      typeof data.eventKey !== "string" ||
       typeof data.title !== "string" || typeof data.body !== "string") {
     await finishNotificationOutboxClaim({
       outboxRef,

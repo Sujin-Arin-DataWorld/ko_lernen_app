@@ -490,6 +490,16 @@ function notificationOutboxMaintenanceAction({
     : "retain";
 }
 
+/**
+ * The drain uses a collection-group query, which also matches a same-named
+ * collection anywhere else. Only gye/{gyeId}/notification_outbox/{id} is ours.
+ */
+function isGyeNotificationOutboxPath(path) {
+  const segments = typeof path === "string" ? path.split("/") : [];
+  return segments.length === 4 && segments[0] === "gye" &&
+    segments[2] === "notification_outbox";
+}
+
 function notificationOutboxBelongsToUid(data, uid) {
   return Boolean(data && uid && data.uid === uid);
 }
@@ -578,6 +588,7 @@ module.exports = {
   isAccountDeletionTombstoneOldEnough,
   memberDeleteTriggerPlan,
   notificationOutboxMaintenanceAction,
+  isGyeNotificationOutboxPath,
   notificationOutboxBelongsToUid,
   notificationOutboxKey,
   notificationRetryDelayMillis,

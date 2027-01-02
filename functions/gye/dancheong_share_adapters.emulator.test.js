@@ -45,3 +45,14 @@ test('activation cleanup claims fence pending writes and exclude committed activ
  assert.equal(await h.repository.flagCleanup(pending),true);
  await assert.rejects(h.repository.activate(pending),{code:'failed-precondition'});
 });
+test('scheduled cleanup ignores forged records and never removes an object outside its own publication',async()=>{
+ const h=harness();const canonical='tts/v3/female/'+'a'.repeat(40)+'.mp3';h.images.set(canonical,Buffer.from([1]));
+ const forged={status:'revoked',cleanupRequired:true,uid:'mallory',shareId:'A'.repeat(32),imageObjectPath:canonical};
+ const victim=input(1);await h.repository.reserve(victim);await h.repository.activate(victim);
+ const art=(await db.doc(`users/alice/dancheong_publications/${victim.requestId}`).get()).data().imageObjectPath;h.images.set(art,Buffer.from([2]));
+ await db.doc('users/mallory/notes/a/dancheong_publications/x').set(forged);
+ await db.doc('users/mallory/dancheong_publications/x').set(forged);
+ await db.doc('users/mallory/dancheong_publications/y').set({...forged,uid:'alice',shareId:victim.shareId,imageObjectPath:art});
+ await h.cleanup();
+ assert.equal(h.images.has(canonical),true);assert.equal(h.images.has(art),true);
+});

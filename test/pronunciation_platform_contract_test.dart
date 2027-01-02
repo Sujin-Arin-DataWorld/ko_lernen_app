@@ -72,9 +72,13 @@ void main() {
       rules,
       contains('match /pronunciation_rate_limits/{document=**}'),
     );
+    // Denied to the generic owner rule too. firestore.rules.test.js proves the
+    // behaviour; this only keeps the name on the list.
+    final trustedStart = rules.indexOf('function isServerTrustedCollection(');
+    expect(trustedStart, greaterThanOrEqualTo(0));
     expect(
-      rules,
-      contains("collectionName != 'pronunciation_rate_limits'"),
+      rules.substring(trustedStart, rules.indexOf('];', trustedStart)),
+      contains("'pronunciation_rate_limits'"),
     );
   });
 }

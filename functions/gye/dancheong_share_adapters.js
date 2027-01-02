@@ -1,6 +1,15 @@
 "use strict";
 const {createHash}=require('node:crypto');
 const {ShareFailure}=require('./dancheong_share_contract');
+const publicImagePath=(uid,shareId)=>`dancheong_public/${uid}/${shareId}/art.png`;
+// Collection-group results are untrusted until the document sits exactly at
+// users/{uid}/dancheong_publications/{id} and names its own derived object.
+function isOwnPublication(ref,row){
+ const parts=ref.path.split('/');
+ return parts.length===4 && parts[0]==='users' && parts[2]==='dancheong_publications' &&
+  row?.uid===parts[1] && /^[A-Za-z0-9_-]{32}$/.test(row.shareId??'') &&
+  row.imageObjectPath===publicImagePath(parts[1],row.shareId);
+}
 function createDancheongShareAdapters({firestore,bucket,now=()=>Date.now()}){
  const owner=(uid,requestId)=>firestore.doc(`users/${uid}/dancheong_publications/${requestId}`);
  const marker=uid=>firestore.doc(`account_deletions/${uid}`);
@@ -15,7 +24,7 @@ function createDancheongShareAdapters({firestore,bucket,now=()=>Date.now()}){
    const time=now();const old=counter.data();const count=old && time-old.windowStart<60000?old.count:0;
    if(count>=5){throw new ShareFailure('resource-exhausted');}
    const row={...p,status:'pending',createdAt:new Date(time),cleanupRequired:true,cleanupClaim:false,
-    imageObjectPath:`dancheong_public/${p.uid}/${p.shareId}/art.png`};
+    imageObjectPath:publicImagePath(p.uid,p.shareId)};
    tx.create(ref,row);tx.create(index(p.shareId),{uid:p.uid,requestId:p.requestId,
     ownerSubjectHash:createHash('sha256').update(p.uid).digest('hex')});
    tx.set(rate,{windowStart:count===0?time:old.windowStart,count:count+1});return row;
@@ -59,7 +68,10 @@ function createDancheongShareAdapters({firestore,bucket,now=()=>Date.now()}){
    catch(error){if(error.code!==412){throw error;}const [existing]=await file.download();if(createHash('sha256').update(existing).digest('hex')!==sha256){throw new ShareFailure('already-exists');}}
   },
   async read(path){const file=bucket.file(path);const [metadata]=await file.getMetadata();if(Number(metadata.size)>4*1024*1024){throw new ShareFailure('invalid-argument');}return (await file.download())[0];},
-  async remove(path){await bucket.file(path).delete({ignoreNotFound:true});},
+  async remove(path){
+   if(!/^dancheong_public\/[^/]+\/[A-Za-z0-9_-]{32}\/art\.png$/.test(path??'')){throw new ShareFailure('invalid-argument');}
+   await bucket.file(path).delete({ignoreNotFound:true});
+  },
  };
  async function cleanup(){
   const groups=firestore.collectionGroup('dancheong_publications');
@@ -68,7 +80,10 @@ function createDancheongShareAdapters({firestore,bucket,now=()=>Date.now()}){
    groups.where('status','==','revoked').where('cleanupRequired','==',true).limit(20).get()]);
   for(const doc of [...pending.docs,...revoked.docs]){
    const row=await firestore.runTransaction(async tx=>{const current=await tx.get(doc.ref);const value=current.data();
-    if(!value || value.status==='active'){return null;}tx.update(doc.ref,{status:'revoked',cleanupClaim:true,cleanupRequired:true});return value;});
+    if(!value || value.status==='active'){return null;}
+    // Retire a forged record so it cannot occupy the bounded batch forever.
+    if(!isOwnPublication(doc.ref,value)){tx.update(doc.ref,{status:'rejected',cleanupRequired:false});return null;}
+    tx.update(doc.ref,{status:'revoked',cleanupClaim:true,cleanupRequired:true});return value;});
    if(!row){continue;}
    try{await objects.remove(row.imageObjectPath);await doc.ref.update({cleanupRequired:false});}catch(_){/* Bounded next-hour retry. */}
   }

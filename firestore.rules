@@ -524,43 +524,35 @@ service cloud.firestore {
         allow list, create, update, delete: if false;
       }
 
-      match /{collectionName}/{document=**} {
-        allow read: if isOwner(uid)
-          && collectionName != 'packs'
-          && collectionName != 'sync_generations'
-          && collectionName != 'sync_metadata'
-          && collectionName != 'spielprofil_discovery'
-          && collectionName != 'tester_feedback'
-          && collectionName != 'tester_feedback_rate_limits'
-          && collectionName != 'pronunciation_rate_limits'
-          && collectionName != 'tester_passport'
-          && collectionName != 'dancheong_publications';
+      // Collection-group queries run by privileged workers (push outbox,
+      // artwork cleanup, contact discovery, account deletion) match these ids
+      // at any depth. A learner must never be able to plant one below their
+      // own root, so writes are also limited to a single subcollection level.
+      function isServerTrustedCollection(collectionName) {
+        return collectionName in [
+          'packs', 'sync_generations', 'sync_metadata',
+          'spielprofil_discovery', 'tester_feedback',
+          'tester_feedback_rate_limits', 'pronunciation_rate_limits',
+          'tester_passport', 'dancheong_publications',
+          'notification_outbox', 'members', 'bans', 'departures', 'reports',
+          'feed', 'stickers', 'processed_packs', 'decor_dedications',
+          'decor_dedication_mutations', 'weekly_contributions'
+        ];
+      }
+
+      match /{collectionName}/{documentId} {
         allow create, update: if isOwner(uid)
-          && collectionName != 'packs'
-          && collectionName != 'sync_generations'
-          && collectionName != 'sync_metadata'
-          && collectionName != 'spielprofil_discovery'
-          && collectionName != 'tester_feedback'
-          && collectionName != 'tester_feedback_rate_limits'
-          && collectionName != 'pronunciation_rate_limits'
-          && collectionName != 'tester_passport'
-          && collectionName != 'dancheong_publications'
+          && !isServerTrustedCollection(collectionName)
           && !exists(accountDeletionPath(uid))
           && backupSubcollectionWriteAllowed(uid, collectionName);
+      }
+
+      match /{collectionName}/{document=**} {
+        allow read: if isOwner(uid)
+          && !isServerTrustedCollection(collectionName);
         allow delete: if isOwner(uid)
-          && collectionName != 'packs'
-          && collectionName != 'quests'
-          && collectionName != 'bookshelf'
-          && collectionName != 'custom_packs'
-          && collectionName != 'custom_words'
-          && collectionName != 'sync_generations'
-          && collectionName != 'sync_metadata'
-          && collectionName != 'spielprofil_discovery'
-          && collectionName != 'tester_feedback'
-          && collectionName != 'tester_feedback_rate_limits'
-          && collectionName != 'pronunciation_rate_limits'
-          && collectionName != 'tester_passport'
-          && collectionName != 'dancheong_publications';
+          && !isServerTrustedCollection(collectionName)
+          && !isCloudBackupRoot(collectionName);
       }
     }
 
@@ -956,12 +948,36 @@ service cloud.firestore {
     }
 
     match /shared_packs/{code} {
-      allow read: if signedIn();
+      // The code is a bearer capability. Listing would reveal every learner's
+      // words and creator uid, so only an exact-code lookup is possible.
+      // Expired packs stay resolvable until the expiresAt TTL removes them so
+      // the app can say "expired" instead of reporting a network failure.
+      allow get: if signedIn();
+      allow list: if false;
       allow create: if signedIn()
         && !exists(accountDeletionPath(request.auth.uid))
+        && code.matches('^[A-HJKMNP-Z2-9]{6}$')
+        && request.resource.data.keys().hasAll([
+          'schema', 'name', 'words', 'wordCount', 'createdBy', 'createdAt',
+          'expiresAt'
+        ])
+        && request.resource.data.keys().hasOnly([
+          'schema', 'name', 'words', 'wordCount', 'createdBy', 'createdAt',
+          'expiresAt'
+        ])
+        && request.resource.data.schema == 1
+        && request.resource.data.name is string
+        && request.resource.data.name.size() <= 500
         && request.resource.data.createdBy == request.auth.uid
-        && request.resource.data.wordCount is int
-        && request.resource.data.wordCount <= 100;
+        && request.resource.data.words is list
+        && request.resource.data.words.size() >= 1
+        && request.resource.data.words.size() <= 100
+        && request.resource.data.wordCount == request.resource.data.words.size()
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.expiresAt is timestamp
+        && request.resource.data.expiresAt > request.time
+        && request.resource.data.expiresAt
+             <= request.time + duration.value(32, 'd');
       allow update, delete: if false;
     }
 
