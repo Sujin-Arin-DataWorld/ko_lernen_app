@@ -18,6 +18,7 @@
 | 파일 | 원경로 | 무엇 / 왜 미사용 |
 |---|---|---|
 | `video/tiger_greet.mp4` | `assets/video/` | 구 3D풍 호랑이 인사(640², 2026-06-12 세대). 2026-07-29 캐논 호랑이 `character/tiger_rise.mp4`로 교체. 롤백하려면 복원 후 `tiger_video.dart`의 `greetAsset` 상수만 되돌리면 됨 |
+| `video/intro_gate_to_madang.mp4` | `assets/video/` | 옛 대문 인트로 영상. 2027-01-02 화면(`IntroGateScreen`)과 함께 앱에서 퇴역. 새 대문은 `assets/video/hanok/gate_open.mp4`(소리는 이 영상에서 가져와 이미 담겨 있음). `marketing/content/reels/willkommen-01.json`이 이 경로를 읽으므로 지우지 말 것 |
 | `video/tiger_pace.mp4` | `assets/video/` | 구 왔다갔다 루프. `character/tiger_rest.mp4`로 교체 (동일 롤백 절차, `paceAsset`) |
 
 ## 2. hanok 일러스트 (4)
@@ -27,6 +28,7 @@
 | `illustrations/hanok/dancheong_frame.png` | `assets/illustrations/hanok/` | 워들 게임판 단청 프레임 오버레이 — 2026-05-29 입력칸 겹침으로 **의도적 제거**(wordle_screen 주석 잔존) |
 | `illustrations/hanok/gate.png` | `assets/illustrations/hanok/` | 솟을대문 단일 일러스트 — **홈페이지(hangul-sori.com) final-cta용**. 홈페이지는 `docs/assets/` 사본을 쓰므로 앱 레포에선 미참조 |
 | `illustrations/hanok/gate_entrance.png` | `assets/illustrations/hanok/` | 인트로 영상(`intro_gate_to_madang.mp4`)의 **소스 키프레임**. 영상 완성 후 코드 참조 0 (재렌더 시 소스로 유용 → 보관) |
+| `illustrations/hanok/gate_frame.png`·`gate_door_left.png`·`gate_door_right.png` | `assets/illustrations/hanok/` | 옛 대문 인트로의 그림 겹(`HanokGateArt`). 2027-01-02 화면과 함께 퇴역 |
 | `illustrations/hanok/madang(dark).png` | `assets/illustrations/hanok/` | 홈 배경 다크 변형 — 앱이 **라이트 전용**(`themeMode.light` 고정)이라 도달 불가. 다크모드 부활 시 복원 |
 
 ## 3. 마스코트 (2)

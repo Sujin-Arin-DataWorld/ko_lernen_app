@@ -19,7 +19,6 @@ enum SoundChannel {
   /// 없는 소리라, 업데이트 직후 갑자기 나오면 버그로 느껴진다.
   ambience,
 
-  /// intro_gate_to_madang.mp4 — 실행당 1회 대문 인트로.
   /// hanok/gate_open.mp4 — 한옥 탭의 대문을 여는 장면.
   cinematic,
 

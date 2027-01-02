@@ -92,9 +92,9 @@
         "en": "The longest house here"
       },
       "body": {
-        "ko": "우물에서 안마당 끝까지 길게 비었어요. 안채가 들어설 자리예요.",
-        "de": "Vom Brunnen bis ans Ende des Hofs ist jetzt alles frei. Hier kommt das Haupthaus hin.",
-        "en": "It’s clear now, from the well to the far end of the yard. The main house goes here."
+        "ko": "안마당 끝까지 길게 비었어요. 안채가 들어설 자리예요.",
+        "de": "Bis ans Ende des Hofs ist jetzt alles frei. Hier kommt das Haupthaus hin.",
+        "en": "It’s clear now, all the way to the end of the courtyard. The main house goes here."
       },
       "button": {
         "ko": "다음 수업",
@@ -238,9 +238,9 @@
         "en": "Rounded natural stones"
       },
       "body": {
-        "ko": "낮게 두 줄만 쌓아요. 안채는 땅에 가깝게 앉은 집이에요.",
-        "de": "Zwei flache Reihen genügen. Das Haupthaus steht dicht am Boden.",
-        "en": "Two low rows are enough. The main house sits close to the ground."
+        "ko": "낮게 한 줄만 둘러요. 안채는 땅에 가깝게 앉은 집이에요.",
+        "de": "Eine flache Reihe genügt. Das Haupthaus steht dicht am Boden.",
+        "en": "One low row is enough. The main house sits close to the ground."
       },
       "button": {
         "ko": "엽전 {cost}개로 가져오기",
@@ -345,9 +345,9 @@
     {
       "id": "anchae_4_material",
       "title": {
-        "ko": "굵은 보와 둥근 도리",
-        "de": "Dicke Balken und runde Pfetten",
-        "en": "Thick beams and round purlins"
+        "ko": "굵은 보와 긴 도리",
+        "de": "Dicke Balken und lange Pfetten",
+        "en": "Thick beams and long purlins"
       },
       "body": {
         "ko": "보는 앞뒤로, 도리는 옆으로 길게 놓아요.",
@@ -376,9 +376,9 @@
         "en": "The thickest timber is up"
       },
       "body": {
-        "ko": "대청 위를 가로지르는 대들보는 조금 휘어 있습니다.",
-        "de": "Der Hauptbalken über der Halle ist leicht gebogen.",
-        "en": "The main beam across the hall is slightly curved."
+        "ko": "대청 위를 가로지르는 대들보가 이 집에서 가장 굵습니다.",
+        "de": "Der Hauptbalken über der Halle ist der stärkste im ganzen Haus.",
+        "en": "The main beam across the hall is the heaviest in the house."
       },
       "button": {
         "ko": "이어서 배우기",
@@ -401,9 +401,9 @@
     {
       "id": "anchae_5_material",
       "title": {
-        "ko": "휘어진 나무 네 개",
-        "de": "Vier gebogene Hölzer",
-        "en": "Four curved timbers"
+        "ko": "휘어진 굵은 나무",
+        "de": "Kräftige, gebogene Hölzer",
+        "en": "Heavy curved timbers"
       },
       "body": {
         "ko": "지붕 네 귀퉁이에 하나씩 써요. 굽은 쪽이 위로 가요.",
@@ -767,14 +767,14 @@
     {
       "id": "anchae_10_material",
       "title": {
-        "ko": "솥과 돌, 널",
-        "de": "Kessel, Steine und Bretter",
-        "en": "A pot, stones and boards"
+        "ko": "두툼한 널 한 더미",
+        "de": "Ein Stapel kräftiger Bretter",
+        "en": "A stack of sturdy boards"
       },
       "body": {
-        "ko": "돌로는 부뚜막을 쌓고 널로는 다락을 만들어요.",
-        "de": "Aus den Steinen wird die Feuerstelle, aus den Brettern die Dachkammer.",
-        "en": "The stones make the hearth, the boards the loft."
+        "ko": "부엌 위에 깔아요. 지붕 밑 빈자리가 다락이 돼요.",
+        "de": "Sie kommen über die Küche. So wird aus dem Platz unter dem Dach eine Kammer.",
+        "en": "They go in above the kitchen and turn the space under the roof into a loft."
       },
       "button": {
         "ko": "엽전 {cost}개로 가져오기",
@@ -798,9 +798,9 @@
         "en": "A little room above the kitchen"
       },
       "body": {
-        "ko": "낮은 살창으로 연기가 나가고, 안에는 살림을 넣어 둡니다.",
-        "de": "Durch das niedrige Gitterfenster zieht der Rauch ab. Drinnen ist Platz für Vorräte.",
-        "en": "Smoke drifts out through the low lattice window. Inside, there’s room for supplies."
+        "ko": "부엌 천장 위가 다락 바닥입니다. 이제 살림을 넣어 둘 수 있습니다.",
+        "de": "Die Decke der Küche ist zugleich der Boden der Kammer. Jetzt ist Platz für Vorräte.",
+        "en": "The kitchen ceiling is also the loft floor. Now there’s room for supplies."
       },
       "button": {
         "ko": "이어서 배우기",
@@ -823,14 +823,14 @@
     {
       "id": "anchae_11_material",
       "title": {
-        "ko": "구들장과 장판지",
-        "de": "Steinplatten und Bodenpapier",
-        "en": "Stone slabs and floor paper"
+        "ko": "넓적한 구들장",
+        "de": "Flache Steinplatten",
+        "en": "Flat stone slabs"
       },
       "body": {
-        "ko": "부엌에서 땐 불이 이 돌 밑을 지나가요.",
-        "de": "Das Feuer aus der Küche zieht später unter diesen Steinen durch.",
-        "en": "Heat from the kitchen fire will pass under these stones."
+        "ko": "아궁이에서 땐 불기운이 이 돌 밑을 지나가요.",
+        "de": "Unter diesen Steinen zieht später die Wärme der Feuerstelle durch.",
+        "en": "Heat from the fire will pass under these stones."
       },
       "button": {
         "ko": "엽전 {cost}개로 가져오기",
@@ -854,9 +854,9 @@
         "en": "The warmest spot in the room"
       },
       "body": {
-        "ko": "부엌에서 가까운 쪽이 먼저 따뜻해집니다. 그곳이 아랫목입니다.",
-        "de": "Nah an der Küche wird der Boden zuerst warm. Diese Stelle heißt 아랫목.",
-        "en": "The floor warms up first on the kitchen side. That spot is called 아랫목."
+        "ko": "아궁이에서 가까운 쪽이 먼저 따뜻해집니다. 그곳이 아랫목입니다.",
+        "de": "Nah an der Feuerstelle wird der Boden zuerst warm. Diese Stelle heißt 아랫목.",
+        "en": "The floor warms up first on the side nearest the fire. That spot is called 아랫목."
       },
       "button": {
         "ko": "이어서 배우기",
@@ -991,14 +991,14 @@
     {
       "id": "anchae_14_material",
       "title": {
-        "ko": "긴 나무 두 개와 비",
-        "de": "Zwei lange Stangen und ein Besen",
-        "en": "Two long poles and a broom"
+        "ko": "비와 남은 기와",
+        "de": "Ein Besen und ein paar übrige Ziegel",
+        "en": "A broom and a few spare tiles"
       },
       "body": {
-        "ko": "처마 밑에 시렁을 걸어요. 소반을 올려 두는 선반이에요.",
-        "de": "Daraus wird ein Bord unter der Traufe. Dort stehen später die kleinen Tische.",
-        "en": "They make a shelf under the eaves. That’s where the small tables go."
+        "ko": "마당을 쓸고 처마 밑에 시렁을 걸어요. 소반을 올려 두는 선반이에요.",
+        "de": "Erst wird der Hof gefegt. Dann kommt unter die Traufe ein Bord für die kleinen Tische.",
+        "en": "Sweep the yard first. Then hang a shelf under the eaves for the small tables."
       },
       "button": {
         "ko": "엽전 {cost}개로 가져오기",

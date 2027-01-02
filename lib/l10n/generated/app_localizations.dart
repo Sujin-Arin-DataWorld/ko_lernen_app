@@ -10998,12 +10998,6 @@ abstract class AppL10n {
   /// **'Foto von deinem Lehrbuch direkt in die Wortliste'**
   String get coachHomeBookBody;
 
-  /// No description provided for @introSkipHint.
-  ///
-  /// In de, this message translates to:
-  /// **'Zum Überspringen tippen'**
-  String get introSkipHint;
-
   /// No description provided for @bookCaptureWebNotice.
   ///
   /// In de, this message translates to:
@@ -26373,7 +26367,7 @@ abstract class AppL10n {
   /// No description provided for @hanokAnchaeReadyBody.
   ///
   /// In de, this message translates to:
-  /// **'Vom Brunnen bis ans Ende des Hofs ist jetzt alles frei. Hier kommt das Haupthaus hin.'**
+  /// **'Bis ans Ende des Hofs ist jetzt alles frei. Hier kommt das Haupthaus hin.'**
   String get hanokAnchaeReadyBody;
 
   /// No description provided for @hanokAnchaeReadyGloss.
@@ -26583,7 +26577,7 @@ abstract class AppL10n {
   /// No description provided for @hanokAnchaeMaterial2Body.
   ///
   /// In de, this message translates to:
-  /// **'Zwei flache Reihen genügen. Das Haupthaus steht dicht am Boden.'**
+  /// **'Eine flache Reihe genügt. Das Haupthaus steht dicht am Boden.'**
   String get hanokAnchaeMaterial2Body;
 
   /// No description provided for @hanokAnchaeMaterial3Title.
@@ -26601,7 +26595,7 @@ abstract class AppL10n {
   /// No description provided for @hanokAnchaeMaterial4Title.
   ///
   /// In de, this message translates to:
-  /// **'Dicke Balken und runde Pfetten'**
+  /// **'Dicke Balken und lange Pfetten'**
   String get hanokAnchaeMaterial4Title;
 
   /// No description provided for @hanokAnchaeMaterial4Body.
@@ -26613,7 +26607,7 @@ abstract class AppL10n {
   /// No description provided for @hanokAnchaeMaterial5Title.
   ///
   /// In de, this message translates to:
-  /// **'Vier gebogene Hölzer'**
+  /// **'Kräftige, gebogene Hölzer'**
   String get hanokAnchaeMaterial5Title;
 
   /// No description provided for @hanokAnchaeMaterial5Body.
@@ -26673,25 +26667,25 @@ abstract class AppL10n {
   /// No description provided for @hanokAnchaeMaterial10Title.
   ///
   /// In de, this message translates to:
-  /// **'Kessel, Steine und Bretter'**
+  /// **'Ein Stapel kräftiger Bretter'**
   String get hanokAnchaeMaterial10Title;
 
   /// No description provided for @hanokAnchaeMaterial10Body.
   ///
   /// In de, this message translates to:
-  /// **'Aus den Steinen wird die Feuerstelle, aus den Brettern die Dachkammer.'**
+  /// **'Sie kommen über die Küche. So wird aus dem Platz unter dem Dach eine Kammer.'**
   String get hanokAnchaeMaterial10Body;
 
   /// No description provided for @hanokAnchaeMaterial11Title.
   ///
   /// In de, this message translates to:
-  /// **'Steinplatten und Bodenpapier'**
+  /// **'Flache Steinplatten'**
   String get hanokAnchaeMaterial11Title;
 
   /// No description provided for @hanokAnchaeMaterial11Body.
   ///
   /// In de, this message translates to:
-  /// **'Das Feuer aus der Küche zieht später unter diesen Steinen durch.'**
+  /// **'Unter diesen Steinen zieht später die Wärme der Feuerstelle durch.'**
   String get hanokAnchaeMaterial11Body;
 
   /// No description provided for @hanokAnchaeMaterial12Title.
@@ -26721,13 +26715,13 @@ abstract class AppL10n {
   /// No description provided for @hanokAnchaeMaterial14Title.
   ///
   /// In de, this message translates to:
-  /// **'Zwei lange Stangen und ein Besen'**
+  /// **'Ein Besen und ein paar übrige Ziegel'**
   String get hanokAnchaeMaterial14Title;
 
   /// No description provided for @hanokAnchaeMaterial14Body.
   ///
   /// In de, this message translates to:
-  /// **'Daraus wird ein Bord unter der Traufe. Dort stehen später die kleinen Tische.'**
+  /// **'Erst wird der Hof gefegt. Dann kommt unter die Traufe ein Bord für die kleinen Tische.'**
   String get hanokAnchaeMaterial14Body;
 
   /// No description provided for @hanokAnchaeResult1Gloss.
@@ -26799,7 +26793,7 @@ abstract class AppL10n {
   /// No description provided for @hanokAnchaeResult4Body.
   ///
   /// In de, this message translates to:
-  /// **'Der Hauptbalken über der Halle ist leicht gebogen.'**
+  /// **'Der Hauptbalken über der Halle ist der stärkste im ganzen Haus.'**
   String get hanokAnchaeResult4Body;
 
   /// No description provided for @hanokAnchaeResult5Gloss.
@@ -26907,7 +26901,7 @@ abstract class AppL10n {
   /// No description provided for @hanokAnchaeResult10Body.
   ///
   /// In de, this message translates to:
-  /// **'Durch das niedrige Gitterfenster zieht der Rauch ab. Drinnen ist Platz für Vorräte.'**
+  /// **'Die Decke der Küche ist zugleich der Boden der Kammer. Jetzt ist Platz für Vorräte.'**
   String get hanokAnchaeResult10Body;
 
   /// No description provided for @hanokAnchaeResult11Gloss.
@@ -26925,7 +26919,7 @@ abstract class AppL10n {
   /// No description provided for @hanokAnchaeResult11Body.
   ///
   /// In de, this message translates to:
-  /// **'Nah an der Küche wird der Boden zuerst warm. Diese Stelle heißt 아랫목.'**
+  /// **'Nah an der Feuerstelle wird der Boden zuerst warm. Diese Stelle heißt 아랫목.'**
   String get hanokAnchaeResult11Body;
 
   /// No description provided for @hanokAnchaeResult12Gloss.

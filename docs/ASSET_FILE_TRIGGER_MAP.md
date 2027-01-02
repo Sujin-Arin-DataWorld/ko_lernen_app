@@ -59,10 +59,7 @@
 | `kkeunmari_hero.png` | ✅ 헤더: 끝말잇기 (+kkeunmari_hero.mp4) |
 | `welcome-hero.png` | ✅ 헤더: **캐릭터 선택** (+welcome_hero.mp4 루프, 2026-07-30 부활) |
 | `madang(light).png` | ✅ 시나리오 목록 헤더 포스터 (위에 hanok_jongga.mp4 루프) |
-| `gate_frame.png` | ✅ 인트로 대문 프레임 레이어 (HanokGateArt) |
-| `gate_door_left.png` | ✅ 인트로 대문 좌측 문짝 |
-| `gate_door_right.png` | ✅ 인트로 대문 우측 문짝 |
-| `gate_final.png` | ✅ 인트로 안마당 + 온보딩 레벨 선택 배경 |
+| `gate_final.png` | ✅ 온보딩 V2 배경 (onboarding_v2_stage) |
 
 ## assets/illustrations/hanok_stages/ (12) — 학습경로 헤더 (진행도별 1장)
 
@@ -196,7 +193,6 @@
 ### video/ 루트 (1)
 | 파일 | 트리거 |
 |---|---|
-| `intro_gate_to_madang.mp4` | ✅ 앱 실행 인트로 (intro_gate_screen) |
 
 ### video/loops/ (13) — 무음 앰비언트 루프
 | 파일 | 트리거 |

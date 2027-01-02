@@ -11,7 +11,6 @@ import 'package:ko_lernen_app/features/onboarding_v2/onboarding_journey_reposito
 import 'package:ko_lernen_app/features/onboarding_v2/onboarding_journey_state.dart';
 import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:ko_lernen_app/models/learner_level.dart';
-import 'package:ko_lernen_app/screens/intro_gate_screen.dart';
 import 'package:ko_lernen_app/screens/spielprofil/spielprofil_screen.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/onboarding_character_media.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/c_intro_art.dart';
@@ -184,7 +183,6 @@ void main() {
       expect(repository.state?.phase, OnboardingPhase.complete);
       expect(repository.state?.companionDraft, OnboardingCompanion.taego);
       expect(find.byType(OnboardingCompanionConfirmationScreen), findsNothing);
-      expect(find.byType(IntroGateScreen), findsNothing);
       expect(find.byType(SpielprofilScreen), findsOneWidget);
       expect(tester.takeException(), isNull);
       semantics.dispose();
@@ -279,7 +277,6 @@ void main() {
       expect(repository.state?.phase, OnboardingPhase.complete);
       expect(repository.state?.companionDraft, OnboardingCompanion.taego);
       expect(find.byType(OnboardingCompanionConfirmationScreen), findsNothing);
-      expect(find.byType(IntroGateScreen), findsNothing);
       expect(find.byType(SpielprofilScreen), findsOneWidget);
       expect(tester.takeException(), isNull);
       semantics.dispose();

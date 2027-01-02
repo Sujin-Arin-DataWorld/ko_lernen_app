@@ -11,7 +11,6 @@ import 'package:ko_lernen_app/features/onboarding_v2/onboarding_journey_reposito
 import 'package:ko_lernen_app/features/onboarding_v2/onboarding_journey_state.dart';
 import 'package:ko_lernen_app/screens/app_shell.dart';
 import 'package:ko_lernen_app/screens/consent_screen.dart';
-import 'package:ko_lernen_app/screens/intro_gate_screen.dart';
 import 'package:ko_lernen_app/screens/spielprofil/spielprofil_screen.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/onboarding_companion_screen.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/onboarding_setup_screen.dart';
@@ -201,7 +200,6 @@ void main() {
       await tapKey(tester, 'onboarding-v2-companion-continue');
 
       await pumpUntilFound(tester, find.byType(SpielprofilScreen));
-      expect(find.byType(IntroGateScreen, skipOffstage: false), findsNothing);
       await tapKey(tester, 'spielprofil-das-bin-ich');
       final name = find.byKey(const ValueKey('spielprofil-input-name'));
       await pumpUntilFound(tester, name);

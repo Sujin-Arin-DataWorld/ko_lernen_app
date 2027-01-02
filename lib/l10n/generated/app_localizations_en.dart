@@ -6348,9 +6348,6 @@ class AppL10nEn extends AppL10n {
       'Turn a photo of your textbook into a word list';
 
   @override
-  String get introSkipHint => 'Tap to skip';
-
-  @override
   String get bookCaptureWebNotice =>
       '📱 ‘Snap a page’ only works in the mobile app (camera + on-device OCR).';
 
@@ -15414,7 +15411,7 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get hanokAnchaeReadyBody =>
-      'It’s clear now, from the well to the far end of the yard. The main house goes here.';
+      'It’s clear now, all the way to the end of the courtyard. The main house goes here.';
 
   @override
   String get hanokAnchaeReadyGloss => 'building site';
@@ -15529,7 +15526,7 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get hanokAnchaeMaterial2Body =>
-      'Two low rows are enough. The main house sits close to the ground.';
+      'One low row is enough. The main house sits close to the ground.';
 
   @override
   String get hanokAnchaeMaterial3Title => 'Squared timbers for the posts';
@@ -15539,14 +15536,14 @@ class AppL10nEn extends AppL10n {
       'There are no round posts here. They’re all square.';
 
   @override
-  String get hanokAnchaeMaterial4Title => 'Thick beams and round purlins';
+  String get hanokAnchaeMaterial4Title => 'Thick beams and long purlins';
 
   @override
   String get hanokAnchaeMaterial4Body =>
       'The beams run front to back, the purlins along the house.';
 
   @override
-  String get hanokAnchaeMaterial5Title => 'Four curved timbers';
+  String get hanokAnchaeMaterial5Title => 'Heavy curved timbers';
 
   @override
   String get hanokAnchaeMaterial5Body =>
@@ -15581,18 +15578,18 @@ class AppL10nEn extends AppL10n {
       'A wall goes between the rooms and the kitchen too. Leave the doorways open.';
 
   @override
-  String get hanokAnchaeMaterial10Title => 'A pot, stones and boards';
+  String get hanokAnchaeMaterial10Title => 'A stack of sturdy boards';
 
   @override
   String get hanokAnchaeMaterial10Body =>
-      'The stones make the hearth, the boards the loft.';
+      'They go in above the kitchen and turn the space under the roof into a loft.';
 
   @override
-  String get hanokAnchaeMaterial11Title => 'Stone slabs and floor paper';
+  String get hanokAnchaeMaterial11Title => 'Flat stone slabs';
 
   @override
   String get hanokAnchaeMaterial11Body =>
-      'Heat from the kitchen fire will pass under these stones.';
+      'Heat from the fire will pass under these stones.';
 
   @override
   String get hanokAnchaeMaterial12Title => 'Wide floorboards';
@@ -15609,11 +15606,11 @@ class AppL10nEn extends AppL10n {
       'Paper doors go on the rooms, board doors at the back of the hall.';
 
   @override
-  String get hanokAnchaeMaterial14Title => 'Two long poles and a broom';
+  String get hanokAnchaeMaterial14Title => 'A broom and a few spare tiles';
 
   @override
   String get hanokAnchaeMaterial14Body =>
-      'They make a shelf under the eaves. That’s where the small tables go.';
+      'Sweep the yard first. Then hang a shelf under the eaves for the small tables.';
 
   @override
   String get hanokAnchaeResult1Gloss => 'eight bays';
@@ -15653,7 +15650,7 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get hanokAnchaeResult4Body =>
-      'The main beam across the hall is slightly curved.';
+      'The main beam across the hall is the heaviest in the house.';
 
   @override
   String get hanokAnchaeResult5Gloss => 'corner';
@@ -15713,7 +15710,7 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get hanokAnchaeResult10Body =>
-      'Smoke drifts out through the low lattice window. Inside, there’s room for supplies.';
+      'The kitchen ceiling is also the loft floor. Now there’s room for supplies.';
 
   @override
   String get hanokAnchaeResult11Gloss => 'warmest spot on the floor';
@@ -15723,7 +15720,7 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get hanokAnchaeResult11Body =>
-      'The floor warms up first on the kitchen side. That spot is called 아랫목.';
+      'The floor warms up first on the side nearest the fire. That spot is called 아랫목.';
 
   @override
   String get hanokAnchaeResult12Gloss => 'open wooden hall';

@@ -1,15 +1,12 @@
 import 'dart:async';
 import 'dart:ui' as ui;
 
-import 'package:flutter/foundation.dart' show ValueListenable, ValueNotifier;
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:ko_lernen_app/features/onboarding_v2/first_run_coordinator.dart';
-import 'package:ko_lernen_app/data/canonical_companion_art.dart';
 import 'package:ko_lernen_app/features/onboarding_v2/onboarding_journey_repository.dart';
 import 'package:ko_lernen_app/features/onboarding_v2/onboarding_journey_state.dart';
 import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
@@ -18,7 +15,6 @@ import 'package:ko_lernen_app/screens/character_selection_screen.dart';
 import 'package:ko_lernen_app/screens/app_shell.dart';
 import 'package:ko_lernen_app/screens/consent_screen.dart';
 import 'package:ko_lernen_app/screens/first_voice_success_screen.dart';
-import 'package:ko_lernen_app/screens/intro_gate_screen.dart';
 import 'package:ko_lernen_app/screens/onboarding_preview_screen.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/onboarding_v2_journey_screen.dart';
 import 'package:ko_lernen_app/screens/onboarding_v2/welcome_screen.dart';
@@ -275,10 +271,6 @@ void main() {
         for (var frame = 0; frame < 80; frame++) {
           await tester.pump(const Duration(milliseconds: 16));
           expect(
-            find.byType(IntroGateScreen, skipOffstage: false),
-            findsNothing,
-          );
-          expect(
             find.text('Deine Anleitung wird vorbereitet …'),
             findsNothing,
             reason: 'Keep the companion visible until the profile is ready.',
@@ -322,7 +314,6 @@ void main() {
       (screen.initial.step, screen.initial.character),
       (SpielprofilStep.account, 12),
     );
-    expect(find.byType(IntroGateScreen, skipOffstage: false), findsNothing);
     expect(repository.state?.phase, OnboardingPhase.complete);
     await _disposeEntry(tester);
   });
@@ -559,217 +550,6 @@ void main() {
     }
   });
 
-  testWidgets('normal-motion gate skip consumes V2 gate and opens AppShell', (
-    tester,
-  ) async {
-    final repository = _MemoryJourneyRepository(_gateState());
-    final coordinator = _coordinator(repository: repository);
-    await _pumpEntry(
-      tester,
-      IntroGateScreen(firstRunCoordinator: coordinator),
-      locale: const Locale('en'),
-      viewport: (size: const Size(390, 844), textScale: 1.3),
-      disableAnimations: false,
-    );
-    await _pumpUntilFound(tester, find.byKey(const ValueKey('intro-skip')));
-
-    await _tapPointerOwned(tester, find.byKey(const ValueKey('intro-skip')));
-    await _pumpUntilFound(tester, find.byType(AppShell));
-
-    expect(find.byType(AppShell), findsOneWidget);
-    expect(repository.state!.phase, OnboardingPhase.complete);
-    expect(repository.state!.gateIntroAttempted, isTrue);
-    expect(repository.state!.gateIntroConsumed, isTrue);
-    expect(tester.takeException(), isNull);
-    await _disposeEntry(tester);
-  });
-
-  for (final failPortrait in [false, true]) {
-    testWidgets('code gate keeps skip usable after companion image failure '
-        '(portrait also missing: $failPortrait)', (tester) async {
-      PaintingBinding.instance.imageCache.clear();
-      PaintingBinding.instance.imageCache.clearLiveImages();
-      final repository = _MemoryJourneyRepository(_gateState());
-      final bundle = _MissingGateCompanionBundle(failPortrait: failPortrait);
-      await _pumpEntry(
-        tester,
-        DefaultAssetBundle(
-          bundle: bundle,
-          child: IntroGateScreen(
-            firstRunCoordinator: _coordinator(repository: repository),
-          ),
-        ),
-        locale: const Locale('en'),
-        viewport: (size: const Size(390, 844), textScale: 1),
-        disableAnimations: false,
-      );
-      await _pumpUntilFound(tester, find.byKey(const ValueKey('intro-skip')));
-      await tester.pump(const Duration(milliseconds: 1600));
-      for (var frame = 0; frame < 6; frame++) {
-        await tester.pump();
-      }
-      expect(bundle.attemptedCompanions, [
-        CanonicalCompanionArt.magpieStanding,
-        CanonicalCompanionArt.magpiePortrait,
-      ]);
-      final portrait = find.image(
-        const AssetImage(CanonicalCompanionArt.magpiePortrait),
-      );
-      expect(portrait, findsOneWidget);
-      expect(
-        find.descendant(of: portrait, matching: find.byType(RawImage)),
-        failPortrait ? findsNothing : findsOneWidget,
-      );
-      if (failPortrait) {
-        expect(
-          find.descendant(
-            of: portrait,
-            matching: find.byWidgetPredicate(
-              (widget) =>
-                  widget is SizedBox && widget.width == 0 && widget.height == 0,
-            ),
-          ),
-          findsOneWidget,
-        );
-      }
-      expect(repository.state!.gateIntroConsumed, isFalse);
-      expect(tester.takeException(), isNull);
-      await _tapPointerOwned(tester, find.byKey(const ValueKey('intro-skip')));
-      await _pumpUntilFound(tester, find.byType(AppShell));
-      expect(repository.state!.phase, OnboardingPhase.complete);
-      expect(tester.takeException(), isNull);
-      await _disposeEntry(tester);
-    });
-  }
-
-  testWidgets(
-    'gate skip surface accepts Enter Space and Escape across presentation states',
-    (tester) async {
-      final cases =
-          <
-            ({
-              String name,
-              LogicalKeyboardKey key,
-              bool videoReady,
-              bool blockAttempt,
-              ValueKey<String> surfaceKey,
-            })
-          >[
-            (
-              name: 'code scene',
-              key: LogicalKeyboardKey.enter,
-              videoReady: false,
-              blockAttempt: false,
-              surfaceKey: const ValueKey('intro-skip'),
-            ),
-            (
-              name: 'video pending',
-              key: LogicalKeyboardKey.space,
-              videoReady: true,
-              blockAttempt: false,
-              surfaceKey: const ValueKey('intro-video-skip'),
-            ),
-            (
-              name: 'attempt journal pending',
-              key: LogicalKeyboardKey.escape,
-              videoReady: false,
-              blockAttempt: true,
-              surfaceKey: const ValueKey('intro-skip'),
-            ),
-          ];
-
-      for (final entry in cases) {
-        TigerStageVideo.videoReady = entry.videoReady;
-        final repository = _MemoryJourneyRepository(_gateState());
-        final attemptBlocker = entry.blockAttempt ? Completer<void>() : null;
-        repository.nextSaveBlocker = attemptBlocker;
-        final coordinator = _coordinator(repository: repository);
-
-        await _pumpEntry(
-          tester,
-          IntroGateScreen(
-            deferVideoLeaseForTesting: entry.videoReady,
-            firstRunCoordinator: coordinator,
-          ),
-          locale: const Locale('en'),
-          viewport: (size: const Size(390, 844), textScale: 1.3),
-          disableAnimations: false,
-        );
-        await _pumpUntilFound(tester, find.byKey(entry.surfaceKey));
-
-        expect(
-          tester.binding.focusManager.primaryFocus?.debugLabel,
-          'intro-gate-skip-surface',
-          reason: entry.name,
-        );
-        await tester.sendKeyEvent(entry.key);
-        await tester.pump();
-
-        if (attemptBlocker != null && !attemptBlocker.isCompleted) {
-          attemptBlocker.complete();
-        }
-        await _pumpUntilFound(tester, find.byType(AppShell));
-
-        expect(find.byType(AppShell), findsOneWidget, reason: entry.name);
-        expect(repository.state!.phase, OnboardingPhase.complete);
-        expect(repository.state!.gateIntroConsumed, isTrue);
-        expect(tester.takeException(), isNull, reason: entry.name);
-        await _disposeEntry(tester);
-      }
-      TigerStageVideo.videoReady = false;
-    },
-  );
-
-  testWidgets('legacy introSeen write failure still opens AppShell', (
-    tester,
-  ) async {
-    final repository = _MemoryJourneyRepository(_gateState());
-    final coordinator = _coordinator(repository: repository);
-    await _pumpEntry(
-      tester,
-      IntroGateScreen(
-        firstRunCoordinator: coordinator,
-        persistIntroSeenForTesting: () =>
-            Future<void>.error(StateError('simulated preference failure')),
-      ),
-      locale: const Locale('en'),
-      viewport: (size: const Size(390, 844), textScale: 1.3),
-      disableAnimations: false,
-    );
-    await _pumpUntilFound(tester, find.byKey(const ValueKey('intro-skip')));
-
-    await _tapPointerOwned(tester, find.byKey(const ValueKey('intro-skip')));
-    await _pumpUntilFound(tester, find.byType(AppShell));
-
-    expect(find.byType(AppShell), findsOneWidget);
-    expect(repository.state!.phase, OnboardingPhase.complete);
-    expect(tester.takeException(), isNull);
-    await _disposeEntry(tester);
-  });
-
-  testWidgets('failed attempted journal skips unjournaled gate media', (
-    tester,
-  ) async {
-    final repository = _MemoryJourneyRepository(_gateState())
-      ..failNextSave = true;
-    final coordinator = _coordinator(repository: repository);
-    await _pumpEntry(
-      tester,
-      IntroGateScreen(firstRunCoordinator: coordinator),
-      locale: const Locale('en'),
-      viewport: (size: const Size(390, 844), textScale: 1.3),
-      disableAnimations: false,
-    );
-
-    await _pumpUntilFound(tester, find.byType(AppShell));
-
-    expect(find.byType(AppShell), findsOneWidget);
-    expect(repository.state!.phase, OnboardingPhase.complete);
-    expect(repository.state!.gateIntroConsumed, isTrue);
-    expect(tester.takeException(), isNull);
-    await _disposeEntry(tester);
-  });
-
   testWidgets(
     'required character cards expose tap semantics and confirmation',
     (tester) async {
@@ -807,142 +587,6 @@ void main() {
       semantics.dispose();
     },
   );
-
-  testWidgets('reduce-motion gate automatically consumes and opens AppShell', (
-    tester,
-  ) async {
-    final repository = _MemoryJourneyRepository(_gateState());
-    final coordinator = _coordinator(repository: repository);
-    await _pumpEntry(
-      tester,
-      IntroGateScreen(firstRunCoordinator: coordinator),
-      locale: const Locale('en'),
-      viewport: (size: const Size(390, 844), textScale: 1.3),
-    );
-
-    await _pumpUntilFound(tester, find.byType(AppShell));
-    expect(find.byType(AppShell), findsOneWidget);
-    expect(repository.state!.phase, OnboardingPhase.complete);
-    expect(repository.state!.gateIntroConsumed, isTrue);
-    expect(tester.takeException(), isNull);
-    await _disposeEntry(tester);
-  });
-
-  testWidgets(
-    'runtime reduce-motion change immediately stops video and consumes gate',
-    (tester) async {
-      final disableAnimations = ValueNotifier<bool>(false);
-      addTearDown(disableAnimations.dispose);
-      addTearDown(() => TigerStageVideo.videoReady = false);
-      TigerStageVideo.videoReady = true;
-      final repository = _MemoryJourneyRepository(_gateState());
-      final coordinator = _coordinator(repository: repository);
-
-      await _pumpEntry(
-        tester,
-        IntroGateScreen(
-          deferVideoLeaseForTesting: true,
-          firstRunCoordinator: coordinator,
-        ),
-        locale: const Locale('en'),
-        viewport: (size: const Size(390, 844), textScale: 1.3),
-        disableAnimations: false,
-        disableAnimationsListenable: disableAnimations,
-      );
-      await _pumpUntilFound(
-        tester,
-        find.byKey(const ValueKey('intro-video-skip')),
-      );
-      expect(find.byKey(const ValueKey('intro-video-skip')), findsOneWidget);
-
-      final consumeBlocker = Completer<void>();
-      repository.nextSaveBlocker = consumeBlocker;
-      disableAnimations.value = true;
-      await tester.pump();
-
-      expect(find.byKey(const ValueKey('intro-video-skip')), findsNothing);
-      expect(find.byKey(const ValueKey('intro-skip')), findsOneWidget);
-      expect(find.byType(AppShell), findsNothing);
-
-      consumeBlocker.complete();
-      await _pumpUntilFound(tester, find.byType(AppShell));
-
-      expect(find.byType(AppShell), findsOneWidget);
-      expect(repository.state?.phase, OnboardingPhase.complete);
-      expect(repository.state?.gateIntroConsumed, isTrue);
-      expect(tester.takeException(), isNull);
-      await _disposeEntry(tester);
-    },
-  );
-
-  testWidgets('video intro exposes the same localized executable skip action', (
-    tester,
-  ) async {
-    final semantics = tester.ensureSemantics();
-    final t = lookupAppL10n(const Locale('de'));
-    TigerStageVideo.videoReady = true;
-    final repository = _MemoryJourneyRepository(_gateState());
-    final coordinator = _coordinator(repository: repository);
-    await _pumpEntry(
-      tester,
-      IntroGateScreen(
-        deferVideoLeaseForTesting: true,
-        firstRunCoordinator: coordinator,
-      ),
-      locale: const Locale('de'),
-      viewport: (size: const Size(390, 844), textScale: 1.3),
-      disableAnimations: false,
-    );
-
-    final skip = find.byKey(const ValueKey('intro-video-skip'));
-    final data = tester.getSemantics(skip).getSemanticsData();
-    expect(data.label, t.introSkipHint);
-    _expectAction(tester, skip, minHeight: 48);
-    _expectPointerOwned(tester, skip);
-
-    await _tapPointerOwned(tester, skip);
-    await _pumpUntilFound(tester, find.byType(AppShell));
-    expect(find.byType(AppShell), findsOneWidget);
-    expect(repository.state!.phase, OnboardingPhase.complete);
-    expect(repository.state!.gateIntroConsumed, isTrue);
-    expect(tester.takeException(), isNull);
-    TigerStageVideo.videoReady = false;
-    await _disposeEntry(tester);
-    semantics.dispose();
-  });
-
-  testWidgets('Pad portrait and landscape retain the authored gate video', (
-    tester,
-  ) async {
-    addTearDown(() => TigerStageVideo.videoReady = false);
-    TigerStageVideo.videoReady = true;
-    for (final size in const [Size(720, 1152), Size(1152, 720)]) {
-      final repository = _MemoryJourneyRepository(_gateState());
-      await _pumpEntry(
-        tester,
-        IntroGateScreen(
-          deferVideoLeaseForTesting: true,
-          firstRunCoordinator: _coordinator(repository: repository),
-        ),
-        locale: const Locale('de'),
-        viewport: (size: size, textScale: 1),
-        disableAnimations: false,
-      );
-      await _pumpUntilFound(
-        tester,
-        find.byKey(const ValueKey('intro-video-skip')),
-      );
-      expect(find.byKey(const ValueKey('intro-skip')), findsNothing);
-      await _tapPointerOwned(
-        tester,
-        find.byKey(const ValueKey('intro-video-skip')),
-      );
-      await _pumpUntilFound(tester, find.byType(AppShell));
-      expect(repository.state?.gateIntroConsumed, isTrue);
-      expect(tester.takeException(), isNull);
-      await _disposeEntry(tester);
-    }
-  });
 
   testWidgets('preview advances without an animated intermediate state', (
     tester,
@@ -1065,7 +709,6 @@ Future<void> _pumpEntry(
   required Locale locale,
   required ({Size size, double textScale}) viewport,
   bool disableAnimations = true,
-  ValueListenable<bool>? disableAnimationsListenable,
 }) async {
   tester.view.physicalSize = viewport.size;
   tester.view.devicePixelRatio = 1;
@@ -1074,7 +717,6 @@ Future<void> _pumpEntry(
       locale: locale,
       viewport: viewport,
       disableAnimations: disableAnimations,
-      disableAnimationsListenable: disableAnimationsListenable,
       child: child,
     ),
   );
@@ -1089,7 +731,6 @@ Widget _host({
     textScale: 1,
   ),
   bool disableAnimations = true,
-  ValueListenable<bool>? disableAnimationsListenable,
 }) => MaterialApp(
   key: UniqueKey(),
   debugShowCheckedModeBanner: false,
@@ -1099,24 +740,14 @@ Widget _host({
   localizationsDelegates: AppL10n.localizationsDelegates,
   builder: (context, appChild) {
     final media = MediaQuery.of(context);
-    Widget withMediaQuery(bool animationsDisabled) => MediaQuery(
+    return MediaQuery(
       data: media.copyWith(
         padding: _safeInsets,
         viewPadding: _safeInsets,
         textScaler: TextScaler.linear(viewport.textScale),
-        disableAnimations: animationsDisabled,
+        disableAnimations: disableAnimations,
       ),
       child: SoriTypeScale(child: appChild!),
-    );
-
-    final listenable = disableAnimationsListenable;
-    if (listenable == null) {
-      return withMediaQuery(disableAnimations);
-    }
-    return ValueListenableBuilder<bool>(
-      valueListenable: listenable,
-      builder: (context, animationsDisabled, child) =>
-          withMediaQuery(animationsDisabled),
     );
   },
   home: child,
@@ -1159,32 +790,12 @@ OnboardingJourneyState _gateState() {
   );
 }
 
-class _MissingGateCompanionBundle extends CachingAssetBundle {
-  _MissingGateCompanionBundle({required this.failPortrait});
-  final bool failPortrait;
-  final attemptedCompanions = <String>[];
-
-  @override
-  Future<ByteData> load(String key) {
-    if (key == CanonicalCompanionArt.magpieStanding ||
-        key == CanonicalCompanionArt.magpiePortrait) {
-      attemptedCompanions.add(key);
-      if (key == CanonicalCompanionArt.magpieStanding || failPortrait) {
-        return Future.error(StateError('Missing test companion asset: $key'));
-      }
-    }
-    return rootBundle.load(key);
-  }
-}
-
 class _MemoryJourneyRepository implements OnboardingJourneyRepository {
   _MemoryJourneyRepository([this.state]);
 
   OnboardingJourneyState? state;
   bool failNextLoad = false;
-  bool failNextSave = false;
   Completer<void>? nextLoadBlocker;
-  Completer<void>? nextSaveBlocker;
 
   @override
   Future<void> clear() async {
@@ -1210,15 +821,6 @@ class _MemoryJourneyRepository implements OnboardingJourneyRepository {
     OnboardingJourneyState state, {
     void Function()? assertCurrentWrite,
   }) async {
-    final blocker = nextSaveBlocker;
-    nextSaveBlocker = null;
-    if (blocker != null) {
-      await blocker.future;
-    }
-    if (failNextSave) {
-      failNextSave = false;
-      throw StateError('simulated journey write failure');
-    }
     assertCurrentWrite?.call();
     this.state = state;
   }

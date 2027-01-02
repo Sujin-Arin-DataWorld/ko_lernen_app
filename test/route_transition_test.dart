@@ -103,7 +103,7 @@ void main() {
     test(
       'SoriTransitions.fadeScale is confined to first-run files',
       () {
-        // consent/intro_gate/splash/onboarding_v2_journey는 firstRun 래퍼
+        // consent/splash/onboarding_v2_journey는 firstRun 래퍼
         // (transitions.dart:58-73)를 쓰므로 여기 안 잡힌다.
         // onboarding_level_screen.dart·onboarding_start_screen.dart는
         // assets_unused/retired_code/로 격리되어 lib에서 사라졌으므로

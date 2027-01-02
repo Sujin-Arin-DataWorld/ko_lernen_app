@@ -194,13 +194,12 @@ refactor-safely,review-changes}`, `.gitignore`에 `.code-review-graph/`(그래�
 
 ### 진입점
 - `lib/main.dart` — 라우트 테이블, Firebase/Ad 초기화, 팔레트 서비스. **`initialRoute: '/splash'`** — 스플래시 → 인트로/온보딩/홈 분기. **Analytics/Crashlytics는 opt-in** (2026-06-12): Manifest/Info.plist `*_collection_enabled=false` + `PrivacyConsentService.applyStored()`가 저장된 동의를 SDK에 적용
-- `lib/screens/intro_gate_screen.dart` — 솟을대문 시네마틱 인트로 (Phase 1)
 - `lib/motion/transitions.dart` — 공유 화면 전환 (`SoriTransitions.fadeScale`)
 
 ### 라우트
 | 경로 | 화면 |
 |---|---|
-| `/intro` | IntroGateScreen (솟을대문 시네마틱 인트로 — **앱 진입점**) |
+| `/intro` | OnboardingV2JourneyScreen (옛 대문 인트로는 2027-01-02 퇴역. 문 여는 장면은 `lib/features/hanok_ruin/hanok_ruin_gate.dart`) |
 | `/` | **AppShell** (BottomNav 4탭 셸 — 홈/배우기/연습/단어장. 2026-06-05 IA 재설계) |
 | `/onboarding` | OnboardingLevelScreen (첫 실행 레벨 선택) |
 | `/vocab` | **VocabPacksScreen** (단어팩 그리드 — v2.0) |
@@ -330,7 +329,6 @@ refactor-safely,review-changes}`, `.gitignore`에 `.code-review-graph/`(그래�
 - `assets/icons/icon-192.png` — pubspec 등록된 192 buffer
 - `assets/illustrations/hanok/` — 한옥 공간 자산 (모두 사용 중):
   - `madang(light).png` / `madang(dark).png` — 홈 배경 (낮/밤)
-  - `gate_door_left.png` / `gate_door_right.png` / `gate_frame.png` — IntroGateScreen GateArt 합성
   - `gate.png` — 한옥 솟을대문 단일 일러스트 (홈페이지 final-cta 배경, 앱은 미래 사용)
   - `welcome-hero.png` — 호랑이+어깨 까치+단청 점 통합 일러스트 (앱 미래 사용, 홈페이지 mascot-strip는 docs/assets/ 사본 사용)
   - `porch.png` — Chosung/Wordle 80px banner
