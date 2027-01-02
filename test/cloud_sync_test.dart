@@ -1576,7 +1576,7 @@ void main() {
     'restored app current streak raises an omitted or lower best streak',
     () async {
       await _initializeStorage({
-        'kl_last_open_date': '2026-07-20',
+        'kl_last_open_date': '2026-07-10',
         'kl_streak_days': 2,
         'kl_best_streak': 3,
       });

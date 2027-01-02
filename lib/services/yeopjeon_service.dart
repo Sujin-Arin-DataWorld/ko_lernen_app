@@ -51,6 +51,12 @@ final class YeopjeonTransactionResult {
           status == YeopjeonTransactionStatus.built);
 }
 
+/// Two devices earned or spent coins separately, so neither wallet contains
+/// the other one's history.
+final class YeopjeonWalletConflict extends StateError {
+  YeopjeonWalletConflict() : super('Conflicting Yeopjeon wallet histories.');
+}
+
 /// All ledger mutations run in Storage's reset-aware queue. No UI callback,
 /// animation, or receipt ID has authority to mint money or build a stage.
 abstract final class YeopjeonService {
@@ -96,7 +102,7 @@ abstract final class YeopjeonService {
           return;
         }
         if (!remote.dominates(local) && !local.isPristineZero) {
-          throw StateError('Conflicting Yeopjeon wallet histories.');
+          throw YeopjeonWalletConflict();
         }
         if (local.isPristineZero) {
           restored = remote.copyWith(
@@ -132,7 +138,7 @@ abstract final class YeopjeonService {
     if (!local.dominates(remote) &&
         !remote.dominates(local) &&
         !local.isPristineZero) {
-      throw StateError('Conflicting Yeopjeon wallet histories.');
+      throw YeopjeonWalletConflict();
     }
   }
 

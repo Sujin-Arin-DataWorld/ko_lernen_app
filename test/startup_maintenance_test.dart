@@ -9,6 +9,7 @@ import 'package:ko_lernen_app/main.dart'
     show
         finishPostMigrationStartup,
         runPostMigrationStudyLogMaintenance,
+        runResumeMaintenance,
         runStartupMigrationBeforeCloudServices;
 import 'package:ko_lernen_app/l10n/generated/app_localizations.dart';
 import 'package:ko_lernen_app/services/data_migration_service.dart';
@@ -196,4 +197,34 @@ void main() {
       expect(tester.takeException(), isNull);
     },
   );
+
+  // Keep this last: it opens the process-wide SplashGate.
+  test('a resume counts the day and repairs a start without account', () async {
+    await Storage.init();
+    final events = <String>[];
+    Future<void> resume({required bool hasUser}) => runResumeMaintenance(
+      hasUser: () => hasUser,
+      startCloudServices: () async => events.add('cloud'),
+      backup: () async => events.add('backup'),
+    );
+
+    await finishPostMigrationStartup(
+      writable,
+      applyAudioContext: () async {},
+      initializeManagedMedia: () async {},
+      recoverCrop: () async {},
+      recoverPicker: () async {},
+      hasCloudBackupUid: () => false,
+    );
+    final now = DateTime.now();
+    await Storage.setLastOpenDate(
+      Storage.todayIsoFor(DateTime(now.year, now.month, now.day - 1)),
+    );
+    await Storage.setStreakDays(4);
+
+    await resume(hasUser: false);
+    await resume(hasUser: true);
+    expect(events, ['cloud', 'backup']);
+    expect(Storage.streakDays, 5);
+  });
 }

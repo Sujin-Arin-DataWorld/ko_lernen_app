@@ -228,6 +228,11 @@ class _BookCaptureScreenState extends State<BookCaptureScreen> {
       if (recoveredSource == null) {
         return;
       }
+      if (!mounted) {
+        // Keep the recovery record; the next visit offers the photo again.
+        sourceLease = null;
+        return;
+      }
       setState(() => _busy = true);
       if (draft.phase == RecoveredBookPhase.cropped) {
         croppedLease = sourceLease;

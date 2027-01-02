@@ -25,6 +25,7 @@ import 'account_switch_resolution.dart';
 import '../course_mastery_service.dart';
 import '../local_data_lifetime.dart';
 import 'account_transition_journal.dart';
+import 'cloud_backup_merge.dart';
 import 'cloud_read_result.dart';
 import 'cloud_write_session.dart';
 import 'reconciliation_errors.dart';
@@ -632,14 +633,19 @@ class AccountReconciliationMerger {
     final left = _appStreak(local);
     final right = _appStreak(remote);
     final latest = left.date.compareTo(right.date) >= 0 ? left : right;
-    final current = left.date == right.date
-        ? (left.streak >= right.streak ? left.streak : right.streak)
-        : latest.streak;
+    final other = identical(latest, left) ? right : left;
+    final current = CloudBackupMerge.streakForLatest(
+      latestDate: latest.date,
+      latestStreak: latest.streak,
+      otherDate: other.date,
+      otherStreak: other.streak,
+    );
     final best = [
       left.best,
       right.best,
       left.streak,
       right.streak,
+      current,
     ].reduce((a, b) => a >= b ? a : b);
     Map<String, Object?> remaining(Map value) => {
       for (final entry in value.entries)

@@ -8,6 +8,7 @@ import 'package:flutter/foundation.dart' show visibleForTesting;
 import '../models/learner_level.dart';
 import '../features/content_learning/content_learning_service.dart';
 import '../features/content_learning/content_learning_state.dart';
+import 'account/cloud_backup_merge.dart';
 import 'account/cloud_read_result.dart';
 import 'account/cloud_restore_result.dart';
 import 'account/cloud_write_session.dart';
@@ -17,6 +18,7 @@ import 'auth_service.dart';
 import 'bookshelf_service.dart';
 import 'cloud_sync_service.dart';
 import 'course_progress_service.dart';
+import 'custom_pack_service.dart';
 import 'firestore_progress_service.dart';
 import 'diagnostics_service.dart';
 import 'ildu_world_state_service.dart';
@@ -252,6 +254,7 @@ class CloudSync {
     }
     DocumentReference<Map<String, dynamic>>? ref;
     Map<String, dynamic>? payload;
+    var seenPacks = const <String, Set<String>>{};
     return backupWithSession(
       sessions: cloudWriteSessionController,
       uid: uid,
@@ -262,13 +265,38 @@ class CloudSync {
           ..['sync_revision'] = FieldValue.increment(1)
           ..['reconciliation_operation_id'] = FieldValue.delete()
           ..['reconciliation_payload_hash'] = FieldValue.delete();
+        seenPacks = await _recordSeenPacks(payload!['custom_packs_json']);
       },
+      // Read and write in one transaction: another device may have saved since
+      // this one last restored, and its words must not be overwritten.
       write: () => withNetTimeout(
-        ref!.set(payload!, SetOptions(merge: true)),
+        _db.runTransaction((transaction) async {
+          final snapshot = await transaction.get(ref!);
+          localLifetime.assertCurrent();
+          if (AuthService.cloudBackupUid != uid) {
+            throw const StaleLocalDataLifetimeException();
+          }
+          transaction.set(
+            ref!,
+            CloudBackupMerge.payload(
+              payload!,
+              snapshot.data(),
+              seenPacks: seenPacks,
+            ),
+            SetOptions(merge: true),
+          );
+        }),
         scope: 'cloud_sync.backup_write',
       ),
       localDataLifetime: localLifetime,
     );
+  }
+
+  static Future<Map<String, Set<String>>> _recordSeenPacks(Object? raw) async {
+    // No stored collection means a fresh install: nothing was deleted here.
+    if (raw is! String || raw.isEmpty) return const {};
+    await Storage.addCustomPacksSeen(CloudBackupMerge.packIdentities(raw));
+    return Storage.customPacksSeen;
   }
 
   @visibleForTesting
@@ -546,7 +574,9 @@ class CloudSync {
         throw const FormatException('Invalid Yeopjeon wallet backup.');
       }
       YeopjeonWallet.decode(rawWallet);
-      await YeopjeonService.assertRestoreCompatible(rawWallet);
+      if (reconciliationFields) {
+        await YeopjeonService.assertRestoreCompatible(rawWallet);
+      }
     }
     await PackCompletionStorage.retire(beforeRetire: beforeWrite);
     PackCompletionStorage.assertSnapshotReady();
@@ -667,22 +697,26 @@ class CloudSync {
       }
     } else if (cloudLastOpen != null && cloudCurrentStreak != null) {
       final localLastOpen = _validIsoDate(Storage.lastOpenDate);
-      if (localLastOpen == null ||
-          cloudLastOpen.date.isAfter(localLastOpen.date)) {
+      final cloudIsLatest =
+          localLastOpen == null ||
+          cloudLastOpen.date.isAfter(localLastOpen.date);
+      final localStreak = Storage.streakDays;
+      final streak = CloudBackupMerge.streakForLatest(
+        latestDate: cloudIsLatest ? cloudLastOpen.source : localLastOpen.source,
+        latestStreak: cloudIsLatest ? cloudCurrentStreak : localStreak,
+        otherDate: cloudIsLatest
+            ? (localLastOpen?.source ?? '')
+            : cloudLastOpen.source,
+        otherStreak: cloudIsLatest ? localStreak : cloudCurrentStreak,
+      );
+      if (cloudIsLatest) {
         await _guardedWrite(
           beforeWrite,
           () => Storage.setLastOpenDate(cloudLastOpen.source),
         );
-        await _guardedWrite(
-          beforeWrite,
-          () => Storage.setStreakDays(cloudCurrentStreak),
-        );
-      } else if (cloudLastOpen.source == localLastOpen.source &&
-          cloudCurrentStreak > Storage.streakDays) {
-        await _guardedWrite(
-          beforeWrite,
-          () => Storage.setStreakDays(cloudCurrentStreak),
-        );
+      }
+      if (streak != localStreak) {
+        await _guardedWrite(beforeWrite, () => Storage.setStreakDays(streak));
       }
       if (Storage.streakDays > Storage.bestStreak) {
         await _guardedWrite(
@@ -755,13 +789,23 @@ class CloudSync {
       );
     }
 
-    // ── SRS-Deck & strukturierte Listen: nur lokal LEER ersetzen ──
+    // ── SRS-Deck & Wort-Packs: je Karte/Wort zusammenführen ──
     final srsJson = _structuredJson(
       data['srs_json'],
       hasExpectedShape: (decoded) => decoded is Map,
     );
-    if (srsJson != null && Storage.srsRawJson.isEmpty) {
-      await _guardedWrite(beforeWrite, () => Storage.setSrsRawJson(srsJson));
+    if (srsJson != null) {
+      final local = Storage.srsRawJson;
+      if (local.isEmpty) {
+        await _guardedWrite(beforeWrite, () => Storage.setSrsRawJson(srsJson));
+      } else if (CloudBackupMerge.srs(local, srsJson) != local) {
+        await _guardedWrite(
+          beforeWrite,
+          () => Storage.mergeSrsRawJson(
+            (current) => CloudBackupMerge.srs(current, srsJson),
+          ),
+        );
+      }
     }
     final customPacksJson = _portableRestoreJson(
       data['custom_packs_json'],
@@ -771,6 +815,12 @@ class CloudSync {
       await _guardedWrite(
         beforeWrite,
         () => Storage.setCustomPacksRawJson(customPacksJson),
+      );
+      await _recordSeenPacks(customPacksJson);
+    } else if (customPacksJson != null && !reconciliationFields) {
+      await CustomPackService.mergeFromCloud(
+        customPacksJson,
+        beforeWrite: beforeWrite,
       );
     }
     final bookshelfJson = _portableRestoreJson(
@@ -959,13 +1009,25 @@ class CloudSync {
       }
     }
     if (rawWallet is String) {
-      await _guardedWrite(
-        beforeWrite,
-        () => YeopjeonService.restoreFromCloudJson(
-          rawWallet,
-          beforeWrite: beforeWrite,
-        ),
-      );
+      try {
+        await _guardedWrite(
+          beforeWrite,
+          () => YeopjeonService.restoreFromCloudJson(
+            rawWallet,
+            beforeWrite: beforeWrite,
+          ),
+        );
+      } on YeopjeonWalletConflict catch (error, stackTrace) {
+        if (reconciliationFields) rethrow;
+        // Both wallets stay as they are: this device keeps its own, and the
+        // backup leaves the cloud one alone. Stopping here instead would end
+        // all syncing for a learner who uses two devices.
+        await DiagnosticsService.reportSwallowed(
+          'cloud_sync.wallet_conflict',
+          error,
+          stackTrace,
+        );
+      }
     } else if (data.containsKey('course_mastery_json')) {
       await _guardedWrite(
         beforeWrite,

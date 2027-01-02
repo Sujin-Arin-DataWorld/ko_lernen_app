@@ -1036,10 +1036,10 @@ class ManagedMediaStore {
         return true;
       }
       if (await directory.exists()) {
-        return _isSafeManagedDirectory(directory);
+        return await _isSafeManagedDirectory(directory);
       }
       await directory.create();
-      return _isSafeManagedDirectory(directory);
+      return await _isSafeManagedDirectory(directory);
     } on FileSystemException {
       return false;
     }
