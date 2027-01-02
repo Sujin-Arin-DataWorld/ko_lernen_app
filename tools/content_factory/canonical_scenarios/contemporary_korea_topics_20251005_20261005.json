@@ -171,12 +171,17 @@
       "status": "canonical",
       "windowBasis": "effective_date",
       "eventDates": ["2026-01-01"],
-      "reviewAfter": "2027-01-01",
+      "reviewAfter": "2028-01-01",
       "stableFacts": [
-        "2026년 적용 최저임금은 시간당 10,320원이다."
+        "2027년 적용 최저임금은 시간당 10,700원이다. 2026년에는 10,320원이었다."
       ],
       "volatileFacts": ["가격·원가·매출은 특정 가게의 실제값처럼 만들어 내지 않고 가상의 장면 수치로만 사용한다."],
       "sources": [
+        {
+          "publisher": "고용노동부",
+          "date": "2026-08-05",
+          "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=19744"
+        },
         {
           "publisher": "최저임금위원회",
           "date": "2025-11-07",

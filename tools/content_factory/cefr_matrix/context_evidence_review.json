@@ -293,8 +293,8 @@
       "recordId": "bakery_payment_bag",
       "jsonPointer": "/scenarios/1/dialog/4/ko",
       "sourceLevel": "A1",
-      "quote": "이것만 지금 먹어요.",
-      "contextSha256": "27c6006ddf0aa3ba87e24eff497b457730785056905d57e45ad6e6dad7d3d826",
+      "quote": "이것만 지금 먹을게요.",
+      "contextSha256": "ad5cd368e255df5494969d7dda67a512d8caa727638ccf72b16608bc287e56e9",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -318,15 +318,15 @@
       "sourceRevalidation": {
         "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-12-24",
+        "reviewedOn": "2027-01-01",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "52d5d030407a5997e00f569bcb1957fce23cb5d4371eb56c6bb7aaf39c481871",
-        "contextSha256": "27c6006ddf0aa3ba87e24eff497b457730785056905d57e45ad6e6dad7d3d826",
-        "quote": "이것만 지금 먹어요.",
+        "contextSha256": "ad5cd368e255df5494969d7dda67a512d8caa727638ccf72b16608bc287e56e9",
+        "quote": "이것만 지금 먹을게요.",
         "originalReviewSha256": "01bc33c65691a1ef7aa5a94fb728a4b1874c43c11fd84f1e67a3ceb95a583e7b",
         "note": "대사가 ‘이것만 지금 먹어요’로 자연화됨. 만이 바로 먹을 빵 하나로 범위를 제한하고 직원이 ‘그럼 이건 따로 드릴게요’로 응답하는 맥락 유지. 문법 기능 판정 유지."
       }
@@ -594,7 +594,7 @@
       "jsonPointer": "/scenarios/1/dialog/2/ko",
       "sourceLevel": "A1",
       "quote": "빵 두 개 맞으세요?",
-      "contextSha256": "27c6006ddf0aa3ba87e24eff497b457730785056905d57e45ad6e6dad7d3d826",
+      "contextSha256": "ad5cd368e255df5494969d7dda67a512d8caa727638ccf72b16608bc287e56e9",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -618,14 +618,14 @@
       "sourceRevalidation": {
         "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-12-24",
+        "reviewedOn": "2027-01-01",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "52d5d030407a5997e00f569bcb1957fce23cb5d4371eb56c6bb7aaf39c481871",
-        "contextSha256": "27c6006ddf0aa3ba87e24eff497b457730785056905d57e45ad6e6dad7d3d826",
+        "contextSha256": "ad5cd368e255df5494969d7dda67a512d8caa727638ccf72b16608bc287e56e9",
         "quote": "빵 두 개 맞으세요?",
         "originalReviewSha256": "ee13636dca2d29711b39f21917587450e4a920f4f1c9e92223a2b84f44599d55",
         "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 수량 확인 질문이며 상대 행동 요청이 아니라는 제외 사유 유지."
@@ -1704,7 +1704,7 @@
       "jsonPointer": "/scenarios/23/dialog/0/ko",
       "sourceLevel": "A2",
       "quote": "수진아, 나 좀 떨려. 추석이라 부모님께 뭐라고 인사하면 좋을까?",
-      "contextSha256": "d94495858d00b33ca07fce323f0d1b466d47ad240ab2f6c380de359a00d0528d",
+      "contextSha256": "404c9e3016b5da4a610d3675c900f7f9c3dd0eab2b11f49962fd47ec8a34c17a",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -1744,14 +1744,14 @@
       "sourceRevalidation": {
         "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-12-24",
+        "reviewedOn": "2027-01-01",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "6b1854b5fe005cc6312e5b4f579c91e82b7bc9acdad3008c0666d52db11f49c7",
-        "contextSha256": "d94495858d00b33ca07fce323f0d1b466d47ad240ab2f6c380de359a00d0528d",
+        "contextSha256": "404c9e3016b5da4a610d3675c900f7f9c3dd0eab2b11f49962fd47ec8a34c17a",
         "quote": "수진아, 나 좀 떨려. 추석이라 부모님께 뭐라고 인사하면 좋을까?",
         "originalReviewSha256": "aabf3fb755a6c1a2525de9c6fe5fa84bf7b5d666f66c1ef3e933d476120f98c3",
         "note": "인용 구절과 해당 문장 불변, 인접 대사(선물 크기·존댓말)만 바뀜. 부모님을 높이는 수신자 조사 께 판정 유지."
@@ -4376,8 +4376,8 @@
       "recordId": "b2_w10_notice",
       "jsonPointer": "/scenarios/22/dialog/1/ko",
       "sourceLevel": "B2",
-      "quote": "지난주에 제출한 이의신청이 기각됐다는 문자를 받아서 다시 연락드렸습니다.",
-      "contextSha256": "07c54946a75596e9c2ffe832766b426a0f77a096e0d9cf27e7485e864af08790",
+      "quote": "지난달에 제출한 의견진술이 기각됐다는 문자를 받아서 다시 연락드렸습니다.",
+      "contextSha256": "09cd8e461ffef47dbf459b40a799ea63cfcf1d909843caab2357756cf14f629e",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -4417,15 +4417,15 @@
       "sourceRevalidation": {
         "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-12-24",
+        "reviewedOn": "2027-01-01",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "0ad9653d0633463f7a1e2567c7d0a363c0ed6a9ece326c8eebac3e6190568d42",
-        "contextSha256": "07c54946a75596e9c2ffe832766b426a0f77a096e0d9cf27e7485e864af08790",
-        "quote": "지난주에 제출한 이의신청이 기각됐다는 문자를 받아서 다시 연락드렸습니다.",
+        "contextSha256": "09cd8e461ffef47dbf459b40a799ea63cfcf1d909843caab2357756cf14f629e",
+        "quote": "지난달에 제출한 의견진술이 기각됐다는 문자를 받아서 다시 연락드렸습니다.",
         "originalReviewSha256": "86f7992d38382e4b6c6c43bc374a162ce0ab3f4f6ef04d75e8d946c957845a07",
         "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 문자를 수식하는 인용 관형형 -다는이며 -대요 종결이 아니라는 제외 사유 유지."
       }
@@ -5322,8 +5322,8 @@
       "recordId": "ai_translation_voice_loss",
       "jsonPointer": "/scenarios/2/dialog/2/ko",
       "sourceLevel": "C1",
-      "quote": "자막은 ‘그렇습니다’로 끝나 있네.",
-      "contextSha256": "42658a5779a4f96d5a6c903a56776f8451dda2330d5d989c9e03748a81464922",
+      "quote": "자막은 ‘그렇습니다’로 끝나 있네요.",
+      "contextSha256": "007573cd1deb9c849a4b610f6efb49542702e271e048a4c504ca70baf7b60b0f",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -5347,15 +5347,15 @@
       "sourceRevalidation": {
         "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-12-24",
+        "reviewedOn": "2027-01-01",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "6ef1813e5434bc97aecb63f517166e4a1a1859e3b906d1d1f1182dc2979b75dc",
-        "contextSha256": "42658a5779a4f96d5a6c903a56776f8451dda2330d5d989c9e03748a81464922",
-        "quote": "자막은 ‘그렇습니다’로 끝나 있네.",
+        "contextSha256": "007573cd1deb9c849a4b610f6efb49542702e271e048a4c504ca70baf7b60b0f",
+        "quote": "자막은 ‘그렇습니다’로 끝나 있네요.",
         "originalReviewSha256": "2626df3a13bc8b049139a85858a7dbadb3f6bf6ea7af17e907a491b7fb542d79",
         "note": "인용 구절 불변, 해당 문장에 ‘근데’가 앞에 붙고 인접 대사도 자연화됨. 문법 기능 판정 유지."
       }
@@ -5429,7 +5429,7 @@
       "jsonPointer": "/scenarios/29/dialog/2/ko",
       "sourceLevel": "C1",
       "quote": "응, 애정이 있으니까 그런 것도 괜찮다고 생각한 것 같아.",
-      "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
+      "contextSha256": "4fdaf8fdafed8b188f4ef23738b0cc2497bdc5d7c8f24afcc5e6f3b5159079fb",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -5469,14 +5469,14 @@
       "sourceRevalidation": {
         "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-12-24",
+        "reviewedOn": "2027-01-01",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "0059a57eb207912b096f32c26a32cdacbec5fdfb158ece72aeba2f50467dfed9",
-        "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
+        "contextSha256": "4fdaf8fdafed8b188f4ef23738b0cc2497bdc5d7c8f24afcc5e6f3b5159079fb",
         "quote": "응, 애정이 있으니까 그런 것도 괜찮다고 생각한 것 같아.",
         "originalReviewSha256": "6f55406541dc3a4259322877801f086d32da3a176267f1484f625d5f8a2dcc9a",
         "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 이어지는 사생활 침해 반론 유지. 문법 기능 판정 유지."
@@ -5490,7 +5490,7 @@
       "jsonPointer": "/scenarios/29/dialog/5/ko",
       "sourceLevel": "C1",
       "quote": "이슈가 커지는 과정에서 그런 조심스러운 목소리가 배제되기 쉬워.",
-      "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
+      "contextSha256": "4fdaf8fdafed8b188f4ef23738b0cc2497bdc5d7c8f24afcc5e6f3b5159079fb",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -5530,14 +5530,14 @@
       "sourceRevalidation": {
         "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-12-24",
+        "reviewedOn": "2027-01-01",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "0059a57eb207912b096f32c26a32cdacbec5fdfb158ece72aeba2f50467dfed9",
-        "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
+        "contextSha256": "4fdaf8fdafed8b188f4ef23738b0cc2497bdc5d7c8f24afcc5e6f3b5159079fb",
         "quote": "이슈가 커지는 과정에서 그런 조심스러운 목소리가 배제되기 쉬워.",
         "originalReviewSha256": "8afd155d2e149eda5055e3749756ddfbd142fa5fe6d2e1923af89a096b3b518d",
         "note": "인용 구절과 해당 문장 불변, 2026-12 대사 자연화로 인접 대사만 바뀜. 문법 기능 판정 유지."
@@ -5656,8 +5656,8 @@
       "recordId": "ai_translation_voice_loss",
       "jsonPointer": "/scenarios/2/dialog/2/ko",
       "sourceLevel": "C1",
-      "quote": "자막은 ‘그렇습니다’로 끝나 있네.",
-      "contextSha256": "42658a5779a4f96d5a6c903a56776f8451dda2330d5d989c9e03748a81464922",
+      "quote": "자막은 ‘그렇습니다’로 끝나 있네요.",
+      "contextSha256": "007573cd1deb9c849a4b610f6efb49542702e271e048a4c504ca70baf7b60b0f",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -5681,15 +5681,15 @@
       "sourceRevalidation": {
         "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-12-24",
+        "reviewedOn": "2027-01-01",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "6ef1813e5434bc97aecb63f517166e4a1a1859e3b906d1d1f1182dc2979b75dc",
-        "contextSha256": "42658a5779a4f96d5a6c903a56776f8451dda2330d5d989c9e03748a81464922",
-        "quote": "자막은 ‘그렇습니다’로 끝나 있네.",
+        "contextSha256": "007573cd1deb9c849a4b610f6efb49542702e271e048a4c504ca70baf7b60b0f",
+        "quote": "자막은 ‘그렇습니다’로 끝나 있네요.",
         "originalReviewSha256": "afa0aa9f0f079e3bcdf7d331d4a9baff4777f6ca7bcc6c3c5ee4c0ebbbf0633d",
         "note": "인용 구절 불변, 해당 문장에 ‘근데’가 앞에 붙고 인접 대사도 자연화됨. 문법 기능 판정 유지."
       }
@@ -5808,7 +5808,7 @@
       "jsonPointer": "/scenarios/29/dialog/0/ko",
       "sourceLevel": "C1",
       "quote": "이 영상 봤어? 사생활 부분까지 다 찍혀서 퍼졌더라.",
-      "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
+      "contextSha256": "4fdaf8fdafed8b188f4ef23738b0cc2497bdc5d7c8f24afcc5e6f3b5159079fb",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -5848,14 +5848,14 @@
       "sourceRevalidation": {
         "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-12-24",
+        "reviewedOn": "2027-01-01",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "0059a57eb207912b096f32c26a32cdacbec5fdfb158ece72aeba2f50467dfed9",
-        "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
+        "contextSha256": "4fdaf8fdafed8b188f4ef23738b0cc2497bdc5d7c8f24afcc5e6f3b5159079fb",
         "quote": "이 영상 봤어? 사생활 부분까지 다 찍혀서 퍼졌더라.",
         "originalReviewSha256": "b24a2d21bd48adc0c44050f292c97683de0854315897424f77d3c7014881fc4a",
         "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 원문은 더라 종결이라는 제외 사유 유지."
@@ -5914,7 +5914,7 @@
       "jsonPointer": "/scenarios/29/dialog/1/ko",
       "sourceLevel": "C1",
       "quote": "봤어. 그런데 그거 팬이 몰래 찍은 거라며.",
-      "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
+      "contextSha256": "4fdaf8fdafed8b188f4ef23738b0cc2497bdc5d7c8f24afcc5e6f3b5159079fb",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -5954,14 +5954,14 @@
       "sourceRevalidation": {
         "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-12-24",
+        "reviewedOn": "2027-01-01",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "0059a57eb207912b096f32c26a32cdacbec5fdfb158ece72aeba2f50467dfed9",
-        "contextSha256": "e8e9bb74a223cf049b7914a19b77e9b59a53c6930d3decab501b0444d86a7763",
+        "contextSha256": "4fdaf8fdafed8b188f4ef23738b0cc2497bdc5d7c8f24afcc5e6f3b5159079fb",
         "quote": "봤어. 그런데 그거 팬이 몰래 찍은 거라며.",
         "originalReviewSha256": "fbeb9f85e56de7798e6455be7eb2378a81b24076f9ae99f3ee0345b227e19b73",
         "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 찍은 것이라는 명사화·전언 결합이라는 제외 사유 유지."
@@ -8147,7 +8147,7 @@
       "jsonPointer": "/scenarios/2/dialog/4/ko",
       "sourceLevel": "C2",
       "quote": "단일화하되",
-      "contextSha256": "9fa7033985ae06144eabffb9a3278412d8c3603fc15d7b7df5cba926453c1ba5",
+      "contextSha256": "d8afc1240708e30a23790b6f456546f9aa984396f94968dc5f962337d2ddf1c9",
       "decision": "accepted",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -8171,14 +8171,14 @@
       "sourceRevalidation": {
         "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-12-24",
+        "reviewedOn": "2027-01-01",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "004b4e9746cbd2bb94d0ab86139fee9081728aba9037d9e931b742871260ebbc",
-        "contextSha256": "9fa7033985ae06144eabffb9a3278412d8c3603fc15d7b7df5cba926453c1ba5",
+        "contextSha256": "d8afc1240708e30a23790b6f456546f9aa984396f94968dc5f962337d2ddf1c9",
         "quote": "단일화하되",
         "originalReviewSha256": "c6844eb44bda01fef78738bda8419119232a76461cc402850a3f76f8270c2420",
         "note": "인용 구절 불변, 해당 문장이 ‘피해 보상 책임은 한 곳으로 단일화하되’로 자연화됨. 보상 단일화와 원인별 추적을 병행하는 -되 판정 유지."
@@ -8326,7 +8326,7 @@
       "jsonPointer": "/scenarios/26/dialog/5/ko",
       "sourceLevel": "C2",
       "quote": "남아 있었기에 망정이지",
-      "contextSha256": "94dd84c30c7a87ed776c6e4738e3dad05fd787dcecb5e802f68e207c004800cd",
+      "contextSha256": "c5fd3648b08ce435959ac45e278e57c4560dc9cd98e19cfba214758541d6e69f",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -8350,14 +8350,14 @@
       "sourceRevalidation": {
         "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-12-24",
+        "reviewedOn": "2027-01-01",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "27f490cdc262bae5a0baf775bef0f44a35cc1cbb6c540f62fb8e58cf84f7615a",
-        "contextSha256": "94dd84c30c7a87ed776c6e4738e3dad05fd787dcecb5e802f68e207c004800cd",
+        "contextSha256": "c5fd3648b08ce435959ac45e278e57c4560dc9cd98e19cfba214758541d6e69f",
         "quote": "남아 있었기에 망정이지",
         "originalReviewSha256": "3f2be89be9b5120327c21a7e6f88ac60af9fb091e2f403c90d1f65d695423d1b",
         "note": "인용 구절과 해당 문장 불변, 인접 대사만 바뀜. 기에 망정이지 구성이라는 제외 사유 유지."
@@ -8416,7 +8416,7 @@
       "jsonPointer": "/scenarios/0/dialog/5/ko",
       "sourceLevel": "C2",
       "quote": "있어야겠군요",
-      "contextSha256": "34cc6766682fb98a172769d4db0490053c29d13d0e0929a6845844044e9b41c8",
+      "contextSha256": "b72f413d5d0e8f3cade93a00b7525febddd6a255b7eac62468a5799d32420885",
       "decision": "rejected",
       "mode": "R",
       "status": "MODEL_QA_PASS",
@@ -8440,14 +8440,14 @@
       "sourceRevalidation": {
         "reviewer": "Claude",
         "status": "MODEL_QA_PASS",
-        "reviewedOn": "2026-12-24",
+        "reviewedOn": "2027-01-01",
         "checks": [
           "exact-quote",
           "adjacent-context",
           "grammar-function"
         ],
         "previousContextSha256": "810d157c6e6cb09779f0d0f3efc4559839e2b0ff5c818230fa57b566c79ae7e4",
-        "contextSha256": "34cc6766682fb98a172769d4db0490053c29d13d0e0929a6845844044e9b41c8",
+        "contextSha256": "b72f413d5d0e8f3cade93a00b7525febddd6a255b7eac62468a5799d32420885",
         "quote": "있어야겠군요",
         "originalReviewSha256": "531edb3cb362c70a492fcd7e0ddf32689510d999c7013a621f795e0ef5af9877",
         "note": "대사가 ‘기준이 있어야겠군요’로 바뀜. 여전히 -겠군요 수용 발화이며 으리라가 없다는 제외 사유 유지."

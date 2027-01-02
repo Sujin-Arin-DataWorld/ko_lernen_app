@@ -639,9 +639,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "오, 어디서 먹었는지 궁금하네요.",
-        "de": "Oh, wo denn? Jetzt bin ich neugierig.",
-        "en": "Ooh, now I'm curious where you had it."
+        "ko": "오, 저도 먹어 보고 싶네요.",
+        "de": "Oh, die würde ich auch gern mal probieren.",
+        "en": "Ooh, I’d love to try that too."
       }
     },
     {
@@ -846,8 +846,8 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아, 그거 진짜 유명하죠. 저도 보고 싶었어요.",
-        "de": "Ach, die ist ja richtig bekannt. Die wollte ich auch schon immer sehen.",
+        "ko": "아, 그거 진짜 유명하죠. 안 그래도 한번 보고 싶었어요.",
+        "de": "Ach, die ist ja richtig bekannt. Die wollte ich sowieso schon mal sehen.",
         "en": "Oh, that one's really famous. I've been wanting to watch it."
       }
     },
@@ -3231,7 +3231,7 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "괜찮아요. 크게 숨 한번 쉬어요.",
+        "ko": "괜찮아요. 숨 한번 크게 쉬어 봐요.",
         "de": "Ganz ruhig. Atme einmal tief durch.",
         "en": "It's okay. Take a deep breath."
       }
@@ -3472,9 +3472,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "와, 힘내세요! 저도 응원해요.",
-        "de": "Oh, viel Erfolg! Ich drück dir die Daumen.",
-        "en": "Oh, good luck! I'm rooting for you."
+        "ko": "아, 그래요? 힘내세요! 응원할게요.",
+        "de": "Ach ja? Viel Erfolg! Ich drück dir die Daumen.",
+        "en": "Oh, are you? Good luck! I'm rooting for you."
       }
     },
     {
@@ -3501,9 +3501,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "IT 쪽이요? 요즘 인기가 많죠.",
-        "de": "IT? Das ist gerade sehr gefragt.",
-        "en": "IT? That's really popular these days."
+        "ko": "IT 쪽이요? 저도 그쪽에 관심 있어요.",
+        "de": "IT? Das interessiert mich auch.",
+        "en": "IT? I'm interested in that too."
       }
     },
     {
@@ -4852,7 +4852,7 @@
       },
       "followUp": {
         "turnKind": "reaction",
-        "ko": "고마워요.",
+        "ko": "감사합니다.",
         "de": "Danke!",
         "en": "Thanks!"
       }
@@ -5183,13 +5183,13 @@
         }
       ],
       "reply": {
-        "ko": "네, 찍어요. 하나, 둘, 셋!",
+        "ko": "네, 찍을게요. 하나, 둘, 셋!",
         "de": "Gern. Achtung: eins, zwei, drei!",
         "en": "Sure. One, two, three!"
       },
       "followUp": {
         "turnKind": "reaction",
-        "ko": "고마워요.",
+        "ko": "감사합니다.",
         "de": "Danke!",
         "en": "Thanks!"
       }
@@ -7075,7 +7075,7 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "좋은 질문이네요. 그걸 물어보면 저희가 미처 생각 못 한 부분이 나올 것 같아요.",
+        "ko": "좋은 질문이네요. 그걸 물어보면 우리가 미처 생각 못 한 부분이 나올 것 같아요.",
         "de": "Gute Frage. Da kommen bestimmt Punkte zur Sprache, an die wir selbst gar nicht gedacht haben.",
         "en": "Good question. That would probably bring up things we hadn't even thought of."
       }
@@ -7597,7 +7597,7 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "맞아요. 사실은 같아도 무엇을 앞에 두느냐에 따라 이야기가 완전히 달라지죠.",
+        "ko": "맞아요. 같은 사실이라도 무엇을 앞에 두느냐에 따라 이야기가 완전히 달라지죠.",
         "de": "Stimmt. Selbst bei denselben Fakten wird es eine ganz andere Geschichte, je nachdem, was vorne steht.",
         "en": "Right. Even with the same facts, it becomes a different story depending on what comes first."
       }
@@ -8707,7 +8707,7 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아, 대구요! 저도 꼭 한번 가 보고 싶어요.",
+        "ko": "아, 대구요! 꼭 한번 가 보고 싶어요.",
         "de": "Oh, Daegu! Da möchte ich unbedingt mal hin.",
         "en": "Oh, Daegu! I'd love to go there sometime."
       }
@@ -11427,7 +11427,7 @@
       "followUp": {
         "turnKind": "reaction",
         "ko": "맞아요. 서류만 열 장이 넘으면 시작도 안 하는 사람이 많을 거예요.",
-        "de": "Genau. Wenn allein der Antrag zehn Seiten hat, fangen viele gar nicht erst an.",
+        "de": "Genau. Wenn allein der Antrag über zehn Seiten hat, fangen viele gar nicht erst an.",
         "en": "Exactly. If the application alone runs over ten pages, a lot of people won't even start."
       },
       "id": "smalltalk_c1_0034",
@@ -16043,7 +16043,7 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "아니 근데, 결국 네 목적은 츄러스였구나.",
+        "ko": "뭐야, 결국 목적은 츄러스였구나.",
         "de": "Moment mal, dann ging es dir also die ganze Zeit um die Churros.",
         "en": "Wait, so it was about the churros all along."
       }
@@ -16312,9 +16312,9 @@
       ],
       "followUp": {
         "turnKind": "reaction",
-        "ko": "맞아, 그 소리가 들리면 이제 곧이라는 걸 아니까 더 떨려.",
-        "de": "Genau. Bei dem Geräusch weiß man, gleich geht es los, und wird noch nervöser.",
-        "en": "Exactly. When you hear it, you know it's coming, and that makes it even more thrilling."
+        "ko": "맞아, 그 소리 들리면 이제 곧 떨어지겠구나 싶어서 더 떨려.",
+        "de": "Genau. Bei dem Geräusch denkt man, gleich geht es runter, und wird noch nervöser.",
+        "en": "Exactly. When you hear it, you know the drop is coming, and that makes it even more nerve-racking."
       }
     },
     {

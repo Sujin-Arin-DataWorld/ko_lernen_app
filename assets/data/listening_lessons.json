@@ -256,20 +256,20 @@
           "skill": "sentence",
           "prompt": {
             "ko": "들은 문장을 순서대로 맞춰 보세요.",
-            "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Das hier esse ich gleich.",
-            "en": "Put the words in the order you heard them. Meaning: I'll eat just this one now."
+            "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Nur das hier esse ich gleich.",
+            "en": "Put the words in the order you heard them. Meaning: I'll just eat this one now."
           },
           "explanation": {
-            "ko": "“이것만 지금 먹어요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „이것만 지금 먹어요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “이것만 지금 먹어요.” Another wording with the same meaning does not count."
+            "ko": "“이것만 지금 먹을게요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „이것만 지금 먹을게요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “이것만 지금 먹을게요.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "bakery_payment_bag"
           ],
-          "evidenceKo": "이것만 지금 먹어요.",
-          "audioKo": "이것만 지금 먹어요.",
-          "targetKo": "이것만 지금 먹어요."
+          "evidenceKo": "이것만 지금 먹을게요.",
+          "audioKo": "이것만 지금 먹을게요.",
+          "targetKo": "이것만 지금 먹을게요."
         },
         {
           "id": "listening.a1.bakery_payment_bag.response",
@@ -1793,7 +1793,7 @@
               "en": "Hi. I'm Christian."
             },
             {
-              "ko": "죄송해요. 이름 한 번만 더 말해 주세요.",
+              "ko": "죄송해요. 이름 한 번만 더 말씀해 주세요.",
               "de": "Entschuldigung, können Sie Ihren Namen bitte noch einmal sagen?",
               "en": "Sorry, could you say your name again, please?"
             }
@@ -1810,16 +1810,16 @@
             "en": "Put the words in the order you heard them. Meaning: Sorry, could you say your name again, please?"
           },
           "explanation": {
-            "ko": "“죄송해요. 이름 한 번만 더 말해 주세요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „죄송해요. 이름 한 번만 더 말해 주세요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “죄송해요. 이름 한 번만 더 말해 주세요.” Another wording with the same meaning does not count."
+            "ko": "“죄송해요. 이름 한 번만 더 말씀해 주세요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „죄송해요. 이름 한 번만 더 말씀해 주세요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “죄송해요. 이름 한 번만 더 말씀해 주세요.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "introduce_yourself"
           ],
-          "evidenceKo": "죄송해요. 이름 한 번만 더 말해 주세요.",
-          "audioKo": "죄송해요. 이름 한 번만 더 말해 주세요.",
-          "targetKo": "죄송해요. 이름 한 번만 더 말해 주세요."
+          "evidenceKo": "죄송해요. 이름 한 번만 더 말씀해 주세요.",
+          "audioKo": "죄송해요. 이름 한 번만 더 말씀해 주세요.",
+          "targetKo": "죄송해요. 이름 한 번만 더 말씀해 주세요."
         },
         {
           "id": "listening.a1.introduce_yourself.response",
@@ -1831,18 +1831,18 @@
             "en": "The other person says “안녕하세요. 저는 수진이에요.” (Hi. I'm Sujin.). Your task: You didn't catch the name. Ask them to say it again. Which reply fits?"
           },
           "explanation": {
-            "ko": "대화에서는 “죄송해요. 이름 한 번만 더 말해 주세요.”라고 대답해요. 이 말이 과제의 목적에 맞아요. “아, 수진 씨요. 반가워요.”와 “어느 나라에서 왔는지 다시 말해 주세요.”는 해야 할 행동이나 사실, 조건을 바꿨어요. 다른 상황이라면 자연스러운 말일 수도 있어요.",
-            "de": "Im Gespräch lautet die Antwort „죄송해요. 이름 한 번만 더 말해 주세요.“ (Entschuldigung, können Sie Ihren Namen bitte noch einmal sagen?). Damit ist die Aufgabe erfüllt: Du hast den Namen nicht verstanden. Bitte darum, ihn zu wiederholen. „Ah, Sujin. Freut mich.“ und „Sagen Sie bitte noch einmal, aus welchem Land Sie kommen.“ ändern eine Handlung, eine Tatsache oder eine Bedingung. In einer anderen Situation könnten sie trotzdem passen.",
-            "en": "In the conversation, the reply is “죄송해요. 이름 한 번만 더 말해 주세요.” (Sorry, could you say your name again, please?). It meets the goal of the task: You didn't catch the name. Ask them to say it again. “Oh, Sujin. Nice to meet you.” and “Please repeat which country you came from.” change an action, a fact, or a condition. In a different situation, they might still be fine."
+            "ko": "대화에서는 “죄송해요. 이름 한 번만 더 말씀해 주세요.”라고 대답해요. 이 말이 과제의 목적에 맞아요. “아, 수진 씨요. 반가워요.”와 “어느 나라에서 왔는지 다시 말해 주세요.”는 해야 할 행동이나 사실, 조건을 바꿨어요. 다른 상황이라면 자연스러운 말일 수도 있어요.",
+            "de": "Im Gespräch lautet die Antwort „죄송해요. 이름 한 번만 더 말씀해 주세요.“ (Entschuldigung, können Sie Ihren Namen bitte noch einmal sagen?). Damit ist die Aufgabe erfüllt: Du hast den Namen nicht verstanden. Bitte darum, ihn zu wiederholen. „Ah, Sujin. Freut mich.“ und „Sagen Sie bitte noch einmal, aus welchem Land Sie kommen.“ ändern eine Handlung, eine Tatsache oder eine Bedingung. In einer anderen Situation könnten sie trotzdem passen.",
+            "en": "In the conversation, the reply is “죄송해요. 이름 한 번만 더 말씀해 주세요.” (Sorry, could you say your name again, please?). It meets the goal of the task: You didn't catch the name. Ask them to say it again. “Oh, Sujin. Nice to meet you.” and “Please repeat which country you came from.” change an action, a fact, or a condition. In a different situation, they might still be fine."
           },
           "sourceIds": [
             "introduce_yourself"
           ],
-          "evidenceKo": "죄송해요. 이름 한 번만 더 말해 주세요.",
+          "evidenceKo": "죄송해요. 이름 한 번만 더 말씀해 주세요.",
           "audioKo": "안녕하세요. 저는 수진이에요.",
           "options": [
             {
-              "ko": "죄송해요. 이름 한 번만 더 말해 주세요.",
+              "ko": "죄송해요. 이름 한 번만 더 말씀해 주세요.",
               "de": "Entschuldigung, können Sie Ihren Namen bitte noch einmal sagen?",
               "en": "Sorry, could you say your name again, please?"
             },
@@ -3732,7 +3732,7 @@
         "en": "Meeting your girlfriend's parents for the first time"
       },
       "intro": {
-        "ko": "수진의 집에서 어머니 동순에게 처음 인사드려요.",
+        "ko": "수진의 집에서 어머니 동선에게 처음 인사드려요.",
         "de": "Bei Sujin zu Hause begrüßt du ihre Mutter Dongsun zum ersten Mal.",
         "en": "At Sujin's home, you meet her mother Dongsun for the first time."
       },
@@ -3750,7 +3750,7 @@
             "en": "What is happening in this conversation?"
           },
           "explanation": {
-            "ko": "“여기야. 우리 집은 처음이지?”라는 말에서 상황을 알 수 있어요. 수진의 집에서 어머니 동순에게 처음 인사드려요. 다른 두 보기는 물건이나 이유, 목적, 순서가 대화와 달라요.",
+            "ko": "“여기야. 우리 집은 처음이지?”라는 말에서 상황을 알 수 있어요. 수진의 집에서 어머니 동선에게 처음 인사드려요. 다른 두 보기는 물건이나 이유, 목적, 순서가 대화와 달라요.",
             "de": "Der Hinweis steckt in „여기야. 우리 집은 처음이지?“ (Da sind wir. Du bist zum ersten Mal bei mir zu Hause, oder?). Das heißt: Bei Sujin zu Hause begrüßt du ihre Mutter Dongsun zum ersten Mal. Die beiden anderen Antworten ändern einen Gegenstand, einen Grund, ein Ziel oder die Reihenfolge.",
             "en": "The clue is “여기야. 우리 집은 처음이지?” (Here it is. This is your first time at my home, right?). So: At Sujin's home, you meet her mother Dongsun for the first time. The other two options change an object, a reason, a goal, or the order of events."
           },
@@ -3760,7 +3760,7 @@
           "evidenceKo": "여기야. 우리 집은 처음이지?",
           "options": [
             {
-              "ko": "수진의 집에서 어머니 동순에게 처음 인사드려요.",
+              "ko": "수진의 집에서 어머니 동선에게 처음 인사드려요.",
               "de": "Bei Sujin zu Hause begrüßt du ihre Mutter Dongsun zum ersten Mal.",
               "en": "At Sujin's home, you meet her mother Dongsun for the first time."
             },
@@ -3808,9 +3808,9 @@
               "en": "Yeah, I'm a little nervous."
             },
             {
-              "ko": "이거 어머니한테 드리는 거야.",
-              "de": "Das hier ist für deine Mutter.",
-              "en": "This is for your mom."
+              "ko": "이거 어머니한테 드릴 선물이야.",
+              "de": "Das hier ist ein Geschenk für deine Mutter.",
+              "en": "This is a gift for your mom."
             }
           ],
           "correctIndex": 0
@@ -4621,20 +4621,20 @@
             "en": "The other person says “좋아요. 카톡으로 연락할까요?” (Sure. Shall we message on KakaoTalk?). Your task: State your name and explain how to find you on KakaoTalk. Which reply fits?"
           },
           "explanation": {
-            "ko": "대화에서는 “네. 제 아이디는 레나예요. 검색해 보세요.”라고 대답해요. 이 말이 과제의 목적에 맞아요. “제 사진을 보낼게요.”와 “저는 숙제를 혼자 할게요.”는 해야 할 행동이나 사실, 조건을 바꿨어요. 다른 상황이라면 자연스러운 말일 수도 있어요.",
-            "de": "Im Gespräch lautet die Antwort „네. 제 아이디는 레나예요. 검색해 보세요.“ (Ja. Meine ID ist Lena. Such einfach danach.). Damit ist die Aufgabe erfüllt: Nenne deinen Namen und erkläre, wie man dich bei KakaoTalk findet. „Ich schicke dir ein Foto von mir.“ und „Ich mache die Hausaufgaben allein.“ ändern eine Handlung, eine Tatsache oder eine Bedingung. In einer anderen Situation könnten sie trotzdem passen.",
-            "en": "In the conversation, the reply is “네. 제 아이디는 레나예요. 검색해 보세요.” (Yes. My ID is Lena. Try searching for it.). It meets the goal of the task: State your name and explain how to find you on KakaoTalk. “I’ll send you a photo of myself.” and “I’ll do the homework on my own.” change an action, a fact, or a condition. In a different situation, they might still be fine."
+            "ko": "대화에서는 “네. 저는 레나예요. 이게 제 아이디예요. 검색해 보세요.”라고 대답해요. 이 말이 과제의 목적에 맞아요. “제 사진을 보낼게요.”와 “저는 숙제를 혼자 할게요.”는 해야 할 행동이나 사실, 조건을 바꿨어요. 다른 상황이라면 자연스러운 말일 수도 있어요.",
+            "de": "Im Gespräch lautet die Antwort „네. 저는 레나예요. 이게 제 아이디예요. 검색해 보세요.“ (Ja. Ich bin Lena. Das hier ist meine ID. Such einfach danach.). Damit ist die Aufgabe erfüllt: Nenne deinen Namen und erkläre, wie man dich bei KakaoTalk findet. „Ich schicke dir ein Foto von mir.“ und „Ich mache die Hausaufgaben allein.“ ändern eine Handlung, eine Tatsache oder eine Bedingung. In einer anderen Situation könnten sie trotzdem passen.",
+            "en": "In the conversation, the reply is “네. 저는 레나예요. 이게 제 아이디예요. 검색해 보세요.” (Yes. I'm Lena. This is my ID. Try searching for it.). It meets the goal of the task: State your name and explain how to find you on KakaoTalk. “I’ll send you a photo of myself.” and “I’ll do the homework on my own.” change an action, a fact, or a condition. In a different situation, they might still be fine."
           },
           "sourceIds": [
             "a1_message_contact_after_class_2026"
           ],
-          "evidenceKo": "네. 제 아이디는 레나예요. 검색해 보세요.",
+          "evidenceKo": "네. 저는 레나예요. 이게 제 아이디예요. 검색해 보세요.",
           "audioKo": "좋아요. 카톡으로 연락할까요?",
           "options": [
             {
-              "ko": "네. 제 아이디는 레나예요. 검색해 보세요.",
-              "de": "Ja. Meine ID ist Lena. Such einfach danach.",
-              "en": "Yes. My ID is Lena. Try searching for it."
+              "ko": "네. 저는 레나예요. 이게 제 아이디예요. 검색해 보세요.",
+              "de": "Ja. Ich bin Lena. Das hier ist meine ID. Such einfach danach.",
+              "en": "Yes. I'm Lena. This is my ID. Try searching for it."
             },
             {
               "ko": "제 사진을 보낼게요.",
@@ -5610,14 +5610,14 @@
             "en": "What is happening in this conversation?"
           },
           "explanation": {
-            "ko": "“아 맞다, 나 케이블 안 가져왔어. 큰일이야.”라는 말에서 상황을 알 수 있어요. 발표 직전에 케이블이 없다는 걸 알았어요. 다른 두 보기는 물건이나 이유, 목적, 순서가 대화와 달라요.",
-            "de": "Der Hinweis steckt in „아 맞다, 나 케이블 안 가져왔어. 큰일이야.“ (Ach Mist, ich hab das Kabel vergessen. Das ist echt blöd.). Das heißt: Kurz vor der Präsentation merkst du, dass das Kabel fehlt. Die beiden anderen Antworten ändern einen Gegenstand, einen Grund, ein Ziel oder die Reihenfolge.",
-            "en": "The clue is “아 맞다, 나 케이블 안 가져왔어. 큰일이야.” (Oh shoot, I forgot the cable. This is bad.). So: Right before the presentation, you realize the cable is missing. The other two options change an object, a reason, a goal, or the order of events."
+            "ko": "“아 맞다, 나 케이블 안 가져왔어. 큰일 났다.”라는 말에서 상황을 알 수 있어요. 발표 직전에 케이블이 없다는 걸 알았어요. 다른 두 보기는 물건이나 이유, 목적, 순서가 대화와 달라요.",
+            "de": "Der Hinweis steckt in „아 맞다, 나 케이블 안 가져왔어. 큰일 났다.“ (Ach Mist, ich hab das Kabel vergessen. Das ist echt blöd.). Das heißt: Kurz vor der Präsentation merkst du, dass das Kabel fehlt. Die beiden anderen Antworten ändern einen Gegenstand, einen Grund, ein Ziel oder die Reihenfolge.",
+            "en": "The clue is “아 맞다, 나 케이블 안 가져왔어. 큰일 났다.” (Oh shoot, I forgot the cable. This is bad.). So: Right before the presentation, you realize the cable is missing. The other two options change an object, a reason, a goal, or the order of events."
           },
           "sourceIds": [
             "forgot_presentation_cable"
           ],
-          "evidenceKo": "아 맞다, 나 케이블 안 가져왔어. 큰일이야.",
+          "evidenceKo": "아 맞다, 나 케이블 안 가져왔어. 큰일 났다.",
           "options": [
             {
               "ko": "발표 직전에 케이블이 없다는 걸 알았어요.",
@@ -7833,14 +7833,14 @@
               "en": "I'll also need your phone number."
             },
             {
-              "ko": "네, 여기 제 번호 적을게요.",
-              "de": "Okay, ich schreibe meine Nummer hier auf.",
-              "en": "Okay, I'll write my number down here."
-            },
-            {
               "ko": "네, 여기 있어요.",
               "de": "Ja, hier sind sie.",
               "en": "Yes, here they are."
+            },
+            {
+              "ko": "네, 체크카드도 만들고 싶어요.",
+              "de": "Ja, ich hätte gern auch eine Debitkarte.",
+              "en": "Yes, I'd like a debit card too."
             }
           ],
           "correctIndex": 0
@@ -7851,20 +7851,20 @@
           "skill": "sentence",
           "prompt": {
             "ko": "들은 문장을 순서대로 맞춰 보세요.",
-            "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Okay, ich schreibe meine Nummer hier auf.",
-            "en": "Put the words in the order you heard them. Meaning: Okay, I'll write my number down here."
+            "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Okay, ich schreibe sie hier auf.",
+            "en": "Put the words in the order you heard them. Meaning: Okay, I'll write it down here."
           },
           "explanation": {
-            "ko": "“네, 여기 제 번호 적을게요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „네, 여기 제 번호 적을게요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “네, 여기 제 번호 적을게요.” Another wording with the same meaning does not count."
+            "ko": "“네, 여기에 적을게요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „네, 여기에 적을게요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “네, 여기에 적을게요.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "a2_w10_money"
           ],
-          "evidenceKo": "네, 여기 제 번호 적을게요.",
-          "audioKo": "네, 여기 제 번호 적을게요.",
-          "targetKo": "네, 여기 제 번호 적을게요."
+          "evidenceKo": "네, 여기에 적을게요.",
+          "audioKo": "네, 여기에 적을게요.",
+          "targetKo": "네, 여기에 적을게요."
         },
         {
           "id": "listening.a2.a2_w10_money.response",
@@ -8282,30 +8282,30 @@
             "en": "What does the line you just heard mean?"
           },
           "explanation": {
-            "ko": "“아니야, 우리 부모님은 작은 선물 좋아하셔. 그리고 꼭 존댓말로 인사해.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
-            "de": "Zu hören war „아니야, 우리 부모님은 작은 선물 좋아하셔. 그리고 꼭 존댓말로 인사해.“: Nein, meine Eltern mögen kleine Geschenke. Und begrüß sie auf jeden Fall in der Höflichkeitsform. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
-            "en": "You heard “아니야, 우리 부모님은 작은 선물 좋아하셔. 그리고 꼭 존댓말로 인사해.”: No, my parents like small gifts. And make sure to greet them in polite speech. The other options are different lines from the same conversation, with different content or a different purpose."
+            "ko": "“아니야, 딱 좋아. 우리 부모님은 너무 큰 선물은 안 좋아하셔. 그리고 꼭 존댓말로 인사해.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
+            "de": "Zu hören war „아니야, 딱 좋아. 우리 부모님은 너무 큰 선물은 안 좋아하셔. 그리고 꼭 존댓말로 인사해.“: Nein, das ist genau richtig. Allzu große Geschenke mögen meine Eltern nicht. Und begrüß sie auf jeden Fall in der Höflichkeitsform. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
+            "en": "You heard “아니야, 딱 좋아. 우리 부모님은 너무 큰 선물은 안 좋아하셔. 그리고 꼭 존댓말로 인사해.”: No, it's just right. My parents don't like gifts that are too big. And make sure to greet them in polite speech. The other options are different lines from the same conversation, with different content or a different purpose."
           },
           "sourceIds": [
             "a2_w10_partner"
           ],
-          "evidenceKo": "아니야, 우리 부모님은 작은 선물 좋아하셔. 그리고 꼭 존댓말로 인사해.",
-          "audioKo": "아니야, 우리 부모님은 작은 선물 좋아하셔. 그리고 꼭 존댓말로 인사해.",
+          "evidenceKo": "아니야, 딱 좋아. 우리 부모님은 너무 큰 선물은 안 좋아하셔. 그리고 꼭 존댓말로 인사해.",
+          "audioKo": "아니야, 딱 좋아. 우리 부모님은 너무 큰 선물은 안 좋아하셔. 그리고 꼭 존댓말로 인사해.",
           "options": [
             {
-              "ko": "아니야, 우리 부모님은 작은 선물 좋아하셔. 그리고 꼭 존댓말로 인사해.",
-              "de": "Nein, meine Eltern mögen kleine Geschenke. Und begrüß sie auf jeden Fall in der Höflichkeitsform.",
-              "en": "No, my parents like small gifts. And make sure to greet them in polite speech."
+              "ko": "아니야, 딱 좋아. 우리 부모님은 너무 큰 선물은 안 좋아하셔. 그리고 꼭 존댓말로 인사해.",
+              "de": "Nein, das ist genau richtig. Allzu große Geschenke mögen meine Eltern nicht. Und begrüß sie auf jeden Fall in der Höflichkeitsform.",
+              "en": "No, it's just right. My parents don't like gifts that are too big. And make sure to greet them in polite speech."
             },
             {
-              "ko": "알았어. 존댓말로 인사할게.",
-              "de": "Alles klar. Ich begrüße sie in der Höflichkeitsform.",
-              "en": "Got it. I'll greet them in polite speech."
+              "ko": "수진아, 나 좀 떨려. 추석이라 부모님께 뭐라고 인사하면 좋을까?",
+              "de": "Sujin, ich bin etwas nervös. Weil Chuseok ist: Was könnte ich zu deinen Eltern zur Begrüßung sagen?",
+              "en": "Sujin, I'm a little nervous. Since it's Chuseok, what would be good to say when I greet your parents?"
             },
             {
-              "ko": "응, 좋아. 두 손으로 드리면 더 정중해 보여.",
-              "de": "Ja, gut. Mit beiden Händen wirkt es noch höflicher.",
-              "en": "Yeah, that works. Offering it with both hands comes across as more polite."
+              "ko": "아, 두 손으로. 알겠어. 근데 선물이 너무 작지 않아?",
+              "de": "Ah, mit beiden Händen. Verstanden. Aber ist das Geschenk nicht zu klein?",
+              "en": "Ah, with both hands. Got it. But isn't the gift too small?"
             }
           ],
           "correctIndex": 0
@@ -8336,9 +8336,9 @@
           "type": "choice",
           "skill": "response",
           "prompt": {
-            "ko": "상대가 “아니야, 우리 부모님은 작은 선물 좋아하셔. 그리고 꼭 존댓말로 인사해.”라고 말해요. 부모님께는 존댓말로 인사하겠다고 하세요. 알맞은 대답을 고르세요.",
-            "de": "Dein Gegenüber sagt: „아니야, 우리 부모님은 작은 선물 좋아하셔. 그리고 꼭 존댓말로 인사해.“ (Nein, meine Eltern mögen kleine Geschenke. Und begrüß sie auf jeden Fall in der Höflichkeitsform.). Deine Aufgabe: Sag, dass du die Eltern höflich begrüßen wirst. Welche Antwort passt?",
-            "en": "The other person says “아니야, 우리 부모님은 작은 선물 좋아하셔. 그리고 꼭 존댓말로 인사해.” (No, my parents like small gifts. And make sure to greet them in polite speech.). Your task: Say you'll greet the parents in polite speech. Which reply fits?"
+            "ko": "상대가 “아니야, 딱 좋아. 우리 부모님은 너무 큰 선물은 안 좋아하셔. 그리고 꼭 존댓말로 인사해.”라고 말해요. 부모님께는 존댓말로 인사하겠다고 하세요. 알맞은 대답을 고르세요.",
+            "de": "Dein Gegenüber sagt: „아니야, 딱 좋아. 우리 부모님은 너무 큰 선물은 안 좋아하셔. 그리고 꼭 존댓말로 인사해.“ (Nein, das ist genau richtig. Allzu große Geschenke mögen meine Eltern nicht. Und begrüß sie auf jeden Fall in der Höflichkeitsform.). Deine Aufgabe: Sag, dass du die Eltern höflich begrüßen wirst. Welche Antwort passt?",
+            "en": "The other person says “아니야, 딱 좋아. 우리 부모님은 너무 큰 선물은 안 좋아하셔. 그리고 꼭 존댓말로 인사해.” (No, it's just right. My parents don't like gifts that are too big. And make sure to greet them in polite speech.). Your task: Say you'll greet the parents in polite speech. Which reply fits?"
           },
           "explanation": {
             "ko": "대화에서는 “알았어. 존댓말로 인사할게.”라고 대답해요. 이 말이 과제의 목적에 맞아요. “알았어. 부모님한테도 반말할게.”와 “존댓말은 안 쓰고 선물만 줄게.”는 해야 할 행동이나 사실, 조건을 바꿨어요. 다른 상황이라면 자연스러운 말일 수도 있어요.",
@@ -8349,7 +8349,7 @@
             "a2_w10_partner"
           ],
           "evidenceKo": "알았어. 존댓말로 인사할게.",
-          "audioKo": "아니야, 우리 부모님은 작은 선물 좋아하셔. 그리고 꼭 존댓말로 인사해.",
+          "audioKo": "아니야, 딱 좋아. 우리 부모님은 너무 큰 선물은 안 좋아하셔. 그리고 꼭 존댓말로 인사해.",
           "options": [
             {
               "ko": "알았어. 존댓말로 인사할게.",
@@ -12895,14 +12895,14 @@
             "en": "What is happening in this conversation?"
           },
           "explanation": {
-            "ko": "“여권은 있는데 계약서 사본은 지금 없어요.”라는 말에서 상황을 알 수 있어요. 레나가 주소 변경 관련 문의를 하러 왔는데, 가져갈 서류를 다시 확인합니다. 다른 두 보기는 물건이나 이유, 목적, 순서가 대화와 달라요.",
-            "de": "Der Hinweis steckt in „여권은 있는데 계약서 사본은 지금 없어요.“ (Meinen Pass habe ich dabei, aber die Kopie des Mietvertrags habe ich gerade nicht.). Das heißt: Lena kommt wegen einer Adressänderung vorbei und prüft noch einmal, welche Unterlagen sie mitbringen muss. Die beiden anderen Antworten ändern einen Gegenstand, einen Grund, ein Ziel oder die Reihenfolge.",
-            "en": "The clue is “여권은 있는데 계약서 사본은 지금 없어요.” (I have my passport, but I don't have a copy of the lease with me right now.). So: Lena is asking about an address change and checking the documents she needs again. The other two options change an object, a reason, a goal, or the order of events."
+            "ko": "“여권하고 외국인등록증은 있는데 계약서 사본은 지금 없어요.”라는 말에서 상황을 알 수 있어요. 레나가 주소 변경 관련 문의를 하러 왔는데, 가져갈 서류를 다시 확인합니다. 다른 두 보기는 물건이나 이유, 목적, 순서가 대화와 달라요.",
+            "de": "Der Hinweis steckt in „여권하고 외국인등록증은 있는데 계약서 사본은 지금 없어요.“ (Meinen Pass und meine Ausländerregistrierungskarte habe ich dabei, aber die Kopie des Mietvertrags habe ich gerade nicht.). Das heißt: Lena kommt wegen einer Adressänderung vorbei und prüft noch einmal, welche Unterlagen sie mitbringen muss. Die beiden anderen Antworten ändern einen Gegenstand, einen Grund, ein Ziel oder die Reihenfolge.",
+            "en": "The clue is “여권하고 외국인등록증은 있는데 계약서 사본은 지금 없어요.” (I have my passport and alien registration card, but I don't have a copy of the lease with me right now.). So: Lena is asking about an address change and checking the documents she needs again. The other two options change an object, a reason, a goal, or the order of events."
           },
           "sourceIds": [
             "b1_w10_form"
           ],
-          "evidenceKo": "여권은 있는데 계약서 사본은 지금 없어요.",
+          "evidenceKo": "여권하고 외국인등록증은 있는데 계약서 사본은 지금 없어요.",
           "options": [
             {
               "ko": "레나가 주소 변경 관련 문의를 하러 왔는데, 가져갈 서류를 다시 확인합니다.",
@@ -17501,13 +17501,13 @@
       "topicId": "b2_notice",
       "title": {
         "ko": "과태료 이의신청, 절차 다시 확인하기",
-        "de": "Das Verfahren nach einem abgelehnten Bußgeld-Einspruch klären",
-        "en": "Clarifying the procedure after a rejected fine appeal"
+        "de": "Einspruch gegen ein Bußgeld: das Verfahren noch einmal klären",
+        "en": "Objecting to a fine: checking the procedure again"
       },
       "intro": {
-        "ko": "다니엘은 주정차 위반 이의신청 결과를 받고, 사진을 포함해 어떤 절차를 다시 확인할 수 있는지 문의합니다.",
-        "de": "Daniel hat die Entscheidung zu seinem Einspruch gegen einen Parkverstoß erhalten und fragt, welche Schritte er mit den Fotos noch klären kann.",
-        "en": "Daniel receives the decision on his parking-violation appeal and asks which steps he can still clarify with the photos."
+        "ko": "다니엘은 주정차 위반 의견진술 결과를 받고, 사진을 포함해 어떤 절차를 다시 확인할 수 있는지 문의합니다.",
+        "de": "Daniel hat das Ergebnis seiner Stellungnahme zu einem Parkverstoß erhalten und fragt, welche Schritte er mit den Fotos noch klären kann.",
+        "en": "Daniel receives the result of his written statement on a parking violation and asks which steps he can still clarify with the photos."
       },
       "contentIds": [
         "b2_w10_notice"
@@ -17560,20 +17560,20 @@
             "en": "What does the line you just heard mean?"
           },
           "explanation": {
-            "ko": "“결과 안내문에 다음 절차하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
-            "de": "Zu hören war „결과 안내문에 다음 절차하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.“: Im Bescheid stehen die nächsten Schritte und die Frist. Das Foto können Sie dann noch einmal einreichen. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
-            "en": "You heard “결과 안내문에 다음 절차하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.”: The decision notice lists the next steps and the deadline. You can submit the photo again at that point. The other options are different lines from the same conversation, with different content or a different purpose."
+            "ko": "“결과 안내문에 이의신청 방법하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
+            "de": "Zu hören war „결과 안내문에 이의신청 방법하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.“: Im Bescheid steht, wie und bis wann Sie Einspruch einlegen können. Das Foto können Sie dann noch einmal einreichen. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
+            "en": "You heard “결과 안내문에 이의신청 방법하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.”: The decision notice explains how to file an objection and by when. You can submit the photo again at that point. The other options are different lines from the same conversation, with different content or a different purpose."
           },
           "sourceIds": [
             "b2_w10_notice"
           ],
-          "evidenceKo": "결과 안내문에 다음 절차하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.",
-          "audioKo": "결과 안내문에 다음 절차하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.",
+          "evidenceKo": "결과 안내문에 이의신청 방법하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.",
+          "audioKo": "결과 안내문에 이의신청 방법하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.",
           "options": [
             {
-              "ko": "결과 안내문에 다음 절차하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.",
-              "de": "Im Bescheid stehen die nächsten Schritte und die Frist. Das Foto können Sie dann noch einmal einreichen.",
-              "en": "The decision notice lists the next steps and the deadline. You can submit the photo again at that point."
+              "ko": "결과 안내문에 이의신청 방법하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.",
+              "de": "Im Bescheid steht, wie und bis wann Sie Einspruch einlegen können. Das Foto können Sie dann noch einmal einreichen.",
+              "en": "The decision notice explains how to file an objection and by when. You can submit the photo again at that point."
             },
             {
               "ko": "네, 확인해 보니 표지판이 있는 구간이라 단속이 맞다고 판단됐습니다.",
@@ -17581,9 +17581,9 @@
               "en": "Yes, according to our review there was a sign in that zone, so the enforcement was judged correct."
             },
             {
-              "ko": "지난주에 제출한 이의신청이 기각됐다는 문자를 받아서 다시 연락드렸습니다.",
-              "de": "Ich habe eine SMS bekommen, dass mein letzte Woche eingereichter Einspruch abgelehnt wurde. Deshalb melde ich mich erneut.",
-              "en": "I received a text saying that the objection I filed last week had been rejected, so I'm calling again."
+              "ko": "지난달에 제출한 의견진술이 기각됐다는 문자를 받아서 다시 연락드렸습니다.",
+              "de": "Ich habe eine SMS bekommen, dass meine letzten Monat eingereichte Stellungnahme abgelehnt wurde. Deshalb melde ich mich erneut.",
+              "en": "I received a text saying that the written statement I submitted last month had been rejected, so I'm calling again."
             }
           ],
           "correctIndex": 0
@@ -17634,14 +17634,14 @@
               "en": "Yes. Once the deadline passes it may not be possible, so be sure to check the date."
             },
             {
-              "ko": "결과 안내문에 다음 절차하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.",
-              "de": "Im Bescheid stehen die nächsten Schritte und die Frist. Das Foto können Sie dann noch einmal einreichen.",
-              "en": "The decision notice lists the next steps and the deadline. You can submit the photo again at that point."
-            },
-            {
               "ko": "네, 주정차 단속 민원 담당입니다. 어떤 일로 전화 주셨어요?",
               "de": "Guten Tag, Anlaufstelle Parkraumüberwachung. Worum geht es?",
               "en": "Hello, parking enforcement inquiries. How can I help?"
+            },
+            {
+              "ko": "결과 안내문에 이의신청 방법하고 기한이 나와 있어요. 그 사진은 그때 다시 제출하시면 됩니다.",
+              "de": "Im Bescheid steht, wie und bis wann Sie Einspruch einlegen können. Das Foto können Sie dann noch einmal einreichen.",
+              "en": "The decision notice explains how to file an objection and by when. You can submit the photo again at that point."
             }
           ],
           "correctIndex": 0
@@ -18330,30 +18330,30 @@
             "en": "What does the line you just heard mean?"
           },
           "explanation": {
-            "ko": "“만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 공식 안내문에서도 한번 확인해 보세요.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
-            "de": "Zu hören war „만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 공식 안내문에서도 한번 확인해 보세요.“: Sie müssen den Antrag auf jeden Fall vor dem Ablaufdatum stellen. Die genauen Fristen sollten Sie auch noch einmal im offiziellen Merkblatt nachlesen. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
-            "en": "You heard “만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 공식 안내문에서도 한번 확인해 보세요.”: You definitely need to apply before the expiration date. Please also check the exact deadlines in the official guidance. The other options are different lines from the same conversation, with different content or a different purpose."
+            "ko": "“네, 아직 괜찮아요. 다만 만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 안내문에서도 한번 확인해 보세요.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
+            "de": "Zu hören war „네, 아직 괜찮아요. 다만 만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 안내문에서도 한번 확인해 보세요.“: Nein, das reicht noch. Sie müssen den Antrag aber auf jeden Fall vor dem Ablaufdatum stellen. Die genauen Fristen können Sie auch noch einmal im Merkblatt nachlesen. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
+            "en": "You heard “네, 아직 괜찮아요. 다만 만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 안내문에서도 한번 확인해 보세요.”: No, you still have time. But you do need to apply before the expiration date. Please also check the exact deadlines in the information sheet. The other options are different lines from the same conversation, with different content or a different purpose."
           },
           "sourceIds": [
             "b2_w10_authorities"
           ],
-          "evidenceKo": "만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 공식 안내문에서도 한번 확인해 보세요.",
-          "audioKo": "만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 공식 안내문에서도 한번 확인해 보세요.",
+          "evidenceKo": "네, 아직 괜찮아요. 다만 만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 안내문에서도 한번 확인해 보세요.",
+          "audioKo": "네, 아직 괜찮아요. 다만 만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 안내문에서도 한번 확인해 보세요.",
           "options": [
             {
-              "ko": "만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 공식 안내문에서도 한번 확인해 보세요.",
-              "de": "Sie müssen den Antrag auf jeden Fall vor dem Ablaufdatum stellen. Die genauen Fristen sollten Sie auch noch einmal im offiziellen Merkblatt nachlesen.",
-              "en": "You definitely need to apply before the expiration date. Please also check the exact deadlines in the official guidance."
+              "ko": "네, 아직 괜찮아요. 다만 만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 안내문에서도 한번 확인해 보세요.",
+              "de": "Nein, das reicht noch. Sie müssen den Antrag aber auf jeden Fall vor dem Ablaufdatum stellen. Die genauen Fristen können Sie auch noch einmal im Merkblatt nachlesen.",
+              "en": "No, you still have time. But you do need to apply before the expiration date. Please also check the exact deadlines in the information sheet."
+            },
+            {
+              "ko": "네. 그럼 제 경우에 필요한 서류랑 신청 방법을 알려 주시겠어요?",
+              "de": "Gut. Können Sie mir dann sagen, welche Unterlagen ich in meinem Fall brauche und wie ich den Antrag stelle?",
+              "en": "Okay. Then could you tell me which documents I need in my case and how to apply?"
             },
             {
               "ko": "만료일이 다음 달인데, 너무 늦은 건 아니죠?",
               "de": "Mein Ablaufdatum ist nächsten Monat. Das ist doch noch nicht zu spät, oder?",
               "en": "My expiration date is next month. That's not too late, is it?"
-            },
-            {
-              "ko": "그건 체류 자격이나 현재 상황에 따라 조금씩 달라요. 여권하고 외국인등록증 먼저 보여 주시겠어요?",
-              "de": "Das hängt etwas von Ihrem Aufenthaltsstatus und Ihrer aktuellen Situation ab. Darf ich zuerst Ihren Pass und Ihre Ausländerregistrierungskarte sehen?",
-              "en": "That depends a little on your residence status and current situation. Could I see your passport and alien registration card first?"
             }
           ],
           "correctIndex": 0
@@ -18404,14 +18404,14 @@
               "en": "That depends a little on your residence status and current situation. Could I see your passport and alien registration card first?"
             },
             {
-              "ko": "만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 공식 안내문에서도 한번 확인해 보세요.",
-              "de": "Sie müssen den Antrag auf jeden Fall vor dem Ablaufdatum stellen. Die genauen Fristen sollten Sie auch noch einmal im offiziellen Merkblatt nachlesen.",
-              "en": "You definitely need to apply before the expiration date. Please also check the exact deadlines in the official guidance."
-            },
-            {
               "ko": "안녕하세요. 오늘은 어떤 업무로 오셨어요?",
               "de": "Guten Tag. Weswegen sind Sie heute hier?",
               "en": "Hello. What brings you in today?"
+            },
+            {
+              "ko": "네, 아직 괜찮아요. 다만 만료일 전에는 꼭 신청하셔야 해요. 자세한 기한은 안내문에서도 한번 확인해 보세요.",
+              "de": "Nein, das reicht noch. Sie müssen den Antrag aber auf jeden Fall vor dem Ablaufdatum stellen. Die genauen Fristen können Sie auch noch einmal im Merkblatt nachlesen.",
+              "en": "No, you still have time. But you do need to apply before the expiration date. Please also check the exact deadlines in the information sheet."
             }
           ],
           "correctIndex": 0
@@ -18755,14 +18755,14 @@
             "en": "Which reading fits both what is said and what the speakers mean?"
           },
           "explanation": {
-            "ko": "“아닙니다. 오늘은 범위를 좁혀서 임시 결정으로 두고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.”라는 말이 근거예요. 그래서 “오늘은 범위를 좁혀 임시 결정을 남기고, 다음 회의에서 보완 자료를 검토하자는 제안이에요.”라는 해석이 맞아요. “오늘 안에 전체 제안을 확정하고, 자료는 나중에 받자는 뜻이에요.”와 “다음 회의까지는 아무 결정도 기록하지 말자는 뜻이에요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
-            "de": "Der Hinweis steckt in „아닙니다. 오늘은 범위를 좁혀서 임시 결정으로 두고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.“ (Nein. Ich schlage vor, heute eine enger gefasste vorläufige Entscheidung zu treffen und die ergänzenden Unterlagen in der nächsten Sitzung zu prüfen.). Das heißt: Heute soll eine enger gefasste vorläufige Entscheidung festgehalten und die Ergänzung in der nächsten Sitzung geprüft werden. „Der gesamte Vorschlag soll heute festgelegt und die Unterlagen erst später nachgereicht werden.“ und „Bis zur nächsten Sitzung soll gar keine Entscheidung festgehalten werden.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
-            "en": "The clue is “아닙니다. 오늘은 범위를 좁혀서 임시 결정으로 두고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.” (No. I'd suggest we make a narrower interim decision today and review the additional evidence at the next meeting.). So the right reading is: The proposal is to record a narrower interim decision today and review the additional evidence at the next meeting. “The whole proposal should be finalized today and the evidence collected later.” and “No decision should be recorded until the next meeting.” shift a distinction or condition from the conversation."
+            "ko": "“아닙니다. 오늘은 범위를 좁혀서 임시 결정만 하고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.”라는 말이 근거예요. 그래서 “오늘은 범위를 좁혀 임시 결정을 남기고, 다음 회의에서 보완 자료를 검토하자는 제안이에요.”라는 해석이 맞아요. “오늘 안에 전체 제안을 확정하고, 자료는 나중에 받자는 뜻이에요.”와 “다음 회의까지는 아무 결정도 기록하지 말자는 뜻이에요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
+            "de": "Der Hinweis steckt in „아닙니다. 오늘은 범위를 좁혀서 임시 결정만 하고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.“ (Nein. Ich schlage vor, heute eine enger gefasste vorläufige Entscheidung zu treffen und die ergänzenden Unterlagen in der nächsten Sitzung zu prüfen.). Das heißt: Heute soll eine enger gefasste vorläufige Entscheidung festgehalten und die Ergänzung in der nächsten Sitzung geprüft werden. „Der gesamte Vorschlag soll heute festgelegt und die Unterlagen erst später nachgereicht werden.“ und „Bis zur nächsten Sitzung soll gar keine Entscheidung festgehalten werden.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
+            "en": "The clue is “아닙니다. 오늘은 범위를 좁혀서 임시 결정만 하고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.” (No. I'd suggest we make a narrower interim decision today and review the additional evidence at the next meeting.). So the right reading is: The proposal is to record a narrower interim decision today and review the additional evidence at the next meeting. “The whole proposal should be finalized today and the evidence collected later.” and “No decision should be recorded until the next meeting.” shift a distinction or condition from the conversation."
           },
           "sourceIds": [
             "b2_meeting_hold_for_evidence_2026"
           ],
-          "evidenceKo": "아닙니다. 오늘은 범위를 좁혀서 임시 결정으로 두고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.",
+          "evidenceKo": "아닙니다. 오늘은 범위를 좁혀서 임시 결정만 하고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.",
           "options": [
             {
               "ko": "오늘은 범위를 좁혀 임시 결정을 남기고, 다음 회의에서 보완 자료를 검토하자는 제안이에요.",
@@ -18813,7 +18813,7 @@
               "en": "I would like to finalize this proposal today."
             },
             {
-              "ko": "아닙니다. 오늘은 범위를 좁혀서 임시 결정으로 두고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.",
+              "ko": "아닙니다. 오늘은 범위를 좁혀서 임시 결정만 하고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.",
               "de": "Nein. Ich schlage vor, heute eine enger gefasste vorläufige Entscheidung zu treffen und die ergänzenden Unterlagen in der nächsten Sitzung zu prüfen.",
               "en": "No. I'd suggest we make a narrower interim decision today and review the additional evidence at the next meeting."
             }
@@ -18851,17 +18851,17 @@
             "en": "In the conversation, someone says “그 부분은 다음 보고서에서 보자는 뜻인가요?” (Do you mean we should look at that point only in the next report?). How does the other person reply?"
           },
           "explanation": {
-            "ko": "“그 부분은 다음 보고서에서 보자는 뜻인가요?”라는 말에 상대는 “아닙니다. 오늘은 범위를 좁혀서 임시 결정으로 두고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
+            "ko": "“그 부분은 다음 보고서에서 보자는 뜻인가요?”라는 말에 상대는 “아닙니다. 오늘은 범위를 좁혀서 임시 결정만 하고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
             "de": "Auf „Meinen Sie, wir sollten diesen Punkt erst im nächsten Bericht ansehen?“ antwortet die andere Person: „Nein. Ich schlage vor, heute eine enger gefasste vorläufige Entscheidung zu treffen und die ergänzenden Unterlagen in der nächsten Sitzung zu prüfen.“ Die beiden anderen Sätze kommen an anderen Stellen im Gespräch vor.",
             "en": "The response to “Do you mean we should look at that point only in the next report?” is “No. I'd suggest we make a narrower interim decision today and review the additional evidence at the next meeting.” The other two lines occur elsewhere in the conversation."
           },
           "sourceIds": [
             "b2_meeting_hold_for_evidence_2026"
           ],
-          "evidenceKo": "아닙니다. 오늘은 범위를 좁혀서 임시 결정으로 두고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.",
+          "evidenceKo": "아닙니다. 오늘은 범위를 좁혀서 임시 결정만 하고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.",
           "options": [
             {
-              "ko": "아닙니다. 오늘은 범위를 좁혀서 임시 결정으로 두고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.",
+              "ko": "아닙니다. 오늘은 범위를 좁혀서 임시 결정만 하고, 보완 자료는 다음 회의에서 검토하면 좋겠습니다.",
               "de": "Nein. Ich schlage vor, heute eine enger gefasste vorläufige Entscheidung zu treffen und die ergänzenden Unterlagen in der nächsten Sitzung zu prüfen.",
               "en": "No. I'd suggest we make a narrower interim decision today and review the additional evidence at the next meeting."
             },
@@ -19217,14 +19217,14 @@
             "en": "Which reading fits both what is said and what the speakers mean?"
           },
           "explanation": {
-            "ko": "“반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어.”라는 말이 근거예요. 그래서 “전언과 불확실성을 자막에도 남겨야 해요.”라는 해석이 맞아요. “짧은 자막에서는 전언을 확인된 사실로 바꿔도 돼요.”와 “반복을 전부 유지해야 출처를 보존할 수 있어요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
-            "de": "Der Hinweis steckt in „반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어.“ (Dann kürzen wir Wiederholungen, behalten aber „gehört“ und „scheint so“ bei.). Das heißt: Auch die Untertitel müssen Hörensagen und Unsicherheit erhalten. „In kurzen Untertiteln darf Gehörtes zur bestätigten Tatsache werden.“ und „Die Quelle bleibt nur erhalten, wenn jede Wiederholung stehen bleibt.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
-            "en": "The clue is “반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어.” (Then we'll trim repetition but keep 'heard' and 'seems.'). So the right reading is: The subtitles must preserve reported information and uncertainty. “Short subtitles may turn reported information into verified fact.” and “Preserving the source requires keeping every repetition.” shift a distinction or condition from the conversation."
+            "ko": "“반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요.”라는 말이 근거예요. 그래서 “전언과 불확실성을 자막에도 남겨야 해요.”라는 해석이 맞아요. “짧은 자막에서는 전언을 확인된 사실로 바꿔도 돼요.”와 “반복을 전부 유지해야 출처를 보존할 수 있어요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
+            "de": "Der Hinweis steckt in „반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요.“ (Dann kürzen wir Wiederholungen, behalten aber „gehört“ und „scheint so“ bei.). Das heißt: Auch die Untertitel müssen Hörensagen und Unsicherheit erhalten. „In kurzen Untertiteln darf Gehörtes zur bestätigten Tatsache werden.“ und „Die Quelle bleibt nur erhalten, wenn jede Wiederholung stehen bleibt.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
+            "en": "The clue is “반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요.” (Then we'll trim repetition but keep 'heard' and 'seems.'). So the right reading is: The subtitles must preserve reported information and uncertainty. “Short subtitles may turn reported information into verified fact.” and “Preserving the source requires keeping every repetition.” shift a distinction or condition from the conversation."
           },
           "sourceIds": [
             "ai_translation_voice_loss"
           ],
-          "evidenceKo": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어.",
+          "evidenceKo": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요.",
           "options": [
             {
               "ko": "전언과 불확실성을 자막에도 남겨야 해요.",
@@ -19270,7 +19270,7 @@
               "en": "In the original, she said, \"I heard it from people here, and it seems that way.\""
             },
             {
-              "ko": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어.",
+              "ko": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요.",
               "de": "Dann kürzen wir Wiederholungen, behalten aber „gehört“ und „scheint so“ bei.",
               "en": "Then we'll trim repetition but keep 'heard' and 'seems.'"
             },
@@ -19292,28 +19292,28 @@
             "en": "Put the words in the order you heard them. Meaning: Then we'll trim repetition but keep 'heard' and 'seems.'"
           },
           "explanation": {
-            "ko": "“반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어.” Another wording with the same meaning does not count."
+            "ko": "“반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "ai_translation_voice_loss"
           ],
-          "evidenceKo": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어.",
-          "audioKo": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어.",
-          "targetKo": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어."
+          "evidenceKo": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요.",
+          "audioKo": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요.",
+          "targetKo": "반복은 줄이되 ‘들었다’와 ‘그런 것 같다’는 남겨야겠어요."
         },
         {
           "id": "listening.c1.ai_translation_voice_loss.response",
           "type": "choice",
           "skill": "response",
           "prompt": {
-            "ko": "“근데 자막은 ‘그렇습니다’로 끝나 있네.”라는 말에 상대는 뭐라고 대답했나요?",
-            "de": "Im Gespräch fällt der Satz „근데 자막은 ‘그렇습니다’로 끝나 있네.“ (Und im Untertitel steht einfach nur „So ist es“.). Was antwortet die andere Person?",
-            "en": "In the conversation, someone says “근데 자막은 ‘그렇습니다’로 끝나 있네.” (And the subtitle just ends with \"That's how it is.\"). How does the other person reply?"
+            "ko": "“근데 자막은 ‘그렇습니다’로 끝나 있네요.”라는 말에 상대는 뭐라고 대답했나요?",
+            "de": "Im Gespräch fällt der Satz „근데 자막은 ‘그렇습니다’로 끝나 있네요.“ (Und im Untertitel steht einfach nur „So ist es“.). Was antwortet die andere Person?",
+            "en": "In the conversation, someone says “근데 자막은 ‘그렇습니다’로 끝나 있네요.” (And the subtitle just ends with \"That's how it is.\"). How does the other person reply?"
           },
           "explanation": {
-            "ko": "“근데 자막은 ‘그렇습니다’로 끝나 있네.”라는 말에 상대는 “문장 다듬는다고 본인이 직접 확인한 것처럼 바꾸면 안 되죠.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
+            "ko": "“근데 자막은 ‘그렇습니다’로 끝나 있네요.”라는 말에 상대는 “문장 다듬는다고 본인이 직접 확인한 것처럼 바꾸면 안 되죠.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
             "de": "Auf „Und im Untertitel steht einfach nur „So ist es“.“ antwortet die andere Person: „Beim Glätten darf es nicht so klingen, als hätte sie es selbst überprüft.“ Die beiden anderen Sätze kommen an anderen Stellen im Gespräch vor.",
             "en": "The response to “And the subtitle just ends with \"That's how it is.\"” is “Smoothing out the sentence shouldn't make it sound like she checked it herself.” The other two lines occur elsewhere in the conversation."
           },
@@ -19596,20 +19596,20 @@
           "skill": "sentence",
           "prompt": {
             "ko": "들은 문장을 순서대로 맞춰 보세요.",
-            "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Bisher nur, dass wir das Konto des Erstposts, die Originaldatei und den Aufnahmezeitpunkt prüfen.",
-            "en": "Put the words in the order you heard them. Meaning: So far, only that we're checking the account that first posted it, the original file and when it was filmed."
+            "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Noch nichts. Wir prüfen gerade das Konto, das es zuerst gepostet hat, die Originaldatei und den Aufnahmezeitpunkt.",
+            "en": "Put the words in the order you heard them. Meaning: Nothing yet. We're checking the account that first posted it, the original file and when it was filmed."
           },
           "explanation": {
-            "ko": "“아직은 처음 올린 계정, 원본 파일, 촬영 시점을 확인하고 있다는 정도예요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „아직은 처음 올린 계정, 원본 파일, 촬영 시점을 확인하고 있다는 정도예요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “아직은 처음 올린 계정, 원본 파일, 촬영 시점을 확인하고 있다는 정도예요.” Another wording with the same meaning does not count."
+            "ko": "“아직 확인된 건 없어요. 처음 올린 계정이랑 원본 파일, 촬영 시점을 확인하는 중이에요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „아직 확인된 건 없어요. 처음 올린 계정이랑 원본 파일, 촬영 시점을 확인하는 중이에요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “아직 확인된 건 없어요. 처음 올린 계정이랑 원본 파일, 촬영 시점을 확인하는 중이에요.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "deepfake_verification"
           ],
-          "evidenceKo": "아직은 처음 올린 계정, 원본 파일, 촬영 시점을 확인하고 있다는 정도예요.",
-          "audioKo": "아직은 처음 올린 계정, 원본 파일, 촬영 시점을 확인하고 있다는 정도예요.",
-          "targetKo": "아직은 처음 올린 계정, 원본 파일, 촬영 시점을 확인하고 있다는 정도예요."
+          "evidenceKo": "아직 확인된 건 없어요. 처음 올린 계정이랑 원본 파일, 촬영 시점을 확인하는 중이에요.",
+          "audioKo": "아직 확인된 건 없어요. 처음 올린 계정이랑 원본 파일, 촬영 시점을 확인하는 중이에요.",
+          "targetKo": "아직 확인된 건 없어요. 처음 올린 계정이랑 원본 파일, 촬영 시점을 확인하는 중이에요."
         },
         {
           "id": "listening.c1.deepfake_verification.response",
@@ -19641,9 +19641,9 @@
               "en": "We can report that it's spreading, but we have to say clearly that it hasn't been confirmed whether the statement is real."
             },
             {
-              "ko": "아직은 처음 올린 계정, 원본 파일, 촬영 시점을 확인하고 있다는 정도예요.",
-              "de": "Bisher nur, dass wir das Konto des Erstposts, die Originaldatei und den Aufnahmezeitpunkt prüfen.",
-              "en": "So far, only that we're checking the account that first posted it, the original file and when it was filmed."
+              "ko": "아직 확인된 건 없어요. 처음 올린 계정이랑 원본 파일, 촬영 시점을 확인하는 중이에요.",
+              "de": "Noch nichts. Wir prüfen gerade das Konto, das es zuerst gepostet hat, die Originaldatei und den Aufnahmezeitpunkt.",
+              "en": "Nothing yet. We're checking the account that first posted it, the original file and when it was filmed."
             }
           ],
           "correctIndex": 0
@@ -19886,9 +19886,9 @@
               "en": "Fans posted the translations voluntarily. Couldn't we use parts in the official subtitles?"
             },
             {
-              "ko": "자발적으로 했다고 해서 번역한 사람의 수고를 지워도 되는 건 아니죠.",
-              "de": "Nur weil es freiwillig war, darf die Arbeit der Übersetzenden nicht unsichtbar werden.",
-              "en": "Just because they volunteered doesn't mean the translators' work can be erased."
+              "ko": "자발적으로 했다고 해서 번역한 사람의 수고를 모른 척해도 되는 건 아니죠.",
+              "de": "Nur weil es freiwillig war, dürfen wir die Arbeit der Übersetzenden nicht einfach übergehen.",
+              "en": "Just because they volunteered doesn't mean we can ignore the work the translators put in."
             },
             {
               "ko": "뜻이 달라질 정도로 고친 부분은 올리기 전에 번역한 분한테 확인을 받아야죠.",
@@ -19944,9 +19944,9 @@
               "en": "Let them choose between their real name, a handle or anonymous, and also allow no credit at all."
             },
             {
-              "ko": "자발적으로 했다고 해서 번역한 사람의 수고를 지워도 되는 건 아니죠.",
-              "de": "Nur weil es freiwillig war, darf die Arbeit der Übersetzenden nicht unsichtbar werden.",
-              "en": "Just because they volunteered doesn't mean the translators' work can be erased."
+              "ko": "자발적으로 했다고 해서 번역한 사람의 수고를 모른 척해도 되는 건 아니죠.",
+              "de": "Nur weil es freiwillig war, dürfen wir die Arbeit der Übersetzenden nicht einfach übergehen.",
+              "en": "Just because they volunteered doesn't mean we can ignore the work the translators put in."
             },
             {
               "ko": "뜻이 달라질 정도로 고친 부분은 올리기 전에 번역한 분한테 확인을 받아야죠.",
@@ -19987,14 +19987,14 @@
             "en": "Which reading fits both what is said and what the speakers mean?"
           },
           "explanation": {
-            "ko": "“손님이 늘어난 것도 성과지만, 그 사이에 오래된 가게가 밀려나는 일도 같이 일어날 수 있습니다.”라는 말이 근거예요. 그래서 “상권의 성장과 기존 가게의 이탈이 함께 일어날 수 있어요.”라는 해석이 맞아요. “매출 증가만으로 기존 가게도 혜택을 봤다고 할 수 있어요.”와 “기존 가게를 지키려면 홍보 중단만 검토하면 돼요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
-            "de": "Der Hinweis steckt in „손님이 늘어난 것도 성과지만, 그 사이에 오래된 가게가 밀려나는 일도 같이 일어날 수 있습니다.“ (Mehr Kundschaft ist ein Erfolg, aber gleichzeitig können alteingesessene Läden verdrängt werden.). Das heißt: Wirtschaftliches Wachstum und die Verdrängung bestehender Läden können gleichzeitig auftreten. „Steigende Umsätze beweisen, dass auch alteingesessene Läden profitieren.“ und „Zum Schutz alter Läden genügt es, nur einen Werbestopp zu prüfen.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
-            "en": "The clue is “손님이 늘어난 것도 성과지만, 그 사이에 오래된 가게가 밀려나는 일도 같이 일어날 수 있습니다.” (More customers is a success, but at the same time, long-standing shops can get pushed out.). So the right reading is: Commercial growth and displacement of existing shops can happen together. “Rising sales alone prove that existing shops benefit.” and “Protecting existing shops only requires considering a halt to promotion.” shift a distinction or condition from the conversation."
+            "ko": "“손님이 늘어난 것도 성과지만, 그사이에 오래된 가게들은 밀려나고 있습니다.”라는 말이 근거예요. 그래서 “상권의 성장과 기존 가게의 이탈이 함께 일어날 수 있어요.”라는 해석이 맞아요. “매출 증가만으로 기존 가게도 혜택을 봤다고 할 수 있어요.”와 “기존 가게를 지키려면 홍보 중단만 검토하면 돼요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
+            "de": "Der Hinweis steckt in „손님이 늘어난 것도 성과지만, 그사이에 오래된 가게들은 밀려나고 있습니다.“ (Mehr Kundschaft ist ein Erfolg, aber gleichzeitig werden alteingesessene Läden verdrängt.). Das heißt: Wirtschaftliches Wachstum und die Verdrängung bestehender Läden können gleichzeitig auftreten. „Steigende Umsätze beweisen, dass auch alteingesessene Läden profitieren.“ und „Zum Schutz alter Läden genügt es, nur einen Werbestopp zu prüfen.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
+            "en": "The clue is “손님이 늘어난 것도 성과지만, 그사이에 오래된 가게들은 밀려나고 있습니다.” (More customers is a success, but in the meantime, long-standing shops are being pushed out.). So the right reading is: Commercial growth and displacement of existing shops can happen together. “Rising sales alone prove that existing shops benefit.” and “Protecting existing shops only requires considering a halt to promotion.” shift a distinction or condition from the conversation."
           },
           "sourceIds": [
             "gentrification_storefront"
           ],
-          "evidenceKo": "손님이 늘어난 것도 성과지만, 그 사이에 오래된 가게가 밀려나는 일도 같이 일어날 수 있습니다.",
+          "evidenceKo": "손님이 늘어난 것도 성과지만, 그사이에 오래된 가게들은 밀려나고 있습니다.",
           "options": [
             {
               "ko": "상권의 성장과 기존 가게의 이탈이 함께 일어날 수 있어요.",
@@ -20083,19 +20083,19 @@
             "en": "In the conversation, someone says “매출은 늘었지만 옆 가게는 임대료를 못 견디고 지난달에 나갔어요.” (Sales went up, but the shop next door left last month because it couldn't afford the rent.). How does the other person reply?"
           },
           "explanation": {
-            "ko": "“매출은 늘었지만 옆 가게는 임대료를 못 견디고 지난달에 나갔어요.”라는 말에 상대는 “손님이 늘어난 것도 성과지만, 그 사이에 오래된 가게가 밀려나는 일도 같이 일어날 수 있습니다.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
-            "de": "Auf „Der Umsatz stieg, aber das Nachbargeschäft musste wegen der Miete letzten Monat die Räume verlassen.“ antwortet die andere Person: „Mehr Kundschaft ist ein Erfolg, aber gleichzeitig können alteingesessene Läden verdrängt werden.“ Die beiden anderen Sätze kommen an anderen Stellen im Gespräch vor.",
-            "en": "The response to “Sales went up, but the shop next door left last month because it couldn't afford the rent.” is “More customers is a success, but at the same time, long-standing shops can get pushed out.” The other two lines occur elsewhere in the conversation."
+            "ko": "“매출은 늘었지만 옆 가게는 임대료를 못 견디고 지난달에 나갔어요.”라는 말에 상대는 “손님이 늘어난 것도 성과지만, 그사이에 오래된 가게들은 밀려나고 있습니다.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
+            "de": "Auf „Der Umsatz stieg, aber das Nachbargeschäft musste wegen der Miete letzten Monat die Räume verlassen.“ antwortet die andere Person: „Mehr Kundschaft ist ein Erfolg, aber gleichzeitig werden alteingesessene Läden verdrängt.“ Die beiden anderen Sätze kommen an anderen Stellen im Gespräch vor.",
+            "en": "The response to “Sales went up, but the shop next door left last month because it couldn't afford the rent.” is “More customers is a success, but in the meantime, long-standing shops are being pushed out.” The other two lines occur elsewhere in the conversation."
           },
           "sourceIds": [
             "gentrification_storefront"
           ],
-          "evidenceKo": "손님이 늘어난 것도 성과지만, 그 사이에 오래된 가게가 밀려나는 일도 같이 일어날 수 있습니다.",
+          "evidenceKo": "손님이 늘어난 것도 성과지만, 그사이에 오래된 가게들은 밀려나고 있습니다.",
           "options": [
             {
-              "ko": "손님이 늘어난 것도 성과지만, 그 사이에 오래된 가게가 밀려나는 일도 같이 일어날 수 있습니다.",
-              "de": "Mehr Kundschaft ist ein Erfolg, aber gleichzeitig können alteingesessene Läden verdrängt werden.",
-              "en": "More customers is a success, but at the same time, long-standing shops can get pushed out."
+              "ko": "손님이 늘어난 것도 성과지만, 그사이에 오래된 가게들은 밀려나고 있습니다.",
+              "de": "Mehr Kundschaft ist ein Erfolg, aber gleichzeitig werden alteingesessene Läden verdrängt.",
+              "en": "More customers is a success, but in the meantime, long-standing shops are being pushed out."
             },
             {
               "ko": "홍보를 하느냐 마느냐의 문제가 아니라, 임대료가 어떻게 바뀌고 어떤 가게가 나가는지를 같이 봐야 한다는 겁니다.",
@@ -20232,12 +20232,12 @@
           "type": "choice",
           "skill": "response",
           "prompt": {
-            "ko": "“가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때 이미 닫혀요.”라는 말에 상대는 뭐라고 대답했나요?",
-            "de": "Im Gespräch fällt der Satz „가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때 이미 닫혀요.“ (Der nahe Raum ist nur über Treppen erreichbar, und der barrierefreie schließt, bevor ich dort sein kann.). Was antwortet die andere Person?",
-            "en": "In the conversation, someone says “가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때 이미 닫혀요.” (The nearby one only has stairs, and the accessible one closes before I can get there.). How does the other person reply?"
+            "ko": "“가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때쯤이면 이미 닫혀 있어요.”라는 말에 상대는 뭐라고 대답했나요?",
+            "de": "Im Gespräch fällt der Satz „가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때쯤이면 이미 닫혀 있어요.“ (Der nahe Raum ist nur über Treppen erreichbar, und der barrierefreie schließt, bevor ich dort sein kann.). Was antwortet die andere Person?",
+            "en": "In the conversation, someone says “가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때쯤이면 이미 닫혀 있어요.” (The nearby one only has stairs, and the accessible one closes before I can get there.). How does the other person reply?"
           },
           "explanation": {
-            "ko": "“가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때 이미 닫혀요.”라는 말에 상대는 “쉼터가 있는 것과 실제로 갈 수 있는 건 다른 얘기입니다.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
+            "ko": "“가까운 곳은 계단뿐이고, 경사로가 있는 곳은 제가 갈 때쯤이면 이미 닫혀 있어요.”라는 말에 상대는 “쉼터가 있는 것과 실제로 갈 수 있는 건 다른 얘기입니다.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
             "de": "Auf „Der nahe Raum ist nur über Treppen erreichbar, und der barrierefreie schließt, bevor ich dort sein kann.“ antwortet die andere Person: „Dass es Schutzräume gibt, heißt noch nicht, dass man sie auch nutzen kann.“ Die beiden anderen Sätze kommen an anderen Stellen im Gespräch vor.",
             "en": "The response to “The nearby one only has stairs, and the accessible one closes before I can get there.” is “Having shelters and being able to actually get to them are two different things.” The other two lines occur elsewhere in the conversation."
           },
@@ -20370,16 +20370,16 @@
             "en": "Put the words in the order you heard them. Meaning: Good. We won't just look at the average; we'll also check whether the drop-off rate goes down."
           },
           "explanation": {
-            "ko": "“좋습니다. 평균 시간만 보지 말고, 주문 포기율이 줄어드는지도 확인하겠습니다.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „좋습니다. 평균 시간만 보지 말고, 주문 포기율이 줄어드는지도 확인하겠습니다.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “좋습니다. 평균 시간만 보지 말고, 주문 포기율이 줄어드는지도 확인하겠습니다.” Another wording with the same meaning does not count."
+            "ko": "“좋습니다. 평균 시간만 보지 않고, 주문 포기율이 줄어드는지도 확인하겠습니다.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „좋습니다. 평균 시간만 보지 않고, 주문 포기율이 줄어드는지도 확인하겠습니다.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “좋습니다. 평균 시간만 보지 않고, 주문 포기율이 줄어드는지도 확인하겠습니다.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "kiosk_generation_access"
           ],
-          "evidenceKo": "좋습니다. 평균 시간만 보지 말고, 주문 포기율이 줄어드는지도 확인하겠습니다.",
-          "audioKo": "좋습니다. 평균 시간만 보지 말고, 주문 포기율이 줄어드는지도 확인하겠습니다.",
-          "targetKo": "좋습니다. 평균 시간만 보지 말고, 주문 포기율이 줄어드는지도 확인하겠습니다."
+          "evidenceKo": "좋습니다. 평균 시간만 보지 않고, 주문 포기율이 줄어드는지도 확인하겠습니다.",
+          "audioKo": "좋습니다. 평균 시간만 보지 않고, 주문 포기율이 줄어드는지도 확인하겠습니다.",
+          "targetKo": "좋습니다. 평균 시간만 보지 않고, 주문 포기율이 줄어드는지도 확인하겠습니다."
         },
         {
           "id": "listening.c1.kiosk_generation_access.response",
@@ -20411,7 +20411,7 @@
               "en": "Could be. But the difficulties can vary depending on age or disability."
             },
             {
-              "ko": "좋습니다. 평균 시간만 보지 말고, 주문 포기율이 줄어드는지도 확인하겠습니다.",
+              "ko": "좋습니다. 평균 시간만 보지 않고, 주문 포기율이 줄어드는지도 확인하겠습니다.",
               "de": "Gut. Wir schauen nicht nur auf den Durchschnitt, sondern auch darauf, ob die Abbruchquote sinkt.",
               "en": "Good. We won't just look at the average; we'll also check whether the drop-off rate goes down."
             }
@@ -20986,16 +20986,16 @@
             "en": "Put the words in the order you heard them. Meaning: Rather than just extending the deadline, we should also hold meetings on site and take feedback by phone."
           },
           "explanation": {
-            "ko": "“기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 열어야 합니다.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 열어야 합니다.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 열어야 합니다.” Another wording with the same meaning does not count."
+            "ko": "“기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 마련해야 합니다.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 마련해야 합니다.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 마련해야 합니다.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "public_consultation_access"
           ],
-          "evidenceKo": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 열어야 합니다.",
-          "audioKo": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 열어야 합니다.",
-          "targetKo": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 열어야 합니다."
+          "evidenceKo": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 마련해야 합니다.",
+          "audioKo": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 마련해야 합니다.",
+          "targetKo": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 마련해야 합니다."
         },
         {
           "id": "listening.c1.public_consultation_access.response",
@@ -21022,7 +21022,7 @@
               "en": "A lot of responses doesn't mean it reflects the whole neighborhood."
             },
             {
-              "ko": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 열어야 합니다.",
+              "ko": "기간만 늘리기보다는, 직접 찾아가는 간담회나 전화로 의견을 받는 방법도 같이 마련해야 합니다.",
               "de": "Statt nur die Frist zu verlängern, sollten wir auch Gesprächsrunden vor Ort und eine Telefonnummer für Rückmeldungen anbieten.",
               "en": "Rather than just extending the deadline, we should also hold meetings on site and take feedback by phone."
             },
@@ -21586,7 +21586,7 @@
             },
             {
               "ko": "그런데 특정 작가의 최근 작품이랑 너무 비슷하다는 의견이 있어요.",
-              "de": "Es gibt allerdings Stimmen, dass es den neueren Arbeiten einer bestimmten kunstschaffenden Person sehr ähnlich sieht.",
+              "de": "Manche finden allerdings, dass es den neueren Arbeiten eines bestimmten Künstlers zu ähnlich sieht.",
               "en": "But some people say it looks too similar to a particular artist's recent work."
             }
           ],
@@ -21644,7 +21644,7 @@
             },
             {
               "ko": "그런데 특정 작가의 최근 작품이랑 너무 비슷하다는 의견이 있어요.",
-              "de": "Es gibt allerdings Stimmen, dass es den neueren Arbeiten einer bestimmten kunstschaffenden Person sehr ähnlich sieht.",
+              "de": "Manche finden allerdings, dass es den neueren Arbeiten eines bestimmten Künstlers zu ähnlich sieht.",
               "en": "But some people say it looks too similar to a particular artist's recent work."
             }
           ],
@@ -23067,14 +23067,14 @@
             "en": "Which reading fits both what is said and what the speakers mean?"
           },
           "explanation": {
-            "ko": "“그 수치만 바로잡으면 보고서 전체가 훨씬 믿을 만해질 거예요.”라는 말이 근거예요. 그래서 “수치 오류의 지적과 작성자의 능력 평가를 구분해요.”라는 해석이 맞아요. “체면을 지키려면 수치 오류는 말하지 않아야 해요.”와 “수치 하나가 틀렸으므로 작성자의 실력이 부족하다고 해요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
-            "de": "Der Hinweis steckt in „그 수치만 바로잡으면 보고서 전체가 훨씬 믿을 만해질 거예요.“ (Wenn diese eine Zahl korrigiert ist, wird der ganze Bericht viel belastbarer.). Das heißt: Der Hinweis auf einen Zahlenfehler wird von einem Urteil über die Fähigkeiten getrennt. „Um das Gesicht zu wahren, darf der Zahlenfehler nicht erwähnt werden.“ und „Ein falscher Wert wird als Beweis mangelnder Fähigkeiten gewertet.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
-            "en": "The clue is “그 수치만 바로잡으면 보고서 전체가 훨씬 믿을 만해질 거예요.” (Once that one figure is fixed, the whole report will be much more reliable.). So the right reading is: Pointing out a numerical error is distinguished from judging the writer's ability. “Preserving face requires not mentioning the numerical error.” and “One incorrect figure is treated as proof of poor ability.” shift a distinction or condition from the conversation."
+            "ko": "“그 수치만 바로잡으면 보고서가 훨씬 탄탄해질 거예요.”라는 말이 근거예요. 그래서 “수치 오류의 지적과 작성자의 능력 평가를 구분해요.”라는 해석이 맞아요. “체면을 지키려면 수치 오류는 말하지 않아야 해요.”와 “수치 하나가 틀렸으므로 작성자의 실력이 부족하다고 해요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
+            "de": "Der Hinweis steckt in „그 수치만 바로잡으면 보고서가 훨씬 탄탄해질 거예요.“ (Wenn diese eine Zahl korrigiert ist, steht der Bericht noch viel solider da.). Das heißt: Der Hinweis auf einen Zahlenfehler wird von einem Urteil über die Fähigkeiten getrennt. „Um das Gesicht zu wahren, darf der Zahlenfehler nicht erwähnt werden.“ und „Ein falscher Wert wird als Beweis mangelnder Fähigkeiten gewertet.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
+            "en": "The clue is “그 수치만 바로잡으면 보고서가 훨씬 탄탄해질 거예요.” (Once that one figure is fixed, the report will be much stronger.). So the right reading is: Pointing out a numerical error is distinguished from judging the writer's ability. “Preserving face requires not mentioning the numerical error.” and “One incorrect figure is treated as proof of poor ability.” shift a distinction or condition from the conversation."
           },
           "sourceIds": [
             "c1_w10_facework"
           ],
-          "evidenceKo": "그 수치만 바로잡으면 보고서 전체가 훨씬 믿을 만해질 거예요.",
+          "evidenceKo": "그 수치만 바로잡으면 보고서가 훨씬 탄탄해질 거예요.",
           "options": [
             {
               "ko": "수치 오류의 지적과 작성자의 능력 평가를 구분해요.",
@@ -23104,18 +23104,18 @@
             "en": "What does the line you just heard mean?"
           },
           "explanation": {
-            "ko": "“전체 구성이랑 근거 정리는 잘 됐어요.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
-            "de": "Zu hören war „전체 구성이랑 근거 정리는 잘 됐어요.“: Der Aufbau und die Belege sind gut gemacht. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
-            "en": "You heard “전체 구성이랑 근거 정리는 잘 됐어요.”: The structure and the supporting evidence are well done. The other options are different lines from the same conversation, with different content or a different purpose."
+            "ko": "“전체 구성이랑 근거 정리는 잘됐어요.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
+            "de": "Zu hören war „전체 구성이랑 근거 정리는 잘됐어요.“: Der Aufbau und die Belege sind gut gemacht. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
+            "en": "You heard “전체 구성이랑 근거 정리는 잘됐어요.”: The structure and the supporting evidence are well done. The other options are different lines from the same conversation, with different content or a different purpose."
           },
           "sourceIds": [
             "c1_w10_facework"
           ],
-          "evidenceKo": "전체 구성이랑 근거 정리는 잘 됐어요.",
-          "audioKo": "전체 구성이랑 근거 정리는 잘 됐어요.",
+          "evidenceKo": "전체 구성이랑 근거 정리는 잘됐어요.",
+          "audioKo": "전체 구성이랑 근거 정리는 잘됐어요.",
           "options": [
             {
-              "ko": "전체 구성이랑 근거 정리는 잘 됐어요.",
+              "ko": "전체 구성이랑 근거 정리는 잘됐어요.",
               "de": "Der Aufbau und die Belege sind gut gemacht.",
               "en": "The structure and the supporting evidence are well done."
             },
@@ -23125,9 +23125,9 @@
               "en": "Oh, really? I'll check that right away."
             },
             {
-              "ko": "그 수치만 바로잡으면 보고서 전체가 훨씬 믿을 만해질 거예요.",
-              "de": "Wenn diese eine Zahl korrigiert ist, wird der ganze Bericht viel belastbarer.",
-              "en": "Once that one figure is fixed, the whole report will be much more reliable."
+              "ko": "다만 세 번째 표에 있는 수치 하나가 지난달 자료랑 안 맞더라고요.",
+              "de": "Nur passt eine Zahl in der dritten Tabelle nicht zu den Daten vom letzten Monat.",
+              "en": "It's just that one figure in the third table doesn't match last month's data."
             }
           ],
           "correctIndex": 0
@@ -23138,20 +23138,20 @@
           "skill": "sentence",
           "prompt": {
             "ko": "들은 문장을 순서대로 맞춰 보세요.",
-            "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Gleichen Sie die Tabellen vor der nächsten Abgabe noch mal mit den Quelldaten ab. Wenn Sie möchten, schauen wir zusammen drauf.",
-            "en": "Put the words in the order you heard them. Meaning: Before your next submission, cross-check the tables against the source data once more. We can look at it together if you like."
+            "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Gleichen Sie die Tabellen ab jetzt vor der Abgabe noch mal mit den Quelldaten ab. Wenn Sie möchten, schauen wir zusammen drauf.",
+            "en": "Put the words in the order you heard them. Meaning: From now on, cross-check the tables against the source data once more before you submit. We can look at it together if you like."
           },
           "explanation": {
-            "ko": "“다음에 제출하기 전에는 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „다음에 제출하기 전에는 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “다음에 제출하기 전에는 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.” Another wording with the same meaning does not count."
+            "ko": "“다음부터는 제출하기 전에 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „다음부터는 제출하기 전에 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “다음부터는 제출하기 전에 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "c1_w10_facework"
           ],
-          "evidenceKo": "다음에 제출하기 전에는 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.",
-          "audioKo": "다음에 제출하기 전에는 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.",
-          "targetKo": "다음에 제출하기 전에는 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요."
+          "evidenceKo": "다음부터는 제출하기 전에 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.",
+          "audioKo": "다음부터는 제출하기 전에 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요.",
+          "targetKo": "다음부터는 제출하기 전에 표를 원자료랑 한 번 더 대조해 보세요. 필요하면 같이 봐요."
         },
         {
           "id": "listening.c1.c1_w10_facework.response",
@@ -23163,19 +23163,19 @@
             "en": "In the conversation, someone says “어, 정말요? 바로 확인해 볼게요.” (Oh, really? I'll check that right away.). How does the other person reply?"
           },
           "explanation": {
-            "ko": "“어, 정말요? 바로 확인해 볼게요.”라는 말에 상대는 “그 수치만 바로잡으면 보고서 전체가 훨씬 믿을 만해질 거예요.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
-            "de": "Auf „Oh, wirklich? Das prüfe ich sofort.“ antwortet die andere Person: „Wenn diese eine Zahl korrigiert ist, wird der ganze Bericht viel belastbarer.“ Die beiden anderen Sätze kommen an anderen Stellen im Gespräch vor.",
-            "en": "The response to “Oh, really? I'll check that right away.” is “Once that one figure is fixed, the whole report will be much more reliable.” The other two lines occur elsewhere in the conversation."
+            "ko": "“어, 정말요? 바로 확인해 볼게요.”라는 말에 상대는 “그 수치만 바로잡으면 보고서가 훨씬 탄탄해질 거예요.”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
+            "de": "Auf „Oh, wirklich? Das prüfe ich sofort.“ antwortet die andere Person: „Wenn diese eine Zahl korrigiert ist, steht der Bericht noch viel solider da.“ Die beiden anderen Sätze kommen an anderen Stellen im Gespräch vor.",
+            "en": "The response to “Oh, really? I'll check that right away.” is “Once that one figure is fixed, the report will be much stronger.” The other two lines occur elsewhere in the conversation."
           },
           "sourceIds": [
             "c1_w10_facework"
           ],
-          "evidenceKo": "그 수치만 바로잡으면 보고서 전체가 훨씬 믿을 만해질 거예요.",
+          "evidenceKo": "그 수치만 바로잡으면 보고서가 훨씬 탄탄해질 거예요.",
           "options": [
             {
-              "ko": "그 수치만 바로잡으면 보고서 전체가 훨씬 믿을 만해질 거예요.",
-              "de": "Wenn diese eine Zahl korrigiert ist, wird der ganze Bericht viel belastbarer.",
-              "en": "Once that one figure is fixed, the whole report will be much more reliable."
+              "ko": "그 수치만 바로잡으면 보고서가 훨씬 탄탄해질 거예요.",
+              "de": "Wenn diese eine Zahl korrigiert ist, steht der Bericht noch viel solider da.",
+              "en": "Once that one figure is fixed, the report will be much stronger."
             },
             {
               "ko": "잠깐 시간 괜찮으면 보고서 하나만 같이 볼까요?",
@@ -23450,16 +23450,16 @@
             "en": "Put the words in the order you heard them. Meaning: Good. Write that being a fan and that person's private life are two separate things."
           },
           "explanation": {
-            "ko": "“좋아. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „좋아. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “좋아. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.” Another wording with the same meaning does not count."
+            "ko": "“그래. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „그래. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “그래. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "c1_w10_fandom"
           ],
-          "evidenceKo": "좋아. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.",
-          "audioKo": "좋아. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.",
-          "targetKo": "좋아. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐."
+          "evidenceKo": "그래. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.",
+          "audioKo": "그래. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐.",
+          "targetKo": "그래. 좋아하는 마음이랑 그 사람 사생활은 별개라고 써 봐."
         },
         {
           "id": "listening.c1.c1_w10_fandom.response",
@@ -23604,16 +23604,16 @@
             "en": "Put the words in the order you heard them. Meaning: So we need criteria that let people appeal without reopening every single decision."
           },
           "explanation": {
-            "ko": "“결국 모든 결정을 뒤집지 않으면서도 이의를 제기할 수 있는 기준이 있어야겠군요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „결국 모든 결정을 뒤집지 않으면서도 이의를 제기할 수 있는 기준이 있어야겠군요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “결국 모든 결정을 뒤집지 않으면서도 이의를 제기할 수 있는 기준이 있어야겠군요.” Another wording with the same meaning does not count."
+            "ko": "“결국 전부 다시 심사하지 않더라도, 이의를 제기할 수 있는 기준은 있어야겠군요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „결국 전부 다시 심사하지 않더라도, 이의를 제기할 수 있는 기준은 있어야겠군요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “결국 전부 다시 심사하지 않더라도, 이의를 제기할 수 있는 기준은 있어야겠군요.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "ai_hiring_appeal"
           ],
-          "evidenceKo": "결국 모든 결정을 뒤집지 않으면서도 이의를 제기할 수 있는 기준이 있어야겠군요.",
-          "audioKo": "결국 모든 결정을 뒤집지 않으면서도 이의를 제기할 수 있는 기준이 있어야겠군요.",
-          "targetKo": "결국 모든 결정을 뒤집지 않으면서도 이의를 제기할 수 있는 기준이 있어야겠군요."
+          "evidenceKo": "결국 전부 다시 심사하지 않더라도, 이의를 제기할 수 있는 기준은 있어야겠군요.",
+          "audioKo": "결국 전부 다시 심사하지 않더라도, 이의를 제기할 수 있는 기준은 있어야겠군요.",
+          "targetKo": "결국 전부 다시 심사하지 않더라도, 이의를 제기할 수 있는 기준은 있어야겠군요."
         },
         {
           "id": "listening.c2.ai_hiring_appeal.response",
@@ -23908,20 +23908,20 @@
           "skill": "sentence",
           "prompt": {
             "ko": "들은 문장을 순서대로 맞춰 보세요.",
-            "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Deshalb laufen Entschädigung und Vorbeugung parallel, und wir koppeln sie nicht so, dass das eine erst abgeschlossen sein muss, bevor das andere endet.",
-            "en": "Put the words in the order you heard them. Meaning: That's why we'll run compensation and prevention in parallel and won't tie them together so that one has to finish before the other can."
+            "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Deshalb sollten Entschädigung und Ursachenklärung parallel laufen. Sie dürfen nicht so gekoppelt sein, dass das eine erst abgeschlossen sein muss, bevor das andere beginnt.",
+            "en": "Put the words in the order you heard them. Meaning: That's why compensation and the investigation into the cause should run in parallel. They shouldn't be tied together so that one has to finish before the other can start."
           },
           "explanation": {
-            "ko": "“그래서 보상과 재발 방지는 동시에 진행하고, 한쪽이 끝나야 다른 쪽이 끝나는 식으로 묶지 않으려고 합니다.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „그래서 보상과 재발 방지는 동시에 진행하고, 한쪽이 끝나야 다른 쪽이 끝나는 식으로 묶지 않으려고 합니다.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “그래서 보상과 재발 방지는 동시에 진행하고, 한쪽이 끝나야 다른 쪽이 끝나는 식으로 묶지 않으려고 합니다.” Another wording with the same meaning does not count."
+            "ko": "“그래서 보상과 원인 조사는 동시에 진행하되, 한쪽이 끝나야 다른 쪽을 시작하는 식으로 묶지는 말아야 합니다.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „그래서 보상과 원인 조사는 동시에 진행하되, 한쪽이 끝나야 다른 쪽을 시작하는 식으로 묶지는 말아야 합니다.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “그래서 보상과 원인 조사는 동시에 진행하되, 한쪽이 끝나야 다른 쪽을 시작하는 식으로 묶지는 말아야 합니다.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "autonomous_delivery_liability"
           ],
-          "evidenceKo": "그래서 보상과 재발 방지는 동시에 진행하고, 한쪽이 끝나야 다른 쪽이 끝나는 식으로 묶지 않으려고 합니다.",
-          "audioKo": "그래서 보상과 재발 방지는 동시에 진행하고, 한쪽이 끝나야 다른 쪽이 끝나는 식으로 묶지 않으려고 합니다.",
-          "targetKo": "그래서 보상과 재발 방지는 동시에 진행하고, 한쪽이 끝나야 다른 쪽이 끝나는 식으로 묶지 않으려고 합니다."
+          "evidenceKo": "그래서 보상과 원인 조사는 동시에 진행하되, 한쪽이 끝나야 다른 쪽을 시작하는 식으로 묶지는 말아야 합니다.",
+          "audioKo": "그래서 보상과 원인 조사는 동시에 진행하되, 한쪽이 끝나야 다른 쪽을 시작하는 식으로 묶지는 말아야 합니다.",
+          "targetKo": "그래서 보상과 원인 조사는 동시에 진행하되, 한쪽이 끝나야 다른 쪽을 시작하는 식으로 묶지는 말아야 합니다."
         },
         {
           "id": "listening.c2.autonomous_delivery_liability.response",
@@ -23948,9 +23948,9 @@
               "en": "Having a single point of contact for compensation and pinning the cause on one person are completely different things."
             },
             {
-              "ko": "그래서 보상과 재발 방지는 동시에 진행하고, 한쪽이 끝나야 다른 쪽이 끝나는 식으로 묶지 않으려고 합니다.",
-              "de": "Deshalb laufen Entschädigung und Vorbeugung parallel, und wir koppeln sie nicht so, dass das eine erst abgeschlossen sein muss, bevor das andere endet.",
-              "en": "That's why we'll run compensation and prevention in parallel and won't tie them together so that one has to finish before the other can."
+              "ko": "그래서 보상과 원인 조사는 동시에 진행하되, 한쪽이 끝나야 다른 쪽을 시작하는 식으로 묶지는 말아야 합니다.",
+              "de": "Deshalb sollten Entschädigung und Ursachenklärung parallel laufen. Sie dürfen nicht so gekoppelt sein, dass das eine erst abgeschlossen sein muss, bevor das andere beginnt.",
+              "en": "That's why compensation and the investigation into the cause should run in parallel. They shouldn't be tied together so that one has to finish before the other can start."
             },
             {
               "ko": "피해 보상 책임은 한 곳으로 단일화하되, 센서 관리, 소프트웨어 판단, 배치 기준은 각각 따로 따져 볼 수 있습니다.",
@@ -24761,14 +24761,14 @@
             "en": "Which reading fits both what is said and what the speakers mean?"
           },
           "explanation": {
-            "ko": "“네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 라벨이 어디까지 말할 수 있는지도 드러납니다.”라는 말이 근거예요. 그래서 “검증한 사실의 범위와 가치 판단으로 남는 부분을 밝혀야 해요.”라는 해석이 맞아요. “숫자 하나가 틀리면 정책의 가치 판단도 거짓으로 확정돼요.”와 “이해하기 쉬운 라벨이면 판정 범위를 넓혀도 괜찮아요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
-            "de": "Der Hinweis steckt in „네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 라벨이 어디까지 말할 수 있는지도 드러납니다.“ (Ja. Erst wenn wir zeigen, was geprüft wurde und was Werturteil bleibt, wird klar, wie weit das Label überhaupt reicht.). Das heißt: Der Bereich geprüfter Fakten muss von verbleibenden Werturteilen abgegrenzt werden. „Eine falsche Zahl macht auch das politische Werturteil nachweislich falsch.“ und „Ein leicht verständliches Etikett rechtfertigt ein weiter reichendes Urteil.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
-            "en": "The clue is “네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 라벨이 어디까지 말할 수 있는지도 드러납니다.” (Yes. Only when we show what was checked and what remains a value judgment does it become clear how far the label can speak.). So the right reading is: The scope of checked facts must be distinguished from remaining value judgments. “One incorrect number establishes that the policy value judgment is false too.” and “A simple label justifies extending the scope of the verdict.” shift a distinction or condition from the conversation."
+            "ko": "“네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 이 라벨로 어디까지 말할 수 있는지도 분명해집니다.”라는 말이 근거예요. 그래서 “검증한 사실의 범위와 가치 판단으로 남는 부분을 밝혀야 해요.”라는 해석이 맞아요. “숫자 하나가 틀리면 정책의 가치 판단도 거짓으로 확정돼요.”와 “이해하기 쉬운 라벨이면 판정 범위를 넓혀도 괜찮아요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
+            "de": "Der Hinweis steckt in „네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 이 라벨로 어디까지 말할 수 있는지도 분명해집니다.“ (Ja. Erst wenn wir zeigen, was geprüft wurde und was Werturteil bleibt, wird klar, wie weit das Label überhaupt reicht.). Das heißt: Der Bereich geprüfter Fakten muss von verbleibenden Werturteilen abgegrenzt werden. „Eine falsche Zahl macht auch das politische Werturteil nachweislich falsch.“ und „Ein leicht verständliches Etikett rechtfertigt ein weiter reichendes Urteil.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
+            "en": "The clue is “네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 이 라벨로 어디까지 말할 수 있는지도 분명해집니다.” (Yes. Only when we show what was checked and what remains a value judgment does it become clear how far the label actually goes.). So the right reading is: The scope of checked facts must be distinguished from remaining value judgments. “One incorrect number establishes that the policy value judgment is false too.” and “A simple label justifies extending the scope of the verdict.” shift a distinction or condition from the conversation."
           },
           "sourceIds": [
             "fact_check_label_power"
           ],
-          "evidenceKo": "네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 라벨이 어디까지 말할 수 있는지도 드러납니다.",
+          "evidenceKo": "네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 이 라벨로 어디까지 말할 수 있는지도 분명해집니다.",
           "options": [
             {
               "ko": "검증한 사실의 범위와 가치 판단으로 남는 부분을 밝혀야 해요.",
@@ -24798,18 +24798,18 @@
             "en": "What does the line you just heard mean?"
           },
           "explanation": {
-            "ko": "“숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 명확합니다.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
-            "de": "Zu hören war „숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 명확합니다.“: Eine Zahl ist falsch, also ist es am klarsten, die ganze Aussage als „falsch“ zu kennzeichnen. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
-            "en": "You heard “숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 명확합니다.”: One number is wrong, so labeling the whole claim \"false\" is the clearest option. The other options are different lines from the same conversation, with different content or a different purpose."
+            "ko": "“숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 가장 명확합니다.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
+            "de": "Zu hören war „숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 가장 명확합니다.“: Eine Zahl ist falsch, also ist es am klarsten, die ganze Aussage als „falsch“ zu kennzeichnen. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
+            "en": "You heard “숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 가장 명확합니다.”: One number is wrong, so labeling the whole claim \"false\" is the clearest option. The other options are different lines from the same conversation, with different content or a different purpose."
           },
           "sourceIds": [
             "fact_check_label_power"
           ],
-          "evidenceKo": "숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 명확합니다.",
-          "audioKo": "숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 명확합니다.",
+          "evidenceKo": "숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 가장 명확합니다.",
+          "audioKo": "숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 가장 명확합니다.",
           "options": [
             {
-              "ko": "숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 명확합니다.",
+              "ko": "숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 가장 명확합니다.",
               "de": "Eine Zahl ist falsch, also ist es am klarsten, die ganze Aussage als „falsch“ zu kennzeichnen.",
               "en": "One number is wrong, so labeling the whole claim \"false\" is the clearest option."
             },
@@ -24819,9 +24819,9 @@
               "en": "Checkable facts and value judgments about a policy shouldn't get the same \"false\" label."
             },
             {
-              "ko": "네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 라벨이 어디까지 말할 수 있는지도 드러납니다.",
+              "ko": "네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 이 라벨로 어디까지 말할 수 있는지도 분명해집니다.",
               "de": "Ja. Erst wenn wir zeigen, was geprüft wurde und was Werturteil bleibt, wird klar, wie weit das Label überhaupt reicht.",
-              "en": "Yes. Only when we show what was checked and what remains a value judgment does it become clear how far the label can speak."
+              "en": "Yes. Only when we show what was checked and what remains a value judgment does it become clear how far the label actually goes."
             }
           ],
           "correctIndex": 0
@@ -24833,19 +24833,19 @@
           "prompt": {
             "ko": "들은 문장을 순서대로 맞춰 보세요.",
             "de": "Bring die Wörter in die Reihenfolge, die du gehört hast. Bedeutung: Ja. Erst wenn wir zeigen, was geprüft wurde und was Werturteil bleibt, wird klar, wie weit das Label überhaupt reicht.",
-            "en": "Put the words in the order you heard them. Meaning: Yes. Only when we show what was checked and what remains a value judgment does it become clear how far the label can speak."
+            "en": "Put the words in the order you heard them. Meaning: Yes. Only when we show what was checked and what remains a value judgment does it become clear how far the label actually goes."
           },
           "explanation": {
-            "ko": "“네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 라벨이 어디까지 말할 수 있는지도 드러납니다.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 라벨이 어디까지 말할 수 있는지도 드러납니다.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 라벨이 어디까지 말할 수 있는지도 드러납니다.” Another wording with the same meaning does not count."
+            "ko": "“네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 이 라벨로 어디까지 말할 수 있는지도 분명해집니다.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 이 라벨로 어디까지 말할 수 있는지도 분명해집니다.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 이 라벨로 어디까지 말할 수 있는지도 분명해집니다.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "fact_check_label_power"
           ],
-          "evidenceKo": "네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 라벨이 어디까지 말할 수 있는지도 드러납니다.",
-          "audioKo": "네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 라벨이 어디까지 말할 수 있는지도 드러납니다.",
-          "targetKo": "네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 라벨이 어디까지 말할 수 있는지도 드러납니다."
+          "evidenceKo": "네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 이 라벨로 어디까지 말할 수 있는지도 분명해집니다.",
+          "audioKo": "네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 이 라벨로 어디까지 말할 수 있는지도 분명해집니다.",
+          "targetKo": "네. 뭘 검증했고 뭐가 가치 판단으로 남는지 보여 줘야, 이 라벨로 어디까지 말할 수 있는지도 분명해집니다."
         },
         {
           "id": "listening.c2.fact_check_label_power.response",
@@ -24872,7 +24872,7 @@
               "en": "So should we separately mark the erroneous sentence and the uncertain parts?"
             },
             {
-              "ko": "숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 명확합니다.",
+              "ko": "숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 가장 명확합니다.",
               "de": "Eine Zahl ist falsch, also ist es am klarsten, die ganze Aussage als „falsch“ zu kennzeichnen.",
               "en": "One number is wrong, so labeling the whole claim \"false\" is the clearest option."
             },
@@ -26068,16 +26068,16 @@
             "en": "Put the words in the order you heard them. Meaning: Next time I'll put it like this: I treasure the first spark most, and Sujin treasures the trust that grew after that."
           },
           "explanation": {
-            "ko": "“다음에는 이렇게 말할게요. 저는 처음 설렌 순간을, 수진은 그 뒤에 쌓인 믿음을 더 소중하게 기억한다고요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
-            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „다음에는 이렇게 말할게요. 저는 처음 설렌 순간을, 수진은 그 뒤에 쌓인 믿음을 더 소중하게 기억한다고요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
-            "en": "This task checks the exact word order you heard: “다음에는 이렇게 말할게요. 저는 처음 설렌 순간을, 수진은 그 뒤에 쌓인 믿음을 더 소중하게 기억한다고요.” Another wording with the same meaning does not count."
+            "ko": "“다음에는 이렇게 말할게요. 저는 처음 설렌 순간을, 수진 씨는 그 뒤에 쌓인 믿음을 더 소중하게 기억한다고요.”라고 들었어요. 뜻이 같아도 어순이 다르면 정답이 아니에요.",
+            "de": "Hier zählt genau die Wortfolge, die du gehört hast: „다음에는 이렇게 말할게요. 저는 처음 설렌 순간을, 수진 씨는 그 뒤에 쌓인 믿음을 더 소중하게 기억한다고요.“ Eine andere Formulierung mit derselben Bedeutung gilt nicht.",
+            "en": "This task checks the exact word order you heard: “다음에는 이렇게 말할게요. 저는 처음 설렌 순간을, 수진 씨는 그 뒤에 쌓인 믿음을 더 소중하게 기억한다고요.” Another wording with the same meaning does not count."
           },
           "sourceIds": [
             "relationship_story_reframing"
           ],
-          "evidenceKo": "다음에는 이렇게 말할게요. 저는 처음 설렌 순간을, 수진은 그 뒤에 쌓인 믿음을 더 소중하게 기억한다고요.",
-          "audioKo": "다음에는 이렇게 말할게요. 저는 처음 설렌 순간을, 수진은 그 뒤에 쌓인 믿음을 더 소중하게 기억한다고요.",
-          "targetKo": "다음에는 이렇게 말할게요. 저는 처음 설렌 순간을, 수진은 그 뒤에 쌓인 믿음을 더 소중하게 기억한다고요."
+          "evidenceKo": "다음에는 이렇게 말할게요. 저는 처음 설렌 순간을, 수진 씨는 그 뒤에 쌓인 믿음을 더 소중하게 기억한다고요.",
+          "audioKo": "다음에는 이렇게 말할게요. 저는 처음 설렌 순간을, 수진 씨는 그 뒤에 쌓인 믿음을 더 소중하게 기억한다고요.",
+          "targetKo": "다음에는 이렇게 말할게요. 저는 처음 설렌 순간을, 수진 씨는 그 뒤에 쌓인 믿음을 더 소중하게 기억한다고요."
         },
         {
           "id": "listening.c2.relationship_story_reframing.response",
@@ -26338,30 +26338,30 @@
             "en": "What does the line you just heard mean?"
           },
           "explanation": {
-            "ko": "“영어 자막에서는 ‘우리’를 계속 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
-            "de": "Zu hören war „영어 자막에서는 ‘우리’를 계속 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?“: In den englischen Untertiteln habe ich „wir“ durchgehend mit „we residents“ übersetzt. Klingt das nicht natürlicher? Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
-            "en": "You heard “영어 자막에서는 ‘우리’를 계속 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?”: In the English subtitles, I kept translating \"we\" as \"we residents\". Doesn't that sound more natural? The other options are different lines from the same conversation, with different content or a different purpose."
+            "ko": "“영어 자막에서는 ‘우리’를 전부 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
+            "de": "Zu hören war „영어 자막에서는 ‘우리’를 전부 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?“: In den englischen Untertiteln habe ich „wir“ durchgehend mit „we residents“ übersetzt. Klingt das nicht natürlicher? Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
+            "en": "You heard “영어 자막에서는 ‘우리’를 전부 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?”: In the English subtitles, I translated every \"we\" as \"we residents\". Doesn't that sound more natural? The other options are different lines from the same conversation, with different content or a different purpose."
           },
           "sourceIds": [
             "we_translation_identity"
           ],
-          "evidenceKo": "영어 자막에서는 ‘우리’를 계속 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?",
-          "audioKo": "영어 자막에서는 ‘우리’를 계속 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?",
+          "evidenceKo": "영어 자막에서는 ‘우리’를 전부 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?",
+          "audioKo": "영어 자막에서는 ‘우리’를 전부 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?",
           "options": [
             {
-              "ko": "영어 자막에서는 ‘우리’를 계속 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?",
+              "ko": "영어 자막에서는 ‘우리’를 전부 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?",
               "de": "In den englischen Untertiteln habe ich „wir“ durchgehend mit „we residents“ übersetzt. Klingt das nicht natürlicher?",
-              "en": "In the English subtitles, I kept translating \"we\" as \"we residents\". Doesn't that sound more natural?"
-            },
-            {
-              "ko": "여기서 ‘우리’는 앞 문장에서 말한 주민 전체가 아니야.",
-              "de": "Hier meint „wir“ nicht dieselben Leute wie im Satz davor, also nicht alle Anwohner.",
-              "en": "Here, \"we\" doesn't mean all the residents from the previous sentence."
+              "en": "In the English subtitles, I translated every \"we\" as \"we residents\". Doesn't that sound more natural?"
             },
             {
               "ko": "바뀌는 지점에서 누구인지 한 번만 밝혀 주고, 그다음엔 자연스럽게 대명사로 가자.",
               "de": "Lass uns an der Stelle, wo es wechselt, einmal sagen, wer gemeint ist, und danach ganz normal mit dem Pronomen weitermachen.",
               "en": "Let's say once who's meant at the point where it switches, and then just carry on naturally with the pronoun."
+            },
+            {
+              "ko": "대명사를 그대로 두면 영어와 독일어에서는 그 전환이 더 안 보이겠네.",
+              "de": "Wenn die Pronomen unverändert bleiben, wird der Wechsel auf Deutsch und Englisch noch unsichtbarer.",
+              "en": "If we keep the pronoun unchanged, the shift will be even less visible in English and German."
             }
           ],
           "correctIndex": 0
@@ -26763,14 +26763,14 @@
             "en": "Which reading fits both what is said and what the speakers mean?"
           },
           "explanation": {
-            "ko": "“맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지 가능합니다.”라는 말이 근거예요. 그래서 “직원은 남아 있는 자료를 찾는 데 도움을 줄 수 있지만 소유권은 판단할 수 없어요.”라는 해석이 맞아요. “직원은 등기부 원본만 찾아볼 수 있고 세금 고지서는 확인할 수 없어요.”와 “직원은 남은 세금 고지서를 확인하면 그 자리에서 소유권을 결정할 수 있어요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
-            "de": "Der Hinweis steckt in „맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지 가능합니다.“ (Richtig. Über das Eigentum entscheiden können wir allerdings nicht. Wir können Ihnen nur helfen, die vorhandenen Unterlagen zu finden.). Das heißt: Der Mitarbeiter kann bei der Suche nach vorhandenen Unterlagen helfen. Über das Eigentum kann er hier aber nicht entscheiden. „Der Mitarbeiter kann nur nach Originalen des Grundbuchs suchen. Steuerbescheide kann er nicht prüfen.“ und „Anhand der noch vorhandenen Steuerbescheide kann der Mitarbeiter vor Ort über das Eigentum entscheiden.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
-            "en": "The clue is “맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지 가능합니다.” (That's right. But we can't decide on ownership for you. What we can do is help you find the records that remain.). So the right reading is: The clerk can help find surviving records, but cannot decide who owns the property. “The clerk can look only for original land registers and cannot check tax notices.” and “The clerk can determine ownership on the spot by checking the surviving tax notices.” shift a distinction or condition from the conversation."
+            "ko": "“맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지만 가능합니다.”라는 말이 근거예요. 그래서 “직원은 남아 있는 자료를 찾는 데 도움을 줄 수 있지만 소유권은 판단할 수 없어요.”라는 해석이 맞아요. “직원은 등기부 원본만 찾아볼 수 있고 세금 고지서는 확인할 수 없어요.”와 “직원은 남은 세금 고지서를 확인하면 그 자리에서 소유권을 결정할 수 있어요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
+            "de": "Der Hinweis steckt in „맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지만 가능합니다.“ (Richtig. Über das Eigentum entscheiden können wir allerdings nicht. Wir können Ihnen nur helfen, die vorhandenen Unterlagen zu finden.). Das heißt: Der Mitarbeiter kann bei der Suche nach vorhandenen Unterlagen helfen. Über das Eigentum kann er hier aber nicht entscheiden. „Der Mitarbeiter kann nur nach Originalen des Grundbuchs suchen. Steuerbescheide kann er nicht prüfen.“ und „Anhand der noch vorhandenen Steuerbescheide kann der Mitarbeiter vor Ort über das Eigentum entscheiden.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
+            "en": "The clue is “맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지만 가능합니다.” (That's right. But we can't decide on ownership for you. What we can do is help you find the records that remain.). So the right reading is: The clerk can help find surviving records, but cannot decide who owns the property. “The clerk can look only for original land registers and cannot check tax notices.” and “The clerk can determine ownership on the spot by checking the surviving tax notices.” shift a distinction or condition from the conversation."
           },
           "sourceIds": [
             "c2_w10_record"
           ],
-          "evidenceKo": "맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지 가능합니다.",
+          "evidenceKo": "맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지만 가능합니다.",
           "options": [
             {
               "ko": "직원은 남아 있는 자료를 찾는 데 도움을 줄 수 있지만 소유권은 판단할 수 없어요.",
@@ -26800,18 +26800,18 @@
             "en": "What does the line you just heard mean?"
           },
           "explanation": {
-            "ko": "“맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지 가능합니다.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
-            "de": "Zu hören war „맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지 가능합니다.“: Richtig. Über das Eigentum entscheiden können wir allerdings nicht. Wir können Ihnen nur helfen, die vorhandenen Unterlagen zu finden. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
-            "en": "You heard “맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지 가능합니다.”: That's right. But we can't decide on ownership for you. What we can do is help you find the records that remain. The other options are different lines from the same conversation, with different content or a different purpose."
+            "ko": "“맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지만 가능합니다.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
+            "de": "Zu hören war „맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지만 가능합니다.“: Richtig. Über das Eigentum entscheiden können wir allerdings nicht. Wir können Ihnen nur helfen, die vorhandenen Unterlagen zu finden. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
+            "en": "You heard “맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지만 가능합니다.”: That's right. But we can't decide on ownership for you. What we can do is help you find the records that remain. The other options are different lines from the same conversation, with different content or a different purpose."
           },
           "sourceIds": [
             "c2_w10_record"
           ],
-          "evidenceKo": "맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지 가능합니다.",
-          "audioKo": "맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지 가능합니다.",
+          "evidenceKo": "맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지만 가능합니다.",
+          "audioKo": "맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지만 가능합니다.",
           "options": [
             {
-              "ko": "맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지 가능합니다.",
+              "ko": "맞습니다. 다만 저희가 소유권을 판단해 드릴 수는 없고, 남아 있는 기록을 찾아 드리는 것까지만 가능합니다.",
               "de": "Richtig. Über das Eigentum entscheiden können wir allerdings nicht. Wir können Ihnen nur helfen, die vorhandenen Unterlagen zu finden.",
               "en": "That's right. But we can't decide on ownership for you. What we can do is help you find the records that remain."
             },
@@ -27533,14 +27533,14 @@
             "en": "Which reading fits both what is said and what the speakers mean?"
           },
           "explanation": {
-            "ko": "“네. 어떤 청구인지, 그리고 손해와 상대방을 언제 아셨는지 등을 확인해야 판단할 수 있습니다.”라는 말이 근거예요. 그래서 “청구 종류와 손해 및 상대방을 안 시점에 관한 자료가 있어야 판단할 수 있어요.”라는 해석이 맞아요. “사고 날짜만으로 예외 가능성까지 모두 배제돼요.”와 “몰랐다고 말하면 날짜를 입증할 서류는 필요 없어요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
-            "de": "Der Hinweis steckt in „네. 어떤 청구인지, 그리고 손해와 상대방을 언제 아셨는지 등을 확인해야 판단할 수 있습니다.“ (Ja. Dafür müssen wir unter anderem klären, um welche Art von Anspruch es geht und wann Sie vom Schaden und von der Gegenseite erfahren haben.). Das heißt: Für die Beurteilung braucht man die Art des Anspruchs und Angaben dazu, wann der Schaden und die Gegenseite bekannt wurden. „Das Unfalldatum allein schließt jede Ausnahme aus.“ und „Die Aussage, nichts gewusst zu haben, ersetzt jeden Datumsnachweis.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
-            "en": "The clue is “네. 어떤 청구인지, 그리고 손해와 상대방을 언제 아셨는지 등을 확인해야 판단할 수 있습니다.” (Yes. To assess it, we need to know, among other things, what kind of claim it is and when you found out about the harm and who was responsible.). So the right reading is: Assessing the claim requires its type and evidence of when the loss and the other party became known. “The accident date alone rules out every exception.” and “Saying the facts were unknown removes the need for dated evidence.” shift a distinction or condition from the conversation."
+            "ko": "“네. 어떤 청구인지, 그리고 손해 사실과 상대방이 누구인지를 언제 아셨는지 등을 확인해야 판단할 수 있습니다.”라는 말이 근거예요. 그래서 “청구 종류와 손해 및 상대방을 안 시점에 관한 자료가 있어야 판단할 수 있어요.”라는 해석이 맞아요. “사고 날짜만으로 예외 가능성까지 모두 배제돼요.”와 “몰랐다고 말하면 날짜를 입증할 서류는 필요 없어요.”는 대화에서 나눈 기준이나 조건을 바꿨어요.",
+            "de": "Der Hinweis steckt in „네. 어떤 청구인지, 그리고 손해 사실과 상대방이 누구인지를 언제 아셨는지 등을 확인해야 판단할 수 있습니다.“ (Ja. Dafür müssen wir unter anderem klären, um welche Art von Anspruch es geht und wann Sie vom Schaden und von der Gegenseite erfahren haben.). Das heißt: Für die Beurteilung braucht man die Art des Anspruchs und Angaben dazu, wann der Schaden und die Gegenseite bekannt wurden. „Das Unfalldatum allein schließt jede Ausnahme aus.“ und „Die Aussage, nichts gewusst zu haben, ersetzt jeden Datumsnachweis.“ verschieben eine Unterscheidung oder Bedingung aus dem Gespräch.",
+            "en": "The clue is “네. 어떤 청구인지, 그리고 손해 사실과 상대방이 누구인지를 언제 아셨는지 등을 확인해야 판단할 수 있습니다.” (Yes. To assess it, we need to know, among other things, what kind of claim it is and when you found out about the harm and who was responsible.). So the right reading is: Assessing the claim requires its type and evidence of when the loss and the other party became known. “The accident date alone rules out every exception.” and “Saying the facts were unknown removes the need for dated evidence.” shift a distinction or condition from the conversation."
           },
           "sourceIds": [
             "c2_w10_limitation"
           ],
-          "evidenceKo": "네. 어떤 청구인지, 그리고 손해와 상대방을 언제 아셨는지 등을 확인해야 판단할 수 있습니다.",
+          "evidenceKo": "네. 어떤 청구인지, 그리고 손해 사실과 상대방이 누구인지를 언제 아셨는지 등을 확인해야 판단할 수 있습니다.",
           "options": [
             {
               "ko": "청구 종류와 손해 및 상대방을 안 시점에 관한 자료가 있어야 판단할 수 있어요.",
@@ -27570,18 +27570,18 @@
             "en": "What does the line you just heard mean?"
           },
           "explanation": {
-            "ko": "“네. 어떤 청구인지, 그리고 손해와 상대방을 언제 아셨는지 등을 확인해야 판단할 수 있습니다.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
-            "de": "Zu hören war „네. 어떤 청구인지, 그리고 손해와 상대방을 언제 아셨는지 등을 확인해야 판단할 수 있습니다.“: Ja. Dafür müssen wir unter anderem klären, um welche Art von Anspruch es geht und wann Sie vom Schaden und von der Gegenseite erfahren haben. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
-            "en": "You heard “네. 어떤 청구인지, 그리고 손해와 상대방을 언제 아셨는지 등을 확인해야 판단할 수 있습니다.”: Yes. To assess it, we need to know, among other things, what kind of claim it is and when you found out about the harm and who was responsible. The other options are different lines from the same conversation, with different content or a different purpose."
+            "ko": "“네. 어떤 청구인지, 그리고 손해 사실과 상대방이 누구인지를 언제 아셨는지 등을 확인해야 판단할 수 있습니다.”라고 했어요. 나머지 보기는 같은 대화의 다른 대사라서 내용이나 말하는 목적이 달라요.",
+            "de": "Zu hören war „네. 어떤 청구인지, 그리고 손해 사실과 상대방이 누구인지를 언제 아셨는지 등을 확인해야 판단할 수 있습니다.“: Ja. Dafür müssen wir unter anderem klären, um welche Art von Anspruch es geht und wann Sie vom Schaden und von der Gegenseite erfahren haben. Die anderen Antworten sind andere Sätze aus demselben Gespräch, mit anderem Inhalt oder Zweck.",
+            "en": "You heard “네. 어떤 청구인지, 그리고 손해 사실과 상대방이 누구인지를 언제 아셨는지 등을 확인해야 판단할 수 있습니다.”: Yes. To assess it, we need to know, among other things, what kind of claim it is and when you found out about the harm and who was responsible. The other options are different lines from the same conversation, with different content or a different purpose."
           },
           "sourceIds": [
             "c2_w10_limitation"
           ],
-          "evidenceKo": "네. 어떤 청구인지, 그리고 손해와 상대방을 언제 아셨는지 등을 확인해야 판단할 수 있습니다.",
-          "audioKo": "네. 어떤 청구인지, 그리고 손해와 상대방을 언제 아셨는지 등을 확인해야 판단할 수 있습니다.",
+          "evidenceKo": "네. 어떤 청구인지, 그리고 손해 사실과 상대방이 누구인지를 언제 아셨는지 등을 확인해야 판단할 수 있습니다.",
+          "audioKo": "네. 어떤 청구인지, 그리고 손해 사실과 상대방이 누구인지를 언제 아셨는지 등을 확인해야 판단할 수 있습니다.",
           "options": [
             {
-              "ko": "네. 어떤 청구인지, 그리고 손해와 상대방을 언제 아셨는지 등을 확인해야 판단할 수 있습니다.",
+              "ko": "네. 어떤 청구인지, 그리고 손해 사실과 상대방이 누구인지를 언제 아셨는지 등을 확인해야 판단할 수 있습니다.",
               "de": "Ja. Dafür müssen wir unter anderem klären, um welche Art von Anspruch es geht und wann Sie vom Schaden und von der Gegenseite erfahren haben.",
               "en": "Yes. To assess it, we need to know, among other things, what kind of claim it is and when you found out about the harm and who was responsible."
             },
@@ -28240,12 +28240,12 @@
           "type": "choice",
           "skill": "response",
           "prompt": {
-            "ko": "“그래서 앞으로 통지서에는 적용된 기준, 이의 사유, 그리고 추가로 확인할 수 있는 범위를 함께 적겠습니다.”라는 말에 상대는 뭐라고 대답했나요?",
-            "de": "Im Gespräch fällt der Satz „그래서 앞으로 통지서에는 적용된 기준, 이의 사유, 그리고 추가로 확인할 수 있는 범위를 함께 적겠습니다.“ (Deshalb schreiben wir künftig in den Bescheid, welche Kriterien angewendet wurden, welche Einspruchsgründe es gibt und was zusätzlich geprüft werden kann.). Was antwortet die andere Person?",
-            "en": "In the conversation, someone says “그래서 앞으로 통지서에는 적용된 기준, 이의 사유, 그리고 추가로 확인할 수 있는 범위를 함께 적겠습니다.” (That's why from now on the notice will state the criteria applied, the grounds for objection and what can be checked further.). How does the other person reply?"
+            "ko": "“그래서 앞으로 통지서에는 적용된 기준, 이의를 제기할 수 있는 사유, 그리고 추가로 확인할 수 있는 범위를 함께 적겠습니다.”라는 말에 상대는 뭐라고 대답했나요?",
+            "de": "Im Gespräch fällt der Satz „그래서 앞으로 통지서에는 적용된 기준, 이의를 제기할 수 있는 사유, 그리고 추가로 확인할 수 있는 범위를 함께 적겠습니다.“ (Deshalb schreiben wir künftig in den Bescheid, welche Kriterien angewendet wurden, welche Einspruchsgründe es gibt und was zusätzlich geprüft werden kann.). Was antwortet die andere Person?",
+            "en": "In the conversation, someone says “그래서 앞으로 통지서에는 적용된 기준, 이의를 제기할 수 있는 사유, 그리고 추가로 확인할 수 있는 범위를 함께 적겠습니다.” (That's why from now on the notice will state the criteria applied, the grounds for objection and what can be checked further.). How does the other person reply?"
           },
           "explanation": {
-            "ko": "“그래서 앞으로 통지서에는 적용된 기준, 이의 사유, 그리고 추가로 확인할 수 있는 범위를 함께 적겠습니다.”라는 말에 상대는 “그 범위가 좁으면 이의 제기가 형식에 그칠 수도 있지 않습니까?”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
+            "ko": "“그래서 앞으로 통지서에는 적용된 기준, 이의를 제기할 수 있는 사유, 그리고 추가로 확인할 수 있는 범위를 함께 적겠습니다.”라는 말에 상대는 “그 범위가 좁으면 이의 제기가 형식에 그칠 수도 있지 않습니까?”라고 대답해요. 나머지 보기는 같은 대화의 다른 곳에서 나온 대사예요.",
             "de": "Auf „Deshalb schreiben wir künftig in den Bescheid, welche Kriterien angewendet wurden, welche Einspruchsgründe es gibt und was zusätzlich geprüft werden kann.“ antwortet die andere Person: „Wenn dieser Bereich eng ist, könnte der Einspruch nicht bloß Formsache bleiben?“ Die beiden anderen Sätze kommen an anderen Stellen im Gespräch vor.",
             "en": "The response to “That's why from now on the notice will state the criteria applied, the grounds for objection and what can be checked further.” is “If that scope is narrow, could an appeal end up being only a formality?” The other two lines occur elsewhere in the conversation."
           },
@@ -29112,20 +29112,20 @@
           "sourceIds": [
             "a2_jun_hwaseong_school_slide"
           ],
-          "evidenceKo": "아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.",
+          "evidenceKo": "아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.",
           "prompt": {
             "ko": "들은 말의 뜻은 무엇인가요?",
             "de": "Was bedeutet die gehörte Aussage?",
             "en": "What does the spoken line mean?"
           },
           "explanation": {
-            "ko": "“아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.”라는 말이 근거예요. 이 말과 같은 뜻의 문장을 골라요.",
-            "de": "Ein Beleg ist „아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.“. Wähle die Aussage mit derselben Bedeutung.",
-            "en": "One supporting line is “아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.”. Choose the statement with the same meaning."
+            "ko": "“아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.”라는 말이 근거예요. 이 말과 같은 뜻의 문장을 골라요.",
+            "de": "Ein Beleg ist „아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.“. Wähle die Aussage mit derselben Bedeutung.",
+            "en": "One supporting line is “아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.”. Choose the statement with the same meaning."
           },
           "options": [
             {
-              "ko": "아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.",
+              "ko": "아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.",
               "de": "Noch nicht. Ich habe es im Internet gesehen. Ich prüfe es noch einmal in den offiziellen Infos.",
               "en": "Not yet. I saw it online. I'll check it again in the official information."
             },
@@ -29141,7 +29141,7 @@
             }
           ],
           "correctIndex": 0,
-          "audioKo": "아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요."
+          "audioKo": "아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요."
         },
         {
           "id": "listening.a2.a2_jun_hwaseong_school_slide.sentence",
@@ -29171,20 +29171,20 @@
           "sourceIds": [
             "a2_jun_hwaseong_school_slide"
           ],
-          "evidenceKo": "아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.",
+          "evidenceKo": "아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.",
           "prompt": {
             "ko": "상대가 설명에 쓴 해를 확인했는지 물었어요. 아직 확인하지 않았고 수원화성 안내를 다시 확인하겠다고 답하세요.",
             "de": "Die andere Person fragt, ob du das Jahr geprüft hast. Sage, dass du es noch nicht geprüft hast und die Informationen zu Hwaseong noch einmal prüfst.",
             "en": "The other person asks whether you checked the year. Say you haven't yet and will check the Hwaseong information again."
           },
           "explanation": {
-            "ko": "“아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.”라는 말이 근거예요. 이 응답은 과제의 목적을 이뤄요.",
-            "de": "Ein Beleg ist „아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.“. Diese Antwort erfüllt das Ziel der Aufgabe.",
-            "en": "One supporting line is “아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.”. This response fulfills the task's goal."
+            "ko": "“아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.”라는 말이 근거예요. 이 응답은 과제의 목적을 이뤄요.",
+            "de": "Ein Beleg ist „아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.“. Diese Antwort erfüllt das Ziel der Aufgabe.",
+            "en": "One supporting line is “아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.”. This response fulfills the task's goal."
           },
           "options": [
             {
-              "ko": "아직요. 인터넷에서 봤어요. 공식 안내에서 다시 확인할게요.",
+              "ko": "아직요. 인터넷에서 본 거라서 공식 홈페이지에서 다시 확인할게요.",
               "de": "Noch nicht. Ich habe es im Internet gesehen. Ich prüfe es noch einmal in den offiziellen Infos.",
               "en": "Not yet. I saw it online. I'll check it again in the official information."
             },
@@ -29481,20 +29481,20 @@
           "sourceIds": [
             "b2_daniel_hyuna_hanji_filming_scope"
           ],
-          "evidenceKo": "자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 말씀드릴게요.",
+          "evidenceKo": "자막 초안을 먼저 보내 드리고, 공개하고 싶지 않은 장면이 있으면 말씀해 달라고 부탁드릴게요.",
           "prompt": {
             "ko": "상대가 제작 설명을 장인에게 확인하자고 했어요. 자막 초안을 보내고 공개하기 싫은 장면도 확인하겠다고 답하세요.",
             "de": "Die andere Person will die Herstellungsbeschreibung prüfen lassen. Antworte, dass du einen Untertitelentwurf schickst und auch unerwünschte Szenen abfragst.",
             "en": "The other person wants the making-process description confirmed. Reply that you'll send draft captions and also check for scenes they don't want published."
           },
           "explanation": {
-            "ko": "“네. 자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 말씀드릴게요.”라는 말이 근거예요. 이 응답은 과제의 목적을 이뤄요.",
-            "de": "Ein Beleg ist „네. 자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 말씀드릴게요.“. Diese Antwort erfüllt das Ziel der Aufgabe.",
-            "en": "One supporting line is “네. 자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 말씀드릴게요.”. This response fulfills the task's goal."
+            "ko": "“네. 자막 초안을 먼저 보내 드리고, 공개하고 싶지 않은 장면이 있으면 말씀해 달라고 부탁드릴게요.”라는 말이 근거예요. 이 응답은 과제의 목적을 이뤄요.",
+            "de": "Ein Beleg ist „네. 자막 초안을 먼저 보내 드리고, 공개하고 싶지 않은 장면이 있으면 말씀해 달라고 부탁드릴게요.“. Diese Antwort erfüllt das Ziel der Aufgabe.",
+            "en": "One supporting line is “네. 자막 초안을 먼저 보내 드리고, 공개하고 싶지 않은 장면이 있으면 말씀해 달라고 부탁드릴게요.”. This response fulfills the task's goal."
           },
           "options": [
             {
-              "ko": "자막 초안을 먼저 보내고, 공개하기 싫은 장면이 있으면 빼 달라고 말씀드릴게요.",
+              "ko": "자막 초안을 먼저 보내 드리고, 공개하고 싶지 않은 장면이 있으면 말씀해 달라고 부탁드릴게요.",
               "de": "Ich schicke zuerst einen Untertitelentwurf und bitte sie, Szenen zu markieren, die nicht veröffentlicht werden sollen.",
               "en": "I'll send the draft captions first and ask them to flag any scenes they don't want published."
             },
@@ -29577,21 +29577,21 @@
           "sourceIds": [
             "a2_andrea_minho_bojagi_housewarming"
           ],
-          "audioKo": "매듭을 너무 세게 묶으면 열기 힘들어. 조금 느슨하게 묶자.",
-          "evidenceKo": "매듭을 너무 세게 묶으면 열기 힘들어. 조금 느슨하게 묶자.",
+          "audioKo": "매듭을 너무 꽉 묶으면 풀기 힘들어. 조금 느슨하게 묶자.",
+          "evidenceKo": "매듭을 너무 꽉 묶으면 풀기 힘들어. 조금 느슨하게 묶자.",
           "prompt": {
             "ko": "들은 말의 뜻은 무엇인가요?",
             "de": "Was bedeutet die gehörte Aussage?",
             "en": "What does the spoken line mean?"
           },
           "explanation": {
-            "ko": "“매듭을 너무 세게 묶으면 열기 힘들어. 조금 느슨하게 묶자.”라는 말이 근거예요. 같은 뜻의 대사를 골라요.",
-            "de": "Ein Beleg ist „매듭을 너무 세게 묶으면 열기 힘들어. 조금 느슨하게 묶자.“. Wähle die Aussage mit derselben Bedeutung.",
-            "en": "One supporting line is “매듭을 너무 세게 묶으면 열기 힘들어. 조금 느슨하게 묶자.”. Choose the line with the same meaning."
+            "ko": "“매듭을 너무 꽉 묶으면 풀기 힘들어. 조금 느슨하게 묶자.”라는 말이 근거예요. 같은 뜻의 대사를 골라요.",
+            "de": "Ein Beleg ist „매듭을 너무 꽉 묶으면 풀기 힘들어. 조금 느슨하게 묶자.“. Wähle die Aussage mit derselben Bedeutung.",
+            "en": "One supporting line is “매듭을 너무 꽉 묶으면 풀기 힘들어. 조금 느슨하게 묶자.”. Choose the line with the same meaning."
           },
           "options": [
             {
-              "ko": "매듭을 너무 세게 묶으면 열기 힘들어. 조금 느슨하게 묶자.",
+              "ko": "매듭을 너무 꽉 묶으면 풀기 힘들어. 조금 느슨하게 묶자.",
               "de": "Wenn wir den Knoten zu fest binden, lässt es sich schwer öffnen. Binden wir ihn etwas lockerer.",
               "en": "If we tie the knot too tight, it's hard to open. Let's tie it a little looser."
             },

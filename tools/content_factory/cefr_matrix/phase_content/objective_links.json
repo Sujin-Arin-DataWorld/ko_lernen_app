@@ -1175,7 +1175,7 @@
       "objectiveId": "KP03:objective:listening/core:R",
       "taskId": "KP03:listening:01",
       "sourceHash": "1d9632643553746ca5fec26d32b1431c928d5d6929491c68e73758b8446fae4a",
-      "taskHash": "2157a7c0281bb20baae9c6e0412fb87aa6b0bc1952ce8621cd39df07ea62cbb2",
+      "taskHash": "fe9bf86e95af651b1020432ed15084ae8a45d3d73f3f26c42ab9925146ef41bc",
       "criterionIds": [
         "wish",
         "order",
@@ -1412,7 +1412,7 @@
       "objectiveId": "KP07:objective:listening/core:R",
       "taskId": "KP07:listening:01",
       "sourceHash": "77334a8ce7a191b4327689f56f52c8ee289bfdf4899777acbd152d9e0387039f",
-      "taskHash": "9f4bcd50106a5ef96afdbc038b364d1b982e5705a663b71e4c888e28478e3168",
+      "taskHash": "1b18792cd67c691253bea617bf3fb81b32d7e065f9321843bf6a2030e83e46c1",
       "criterionIds": [
         "reason",
         "decision",
@@ -1499,7 +1499,7 @@
       "objectiveId": "KP08:objective:listening/core:R",
       "taskId": "KP08:listening:02",
       "sourceHash": "09f09ec2c63acf748cc049dd3d23f15ab5777dcd9bdc687cacab98ed7208d718",
-      "taskHash": "62978a344543e4eb427bdf23a24314cece11bdb10e6880b71f12907ea21aa4d5",
+      "taskHash": "9893c31a7de7692d06e4f2fd48281a7876c8801753ed06d9654f33b113a2200f",
       "criterionIds": [
         "relation",
         "reaction",
@@ -1697,7 +1697,7 @@
       "objectiveId": "KP08:objective:listening/genre/drama_film_line:R",
       "taskId": "KP08:listening:02",
       "sourceHash": "3d30c159df3cd3f3fb2bcb3cb4f5fade80d251e89b5500307c4ea68521b8cdb6",
-      "taskHash": "62978a344543e4eb427bdf23a24314cece11bdb10e6880b71f12907ea21aa4d5",
+      "taskHash": "9893c31a7de7692d06e4f2fd48281a7876c8801753ed06d9654f33b113a2200f",
       "criterionIds": [
         "relation",
         "reaction",
@@ -2955,7 +2955,7 @@
       "objectiveId": "KP03:objective:listening/genre/service_encounter_counter:R",
       "taskId": "KP03:listening:01",
       "sourceHash": "834aa703f221fc8b902b0a91cc7954e8352b3ea79745026ee6baf32c2ed46ddf",
-      "taskHash": "2157a7c0281bb20baae9c6e0412fb87aa6b0bc1952ce8621cd39df07ea62cbb2",
+      "taskHash": "fe9bf86e95af651b1020432ed15084ae8a45d3d73f3f26c42ab9925146ef41bc",
       "criterionIds": [
         "wish",
         "order",
@@ -4843,7 +4843,7 @@
       "objectiveId": "KP07:objective:functions/make_change_cancel_appointments:R",
       "taskId": "KP07:listening:01",
       "sourceHash": "6ac39e93967f4e160abeceafef658091270a8d74a2868528c0fa563579501f9c",
-      "taskHash": "9f4bcd50106a5ef96afdbc038b364d1b982e5705a663b71e4c888e28478e3168",
+      "taskHash": "1b18792cd67c691253bea617bf3fb81b32d7e065f9321843bf6a2030e83e46c1",
       "criterionIds": [
         "reason",
         "decision",
@@ -5107,7 +5107,7 @@
       "objectiveId": "KP08:objective:functions/adjust_register_speech_style:R",
       "taskId": "KP08:listening:02",
       "sourceHash": "ee725067580a233c722052b813feb4380eb1e41f0c82f5095da29623bb9bac8a",
-      "taskHash": "62978a344543e4eb427bdf23a24314cece11bdb10e6880b71f12907ea21aa4d5",
+      "taskHash": "9893c31a7de7692d06e4f2fd48281a7876c8801753ed06d9654f33b113a2200f",
       "criterionIds": [
         "relation",
         "reaction",
@@ -5279,7 +5279,7 @@
       "objectiveId": "KP09:objective:listening/core:R",
       "taskId": "KP09:listening:01",
       "sourceHash": "53de10395615295984d61b44e9827ad35b18acc756644c9d65ee6e07d8f8ae5c",
-      "taskHash": "b68d4034c880b1316985293fbd89ffb6331c3544c32fd29cd6eae167bac98eb4",
+      "taskHash": "90ab3bf62614d7b9f176d9bd6f2c3dfb41b6577485e3c2ac62db39517293ce49",
       "criterionIds": [
         "past",
         "ongoing",
@@ -5293,7 +5293,7 @@
       "objectiveId": "KP09:objective:listening/genre/lecture_speech_monologue:R",
       "taskId": "KP09:listening:02",
       "sourceHash": "17fdb796d1368f0f5d20bca43cd12ef3399c1f953289cd228cca6f2ea5e13cd3",
-      "taskHash": "af368f93fc7267e7a63d300a4ec5e10b6f2e3d4e8adf4e8637098fb65143dda4",
+      "taskHash": "d72a6aed934d335aac2813df51382ae7ffa92817f8882ee2b3d778a0dc1e5cca",
       "criterionIds": [
         "sequence",
         "source",
@@ -5375,7 +5375,7 @@
       "objectiveId": "KP09:objective:functions/narrate_experience_events:R",
       "taskId": "KP09:listening:02",
       "sourceHash": "7c52424d4de0db2717b27e249b2089e41548b56172f76f35057d55b0571270ed",
-      "taskHash": "af368f93fc7267e7a63d300a4ec5e10b6f2e3d4e8adf4e8637098fb65143dda4",
+      "taskHash": "d72a6aed934d335aac2813df51382ae7ffa92817f8882ee2b3d778a0dc1e5cca",
       "criterionIds": [
         "sequence",
         "source",
@@ -5400,7 +5400,7 @@
       "objectiveId": "KP09:objective:functions/express_feelings_emotions:R",
       "taskId": "KP09:listening:01",
       "sourceHash": "0580bc9b2160de46595425a326ac1f1144058c1d608918451d1fc28290040541",
-      "taskHash": "b68d4034c880b1316985293fbd89ffb6331c3544c32fd29cd6eae167bac98eb4",
+      "taskHash": "90ab3bf62614d7b9f176d9bd6f2c3dfb41b6577485e3c2ac62db39517293ce49",
       "criterionIds": [
         "past",
         "ongoing",
@@ -5496,7 +5496,7 @@
       "objectiveId": "KP09:objective:vocabDomains/fixed_expressions_collocations:R",
       "taskId": "KP09:listening:02",
       "sourceHash": "1e662645526a3eb5062012729cdaedd38d348a1ac8f7a4e4bcc4bc51a1739e74",
-      "taskHash": "af368f93fc7267e7a63d300a4ec5e10b6f2e3d4e8adf4e8637098fb65143dda4",
+      "taskHash": "d72a6aed934d335aac2813df51382ae7ffa92817f8882ee2b3d778a0dc1e5cca",
       "criterionIds": [
         "sequence",
         "source",
@@ -5519,7 +5519,7 @@
       "objectiveId": "KP09:objective:phonology/0:R",
       "taskId": "KP09:listening:01",
       "sourceHash": "2053ff8408b37e5718743a915853399ee991113c130f71a39a73df951759a792",
-      "taskHash": "b68d4034c880b1316985293fbd89ffb6331c3544c32fd29cd6eae167bac98eb4",
+      "taskHash": "90ab3bf62614d7b9f176d9bd6f2c3dfb41b6577485e3c2ac62db39517293ce49",
       "criterionIds": [
         "past",
         "ongoing",
@@ -5542,7 +5542,7 @@
       "objectiveId": "KP09:objective:phonology/1:R",
       "taskId": "KP09:listening:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "b68d4034c880b1316985293fbd89ffb6331c3544c32fd29cd6eae167bac98eb4",
+      "taskHash": "90ab3bf62614d7b9f176d9bd6f2c3dfb41b6577485e3c2ac62db39517293ce49",
       "criterionIds": [
         "past",
         "ongoing",
@@ -7208,7 +7208,7 @@
       "objectiveId": "KP12:objective:listening/core:R",
       "taskId": "KP12:listening:01",
       "sourceHash": "af1cd78140eb9bea3f7e1cab889db4b9b47ecb4934a76cf833926b9820c1a574",
-      "taskHash": "86e57d5b0ca2866ac25c71bead98cbc45843fde1fc511d28c45497fd86931812",
+      "taskHash": "646dd640810e056cfc929a436ed699cf58d632a50e48c9645740c6f111014763",
       "criterionIds": [
         "boundary",
         "sender",
@@ -7309,7 +7309,7 @@
       "objectiveId": "KP12:objective:functions/negotiate_compromise_conditions:R",
       "taskId": "KP12:listening:01",
       "sourceHash": "cc99024e39f8d1ae79d1fa9a96ae68d5a7be20947c546d70bf7581d7e01149ef",
-      "taskHash": "86e57d5b0ca2866ac25c71bead98cbc45843fde1fc511d28c45497fd86931812",
+      "taskHash": "646dd640810e056cfc929a436ed699cf58d632a50e48c9645740c6f111014763",
       "criterionIds": [
         "boundary",
         "sender",
@@ -7333,7 +7333,7 @@
       "objectiveId": "KP12:objective:functions/refuse_set_boundaries:R",
       "taskId": "KP12:listening:01",
       "sourceHash": "c7b81a743d407249382467b0d1664652e93871652b53af1910406da8397103f1",
-      "taskHash": "86e57d5b0ca2866ac25c71bead98cbc45843fde1fc511d28c45497fd86931812",
+      "taskHash": "646dd640810e056cfc929a436ed699cf58d632a50e48c9645740c6f111014763",
       "criterionIds": [
         "boundary",
         "sender",
@@ -7434,7 +7434,7 @@
       "objectiveId": "KP12:objective:vocabDomains/professions_workplace:R",
       "taskId": "KP12:listening:01",
       "sourceHash": "a75ab40064001a657d1ee97c2ac7b41f7b71ba7e0f18a6a83f7a2bf7adc8915f",
-      "taskHash": "86e57d5b0ca2866ac25c71bead98cbc45843fde1fc511d28c45497fd86931812",
+      "taskHash": "646dd640810e056cfc929a436ed699cf58d632a50e48c9645740c6f111014763",
       "criterionIds": [
         "boundary",
         "sender",
@@ -7458,7 +7458,7 @@
       "objectiveId": "KP12:objective:vocabDomains/feelings_emotions_character:R",
       "taskId": "KP12:listening:01",
       "sourceHash": "12ff3ec3ae72e329106259801c3d83e3ff1ddbe6d04d83ef3fc7feff9b6b1bfd",
-      "taskHash": "86e57d5b0ca2866ac25c71bead98cbc45843fde1fc511d28c45497fd86931812",
+      "taskHash": "646dd640810e056cfc929a436ed699cf58d632a50e48c9645740c6f111014763",
       "criterionIds": [
         "boundary",
         "sender",
@@ -7507,7 +7507,7 @@
       "objectiveId": "KP12:objective:phonology/0:R",
       "taskId": "KP12:listening:01",
       "sourceHash": "46f30d50aee3e06bf231048e76e62e6bc71b535392d7a56b113393a1c6637daa",
-      "taskHash": "86e57d5b0ca2866ac25c71bead98cbc45843fde1fc511d28c45497fd86931812",
+      "taskHash": "646dd640810e056cfc929a436ed699cf58d632a50e48c9645740c6f111014763",
       "criterionIds": [
         "boundary",
         "sender",
@@ -7531,7 +7531,7 @@
       "objectiveId": "KP12:objective:phonology/1:R",
       "taskId": "KP12:listening:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "86e57d5b0ca2866ac25c71bead98cbc45843fde1fc511d28c45497fd86931812",
+      "taskHash": "646dd640810e056cfc929a436ed699cf58d632a50e48c9645740c6f111014763",
       "criterionIds": [
         "boundary",
         "sender",
@@ -7870,7 +7870,7 @@
       "objectiveId": "KP13:objective:listening/core:R",
       "taskId": "KP13:listening:01",
       "sourceHash": "05bc8caafcdb9e032979084c9c233549c5c18949828952b9f095f981b3ca5865",
-      "taskHash": "ace1836da7cbe647d8e70b70ca8d1830bf8e507fcb61b849052da2406d01d659",
+      "taskHash": "2a39804105ae0af59f151366afffb4c5a334589e177690d5eb28138c000b2775",
       "criterionIds": [
         "origin",
         "commitment",
@@ -8018,7 +8018,7 @@
       "objectiveId": "KP13:objective:functions/express_certainty_doubt_hedging:R",
       "taskId": "KP13:listening:01",
       "sourceHash": "0a4bb3ae8bef27768e79143cc3a951f2c5ae3e2ae8573b4abefd055c88a31a77",
-      "taskHash": "ace1836da7cbe647d8e70b70ca8d1830bf8e507fcb61b849052da2406d01d659",
+      "taskHash": "2a39804105ae0af59f151366afffb4c5a334589e177690d5eb28138c000b2775",
       "criterionIds": [
         "origin",
         "commitment",
@@ -8163,7 +8163,7 @@
       "objectiveId": "KP13:objective:phonology/0:R",
       "taskId": "KP13:listening:01",
       "sourceHash": "763b067905fea8d466a0cecd997a9b7921b569ff2a632e47e55151dab4106d68",
-      "taskHash": "ace1836da7cbe647d8e70b70ca8d1830bf8e507fcb61b849052da2406d01d659",
+      "taskHash": "2a39804105ae0af59f151366afffb4c5a334589e177690d5eb28138c000b2775",
       "criterionIds": [
         "origin",
         "commitment",
@@ -8187,7 +8187,7 @@
       "objectiveId": "KP13:objective:phonology/1:R",
       "taskId": "KP13:listening:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "ace1836da7cbe647d8e70b70ca8d1830bf8e507fcb61b849052da2406d01d659",
+      "taskHash": "2a39804105ae0af59f151366afffb4c5a334589e177690d5eb28138c000b2775",
       "criterionIds": [
         "origin",
         "commitment",
@@ -9095,7 +9095,7 @@
       "objectiveId": "KP15:objective:listening/core:R",
       "taskId": "KP15:listening:01",
       "sourceHash": "0dc9cf055272f0a74d6939721658a4e5ee2ccdf0c5a76c1a391708e56adc0ab6",
-      "taskHash": "717780a80edcbb4ddaaa6c38fade4427792d1eca55f6ab60f3aed5182a0798ce",
+      "taskHash": "0ac3be225dd75b22078f45205b5efc0738338fa0f1030902d0191fdd90cf8a42",
       "criterionIds": [
         "neutral",
         "evaluation",
@@ -9233,7 +9233,7 @@
       "objectiveId": "KP15:objective:functions/complain_object_appeal:R",
       "taskId": "KP15:listening:01",
       "sourceHash": "d13890ec5c8c6531c31e879d1a62137908c0a95d2663346661e95cc8a19b52e5",
-      "taskHash": "717780a80edcbb4ddaaa6c38fade4427792d1eca55f6ab60f3aed5182a0798ce",
+      "taskHash": "0ac3be225dd75b22078f45205b5efc0738338fa0f1030902d0191fdd90cf8a42",
       "criterionIds": [
         "neutral",
         "evaluation",
@@ -9396,7 +9396,7 @@
       "objectiveId": "KP15:objective:phonology/0:R",
       "taskId": "KP15:listening:01",
       "sourceHash": "5c3310c6ec19bace1df861ee7984b1c3ce9b59b466be37a0a371fe9b962ea5f5",
-      "taskHash": "717780a80edcbb4ddaaa6c38fade4427792d1eca55f6ab60f3aed5182a0798ce",
+      "taskHash": "0ac3be225dd75b22078f45205b5efc0738338fa0f1030902d0191fdd90cf8a42",
       "criterionIds": [
         "neutral",
         "evaluation",
@@ -9422,7 +9422,7 @@
       "objectiveId": "KP15:objective:phonology/1:R",
       "taskId": "KP15:listening:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "717780a80edcbb4ddaaa6c38fade4427792d1eca55f6ab60f3aed5182a0798ce",
+      "taskHash": "0ac3be225dd75b22078f45205b5efc0738338fa0f1030902d0191fdd90cf8a42",
       "criterionIds": [
         "neutral",
         "evaluation",
@@ -10421,7 +10421,7 @@
       "objectiveId": "KP17:objective:listening/core:R",
       "taskId": "KP17:listening:02",
       "sourceHash": "7454613c1fd3f6ba6534d7bff49db63a538597a04f4f798043862e7d0ecda0c5",
-      "taskHash": "c1a7b239acfcaa5f2fdc60c60f77cc01ee3f9555f9b15c8dbdf7c8b4468ad21f",
+      "taskHash": "fc419e93494c5c955d89dda916525ef7e7ee58f9389e0bda8bb8e250d79e4187",
       "criterionIds": [
         "surprise",
         "source",
@@ -10674,7 +10674,7 @@
       "objectiveId": "KP17:objective:vocabDomains/fixed_expressions_collocations:R",
       "taskId": "KP17:listening:02",
       "sourceHash": "b7957b6437e9abaefc49d3d6d4f31c5ef14a38d57b202978cb954cd18e7aac05",
-      "taskHash": "c1a7b239acfcaa5f2fdc60c60f77cc01ee3f9555f9b15c8dbdf7c8b4468ad21f",
+      "taskHash": "fc419e93494c5c955d89dda916525ef7e7ee58f9389e0bda8bb8e250d79e4187",
       "criterionIds": [
         "surprise",
         "source",
@@ -10697,7 +10697,7 @@
       "objectiveId": "KP17:objective:phonology/0:R",
       "taskId": "KP17:listening:02",
       "sourceHash": "51ed6ee99af6612340565fce914e8d016c24ad752bf835aea3977d14d742a93d",
-      "taskHash": "c1a7b239acfcaa5f2fdc60c60f77cc01ee3f9555f9b15c8dbdf7c8b4468ad21f",
+      "taskHash": "fc419e93494c5c955d89dda916525ef7e7ee58f9389e0bda8bb8e250d79e4187",
       "criterionIds": [
         "surprise",
         "source",
@@ -15100,7 +15100,7 @@
       "objectiveId": "KP24:objective:listening/core:R",
       "taskId": "KP24:listening:01",
       "sourceHash": "d83f2e23e7d9f307ad853500e6211b0c735f13035cbd0b64e2ff87eb5a668047",
-      "taskHash": "62d81729296f9f5403ac2a321d0de430d5e55538612f115292837d26c49795d3",
+      "taskHash": "2e928f0e3dbf6ca18aa403b4ccdb4c61649e799c48381cdcc17048f2639d9a4a",
       "criterionIds": [
         "support",
         "sarcasm",
@@ -15116,7 +15116,7 @@
       "objectiveId": "KP24:objective:listening/additional/1:R",
       "taskId": "KP24:listening:01",
       "sourceHash": "e2b7beb32674e2412694db0236ecf784c8261379c4312587ac55d457ab53b908",
-      "taskHash": "62d81729296f9f5403ac2a321d0de430d5e55538612f115292837d26c49795d3",
+      "taskHash": "2e928f0e3dbf6ca18aa403b4ccdb4c61649e799c48381cdcc17048f2639d9a4a",
       "criterionIds": [
         "support",
         "sarcasm",
@@ -15292,7 +15292,7 @@
       "objectiveId": "KP24:objective:functions/reformulate_paraphrase_rewrite:R",
       "taskId": "KP24:listening:01",
       "sourceHash": "a7c53899884c3c7125422f445591afa7340522cc42259688a637abe84a732a1d",
-      "taskHash": "62d81729296f9f5403ac2a321d0de430d5e55538612f115292837d26c49795d3",
+      "taskHash": "2e928f0e3dbf6ca18aa403b4ccdb4c61649e799c48381cdcc17048f2639d9a4a",
       "criterionIds": [
         "support",
         "sarcasm",
@@ -15459,7 +15459,7 @@
       "objectiveId": "KP24:objective:phonology/0:R",
       "taskId": "KP24:listening:01",
       "sourceHash": "d1328c20f6d5401284a89710a4652f3d8caa84e82258de5100a917640b48dc58",
-      "taskHash": "62d81729296f9f5403ac2a321d0de430d5e55538612f115292837d26c49795d3",
+      "taskHash": "2e928f0e3dbf6ca18aa403b4ccdb4c61649e799c48381cdcc17048f2639d9a4a",
       "criterionIds": [
         "support",
         "sarcasm",
@@ -16418,7 +16418,7 @@
       "objectiveId": "KP26:objective:listening/core:R",
       "taskId": "KP26:listening:01",
       "sourceHash": "887d431c9ea84dfe67a22ae55e1ebbbb988149b6f5fc02a75f9e7c21de10c73b",
-      "taskHash": "2a8d287e3a787d53b7170ac306d93a22624f48b4b22270b076da7b00309ccb75",
+      "taskHash": "1a933a12623798ad4a4a72a184d9cffe68049cb58565e9e63b2f48b623e697e1",
       "criterionIds": [
         "chronology",
         "unknown",
@@ -16434,7 +16434,7 @@
       "objectiveId": "KP26:objective:listening/additional/1:R",
       "taskId": "KP26:listening:01",
       "sourceHash": "f858cd07881de3dcafd377e9f61ec82ffbaccc9a0adccfde03523062442312a4",
-      "taskHash": "2a8d287e3a787d53b7170ac306d93a22624f48b4b22270b076da7b00309ccb75",
+      "taskHash": "1a933a12623798ad4a4a72a184d9cffe68049cb58565e9e63b2f48b623e697e1",
       "criterionIds": [
         "chronology",
         "unknown",
@@ -16742,7 +16742,7 @@
       "objectiveId": "KP26:objective:phonology/0:R",
       "taskId": "KP26:listening:01",
       "sourceHash": "a4279c6a481831f34ec4e779f1454b9d7d8da9049ea0676be4e7f850597a8c95",
-      "taskHash": "2a8d287e3a787d53b7170ac306d93a22624f48b4b22270b076da7b00309ccb75",
+      "taskHash": "1a933a12623798ad4a4a72a184d9cffe68049cb58565e9e63b2f48b623e697e1",
       "criterionIds": [
         "chronology",
         "unknown",
@@ -16767,7 +16767,7 @@
       "objectiveId": "KP26:objective:phonology/1:R",
       "taskId": "KP26:listening:01",
       "sourceHash": "82ab94fe883d41da8670c248a51611603e6b538553b01eba04e48409e0a53e0f",
-      "taskHash": "2a8d287e3a787d53b7170ac306d93a22624f48b4b22270b076da7b00309ccb75",
+      "taskHash": "1a933a12623798ad4a4a72a184d9cffe68049cb58565e9e63b2f48b623e697e1",
       "criterionIds": [
         "chronology",
         "unknown",
@@ -18945,7 +18945,7 @@
       "objectiveId": "KP30:objective:listening/core:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "0135d27595a47ae687d0dd2a753f5b1793ed7c3745b4c15e80845699cbed3991",
-      "taskHash": "d6e34e9b86c65d21e985eddc2b871785923cd0f29241e4932a2d73f6916194c6",
+      "taskHash": "7af0a11193f4e96411b99501a87e664f9b24b6cee51bc743c31afc6951002830",
       "criterionIds": [
         "relationship",
         "acts",
@@ -18962,7 +18962,7 @@
       "objectiveId": "KP30:objective:listening/additional/1:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "1d3fec430eff5559849f6c56b4eb5df9514e9479fd982a91b221a8b15895198a",
-      "taskHash": "d6e34e9b86c65d21e985eddc2b871785923cd0f29241e4932a2d73f6916194c6",
+      "taskHash": "7af0a11193f4e96411b99501a87e664f9b24b6cee51bc743c31afc6951002830",
       "criterionIds": [
         "relationship",
         "acts",
@@ -19334,7 +19334,7 @@
       "objectiveId": "KP30:objective:phonology/0:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "0dc39e0ecd5b5c3b42d0a44ba2f3d78598e20ac172bc388f45d9c3ec3be7260c",
-      "taskHash": "d6e34e9b86c65d21e985eddc2b871785923cd0f29241e4932a2d73f6916194c6",
+      "taskHash": "7af0a11193f4e96411b99501a87e664f9b24b6cee51bc743c31afc6951002830",
       "criterionIds": [
         "relationship",
         "acts",
@@ -19383,7 +19383,7 @@
       "objectiveId": "KP30:objective:register/hage_familiar:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "d6e34e9b86c65d21e985eddc2b871785923cd0f29241e4932a2d73f6916194c6",
+      "taskHash": "7af0a11193f4e96411b99501a87e664f9b24b6cee51bc743c31afc6951002830",
       "criterionIds": [
         "relationship",
         "acts",
@@ -19400,7 +19400,7 @@
       "objectiveId": "KP30:objective:register/hao_semiformal:R",
       "taskId": "KP30:listening:01",
       "sourceHash": "c8326fcbad4d1b3391d0aa6ddce2e94b4f3c711d4c1a9fbe644415726271ef8d",
-      "taskHash": "d6e34e9b86c65d21e985eddc2b871785923cd0f29241e4932a2d73f6916194c6",
+      "taskHash": "7af0a11193f4e96411b99501a87e664f9b24b6cee51bc743c31afc6951002830",
       "criterionIds": [
         "relationship",
         "acts",

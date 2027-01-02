@@ -280,9 +280,9 @@
         },
         {
           "register": "casual",
-          "ko": "이번 달 월세는 계좌로 지불했어.",
-          "de": "Die Miete für diesen Monat hab ich per Überweisung bezahlt.",
-          "en": "I paid this month's rent by bank transfer."
+          "ko": "취소해도 이미 지불한 돈은 못 돌려받는대.",
+          "de": "Auch wenn man storniert, bekommt man das schon bezahlte Geld wohl nicht zurück.",
+          "en": "Apparently, even if you cancel, you can't get back the money you've already paid."
         }
       ]
     },
@@ -451,9 +451,9 @@
         },
         {
           "register": "casual",
-          "ko": "집주인이 다음 달까지 퇴거해 달래서 요즘 급하게 집 보러 다녀.",
-          "de": "Mein Vermieter will, dass ich bis nächsten Monat ausziehe, deshalb schaue ich mir gerade auf die Schnelle Wohnungen an.",
-          "en": "My landlord wants me out by next month, so I'm rushing around looking at places."
+          "ko": "집주인한테 다음 달까지 퇴거하라는 통보를 받아서 요즘 급하게 집 보러 다녀.",
+          "de": "Mein Vermieter hat mir mitgeteilt, dass ich bis nächsten Monat ausziehen soll, deshalb schaue ich mir gerade auf die Schnelle Wohnungen an.",
+          "en": "My landlord gave me notice to be out by next month, so I'm rushing around looking at places."
         }
       ]
     },
@@ -5518,7 +5518,7 @@
       "examples": [
         {
           "register": "formal",
-          "ko": "단체방 공지를 확인하셨는지는 읽음 표시로 확인하겠습니다.",
+          "ko": "단체방 공지를 보셨는지는 읽음 표시로 확인하겠습니다.",
           "de": "Ob Sie die Ankündigung im Gruppenchat gesehen haben, prüfen wir über die Gelesen-Anzeige.",
           "en": "We'll use the read receipts to check whether you've seen the group chat announcement."
         },

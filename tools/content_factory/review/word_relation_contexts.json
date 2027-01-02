@@ -156,9 +156,9 @@
             "ko": "도와줘서 고마워",
             "de": "Danke für deine Hilfe (vertraut)",
             "en": "Thanks for helping (casual)",
-            "exampleKo": "친구가 짐을 같이 들었어요. 도와줘서 진짜 고마워!",
-            "exampleDe": "Ein Freund hat mein Gepäck mitgetragen. Vielen, vielen Dank für deine Hilfe!",
-            "exampleEn": "A friend helped me carry my bags. Thanks so much for helping!"
+            "exampleKo": "짐이 무거웠는데 도와줘서 진짜 고마워!",
+            "exampleDe": "Das Gepäck war so schwer. Vielen, vielen Dank für deine Hilfe!",
+            "exampleEn": "My bags were so heavy. Thanks so much for helping!"
           }
         ]
       },
@@ -199,9 +199,9 @@
             "ko": "늦어서 미안해",
             "de": "Tut mir leid, dass ich zu spät bin (vertraut)",
             "en": "Sorry I’m late (casual)",
-            "exampleKo": "친구가 기다리고 있었어요. 늦어서 진짜 미안해. 많이 기다렸어?",
-            "exampleDe": "Eine Freundin hat auf mich gewartet. Tut mir echt leid, dass ich zu spät bin. Wartest du schon lange?",
-            "exampleEn": "A friend was waiting for me. I’m really sorry I’m late. Have you been waiting long?"
+            "exampleKo": "늦어서 진짜 미안해. 많이 기다렸어?",
+            "exampleDe": "Tut mir echt leid, dass ich zu spät bin. Wartest du schon lange?",
+            "exampleEn": "I’m really sorry I’m late. Have you been waiting long?"
           }
         ]
       },
@@ -849,9 +849,9 @@
             "ko": "문제없어요",
             "de": "Kein Problem",
             "en": "No problem",
-            "exampleKo": "천천히 하세요. 문제없어요.",
-            "exampleDe": "Lass dir ruhig Zeit. Kein Problem.",
-            "exampleEn": "You can take your time. No problem."
+            "exampleKo": "혼자 할 수 있어요. 문제없어요.",
+            "exampleDe": "Das schaffe ich allein. Kein Problem.",
+            "exampleEn": "I can do it on my own. No problem."
           }
         ]
       },
