@@ -121,7 +121,7 @@ jobs:
           set -euo pipefail
           mkdir -p "$HOME/.gradle"
           {
-            printf '%s\n' 'org.gradle.jvmargs=-Xmx4G -XX:MaxMetaspaceSize=1G -XX:ReservedCodeCacheSize=256m -XX:+HeapDumpOnOutOfMemoryError -Dfile.encoding=UTF-8'
+            printf '%s\n' 'org.gradle.jvmargs=-Xmx8G -XX:MaxMetaspaceSize=1G -XX:ReservedCodeCacheSize=256m -XX:+HeapDumpOnOutOfMemoryError -Dfile.encoding=UTF-8'
             printf '%s\n' 'org.gradle.workers.max=2'
             printf '%s\n' 'org.gradle.parallel=false'
             printf '%s\n' 'org.gradle.daemon=false'

@@ -89,7 +89,7 @@ class PlayInternalWorkflowTest(unittest.TestCase):
     def test_release_fits_private_runner_memory_and_preserves_diagnostics(self):
         release = self.workflow.split("  release-internal:", 1)[1]
         self.assertIn("Fit Gradle to GitHub runner memory", release)
-        self.assertIn("org.gradle.jvmargs=-Xmx4G", release)
+        self.assertIn("org.gradle.jvmargs=-Xmx8G", release)
         self.assertIn("-XX:MaxMetaspaceSize=1G", release)
         self.assertIn("org.gradle.workers.max=2", release)
         self.assertIn("org.gradle.parallel=false", release)
