@@ -13,7 +13,7 @@ const content = {
   en: {
     nav: ["How it works", "Features"],
     proof: ["Made for English speakers", "Natural Korean audio", "Lessons take 5 to 10 minutes"],
-    voice: "The Korean voice on this page comes from your own device.",
+    voice: "The Korean voices were generated with AI (ElevenLabs).",
     memory: "This estate is a memory. The real Ildu Gotaek still stands in Hamyang, South Korea.",
     construction: "How a hanok is built",
     help: "Help",
@@ -22,7 +22,7 @@ const content = {
   de: {
     nav: ["So funktioniert’s", "Funktionen"],
     proof: ["Für Deutschsprachige", "Natürliches Koreanisch", "Lektionen dauern 5 bis 10 Minuten"],
-    voice: "Die koreanische Stimme auf dieser Seite kommt von deinem Gerät.",
+    voice: "Die koreanischen Stimmen wurden mit KI erzeugt (ElevenLabs).",
     memory: "Dieses Gehöft ist eine Erinnerung. Das echte Ildu Gotaek steht bis heute in Hamyang.",
     construction: "So entsteht ein Hanok",
     help: "Hilfe",
@@ -31,7 +31,7 @@ const content = {
   ko: {
     nav: ["학습 방식", "주요 기능"],
     proof: ["독일어와 영어 설명", "자연스러운 한국어 음성", "5분에서 10분 학습"],
-    voice: "이 페이지의 한국어 목소리는 쓰고 계신 기기에서 나와요.",
+    voice: "한국어 음성은 AI(ElevenLabs)로 만들었어요.",
     memory: "이곳은 기억 속의 집이에요. 함양의 일두고택은 지금도 서 있어요.",
     construction: "한옥 짓기",
     help: "문의",

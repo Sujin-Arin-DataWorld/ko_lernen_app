@@ -1,5 +1,6 @@
 // The homepage journey: gate, characters, first syllable, friends, house, tone, dancheong, travel book.
 import EN from "./en.json";
+import VO from "./voices.json";
 
 /** @param {HTMLElement} root @param {"de" | "en" | "ko"} lang */
 export function startJourney(root, lang) {
@@ -163,34 +164,65 @@ export function startJourney(root, lang) {
     }
     return (L + w * p) / W;
   };
-  let warned = 0;
+  // Korean voice: only the app's own ElevenLabs recordings, never the voice of the device.
+  const vo = new Audio(),
+    vu = (t) => "/api/voice?t=" + encodeURIComponent(t),
+    known = new Map();
+  // phones only play sound later if the player was started once by a tap
+  root.addEventListener(
+    "pointerup",
+    () => {
+      vo.muted = true;
+      vo.src = "/journey/a/correct.mp3";
+      vo.play().catch(() => {});
+    },
+    { once: true, capture: true },
+  );
+  const has = (t) => {
+    if (!(t in VO)) return Promise.resolve(false);
+    if (!known.has(t))
+      known.set(
+        t,
+        fetch(vu(t))
+          .then((r) => r.ok)
+          .catch(() => (known.delete(t), false)),
+      );
+    return known.get(t);
+  };
+  // a listen button only appears when its recording exists
+  const hearable = (btn, t) => {
+    btn.hidden = true;
+    btn.dataset.for = t;
+    has(t).then((ok) => {
+      if (btn.dataset.for === t) btn.hidden = !ok;
+    });
+  };
+  let vj = 0;
+  const hush = () => {
+    vj++;
+    vo.pause();
+    all(".hear.on").forEach((b) => b.classList.remove("on"));
+  };
   const say = (t, btn) => {
     if (!S.snd) {
-      toast(
-        L(["Der Ton ist aus. Oben kannst du ihn einschalten.", "소리가 꺼져 있어요. 위에서 켤 수 있어요."]),
-      );
+      if (btn)
+        toast(
+          L(["Der Ton ist aus. Oben kannst du ihn einschalten.", "소리가 꺼져 있어요. 위에서 켤 수 있어요."]),
+        );
       return;
     }
-    const sy = window.speechSynthesis;
-    if (!sy) return;
-    sy.cancel();
-    const u = new SpeechSynthesisUtterance(t);
-    u.lang = "ko-KR";
-    u.rate = 0.9;
-    const v = sy.getVoices().find((v) => /^ko/i.test(v.lang));
-    if (v) u.voice = v;
-    if (!v && sy.getVoices().length && !warned++)
-      toast(L(["Auf diesem Gerät fehlt eine koreanische Stimme.", "이 기기에는 한국어 음성이 없어요."]));
-    if (btn) {
-      all(".hear.on").forEach((b) => b.classList.remove("on"));
-      btn.classList.add("on");
-      const off = () => btn.classList.remove("on");
-      u.onend = u.onerror = off;
-      setTimeout(off, 7000);
-    }
-    sy.speak(u);
+    hush();
+    const j = vj;
+    has(t).then((ok) => {
+      if (!ok || j !== vj) return;
+      const off = () => btn?.classList.remove("on");
+      btn?.classList.add("on");
+      vo.onended = vo.onerror = off;
+      vo.muted = false;
+      vo.src = vu(t);
+      vo.play().catch(off);
+    });
   };
-  if (window.speechSynthesis) speechSynthesis.getVoices();
   root.addEventListener("click", (e) => {
     const b = e.target.closest("[data-say]");
     if (b) say(b.dataset.say, b);
@@ -1091,6 +1123,40 @@ export function startJourney(root, lang) {
       ],
     ],
   };
+  // BC = where strokes meet: real width of every stroke, then [stroke, width, x,y…] of the piece of a later
+  // stroke that must stay hidden until the brush gets there. Without it ㅡ already shows the start of ㅜ.
+  const BC = {
+    아: [[110, 122, 100], [2, 126, 751, 494, 783, 493, 810, 492, 836, 488, 863, 485, 890, 482, 908, 481]],
+    어: [[110, 86, 122], [1, 112, 539, 450, 566, 448, 592, 445, 619, 442, 648, 440, 676, 440, 689, 440], [2, 148, 794, 346, 794, 371, 794, 397, 794, 423, 794, 449, 794, 476, 794, 502, 794, 523]],
+    오: [[108, 122, 86], [1, 148, 504, 590, 504, 623, 504, 651, 504, 683, 504, 713, 504, 731], [2, 112, 376, 839, 402, 839, 427, 839, 453, 839, 478, 839, 504, 839, 530, 839, 556, 839, 581, 839, 607, 839, 620, 839]],
+    우: [[101, 87, 122], [2, 148, 509, 653, 509, 680, 508, 708, 508, 738, 508, 768, 508, 793, 508, 806]],
+    이: [[110, 122]],
+    가: [[99, 122, 100], [2, 126, 751, 494, 783, 493, 810, 492, 836, 488, 863, 485, 890, 482, 908, 481]],
+    거: [[101, 87, 122], [1, 113, 454, 440, 480, 449, 506, 459, 537, 470, 566, 479, 593, 482, 610, 481], [2, 148, 794, 385, 794, 411, 794, 437, 794, 463, 794, 489, 794, 515, 794, 541, 794, 562]],
+    고: [[98, 116, 86], [2, 112, 324, 839, 350, 839, 376, 839, 402, 839, 427, 839, 453, 839, 478, 839, 504, 839, 530, 839, 556, 839, 569, 839]],
+    구: [[95, 92, 122], [1, 118, 582, 585, 608, 586, 635, 584, 661, 579, 686, 576, 707, 579, 730, 582, 758, 582, 786, 580, 813, 577, 834, 575], [2, 148, 492, 625, 492, 651, 492, 679, 493, 708, 493, 738, 493, 742]],
+    기: [[99, 122]],
+    나: [[117, 122, 100], [1, 148, 739, 532, 739, 558, 739, 584, 739, 610, 739, 636, 739, 661, 739, 687, 739, 713, 739, 731], [2, 126, 751, 494, 783, 493, 810, 492, 836, 488, 863, 485, 890, 482, 908, 481]],
+    너: [[109, 80, 122], [2, 148, 794, 294, 794, 320, 794, 346, 794, 372, 794, 398, 794, 424, 794, 450, 794, 476, 794, 480]],
+    노: [[102, 120, 86], [1, 146, 506, 530, 506, 565, 505, 592, 505, 618, 505, 644, 505, 670, 504, 694, 504, 701], [2, 112, 372, 839, 398, 839, 423, 839, 448, 839, 474, 839, 500, 839, 526, 839, 552, 839, 577, 839, 602, 839, 620, 839]],
+    누: [[95, 87, 122], [2, 148, 509, 631, 509, 660, 508, 687, 508, 715, 508, 748, 508, 774, 508, 787]],
+    니: [[115, 122], [1, 148, 784, 536, 784, 562, 784, 588, 784, 614, 784, 640, 784, 666, 783, 692, 783, 718, 783, 731]],
+    마: [[120, 110, 82, 122, 100], [1, 136, 60, 263, 89, 263, 113, 263, 119, 263], [1, 136, 167, 263, 194, 263, 220, 263, 246, 263, 272, 263, 298, 263, 323, 263, 323, 263], [2, 124, 55, 660, 613, 660], [4, 126, 751, 494, 783, 493, 810, 492, 836, 488, 863, 485, 890, 482, 908, 481]],
+    머: [[120, 110, 82, 86, 122], [1, 136, 79, 263, 108, 263, 134, 263, 140, 263], [1, 136, 189, 263, 217, 263, 244, 263, 270, 263, 297, 263, 323, 263, 341, 263], [2, 124, 76, 660, 634, 660], [3, 112, 523, 433, 553, 434, 580, 436, 606, 439, 634, 441, 663, 442, 689, 442, 689, 442], [4, 148, 795, 346, 794, 372, 793, 398, 793, 423, 793, 449, 793, 475, 794, 501, 794, 527, 794, 527]],
+    모: [[118, 102, 88, 120, 86], [1, 128, 186, 219, 217, 219, 244, 219, 244, 219], [1, 128, 281, 219, 315, 219, 340, 219, 366, 219, 392, 219, 418, 219, 439, 219], [2, 130, 170, 549, 823, 549], [3, 146, 506, 491, 506, 523, 506, 555], [3, 146, 506, 555, 505, 583, 505, 609, 504, 635, 504, 661, 504, 686, 504, 707, 504, 707], [4, 112, 376, 839, 402, 839, 427, 839, 453, 839, 478, 839, 504, 839, 530, 839, 556, 839, 581, 839, 607, 839, 620, 839]],
+    무: [[119, 99, 82, 87, 122], [1, 125, 192, 188, 223, 188, 246, 188], [1, 125, 283, 188, 318, 188, 344, 188, 371, 188, 398, 188, 424, 188, 447, 188], [2, 124, 147, 470, 819, 470], [3, 113, 179, 658, 204, 659, 230, 658, 256, 656, 282, 655, 307, 654, 333, 654, 359, 654, 385, 654, 393, 654], [3, 113, 598, 654, 624, 654, 650, 654, 676, 654, 701, 654, 727, 654, 753, 653, 779, 651, 787, 650], [4, 148, 509, 653, 509, 680, 508, 708, 508, 738, 508, 768, 508, 793, 508, 806]],
+    미: [[120, 110, 82, 122], [1, 136, 90, 263, 119, 263, 143, 263, 149, 263], [1, 136, 197, 263, 224, 263, 250, 263, 276, 263, 302, 263, 328, 263, 353, 263, 353, 263], [2, 124, 85, 660, 643, 660]],
+    사: [[116, 98, 122, 100], [1, 124, 340, 430, 355, 454, 372, 480, 387, 500, 405, 519, 422, 537, 438, 554, 441, 557], [3, 126, 751, 494, 783, 493, 810, 492, 836, 488, 863, 485, 890, 482, 908, 481]],
+    서: [[116, 98, 82, 122], [1, 124, 340, 420, 356, 447, 372, 472, 387, 493, 404, 513, 420, 531, 435, 548, 442, 556], [3, 148, 795, 320, 795, 346, 795, 372, 794, 398, 794, 424, 794, 450, 794, 476, 794, 502, 794, 506]],
+    소: [[113, 98, 118, 85], [1, 124, 478, 313, 499, 332, 524, 352, 550, 370, 573, 382, 596, 394, 614, 405], [3, 111, 385, 840, 410, 840, 436, 840, 461, 840, 487, 840, 513, 840, 539, 840, 564, 840, 590, 840, 615, 840, 632, 840]],
+    수: [[107, 91, 87, 122], [1, 117, 492, 239, 516, 256, 538, 272, 564, 289, 590, 303, 614, 315, 630, 323], [2, 113, 60, 613, 86, 620, 126, 630, 140, 633], [3, 148, 509, 631, 509, 660, 508, 687, 508, 715, 508, 748, 508, 774, 508, 787]],
+    시: [[116, 98, 122], [1, 124, 370, 430, 385, 454, 402, 480, 417, 500, 435, 519, 452, 537, 468, 554, 471, 557]],
+    하: [[94, 85, 106, 122, 100], [2, 132, 345, 452, 318, 456, 283, 465, 253, 478, 253, 478], [2, 132, 445, 484, 420, 469, 392, 460, 365, 455, 345, 452], [3, 148, 740, 241, 740, 268, 740, 294, 740, 320, 739, 346, 739, 372, 739, 398, 739, 419], [4, 126, 751, 534, 783, 533, 810, 532, 836, 528, 863, 525, 890, 522, 908, 521]],
+    허: [[94, 85, 106, 88, 122], [2, 132, 365, 452, 338, 456, 303, 465, 273, 478, 273, 478], [2, 132, 465, 484, 440, 469, 412, 460, 385, 455, 365, 452], [3, 114, 530, 571, 563, 571, 591, 570, 622, 570, 652, 570, 670, 570], [4, 148, 794, 471, 794, 497, 794, 523, 794, 549, 794, 575, 794, 601, 794, 627, 794, 653, 794, 657]],
+    호: [[94, 84, 110, 125, 86], [1, 110, 551, 287, 577, 287, 603, 287, 628, 287, 654, 286, 680, 283, 706, 281, 706, 281], [2, 136, 500, 396, 472, 400, 440, 406, 406, 418, 384, 432], [2, 136, 628, 441, 603, 423, 575, 410, 546, 402, 517, 398, 500, 396], [3, 151, 503, 698, 503, 795], [4, 112, 372, 850, 398, 850, 423, 850, 448, 850, 474, 850, 500, 850, 526, 850, 552, 850, 577, 850, 602, 850, 624, 850]],
+    후: [[94, 84, 101, 87, 122], [1, 110, 367, 228, 392, 227, 418, 227, 444, 227, 469, 227, 495, 227, 521, 227, 547, 227, 572, 227, 598, 227, 624, 227, 650, 226, 675, 224, 701, 221, 727, 220, 736, 220], [2, 127, 500, 336, 471, 339, 439, 345, 405, 354, 380, 368, 376, 370], [2, 127, 635, 379, 612, 363, 585, 351, 556, 343, 527, 339, 500, 336, 500, 336], [4, 148, 509, 723, 508, 750, 508, 782, 508, 817, 508, 844, 508, 872, 507, 880]],
+    히: [[94, 85, 106, 122], [2, 132, 375, 452, 348, 456, 313, 465, 283, 478, 283, 478], [2, 132, 475, 484, 450, 469, 422, 460, 395, 455, 375, 452]],
+  };
   let wj = 0;
   const write = (wait, speed, end) => {
     const j = ++wj,
@@ -1107,20 +1173,35 @@ export function startJourney(root, lang) {
       done();
       return;
     }
-    g.innerHTML = b
-      .map(([w, ...f]) => {
+    const line = (f) => {
         let d = "M" + f[0] + "," + f[1];
         for (let i = 2; i < f.length - 2; i += 2)
           d += `Q${f[i]},${f[i + 1]} ${(f[i] + f[i + 2]) / 2},${(f[i + 1] + f[i + 3]) / 2}`;
-        return `<path stroke-width="${w}" d="${d}L${f.at(-2)},${f.at(-1)}"/>`;
+        return `${d}L${f.at(-2)},${f.at(-1)}`;
+      },
+      path = (i, w) => `<path data-i="${i}" stroke-width="${w}" d="${line(b[i].slice(1))}"/>`,
+      [real, ...covers] = BC[t];
+    g.innerHTML = b
+      .map(([w], i) => {
+        const c = covers.filter((x) => x[0] === i);
+        return (
+          c
+            .map((x) => `<path stroke="#000" stroke-linecap="butt" stroke-width="${x[1]}" d="${line(x.slice(2))}"/>`)
+            .join("") +
+          (c.length ? real.slice(0, i).map((v, k) => path(k, v)).join("") : "") +
+          path(i, w)
+        );
       })
       .join("");
-    const P = [...g.children].map((e) => {
-      const n = e.getTotalLength();
-      e.style.strokeDasharray = `${n} ${n + 400}`;
-      e.style.strokeDashoffset = n + 0.5;
-      e.style.visibility = "hidden";
-      return { e, n };
+    const P = b.map((_, i) => {
+      const es = [...g.querySelectorAll(`[data-i="${i}"]`)],
+        n = es[0].getTotalLength();
+      es.forEach((e) => {
+        e.style.strokeDasharray = `${n} ${n + 400}`;
+        e.style.strokeDashoffset = n + 0.5;
+        e.style.visibility = "hidden";
+      });
+      return { es, e: es[0], n };
     });
     $("gl").setAttribute("mask", "url(#im)");
     // timeline: come down, write, lift to the next stroke, leave
@@ -1136,8 +1217,10 @@ export function startJourney(root, lang) {
     P.forEach((p, i) => {
       add(230 + p.n * 0.62, (k) => {
         const q = at(i, k);
-        p.e.style.visibility = "";
-        p.e.style.strokeDashoffset = p.n * (1 - k);
+        p.es.forEach((e) => {
+          e.style.visibility = "";
+          e.style.strokeDashoffset = p.n * (1 - k);
+        });
         pose(q.x, q.y, 0, 1);
       });
       if (i < P.length - 1) {
@@ -1241,6 +1324,7 @@ export function startJourney(root, lang) {
     $("rd").textContent = L(v[3]);
     $("mn").textContent = w ? L(w) : "";
     $("hs").dataset.say = $("hl").textContent = t;
+    hearable($("hs"), t);
     const nu = u && w && !fnd.has(t);
     if (u) {
       if (w) fnd.add(t);
@@ -1426,6 +1510,7 @@ export function startJourney(root, lang) {
     $("scene").classList.toggle("fire", !!gd && x.i === "dokkaebi");
     $("cd").textContent = L(x.d);
     $("ck").textContent = "“" + x.q[q][0] + "”";
+    hearable($("cs"), x.q[q][0]);
     $("ct").textContent = S.lang === "en" ? "“" + E(x.q[q][1]) + "”" : "„" + x.q[q][1] + "“";
     $("scene").classList.toggle("god", !!gd);
     const im = gd ? x.g : x.p ? x.p[ps % x.p.length] : x.i,
@@ -1739,6 +1824,7 @@ export function startJourney(root, lang) {
             ? L(["Auf deiner Seite", "내 편이에요"])
             : L(["Höflich und klar", "정중하고 분명해요"]);
     $("tx").textContent = L(v[3]);
+    hearable($("ts"), v[0]);
     $("sw").textContent = z
       ? L(["Wieder mit 아니 근데", "다시 “아니 근데”로"])
       : L(["Anders sagen", "다르게 말하기"]);
@@ -2288,7 +2374,7 @@ export function startJourney(root, lang) {
   };
   $("snd").onclick = () => {
     S.snd = !S.snd;
-    if (!S.snd && window.speechSynthesis) speechSynthesis.cancel();
+    if (!S.snd) hush();
     vid.muted = !S.snd;
     save();
     show();
@@ -2335,6 +2421,6 @@ export function startJourney(root, lang) {
 
   return () => {
     all("video").forEach((v) => v.pause());
-    window.speechSynthesis?.cancel();
+    hush();
   };
 }

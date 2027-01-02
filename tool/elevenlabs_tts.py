@@ -13,6 +13,7 @@
 단어·예문·글자, cast 는 시나리오 대사(등장인물은 각자
 목소리, 점원 같은 역할은 sehee/KO Calm), rest 는 나머지, all 은 전부다.
 course 는 수업 문장이고, 아직 음성이 없는 문장부터 만든다.
+site 는 홈페이지 글자와 문장이다. 올리면 홈페이지가 하루 안에 알아서 들려준다.
 missing 은 앱이 쓰는데 Storage 에 아직 없는 것만이다 (gcloud 로그인 사용).
 old 는 앱이 쓰는데 아직 예전 목소리인 것이다. 장면·듣기 대사를 쉬운 레벨부터,
 그다음 빈칸 문장, 나머지, 글자 순서라서 크레딧이 모자라면 중요한 것부터 끝난다.
@@ -183,12 +184,20 @@ def course_pairs():
     return [(path.split("/")[2], text) for path, text in paths if text not in letters]
 
 
+def site_pairs():
+    """홈페이지에서 들려주는 글자와 문장. 첫 번째로 적힌 목소리로 녹음한다."""
+    with open(os.path.join(G.ROOT, "hangul-sori-site-local/app/journey/voices.json"), encoding="utf-8") as fh:
+        return [(voices[0], text) for text, voices in json.load(fh).items()]
+
+
 def select(scope):
     cast = cast_pairs()
     if scope == "cast":
         return sorted(cast)
     if scope == "course":
         return course_pairs()
+    if scope == "site":
+        return site_pairs()
     if scope == "missing":
         stored = G.remote_cache_paths()
         return [p for p in G.runtime_pairs() if G.cache_relative_path(*p) not in stored]
@@ -449,7 +458,7 @@ def main(argv=None):
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description="ElevenLabs v4 로컬 합성")
-    parser.add_argument("--scope", choices=("word", "example", "stable", "cast", "rest", "course", "missing", "old", "all"), default="stable")
+    parser.add_argument("--scope", choices=("word", "example", "stable", "cast", "rest", "course", "missing", "old", "site", "all"), default="stable")
     parser.add_argument("--go", action="store_true", help="실제로 합성 (크레딧 사용)")
     parser.add_argument("--max-chars", type=int, help="이번에 쓸 최대 글자 수")
     parser.add_argument("--upload", action="store_true", help="합성해 둔 클립을 앱 Storage 에 올린다")

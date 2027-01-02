@@ -3,6 +3,7 @@ import { handleImageOptimization, DEFAULT_DEVICE_SIZES, DEFAULT_IMAGE_SIZES } fr
 import handler from "vinext/server/app-router-entry";
 import { handleTesterApplication, type TesterApplicationEnv } from "./tester-application";
 import { handleDancheongProxy } from './dancheong';
+import { handleVoice } from './voice';
 
 declare const __HANGUL_SORI_RELEASE_ID__: string;
 
@@ -111,6 +112,9 @@ const worker = {
     const url = new URL(request.url);
     const dancheongResponse=await handleDancheongProxy(request);
     if(dancheongResponse){return withSecurityHeaders(dancheongResponse,url);}
+
+    const voiceResponse = await handleVoice(request, ctx);
+    if (voiceResponse) return withSecurityHeaders(voiceResponse, url);
 
     if (url.pathname === "/api/tester-application") {
       return withSecurityHeaders(await handleTesterApplication(request, env), url);
