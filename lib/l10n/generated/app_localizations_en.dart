@@ -6348,9 +6348,6 @@ class AppL10nEn extends AppL10n {
       'Turn a photo of your textbook into a word list';
 
   @override
-  String get introSkipHint => 'Tap to skip';
-
-  @override
   String get bookCaptureWebNotice =>
       '📱 ‘Snap a page’ only works in the mobile app (camera + on-device OCR).';
 

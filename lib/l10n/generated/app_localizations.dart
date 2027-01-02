@@ -10998,12 +10998,6 @@ abstract class AppL10n {
   /// **'Foto von deinem Lehrbuch direkt in die Wortliste'**
   String get coachHomeBookBody;
 
-  /// No description provided for @introSkipHint.
-  ///
-  /// In de, this message translates to:
-  /// **'Zum Überspringen tippen'**
-  String get introSkipHint;
-
   /// No description provided for @bookCaptureWebNotice.
   ///
   /// In de, this message translates to:

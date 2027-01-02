@@ -6371,9 +6371,6 @@ class AppL10nDe extends AppL10n {
       'Foto von deinem Lehrbuch direkt in die Wortliste';
 
   @override
-  String get introSkipHint => 'Zum Überspringen tippen';
-
-  @override
   String get bookCaptureWebNotice =>
       '📱 „Buchseite einlesen“ funktioniert nur in der mobilen App (Kamera + Texterkennung auf dem Gerät).';
 

@@ -3085,7 +3085,6 @@
   "@_l10n_gaps": {
     "description": "Hardcoded → l10n (2026-06-09 DE/EN Deep-Dive)."
   },
-  "introSkipHint": "Tap to skip",
   "bookCaptureWebNotice": "📱 ‘Snap a page’ only works in the mobile app (camera + on-device OCR).",
   "bookshelfCreatePackNameHint": "e.g. Step 1: Lesson 5",
   "settingsMadeWith": "Made with ❤ in Germany",

@@ -12,7 +12,6 @@ import 'package:ko_lernen_app/screens/sori_stage/sori_stage_today_screen.dart';
 import 'package:ko_lernen_app/screens/hanok_preview_screen.dart';
 import 'package:ko_lernen_app/screens/learning_path_screen.dart';
 import 'package:ko_lernen_app/screens/kkeunmari_screen.dart';
-import 'package:ko_lernen_app/screens/intro_gate_screen.dart';
 import 'package:ko_lernen_app/screens/listening_screen.dart';
 import 'package:ko_lernen_app/screens/practice_hub_screen.dart';
 import 'package:ko_lernen_app/screens/sarangbang_furnish_screen.dart';
@@ -47,7 +46,6 @@ void main() {
 
   final screens = <String, Widget>{
     'app shell': const AppShell(),
-    'intro gate': const IntroGateScreen(),
     'home': const SoriStageTodayScreen(),
     'hanok preview': const HanokPreviewScreen(),
     'practice hub': const PracticeHubScreen(),

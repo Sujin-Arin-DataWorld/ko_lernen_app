@@ -3223,7 +3223,6 @@
   "@_l10n_gaps": {
     "description": "Hardcoded → l10n (2026-06-09 DE/EN Deep-Dive)."
   },
-  "introSkipHint": "Zum Überspringen tippen",
   "bookCaptureWebNotice": "📱 „Buchseite einlesen“ funktioniert nur in der mobilen App (Kamera + Texterkennung auf dem Gerät).",
   "bookshelfCreatePackNameHint": "z. B. Schritt 1: Lektion 5",
   "settingsMadeWith": "Mit ❤ in Deutschland gemacht",
