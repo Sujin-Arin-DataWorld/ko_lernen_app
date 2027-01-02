@@ -26,7 +26,7 @@ Imported into app asset folders:
 
 Composable PNGs that arrived with baked checkerboard backgrounds were converted
 to true RGBA alpha after import. Full-scene backgrounds such as
-`gate_entrance.png`, `gate_final.png`, and `stage_*_light.png` keep their RGB
+`gate_final.png` and `stage_*_light.png` keep their RGB
 backgrounds. `stage_beams.light.DE.png` and `stage_beams.light.EN.png` were
 not imported because they are full app UI mockups, not pure stage backdrops.
 
@@ -40,7 +40,7 @@ where possible (see Phase 4 compression notes).
 
 | Filename | Slot purpose | Aspect / size | Consumer | Fallback |
 |---|---|---|---|---|
-| `madang(light).png` | Light-mode home backdrop (Ken Burns) + scenarios list header + intro paper base | 848×1854 | [home_screen.dart:93-96](../../lib/screens/home_screen.dart#L93-L96), [scenarios_list_screen.dart:117-118](../../lib/screens/scenarios_list_screen.dart#L117-L118), [intro_gate_screen.dart](../../lib/screens/intro_gate_screen.dart) | HanokHeader gradient + `travel_explore_outlined` |
+| `madang(light).png` | Light-mode home backdrop (Ken Burns) + scenarios list header | 848×1854 | [home_screen.dart:93-96](../../lib/screens/home_screen.dart#L93-L96), [scenarios_list_screen.dart:117-118](../../lib/screens/scenarios_list_screen.dart#L117-L118) | HanokHeader gradient + `travel_explore_outlined` |
 | `madang(dark).png` | Dark-mode home backdrop (Ken Burns) | 4:3 photo-like | [home_screen.dart:93-96](../../lib/screens/home_screen.dart#L93-L96) | (Image.asset `errorBuilder` returns SizedBox) |
 | `study_classroom.png` | Vocab module header | 10:3 banner | [vocab_screen.dart:279-280](../../lib/screens/vocab_screen.dart#L279-L280) | HanokHeader gradient + `menu_book_outlined` |
 | `study_scholar.png` | Grammar + Settings header | 10:3 banner | [grammar_screen.dart:166-167](../../lib/screens/grammar_screen.dart#L166-L167), [settings_screen.dart:56-57](../../lib/screens/settings_screen.dart#L56-L57) | HanokHeader gradient + `auto_stories_outlined` |
@@ -50,11 +50,7 @@ where possible (see Phase 4 compression notes).
 | `listening_hero.png` | Listening screen header | 10:3 banner | [listening_screen.dart:167-168](../../lib/screens/listening_screen.dart#L167-L168) | HanokHeader gradient + `headphones_rounded` |
 | `kkeunmari_hero.png` | Kkeunmari screen header | 10:3 banner | [kkeunmari_screen.dart:236-237](../../lib/screens/kkeunmari_screen.dart#L236-L237) | HanokHeader gradient + `link_rounded` |
 | `dancheong_frame.png` | Wordle game-board decorative frame (transparent center) | 1024² square RGBA | [wordle_screen.dart:419-429](../../lib/screens/wordle_screen.dart#L419-L429) | `SizedBox.shrink()` — board still gets BoxBorder + 4 corner dots |
-| `gate_entrance.png` | Intro gate — wide closed-gate establishing shot | 1024×1536 RGB | [intro_gate_screen.dart](../../lib/screens/intro_gate_screen.dart) | `SizedBox.shrink()` |
-| `gate_final.png` | Intro gate — inner courtyard destination + onboarding backdrop | 1024×1536 RGB | [intro_gate_screen.dart](../../lib/screens/intro_gate_screen.dart), [onboarding_level_screen.dart:105](../../lib/screens/onboarding_level_screen.dart#L105) | intro gradient fallback |
-| `gate_frame.png` | Intro gate — transparent outer frame layer | 941×1672 RGBA | [gate_art.dart](../../lib/widgets/sori/hanok/gate_art.dart) | `SizedBox.shrink()` |
-| `gate_door_left.png` | Intro gate — left door (animated open) | 737×2135 RGBA | [gate_art.dart](../../lib/widgets/sori/hanok/gate_art.dart) | `SizedBox.shrink()` |
-| `gate_door_right.png` | Intro gate — right door (animated open) | 737×2135 RGBA | [gate_art.dart](../../lib/widgets/sori/hanok/gate_art.dart) | `SizedBox.shrink()` |
+| `gate_final.png` | Onboarding V2 backdrop | 1024×1536 RGB | [onboarding_v2_stage.dart](../../lib/screens/onboarding_v2/onboarding_v2_stage.dart) | — |
 | `gate.png` | Combined gate composite (homepage final-cta, unused in app currently) | 1024² | — | — |
 | `welcome-hero.png` | Tiger+magpie hero composite (homepage mascot-strip; unused in app currently) | 1024² | — | — |
 | `studyroom_wating.png` | (legacy / typo) — superseded by `empty/studyroom_waiting.png` | — | — | not referenced; safe to remove |
