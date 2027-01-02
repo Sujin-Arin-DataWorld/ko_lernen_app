@@ -4,7 +4,7 @@ const ANDROID_OPEN_TEST =
   "https://play.google.com/apps/testing/com.sujinarin.ko_lernen_app";
 
 export function assertStoreAccessCtas(html, url) {
-  const storeCtas = html.match(/<a[^>]*class=["']store-button["'][^>]*>/gi) ?? [];
+  const storeCtas = html.match(/<a[^>]*data-store-cta=["'][^"']+["'][^>]*>/gi) ?? [];
   assert.ok(storeCtas.length >= 2, `${url} must retain the store CTAs`);
 
   const iosCtas = storeCtas.filter((cta) =>

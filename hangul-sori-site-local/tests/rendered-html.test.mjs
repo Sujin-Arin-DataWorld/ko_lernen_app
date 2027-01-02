@@ -42,11 +42,14 @@ test("renders finished site metadata", async () => {
   const html = await response.text();
   const visibleText = html.replace(/<[^>]+>/g, "").replace(/\s+/g, " ");
   assert.match(visibleText, /Learn Korean and build your own hanok\./i);
-  assert.match(html, /한글을, 소리로 배우다/);
+  assert.match(visibleText, /Learn Korean and rebuild a forgotten house/);
+  assert.match(visibleText, /Who do you want to be\?/);
+  assert.doesNotMatch(html, /data-ko=/);
   assert.match(html, /name=["']theme-color["'][^>]*content=["']#1f7a6b["']/i);
   assert.doesNotMatch(html, /codex-preview/i);
   assert.match(html, /app-assets\/taego-joy-duo\.png/i);
   assert.match(html, /hangul-sori-logo\.png/i);
+  assert.match(html, /\/journey\/a\/gate\.webp/);
   assert.match(html, /icon-192\.png/i);
   assert.match(html, /G-6R9J2N1PCC/);
   assert.match(html, /id=["']Cookiebot["']/i);
@@ -58,13 +61,12 @@ test("renders finished site metadata", async () => {
   assert.doesNotMatch(html, /id=["']CookieDeclaration["']/i);
   assert.doesNotMatch(html, /class=["'][^"']*analytics-consent/i);
   assert.match(html, /instagram\.com\/hangulsori_learnkorean/i);
-  assert.match(html, /social\/sori-check-01\.png/i);
   // iOS retains the invitation flow; Android reaches the public Play opt-in.
   assertStoreAccessCtas(html, "rendered home page");
   assert.match(html, /href=["']https:\/\/play\.google\.com\/apps\/testing\/com\.sujinarin\.ko_lernen_app["'][^>]*>[\s\S]*?Join the Android open test/i);
   assert.doesNotMatch(html, /href=["']https:\/\/testflight\.apple\.com/i);
   assert.match(html, /Request an iOS test invitation/i);
-  assert.match(html, /id=["']tester-access["'][^>]*class=["']store-buttons["']/i);
+  assert.match(html, /id=["']tester-access["']/i);
   assert.match(html, /id=["']ios-tester-access["'][^>]*role=["']dialog["']/i);
   assert.doesNotMatch(html, /name=["']platform["']/i);
   assert.match(html, /name=["']focus["']/i);
@@ -75,9 +77,9 @@ test("renders finished site metadata", async () => {
 });
 
 test("rejects stale or unexpected store CTA destinations", () => {
-  const ios = '<a class="store-button" href="#ios-tester-access">iOS</a>';
+  const ios = '<a data-store-cta="ios" href="#ios-tester-access">iOS</a>';
   const android =
-    '<a class="store-button" href="https://play.google.com/apps/testing/com.sujinarin.ko_lernen_app" target="_blank" rel="noopener noreferrer">Android</a>';
+    '<a data-store-cta="android" href="https://play.google.com/apps/testing/com.sujinarin.ko_lernen_app" target="_blank" rel="noopener noreferrer">Android</a>';
   assert.doesNotThrow(() => assertStoreAccessCtas(ios + android, "test home"));
   assert.throws(() =>
     assertStoreAccessCtas(ios + android.replace(' target="_blank"', ''), "test home"),
@@ -85,7 +87,7 @@ test("rejects stale or unexpected store CTA destinations", () => {
   assert.throws(() => assertStoreAccessCtas(ios + ios, "test home"));
   assert.throws(() =>
     assertStoreAccessCtas(
-      ios + '<a class="store-button" href="https://example.com">Android</a>',
+      ios + '<a data-store-cta="android" href="https://example.com">Android</a>',
       "test home",
     ),
   );
@@ -360,9 +362,9 @@ test("renders every public route with the expected launch content", async () => 
   workerUrl.searchParams.set("routes", `${process.pid}-${Date.now()}`);
   const { default: worker } = await import(workerUrl.href);
   const routes = new Map([
-    ["/de", "Lerne Koreanisch und baue deinen eigenen Hanok"],
-    ["/en", "Learn Korean and build your own hanok"],
-    ["/ko", "한국어를 배우며 나만의 한옥을 지어요"],
+    ["/de", "Lerne Koreanisch und bau ein vergessenes Haus wieder auf"],
+    ["/en", "Learn Korean and rebuild a forgotten house"],
+    ["/ko", "당신이 배우면, 집이 다시 섭니다"],
     ["/features", "Alle Funktionen"],
     ["/support", "Direkter Kontakt"],
     ["/privacy", "Einwilligungsverwaltung mit Cookiebot"],
