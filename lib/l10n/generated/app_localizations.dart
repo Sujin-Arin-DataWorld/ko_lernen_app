@@ -27059,6 +27059,594 @@ abstract class AppL10n {
   /// In de, this message translates to:
   /// **'Nach dieser Einheit stellst du das Haupthaus fertig.'**
   String get hanokBuildLine71;
+
+  /// No description provided for @hanokStoreGrassTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Hier fehlt noch etwas'**
+  String get hanokStoreGrassTitle;
+
+  /// No description provided for @hanokStoreGrassBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Im hohen Gras liegen Steine und alte Balken. Räum den Platz frei.'**
+  String get hanokStoreGrassBody;
+
+  /// No description provided for @hanokStoreGrassButton.
+  ///
+  /// In de, this message translates to:
+  /// **'Platz freiräumen'**
+  String get hanokStoreGrassButton;
+
+  /// No description provided for @hanokStoreGrassGloss.
+  ///
+  /// In de, this message translates to:
+  /// **'gegenüber'**
+  String get hanokStoreGrassGloss;
+
+  /// No description provided for @hanokStoreReadyTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Ein schmaler, langer Platz'**
+  String get hanokStoreReadyTitle;
+
+  /// No description provided for @hanokStoreReadyBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Hier kommt der Speicher des Haupthauses hin.'**
+  String get hanokStoreReadyBody;
+
+  /// No description provided for @hanokStoreReadyGloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Speicher'**
+  String get hanokStoreReadyGloss;
+
+  /// No description provided for @hanokStoreMaterial1Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Schnur für vier Felder'**
+  String get hanokStoreMaterial1Title;
+
+  /// No description provided for @hanokStoreMaterial1Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Schlag die Pflöcke ein und spann die Schnur. Vorn werden es vier Felder.'**
+  String get hanokStoreMaterial1Body;
+
+  /// No description provided for @hanokStoreResult1Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Mit Blick aufs Haupthaus'**
+  String get hanokStoreResult1Title;
+
+  /// No description provided for @hanokStoreResult1Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Innerhalb der Schnur entsteht der Speicher. Seine Vorderseite zeigt zum Haupthaus.'**
+  String get hanokStoreResult1Body;
+
+  /// No description provided for @hanokStoreResult1Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'vier Felder'**
+  String get hanokStoreResult1Gloss;
+
+  /// No description provided for @hanokStoreKnotTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Den Knoten kennst du'**
+  String get hanokStoreKnotTitle;
+
+  /// No description provided for @hanokStoreKnotBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Joy hat die Spur eines Samenbeutels gefunden. Er war genauso verknotet wie der leere Beutel aus dem ersten Speicher.'**
+  String get hanokStoreKnotBody;
+
+  /// No description provided for @hanokStoreKnotButton.
+  ///
+  /// In de, this message translates to:
+  /// **'Sagen, was du nicht weißt'**
+  String get hanokStoreKnotButton;
+
+  /// No description provided for @hanokStoreKnotGloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Das ist der gleiche Knoten.'**
+  String get hanokStoreKnotGloss;
+
+  /// No description provided for @hanokStoreSenderBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Der gleiche Knoten heißt noch nicht, dass es dieselbe Person war.'**
+  String get hanokStoreSenderBody;
+
+  /// No description provided for @hanokStoreSenderGloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Wer das geschickt hat, weiß ich nicht.'**
+  String get hanokStoreSenderGloss;
+
+  /// No description provided for @hanokStoreMaterial2Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Feldsteine in allen Größen'**
+  String get hanokStoreMaterial2Title;
+
+  /// No description provided for @hanokStoreMaterial2Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Die großen kommen an die Ecken, die kleinen in die Lücken.'**
+  String get hanokStoreMaterial2Body;
+
+  /// No description provided for @hanokStoreResult2Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Eine Stufe über dem Boden'**
+  String get hanokStoreResult2Title;
+
+  /// No description provided for @hanokStoreResult2Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Auf dem niedrigen Sockel zieht weniger Feuchtigkeit von unten hoch.'**
+  String get hanokStoreResult2Body;
+
+  /// No description provided for @hanokStoreResult2Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Feldstein'**
+  String get hanokStoreResult2Gloss;
+
+  /// No description provided for @hanokStoreMaterial3Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Zehn Stützen'**
+  String get hanokStoreMaterial3Title;
+
+  /// No description provided for @hanokStoreMaterial3Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Fünf kommen nach vorn, fünf nach hinten.'**
+  String get hanokStoreMaterial3Body;
+
+  /// No description provided for @hanokStoreResult3Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Jetzt siehst du die Felder'**
+  String get hanokStoreResult3Title;
+
+  /// No description provided for @hanokStoreResult3Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Zähl die Abstände zwischen den Stützen. Es sind vier.'**
+  String get hanokStoreResult3Body;
+
+  /// No description provided for @hanokStoreResult3Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Stütze'**
+  String get hanokStoreResult3Gloss;
+
+  /// No description provided for @hanokStoreMaterial4Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Holz für Balken und Pfetten'**
+  String get hanokStoreMaterial4Title;
+
+  /// No description provided for @hanokStoreMaterial4Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Balken sind leicht gebogen, so wie der Baum gewachsen ist.'**
+  String get hanokStoreMaterial4Body;
+
+  /// No description provided for @hanokStoreResult4Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Das Gerüst steht'**
+  String get hanokStoreResult4Title;
+
+  /// No description provided for @hanokStoreResult4Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Balken verbinden vorn und hinten, die Pfetten laufen längs.'**
+  String get hanokStoreResult4Body;
+
+  /// No description provided for @hanokStoreResult4Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Balken'**
+  String get hanokStoreResult4Gloss;
+
+  /// No description provided for @hanokStoreMaterial5Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Rundhölzer für die Sparren'**
+  String get hanokStoreMaterial5Title;
+
+  /// No description provided for @hanokStoreMaterial5Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie laufen vom First schräg nach vorn und nach hinten.'**
+  String get hanokStoreMaterial5Body;
+
+  /// No description provided for @hanokStoreResult5Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Nur zwei Dachflächen'**
+  String get hanokStoreResult5Title;
+
+  /// No description provided for @hanokStoreResult5Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Anders als beim Haupthaus fällt das Dach an den Seiten nicht ab.'**
+  String get hanokStoreResult5Body;
+
+  /// No description provided for @hanokStoreResult5Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Satteldach'**
+  String get hanokStoreResult5Gloss;
+
+  /// No description provided for @hanokStoreMaterial6Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Bretter fürs Dach'**
+  String get hanokStoreMaterial6Title;
+
+  /// No description provided for @hanokStoreMaterial6Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Sie decken die Sparren lückenlos ab.'**
+  String get hanokStoreMaterial6Body;
+
+  /// No description provided for @hanokStoreResult6Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Drinnen wird es kühl'**
+  String get hanokStoreResult6Title;
+
+  /// No description provided for @hanokStoreResult6Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Unter den Brettern liegt jetzt Schatten.'**
+  String get hanokStoreResult6Body;
+
+  /// No description provided for @hanokStoreResult6Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Dach'**
+  String get hanokStoreResult6Gloss;
+
+  /// No description provided for @hanokStoreSeedsTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Jeden Frühling'**
+  String get hanokStoreSeedsTitle;
+
+  /// No description provided for @hanokStoreSeedsBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Nachdem Yeoni fort war, kam ein paarmal eine kurze Nachricht: Es geht ihr gut.'**
+  String get hanokStoreSeedsBody;
+
+  /// No description provided for @hanokStoreSeedsButton.
+  ///
+  /// In de, this message translates to:
+  /// **'Hören, was dann kam'**
+  String get hanokStoreSeedsButton;
+
+  /// No description provided for @hanokStoreSeedsGloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Am Anfang kamen noch Nachrichten.'**
+  String get hanokStoreSeedsGloss;
+
+  /// No description provided for @hanokStoreSpringBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Jeden Frühling legte jemand sie vors Tor. Wer, weiß auch Dokkaebi nicht.'**
+  String get hanokStoreSpringBody;
+
+  /// No description provided for @hanokStoreSpringGloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Danach kamen nur noch Blumensamen.'**
+  String get hanokStoreSpringGloss;
+
+  /// No description provided for @hanokStoreMaterial7Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Zwei Arten Ziegel'**
+  String get hanokStoreMaterial7Title;
+
+  /// No description provided for @hanokStoreMaterial7Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Die breiten bilden Rinnen, die runden decken die Fugen ab.'**
+  String get hanokStoreMaterial7Body;
+
+  /// No description provided for @hanokStoreResult7Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Jetzt darf es regnen'**
+  String get hanokStoreResult7Title;
+
+  /// No description provided for @hanokStoreResult7Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Das Wasser läuft in den Rinnen nach vorn und nach hinten ab.'**
+  String get hanokStoreResult7Body;
+
+  /// No description provided for @hanokStoreResult7Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Ziegelrinne'**
+  String get hanokStoreResult7Gloss;
+
+  /// No description provided for @hanokStoreMaterial8Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Erde für den Boden'**
+  String get hanokStoreMaterial8Title;
+
+  /// No description provided for @hanokStoreMaterial8Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Misch sie mit Kalk und Sand und stampf alles Schicht für Schicht fest.'**
+  String get hanokStoreMaterial8Body;
+
+  /// No description provided for @hanokStoreResult8Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Fest gestampft'**
+  String get hanokStoreResult8Title;
+
+  /// No description provided for @hanokStoreResult8Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Hier gibt es weder Bodenheizung noch Dielen. Der Kalk macht die Erde hell und fest.'**
+  String get hanokStoreResult8Body;
+
+  /// No description provided for @hanokStoreResult8Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Boden aus Erde'**
+  String get hanokStoreResult8Gloss;
+
+  /// No description provided for @hanokStoreMaterial9Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Bretter für die Wände'**
+  String get hanokStoreMaterial9Title;
+
+  /// No description provided for @hanokStoreMaterial9Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Unten kommen Bretter hin, oben Lehm. Auch innen wird in der Mitte abgeteilt.'**
+  String get hanokStoreMaterial9Body;
+
+  /// No description provided for @hanokStoreResult9Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Innen sind es zwei Räume'**
+  String get hanokStoreResult9Title;
+
+  /// No description provided for @hanokStoreResult9Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Nur drei Türöffnungen sind noch frei.'**
+  String get hanokStoreResult9Body;
+
+  /// No description provided for @hanokStoreResult9Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Bretterwand'**
+  String get hanokStoreResult9Gloss;
+
+  /// No description provided for @hanokStoreMaterial10Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Türen aus Brettern'**
+  String get hanokStoreMaterial10Title;
+
+  /// No description provided for @hanokStoreMaterial10Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Häng drei Paare ein. In die Seitenwände kommen kleine Fenster.'**
+  String get hanokStoreMaterial10Body;
+
+  /// No description provided for @hanokStoreResult10Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Alle drei Türen sind zu'**
+  String get hanokStoreResult10Title;
+
+  /// No description provided for @hanokStoreResult10Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Durch die kleinen Fenster kommt trotzdem Luft hinein.'**
+  String get hanokStoreResult10Body;
+
+  /// No description provided for @hanokStoreResult10Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Brettertür'**
+  String get hanokStoreResult10Gloss;
+
+  /// No description provided for @hanokStoreMaterial11Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Säcke aus Stroh und ein Tontopf'**
+  String get hanokStoreMaterial11Title;
+
+  /// No description provided for @hanokStoreMaterial11Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Leg Hölzer unter. Die Säcke sollen nicht direkt auf der Erde liegen.'**
+  String get hanokStoreMaterial11Body;
+
+  /// No description provided for @hanokStoreResult11Title.
+  ///
+  /// In de, this message translates to:
+  /// **'Dein Speicher ist fertig'**
+  String get hanokStoreResult11Title;
+
+  /// No description provided for @hanokStoreResult11Body.
+  ///
+  /// In de, this message translates to:
+  /// **'Eine Tür steht offen. Drinnen siehst du die Säcke aus Stroh.'**
+  String get hanokStoreResult11Body;
+
+  /// No description provided for @hanokStoreResult11Gloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Speicher des Haupthauses'**
+  String get hanokStoreResult11Gloss;
+
+  /// No description provided for @hanokStoreBloomTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Bis die Blumen blühen'**
+  String get hanokStoreBloomTitle;
+
+  /// No description provided for @hanokStoreBloomBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Dokkaebi ist schwach geworden und sät Blumen im verfallenen Hof. Erzähl der Reihe nach.'**
+  String get hanokStoreBloomBody;
+
+  /// No description provided for @hanokStoreBloomButton.
+  ///
+  /// In de, this message translates to:
+  /// **'Weitererzählen'**
+  String get hanokStoreBloomButton;
+
+  /// No description provided for @hanokStoreBloomGloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Erst hat er die Samen gesät, dann hat er sie gegossen.'**
+  String get hanokStoreBloomGloss;
+
+  /// No description provided for @hanokStoreFlowerBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Dokkaebi murmelt: „Wenn sie blühen, sieht es hier wenigstens ein bisschen schöner aus.“'**
+  String get hanokStoreFlowerBody;
+
+  /// No description provided for @hanokStoreFlowerGloss.
+  ///
+  /// In de, this message translates to:
+  /// **'Kaum war es Frühling, blühten die Blumen.'**
+  String get hanokStoreFlowerGloss;
+
+  /// No description provided for @hanokStoreWonderTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'„Erst dachte ich, es wäre Yeoni“'**
+  String get hanokStoreWonderTitle;
+
+  /// No description provided for @hanokStoreWonderBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Dokkaebi lief hinaus und rief: „Wer ist da?“ Aber niemand konnte ihn sehen oder hören.'**
+  String get hanokStoreWonderBody;
+
+  /// No description provided for @hanokStoreNextTitle.
+  ///
+  /// In de, this message translates to:
+  /// **'Ein Speicher, der auf den Frühling wartet'**
+  String get hanokStoreNextTitle;
+
+  /// No description provided for @hanokStoreNextBody.
+  ///
+  /// In de, this message translates to:
+  /// **'Als Nächstes: 북측 측간, das kleine Toilettenhäuschen beim Innenhof.'**
+  String get hanokStoreNextBody;
+
+  /// No description provided for @hanokStoreKnotGo.
+  ///
+  /// In de, this message translates to:
+  /// **'Den Knoten ansehen'**
+  String get hanokStoreKnotGo;
+
+  /// No description provided for @hanokStoreSeedsGo.
+  ///
+  /// In de, this message translates to:
+  /// **'Die Erinnerung ansehen'**
+  String get hanokStoreSeedsGo;
+
+  /// No description provided for @hanokStoreBloomGo.
+  ///
+  /// In de, this message translates to:
+  /// **'Der Erinnerung zuhören'**
+  String get hanokStoreBloomGo;
+
+  /// No description provided for @hanokBuildLine72.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit steckst du ab, wo der zweite Speicher hinkommt.'**
+  String get hanokBuildLine72;
+
+  /// No description provided for @hanokBuildLine73.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit legst du den steinernen Sockel des zweiten Speichers.'**
+  String get hanokBuildLine73;
+
+  /// No description provided for @hanokBuildLine74.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit stellst du die Stützen des zweiten Speichers auf.'**
+  String get hanokBuildLine74;
+
+  /// No description provided for @hanokBuildLine75.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit legst du Balken und Pfetten auf den zweiten Speicher.'**
+  String get hanokBuildLine75;
+
+  /// No description provided for @hanokBuildLine76.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit bringst du die Dachsparren am zweiten Speicher an.'**
+  String get hanokBuildLine76;
+
+  /// No description provided for @hanokBuildLine77.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit deckst du die Sparren am zweiten Speicher mit Brettern ab.'**
+  String get hanokBuildLine77;
+
+  /// No description provided for @hanokBuildLine78.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit deckst du den zweiten Speicher mit Ziegeln.'**
+  String get hanokBuildLine78;
+
+  /// No description provided for @hanokBuildLine79.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit stampfst du den Boden des zweiten Speichers fest.'**
+  String get hanokBuildLine79;
+
+  /// No description provided for @hanokBuildLine80.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit bekommt der zweite Speicher seine Wände.'**
+  String get hanokBuildLine80;
+
+  /// No description provided for @hanokBuildLine81.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit hängst du die Türen am zweiten Speicher ein.'**
+  String get hanokBuildLine81;
+
+  /// No description provided for @hanokBuildLine82.
+  ///
+  /// In de, this message translates to:
+  /// **'Nach dieser Einheit stellst du den zweiten Speicher fertig.'**
+  String get hanokBuildLine82;
 }
 
 class _AppL10nDelegate extends LocalizationsDelegate<AppL10n> {

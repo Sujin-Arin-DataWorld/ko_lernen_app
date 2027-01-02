@@ -704,10 +704,63 @@ void main() {
     expect(title(tester), '„Yeoni. So hieß sie.“');
     await primary(tester);
     expect(find.textContaining('안채곳간채'), findsOneWidget);
+    await primary(tester);
+    expect(picture(tester), 'store_n0');
+    expect(harness.study, 0);
+    expect(harness.purchases, 14);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('the store: a knot, seeds each spring and no sender', (
+    tester,
+  ) async {
+    stubSoriSpeech();
+    await Storage.addHanokRuinSteps(['anchae_family', 'anchae_name']);
+    final harness = _Harness(ruinWallet(owned: 71, eligible: 82));
+    await show(tester, harness);
+
+    expect(title(tester), 'Hier fehlt noch etwas');
+    expect(find.textContaining('맞은편'), findsOneWidget);
+    await primary(tester);
+
+    for (var stage = 1; stage <= 11; stage++) {
+      final number = '$stage'.padLeft(2, '0');
+      expect(picture(tester), 'store_k$number');
+      await primary(tester);
+      await tap(tester, 'hanok-voice-listened');
+      harness.ledger.value = YeopjeonWalletReadState(
+        wallet: _afterPurchase(harness.ledger.value.wallet!),
+      );
+      await tester.pump();
+      expect(harness.purchases, stage);
+      expect(picture(tester), 'store_c$number');
+      await primary(tester);
+      if (stage == 1) {
+        expect(find.textContaining('같은 매듭이에요.'), findsOneWidget);
+        await primary(tester);
+        expect(find.textContaining('누가 보냈는지는 몰라요.'), findsOneWidget);
+        expect(Storage.hanokRuinSteps, isNot(contains('store_knot')));
+        await primary(tester);
+        expect(Storage.hanokRuinSteps, contains('store_knot'));
+      }
+      if (stage == 6) {
+        expect(find.textContaining('처음에는 소식이 왔어요.'), findsOneWidget);
+        await primary(tester);
+        expect(find.textContaining('그 뒤로는 꽃씨만 왔어요.'), findsOneWidget);
+        await primary(tester);
+      }
+    }
+    expect(find.textContaining('씨앗을 심고 나서 물을 줬어요.'), findsOneWidget);
+    await primary(tester);
+    expect(find.textContaining('봄이 오자마자 꽃이 폈어요.'), findsOneWidget);
+    await primary(tester);
+    expect(title(tester), '„Erst dachte ich, es wäre Yeoni“');
+    await primary(tester);
+    expect(find.textContaining('북측 측간'), findsOneWidget);
     expect(harness.study, 0);
     await primary(tester);
     expect(harness.study, 1);
-    expect(harness.purchases, 14);
+    expect(harness.purchases, 11);
     expect(tester.takeException(), isNull);
   });
 
@@ -875,6 +928,13 @@ void main() {
           (ruinWallet(owned: 71), ['anchae_ask']),
           (ruinWallet(owned: 71), ['anchae_family']),
           (ruinWallet(owned: 71), ['anchae_name']),
+          (ruinWallet(owned: 71), ['store_grass']),
+          (ruinWallet(owned: 72), <String>[]),
+          (ruinWallet(owned: 79, eligible: 80), ['store_knot']),
+          (ruinWallet(owned: 77), <String>[]),
+          (ruinWallet(owned: 82), ['store_seeds']),
+          (ruinWallet(owned: 82), ['store_bloom']),
+          (ruinWallet(owned: 82), ['store_wonder']),
         ]) {
           await Storage.addHanokRuinSteps(steps);
           await tester.pumpWidget(const SizedBox.shrink());
@@ -892,7 +952,8 @@ void main() {
             greaterThanOrEqualTo(48),
           );
           expect(tester.takeException(), isNull);
-          if (wallet.seasonOwnedStage case 6 || 22 || 31 || 43 || 54 || 66) {
+          if (wallet.seasonOwnedStage
+              case 6 || 22 || 31 || 43 || 54 || 66 || 79) {
             await primary(tester);
             final listen = key('hanok-voice-listened');
             await tester.ensureVisible(listen);

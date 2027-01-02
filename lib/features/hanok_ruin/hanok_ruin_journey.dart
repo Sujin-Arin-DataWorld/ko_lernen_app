@@ -48,7 +48,12 @@ enum HanokRuinStep {
   anchaeSun('anchae_sun'),
   anchaeAsk('anchae_ask'),
   anchaeFamily('anchae_family'),
-  anchaeName('anchae_name');
+  anchaeName('anchae_name'),
+  storeGrass('store_grass'),
+  storeKnot('store_knot'),
+  storeSeeds('store_seeds'),
+  storeBloom('store_bloom'),
+  storeWonder('store_wonder');
 
   const HanokRuinStep(this.id);
   final String id;
@@ -156,6 +161,16 @@ enum HanokRuinSite {
     momentPictures: {
       HanokRuinStep.anchaeSun: 'anchae_g1',
       HanokRuinStep.anchaeFamily: 'anchae_g1',
+    },
+  ),
+  anchaeStore(
+    HanokEstateBuilding.anchaeStore,
+    clearing: [(HanokRuinStep.storeGrass, 'store_n0')],
+    cleared: 'store_n3',
+    after: {
+      1: [HanokRuinStep.storeKnot],
+      6: [HanokRuinStep.storeSeeds],
+      11: [HanokRuinStep.storeBloom, HanokRuinStep.storeWonder],
     },
   );
 
@@ -430,6 +445,7 @@ abstract final class HanokRuinArt {
     HanokEstateBuilding.jungmunganchae => 'jungmun',
     HanokEstateBuilding.araechae => 'arae',
     HanokEstateBuilding.southPrivy => 'privy',
+    HanokEstateBuilding.anchaeStore => 'store',
     _ => building.name,
   };
 

@@ -33,6 +33,7 @@ int revealed(String name) {
     ('arae_', HanokEstateBuilding.araechae),
     ('privy_', HanokEstateBuilding.southPrivy),
     ('anchae_', HanokEstateBuilding.anchae),
+    ('store_', HanokEstateBuilding.anchaeStore),
   ]) {
     if (!name.startsWith(prefix)) {
       continue;
@@ -204,7 +205,8 @@ void main() {
                 step == HanokRuinStep.jungmunRest ||
                 step == HanokRuinStep.araeRest ||
                 step == HanokRuinStep.privyRest ||
-                step == HanokRuinStep.anchaeName);
+                step == HanokRuinStep.anchaeName ||
+                step == HanokRuinStep.storeWonder);
       } else if (showResult) {
         showResult = false;
         if (now.phase != HanokRuinPhase.result) {
@@ -339,6 +341,26 @@ void main() {
     expect(HanokRuinArt.fallback('anchae_g1'), 'anchae_c07');
   });
 
+  test('the store of the main house keeps one view from start to end', () {
+    final done = [HanokRuinStep.anchaeFamily, HanokRuinStep.anchaeName];
+    String two(int stage) => '$stage'.padLeft(2, '0');
+    expect(play(HanokRuinSite.anchaeStore, done), [
+      'clearing:store_n0',
+      for (var stage = 1; stage <= 11; stage++) ...[
+        'material:store_k${two(stage)}',
+        'result:store_c${two(stage)}',
+        if (stage == 1 || stage == 6) 'moment:store_c${two(stage)}',
+      ],
+      'moment:store_c11',
+      'moment:store_c11',
+      'finished:store_c11',
+    ]);
+    expect(
+      done.where((step) => step.id.startsWith('store_')).toSet(),
+      hasLength(5),
+    );
+  });
+
   test('a plot opens only after the wall and moments before it', () {
     final wall = [...HanokRuinSite.changgo.wall];
     expect(journey(steps: wall, owned: 24).site, HanokRuinSite.changgo);
@@ -372,7 +394,8 @@ void main() {
           <= 36 => HanokRuinSite.jungmunganchae,
           <= 48 => HanokRuinSite.araechae,
           <= 57 => HanokRuinSite.southPrivy,
-          _ => HanokRuinSite.anchae,
+          <= 71 => HanokRuinSite.anchae,
+          _ => HanokRuinSite.anchaeStore,
         },
       );
       expect(now.phase, HanokRuinPhase.result);
@@ -399,7 +422,7 @@ void main() {
     }
     expect(offset, 128);
     expect(HanokEstate.stageCount, 112);
-    expect(HanokEstate.readyStage, 55);
+    expect(HanokEstate.readyStage, 66);
     expect(HanokRuinSite.values.last.building, HanokEstate.readyBuilding);
   });
 
@@ -448,6 +471,11 @@ void main() {
       'anchae_ask',
       'anchae_family',
       'anchae_name',
+      'store_grass',
+      'store_knot',
+      'store_seeds',
+      'store_bloom',
+      'store_wonder',
     ]);
   });
 

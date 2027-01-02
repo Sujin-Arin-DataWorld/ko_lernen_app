@@ -748,6 +748,17 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           action: t.hanokRuinStudy,
           onAction: widget.onStudy,
         ),
+      HanokRuinPhase.firstLesson
+          when journey.site == HanokRuinSite.anchaeStore =>
+        _RuinView(
+          title: t.hanokStoreReadyTitle,
+          term: '곳간채',
+          gloss: t.hanokStoreReadyGloss,
+          body: t.hanokStoreReadyBody,
+          note: t.hanokRuinStudyHint,
+          action: t.hanokRuinStudy,
+          onAction: widget.onStudy,
+        ),
       HanokRuinPhase.firstLesson => _RuinView(
         title: t.hanokRuinCleanTitle,
         term: '마당',
@@ -767,12 +778,14 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           HanokRuinSite.araechae => t.hanokAraeNextTitle,
           HanokRuinSite.southPrivy => t.hanokPrivyNextTitle,
           HanokRuinSite.anchae => t.hanokAnchaeNextTitle,
+          HanokRuinSite.anchaeStore => t.hanokStoreNextTitle,
           _ => t.hanokJungmunNextTitle,
         },
         body: switch (journey.site) {
           HanokRuinSite.araechae => t.hanokAraeNextBody,
           HanokRuinSite.southPrivy => t.hanokPrivyNextBody,
           HanokRuinSite.anchae => t.hanokAnchaeNextBody,
+          HanokRuinSite.anchaeStore => t.hanokStoreNextBody,
           _ => t.hanokJungmunNextBody,
         },
         action: journey.hasNextSite
@@ -871,6 +884,14 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         gloss: t.hanokAnchaeGrassGloss,
         body: t.hanokAnchaeGrassBody,
         action: t.hanokAnchaeGrassButton,
+        onAction: work,
+      ),
+      HanokRuinStep.storeGrass => _RuinView(
+        title: t.hanokStoreGrassTitle,
+        term: '맞은편',
+        gloss: t.hanokStoreGrassGloss,
+        body: t.hanokStoreGrassBody,
+        action: t.hanokStoreGrassButton,
         onAction: work,
       ),
       _ => _RuinView(
@@ -981,6 +1002,18 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
       HanokRuinStep.anchaeName => _RuinView(
         title: t.hanokAnchaeNameTitle,
         body: t.hanokAnchaeNameBody,
+        action: t.hanokRuinSyllableAction,
+        onAction: () {
+          _showResult = true;
+          finish();
+        },
+      ),
+      HanokRuinStep.storeKnot => _knotView(t, finish),
+      HanokRuinStep.storeSeeds => _seedsView(t, finish),
+      HanokRuinStep.storeBloom => _bloomView(t, finish),
+      HanokRuinStep.storeWonder => _RuinView(
+        title: t.hanokStoreWonderTitle,
+        body: t.hanokStoreWonderBody,
         action: t.hanokRuinSyllableAction,
         onAction: () {
           _showResult = true;
@@ -1106,6 +1139,66 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         t.hanokAnchaeSorryGloss,
         t.hanokAnchaeSorryBody,
         t.hanokAnchaeSorryButton,
+      ),
+    ],
+    finish: finish,
+  );
+
+  /// The same knot, but not a name for the sender.
+  _RuinView _knotView(AppL10n t, VoidCallback finish) => _talkView(
+    title: t.hanokStoreKnotTitle,
+    lines: [
+      (
+        '같은 매듭이에요.',
+        t.hanokStoreKnotGloss,
+        t.hanokStoreKnotBody,
+        t.hanokStoreKnotButton,
+      ),
+      (
+        '누가 보냈는지는 몰라요.',
+        t.hanokStoreSenderGloss,
+        t.hanokStoreSenderBody,
+        t.hanokRuinSyllableAction,
+      ),
+    ],
+    finish: finish,
+  );
+
+  /// News first, then only seeds. Who left them stays open.
+  _RuinView _seedsView(AppL10n t, VoidCallback finish) => _talkView(
+    title: t.hanokStoreSeedsTitle,
+    lines: [
+      (
+        '처음에는 소식이 왔어요.',
+        t.hanokStoreSeedsGloss,
+        t.hanokStoreSeedsBody,
+        t.hanokStoreSeedsButton,
+      ),
+      (
+        '그 뒤로는 꽃씨만 왔어요.',
+        t.hanokStoreSpringGloss,
+        t.hanokStoreSpringBody,
+        t.hanokRuinSyllableAction,
+      ),
+    ],
+    finish: finish,
+  );
+
+  /// What the learner saw, told in order.
+  _RuinView _bloomView(AppL10n t, VoidCallback finish) => _talkView(
+    title: t.hanokStoreBloomTitle,
+    lines: [
+      (
+        '씨앗을 심고 나서 물을 줬어요.',
+        t.hanokStoreBloomGloss,
+        t.hanokStoreBloomBody,
+        t.hanokStoreBloomButton,
+      ),
+      (
+        '봄이 오자마자 꽃이 폈어요.',
+        t.hanokStoreFlowerGloss,
+        t.hanokStoreFlowerBody,
+        t.hanokRuinSyllableAction,
       ),
     ],
     finish: finish,
@@ -1261,6 +1354,9 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           HanokRuinStep.anchaeSun => t.hanokAnchaeSunGo,
           HanokRuinStep.anchaeAsk => t.hanokAnchaeAskGo,
           HanokRuinStep.anchaeFamily => t.hanokAnchaeFamilyGo,
+          HanokRuinStep.storeKnot => t.hanokStoreKnotGo,
+          HanokRuinStep.storeSeeds => t.hanokStoreSeedsGo,
+          HanokRuinStep.storeBloom => t.hanokStoreBloomGo,
           _ => t.hanokRuinSyllableAction,
         },
         _goOn,

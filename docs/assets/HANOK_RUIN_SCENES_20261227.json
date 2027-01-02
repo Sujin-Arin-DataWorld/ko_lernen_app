@@ -1,5 +1,5 @@
 {
-  "purpose": "Hanok tab scenes: ruin, 16 Sarangchae stages, wall, 8 Changgo stages, 12 Jungmunganchae stages, 12 Araechae stages, 9 South privy stages, 14 Anchae stages, gate, plot map",
+  "purpose": "Hanok tab scenes: ruin, 16 Sarangchae stages, wall, 8 Changgo stages, 12 Jungmunganchae stages, 12 Araechae stages, 9 South privy stages, 14 Anchae stages, 11 Anchae store stages, gate, plot map",
   "canon": "docs/hanok_canon/ruin/README.md",
   "release": "Excluded from the public bundle by tool/prepare_public_hanok_bundle.py",
   "assets": [
@@ -877,6 +877,126 @@
       "asset": "assets/illustrations/hanok_ruin/s16.webp",
       "sha256": "d5859fc5612a8347cfb1cbedc87e202bcbfefa8746a2b140e08287f9794834b5",
       "bytes": 188860
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_c01.webp",
+      "sha256": "d88e11176b6367d300cfb72aa8ebafc480304777b08bc6dd291984ccd46b67e3",
+      "bytes": 148674
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_c02.webp",
+      "sha256": "08013b2eadefcfd1053dd387f93302dad53a9cfa72a05540fa99ee48045a9960",
+      "bytes": 146616
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_c03.webp",
+      "sha256": "a59c8e47388330b80165369f9eeb100ea2d4cd0fbdbd55fe745614886c0058ae",
+      "bytes": 148850
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_c04.webp",
+      "sha256": "64afe867aa2dbb759017f946a170f6a97a57ba2da91f90e1aea816bf5ea078a0",
+      "bytes": 160780
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_c05.webp",
+      "sha256": "0135c4cf18eb385506752ce50a43dfe4a3a29f46f924d07f787a8ac28a7e3fe4",
+      "bytes": 176016
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_c06.webp",
+      "sha256": "a51def09f8a25b981f83825dc806a6f40ce15fae5fd098701a4e901d65a86a6e",
+      "bytes": 168262
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_c07.webp",
+      "sha256": "27ac8b16422d0022235949949f39f7bf7247bc6ef5293df3c9e907af20f1a215",
+      "bytes": 183536
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_c08.webp",
+      "sha256": "067c148c0056a4c93aa0f491225b118ad23c31ec1004526018b6486f3553f827",
+      "bytes": 283476
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_c09.webp",
+      "sha256": "77e7b5ca2cb464a5993b855671b8ad6385c21a13cdda65dae886f454a10c3bfc",
+      "bytes": 181986
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_c10.webp",
+      "sha256": "95751453fae817c2115e3c852482b9ec5f8f942e59b5294659c55cbf177ce6aa",
+      "bytes": 186188
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_c11.webp",
+      "sha256": "33d6412216041b36cba1c51525bd1136b40f70172406adf4256f216d00f2844a",
+      "bytes": 186444
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_k01.webp",
+      "sha256": "5c885fed4ac9ffb457bf20497bd959f8e5397da871e5080f7f7d343a7d6d8fc3",
+      "bytes": 153566
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_k02.webp",
+      "sha256": "0d175022a02e191a941d3b7a1d1ce6301b6432af66c182f1068c60ae13cf50f2",
+      "bytes": 152034
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_k03.webp",
+      "sha256": "2bbb49e76dad7a62900a9ed2636ab33d3143d084367feccdf47a8b87036564ca",
+      "bytes": 154914
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_k04.webp",
+      "sha256": "01140650e71078b2162b9e6b21cdd6b4f815e31316965d22ed5253ca2884f31b",
+      "bytes": 159996
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_k05.webp",
+      "sha256": "8ccd4a8f40d0a17d11d679284b4ce20be04b402e10477fb8dac322595fb6b29d",
+      "bytes": 168142
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_k06.webp",
+      "sha256": "0f811568278139bf0c69120fabca33fb2226828f57363b569cea13b0a0f0b7a5",
+      "bytes": 185444
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_k07.webp",
+      "sha256": "45048f3a46546b8dab93f3eea928ad30b1aa45d88f581d170b5419dd6b7a44f5",
+      "bytes": 174332
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_k08.webp",
+      "sha256": "b64926592325893d8611c99612c3b96d310e1c10e05197346d58517ce658c1e9",
+      "bytes": 183482
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_k09.webp",
+      "sha256": "ea92d3b5fa7cfa43efef5a89da59164f53b78be0b68d3496eccd39a8d06a05d6",
+      "bytes": 195982
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_k10.webp",
+      "sha256": "c0c3f7fcf0c5713c08c0595ea0e336ceceecb2945935b2af4ecd761cd48f5fa6",
+      "bytes": 185562
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_k11.webp",
+      "sha256": "5a8f7aec90a195db47491267078989ef6e66c5ca6f155a31d5da46a83c14ecd3",
+      "bytes": 200602
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_n0.webp",
+      "sha256": "48ee69fbcd45fcefa31bba22f48a2d01d07a07b26ff38108721a8fd5e8722d26",
+      "bytes": 222580
+    },
+    {
+      "asset": "assets/illustrations/hanok_ruin/store_n3.webp",
+      "sha256": "e1db88b0a3d594ca154cbc6aec3dc2ad443e2302095aa95d76b0e507d40b5f24",
+      "bytes": 145862
     },
     {
       "asset": "assets/illustrations/hanok_ruin/w1.webp",

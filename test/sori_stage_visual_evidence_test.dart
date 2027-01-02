@@ -347,6 +347,11 @@ void main() {
       ('anchae-2-memory', ['anchae_laugh'], 48, 48),
       ('anchae-3-promise', ['anchae_ask'], 55, 55),
       ('anchae-4-complete', ['anchae_family', 'anchae_name'], 55, 55),
+      ('store-0-grass', ['anchae_family', 'anchae_name'], 55, 55),
+      ('store-1-material', ['store_knot'], 59, 60),
+      ('store-2-seeds', ['store_knot'], 61, 61),
+      ('store-3-bloom', ['store_seeds'], 66, 66),
+      ('store-4-complete', ['store_bloom', 'store_wonder'], 66, 66),
     ]) {
       testWidgets('capture $fixture $language', skip: !_captureEvidence, (
         tester,

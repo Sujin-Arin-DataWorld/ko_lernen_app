@@ -37,7 +37,7 @@ HanokCompetenceProjection _competence(
   snapshot: CourseMasterySnapshot(
     completedUnitIds: [for (var i = 1; i <= completed; i++) 'a1_$i'],
   ),
-  courseUnits: [for (var i = 1; i <= 85; i++) _unit(i)],
+  courseUnits: [for (var i = 1; i <= 96; i++) _unit(i)],
   buildsEstate: buildsEstate,
 );
 
@@ -59,7 +59,7 @@ void main() {
   test('n completed units announce stage n + 1, with its own sentence', () {
     for (final t in [AppL10nDe(), AppL10nEn()]) {
       final lines = <String>{};
-      for (var completed = 0; completed < 71; completed++) {
+      for (var completed = 0; completed < 82; completed++) {
         final stage = hanokStageFromLesson(
           pick: _pick(),
           competence: _competence(completed),
@@ -71,7 +71,7 @@ void main() {
         expect(line, endsWith('.'));
         lines.add(line);
       }
-      expect(lines, hasLength(71));
+      expect(lines, hasLength(82));
     }
   });
 
@@ -153,7 +153,7 @@ void main() {
     expect(stage(_pick(level: 'c1')), isNull);
     expect(stage(_pick(), completed: 16), 17);
     expect(stage(_pick(), completed: 16, buildsEstate: false), isNull);
-    expect(stage(_pick(), completed: 71), isNull);
+    expect(stage(_pick(), completed: 82), isNull);
     expect(stage(_pick(), walletUnavailable: true), isNull);
     expect(
       stage(
@@ -172,7 +172,7 @@ void main() {
       isNull,
     );
     expect(hanokBuildingLineText(AppL10nDe(), null), isNull);
-    expect(hanokBuildingLineText(AppL10nDe(), 72), isNull);
+    expect(hanokBuildingLineText(AppL10nDe(), 83), isNull);
   });
 
   test('only a new season claim starts a building moment', () {
@@ -187,8 +187,9 @@ void main() {
     expect(stage(['milestone:e:20']), 36);
     expect(stage(['milestone:e:41']), 57);
     expect(stage(['milestone:e:55']), 71);
+    expect(stage(['milestone:e:66']), 82);
     expect(
-      stage(['milestone:s:17', 'milestone:s:x', 'milestone:e:56']),
+      stage(['milestone:s:17', 'milestone:s:x', 'milestone:e:67']),
       isNull,
     );
     expect(hanokStageUnlockedBy(null, enabled: true), isNull);
@@ -242,7 +243,9 @@ void main() {
     expect(hanokStageGroundPath(50), endsWith('/privy_c01.webp'));
     expect(hanokStageGroundPath(58), endsWith('/anchae_n3.webp'));
     expect(hanokStageGroundPath(59), endsWith('/anchae_c01.webp'));
-    for (var stage = 1; stage <= 71; stage++) {
+    expect(hanokStageGroundPath(72), endsWith('/store_n3.webp'));
+    expect(hanokStageGroundPath(73), endsWith('/store_c01.webp'));
+    for (var stage = 1; stage <= 82; stage++) {
       final path = hanokStageGroundPath(stage);
       expect(File(path).existsSync(), isTrue, reason: path);
     }
@@ -306,7 +309,7 @@ void main() {
     expect(first(yard), isNull);
     expect(first(site.sublist(0, 5)), isNull);
     expect(first(site), 17);
-    for (var stage = 1; stage <= 71; stage++) {
+    for (var stage = 1; stage <= 82; stage++) {
       expect(File(hanokMaterialPicturePath(stage)).existsSync(), isTrue);
     }
   });
