@@ -3,11 +3,13 @@
 2026-09-14 Jin의 “너무 잘햇어ㅎㅎ 커밋푸시 메인에 병합하고 이걸로 라이브 되게해줘.”
 승인에 따라 중문채 12장, 아래채 12장, 안채 14장, 안채 창고 11장을 채택했습니다.
 `promotion_manifest.json`의 49개 행이 승인 원본, 앱 PNG, 공개 웹 PNG를 같은 SHA-256으로 연결합니다.
+2027-01-02 Jin의 결정으로 공개 웹에서는 중문채 1~4단계만 남기고 나머지 45장을 뺐습니다. 완성 모습을 미리 보여 주지 않기
+위해서이며, `promotion_manifest.json`의 `publicAsset`은 9월 승인 당시의 기록입니다. 앱 그림은 그대로입니다.
 원화는 리사이즈, 배경 제거, 색 보정, 재생성 없이 그대로 사용합니다.
 
 - 앱 목록: `assets/data/ildu_construction_art_v1.json`
 - 앱 화면: 한옥 탭 → 한옥 짓기 (`/hanok/construction`)
-- 공개 보기: `https://hangul-sori.com/hanok/construction/`
+- 공개 보기: `https://hangul-sori.com/hanok/construction/` (2027-01-02부터 중문채 1~4단계만)
 - 형태·재질 승인 등록: `docs/assets/STYLE_LOCK.json`의 `F-D-ildoo.approvedConstructionSeries`
 - 입력 원화와 제작 프롬프트: `assets_unused/pending_review/personal_hanok_v3/four_buildings_construction_29deg_v1/`
 

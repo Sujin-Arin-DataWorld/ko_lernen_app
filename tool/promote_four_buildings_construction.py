@@ -1,17 +1,13 @@
-"""Promote Jin-approved PNG bytes and publish only the learner-facing gallery."""
+"""Promote Jin-approved PNG bytes into the app."""
 from pathlib import Path
-import copy
 import hashlib
 import json
-import shutil
 import struct
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'assets_unused/pending_review/personal_hanok_v3/four_buildings_construction_29deg_v1'
 RUNTIME = 'assets/illustrations/personal_hanok_v3/construction'
 DOC = ROOT / 'docs/assets/ildu_four_buildings_construction_20260914'
-PUBLIC = ROOT / 'hangul-sori-site-local/public/hanok/construction'
-VIEWER = ROOT / 'docs/mockups/four-buildings-construction-29'
 APPROVAL = '너무 잘햇어ㅎㅎ 커밋푸시 메인에 병합하고 이걸로 라이브 되게해줘.'
 IDS = {'jungmunganchae': 12, 'araechae': 12, 'anchae': 14, 'anchae-store': 11}
 
@@ -63,13 +59,10 @@ def main():
     hashes = {row['path']: row['sha256'] for row in audit['images']}
     assert {b['id']:len(b['steps']) for b in selected['buildings']} == IDS
     series, receipt = [], []
-    public_catalog = copy.deepcopy(selected)
-    public_catalog['status'] = 'approved_canonical'
-    public_catalog.pop('generator', None)
-    for building, public_building in zip(selected['buildings'], public_catalog['buildings']):
+    for building in selected['buildings']:
         bid = building['id']
         stages = []
-        for stage, public_stage in zip(building['steps'], public_building['steps']):
+        for stage in building['steps']:
             blob = (SOURCE/stage['file']).read_bytes()
             digest = hashlib.sha256(blob).hexdigest()
             assert digest == hashes[stage['file']]
@@ -80,12 +73,8 @@ def main():
             relative = f'{RUNTIME}/{bid}/{filename}'
             runtime = ROOT/relative
             web_relative = f'images/{bid}/{filename}'
-            for destination in (runtime, PUBLIC/web_relative):
-                destination.parent.mkdir(parents=True, exist_ok=True)
-                destination.write_bytes(blob)
-            public_stage['file'] = web_relative
-            public_stage['sha256'] = digest
-            public_stage['observe'] = OBSERVE[stage['id']]
+            runtime.parent.mkdir(parents=True, exist_ok=True)
+            runtime.write_bytes(blob)
             row = {
                 'stageId': f"{bid}-{stage['id']}", 'buildingId': bid,
                 'sequence': stage['number'], 'asset': relative,
@@ -110,7 +99,6 @@ def main():
     write_json(runtime_path, catalog)
     write_json(DOC/'construction_catalog.json', {'schemaVersion':1,'status':'approved_canonical',**approval,'runtimeRoute':'/hanok/construction','series':series})
     write_json(DOC/'promotion_manifest.json', {'schemaVersion':1,**approval,'files':receipt})
-    write_json(PUBLIC/'construction_catalog.json', public_catalog)
     lock_path = ROOT/'docs/assets/STYLE_LOCK.json'
     lock = json.loads(lock_path.read_text(encoding='utf-8'))
     registrations = lock['families']['F-D-ildoo']['approvedConstructionSeries']
@@ -118,14 +106,8 @@ def main():
         bid=entry['buildingId']
         registrations[bid] = {'status':'approved_canonical','approvedBy':'Jin','approvedOn':'2026-09-14','catalog':'assets/data/ildu_construction_art_v1.json','canonicalAsset':entry['canonicalAsset'],'canonicalSha256':entry['canonicalSha256'],'stageCount':len(entry['stages']),'assetDirectory':f'{RUNTIME}/{bid}/','presentation':'정면 29도 부감 목표의 2.5D 누적 공정. 승인 RGB PNG 바이트 그대로 사용. 생성 단계 사이의 미세한 부재 차이는 유지한다.','scope':'앱 /hanok/construction 및 공개 공정 보기. 완성 8면도와 지도 배치는 그대로 유지한다.'}
     write_json(lock_path,lock)
-    html=(VIEWER/'index.html').read_text(encoding='utf-8')
-    html=html.replace('href="./"', 'href="/"').replace('네 채의 공정 원화 · 제작 검토본','네 채의 한옥 짓기')
-    html=html[:html.index('<div class="package-links">')]+ '<footer>사람이 머물고 일하던 한옥의 구조를 한국어와 함께 살펴보세요.</footer>\n'+html[html.index('</main>'):]
-    (PUBLIC/'index.html').write_text(html,encoding='utf-8')
-    js=(VIEWER/'app.js').read_text(encoding='utf-8').replace("const BASE='../../../assets_unused/pending_review/personal_hanok_v3/four_buildings_construction_29deg_v1/';","const BASE='./';")
-    js=js.replace("$('note').textContent=notes[s.id]||'';", "$('note').textContent=s.observe?.[lang]||notes[s.id]||'';")
-    (PUBLIC/'app.js').write_text(js,encoding='utf-8')
-    shutil.copyfile(VIEWER/'styles.css',PUBLIC/'styles.css')
+    # The public page is maintained by hand since 2027-01-02: it shows only stages 1-4 of
+    # jungmunganchae, so this tool must never copy artwork to the website again.
     print(json.dumps({'approvedStages':len(receipt),'bytes':sum(r['bytes'] for r in receipt),'series':{s['buildingId']:len(s['stages']) for s in catalog['series']}},ensure_ascii=False))
 
 if __name__ == '__main__':
