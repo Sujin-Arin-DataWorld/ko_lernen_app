@@ -192,6 +192,42 @@ void main() {
     },
   );
 
+  test('one failing step never stops the backup or push', () async {
+    final events = <String>[];
+    Future<void> fail(String name) async {
+      events.add(name);
+      throw StateError(name);
+    }
+
+    final coordinator = AppStartupCoordinator(
+      initializeFirebase: () async => true,
+      initializeAppCheck: () async {},
+      ensureSignedIn: () async {},
+      currentUserId: () => 'uid',
+      synchronizeReadySession: (_) {},
+      resumeFeedbackOutbox: () => fail('feedback'),
+      resumeFirstDurableLinkBackfill: () => fail('first-link'),
+      resumeMediaCleanup: () => fail('media'),
+      resumeBookshelfSync: () => fail('bookshelf'),
+      resumeCloudAutoSync: () async => events.add('auto-sync'),
+      resumeAccountOperation: () async {},
+      initializeAccessSnapshot: () => fail('access'),
+      enablePush: () async => events.add('push'),
+      notificationsEnabled: () => true,
+    );
+
+    expect(await coordinator.start(), isTrue);
+    expect(events, [
+      'feedback',
+      'first-link',
+      'media',
+      'bookshelf',
+      'auto-sync',
+      'access',
+      'push',
+    ]);
+  });
+
   test('blocked or malformed journal never unfreezes writers', () async {
     final events = <String>[];
     final coordinator = AppStartupCoordinator(

@@ -47,6 +47,29 @@ void main() {
       expect(Storage.streakDays, 4);
     });
 
+    test('flying west to the previous date keeps the streak', () async {
+      await _resetStorage({
+        'kl_last_open_date': '2026-01-02',
+        'kl_streak_days': 12,
+      });
+      await Storage.touchStreak(now: _d(2026, 1, 1));
+      expect(Storage.streakDays, 12);
+      expect(Storage.lastOpenDate, '2026-01-02');
+      await Storage.touchStreak(now: _d(2026, 1, 3));
+      expect(Storage.streakDays, 13);
+    });
+
+    test('correcting a clock that ran far ahead keeps the streak', () async {
+      await _resetStorage({
+        'kl_last_open_date': '2027-06-01',
+        'kl_streak_days': 12,
+      });
+      await Storage.touchStreak(now: _d(2026, 1, 1));
+      expect(Storage.streakDays, 12);
+      await Storage.touchStreak(now: _d(2026, 1, 2));
+      expect(Storage.streakDays, 13);
+    });
+
     test('next calendar day across spring DST keeps the streak', () async {
       await _resetStorage({
         'kl_last_open_date': '2026-03-29',

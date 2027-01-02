@@ -311,8 +311,8 @@ void main() {
         expect(h.local, h.candidate);
         expect(h.local.fields['app'], {
           'last_open': '2026-10-30',
-          'streak_days': 2,
-          'best_streak': 12,
+          'streak_days': 13,
+          'best_streak': 13,
         });
         expect(h.local.packProgress['a1-test']!.wordsLearned, 1);
         expect(h.rootCommits, 1);
@@ -525,8 +525,8 @@ void main() {
           'chosung': {'correct': 3, 'wrong': 2},
           'app': {
             'last_open': '2026-10-30',
-            'streak_days': 2,
-            'best_streak': 12,
+            'streak_days': 13,
+            'best_streak': 13,
           },
           'progress': {
             'xp': 17,
@@ -601,7 +601,7 @@ void main() {
       expect(Storage.chosungWrong, 2);
       expect(Storage.xp, 17);
       expect(Storage.lastOpenDate, '2026-10-30');
-      expect(Storage.streakDays, 2);
+      expect(Storage.streakDays, 13);
       expect(Storage.earnedStamps, containsAll(['one', 'two']));
       expect(Storage.ownedDecor, contains('retained'));
       expect(

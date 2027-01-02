@@ -207,17 +207,33 @@ class AppStartupCoordinator {
     // This is reachable only when every durable account journal was clear.
     // The production feedback service performs its own fresh deletion-state
     // read as a second gate before touching secure outbox contents.
-    await resumeFeedbackOutbox();
-    await resumeFirstDurableLinkBackfill();
-    await resumeMediaCleanup();
-    await resumeBookshelfSync();
+    await _independent('feedback_outbox', resumeFeedbackOutbox);
+    await _independent('first_link_backfill', resumeFirstDurableLinkBackfill);
+    await _independent('media_cleanup', resumeMediaCleanup);
+    await _independent('bookshelf_sync', resumeBookshelfSync);
     // Reachable only when every durable account journal was clear, so the
     // sync cannot race a deletion resume in the admission lane.
-    await resumeCloudAutoSync();
-    await initializeAccessSnapshot();
+    await _independent('cloud_auto_sync', resumeCloudAutoSync);
+    await _independent('access_snapshot', initializeAccessSnapshot);
     if (notificationsEnabled()) {
-      await enablePush();
+      await _independent('push', enablePush);
     }
     return true;
+  }
+
+  /// These steps do not depend on each other. One that keeps failing (damaged
+  /// local data, a locked keystore) must not stop the backup that follows it.
+  Future<void> _independent(String scope, StartupStep step) async {
+    try {
+      await step();
+    } catch (error, stackTrace) {
+      unawaited(
+        DiagnosticsService.reportSwallowed(
+          'app_startup_coordinator.$scope',
+          error,
+          stackTrace,
+        ),
+      );
+    }
   }
 }

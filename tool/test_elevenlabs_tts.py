@@ -98,6 +98,33 @@ class ElevenLabsTtsTest(unittest.TestCase):
                                   return_value={E.G.cache_relative_path(*pairs[0])}):
             self.assertEqual(E.select("missing"), [pairs[1]])
 
+    def test_old_scope_skips_uploaded_clips_and_puts_scene_lines_first(self):
+        pairs = [("female", "가"), ("female", "나머지예요."), ("male", "끝난 말이에요."),
+                 ("male", "장면 말이에요.")]
+        files = {f"scenarios_{v}.json": [] for v in ("a1", "a2", "b1", "b2", "c1", "c2")}
+        files |= {"scenarios_b1.json": ["장면 말이에요."], "listening_lessons.json": {"lessons": []},
+                  "cloze.json": {"items": []}}
+        with mock.patch.object(E.G, "runtime_pairs", return_value=pairs), \
+                mock.patch.object(E, "_load", side_effect=files.__getitem__), \
+                mock.patch.object(E, "hangul_texts", return_value={"가"}), \
+                mock.patch.object(E, "uploaded",
+                                  return_value={E.G.cache_relative_path(*pairs[2])}):
+            self.assertEqual(E.old_pairs(), [pairs[3], pairs[1], pairs[0]])
+
+    def test_synth_waits_out_a_lost_connection_but_resends_other_failures_once(self):
+        reply = mock.MagicMock()
+        reply.__enter__.return_value.read.return_value = b"mp3"
+        offline = E.urllib.error.URLError(E.socket.gaierror(11001, "getaddrinfo failed"))
+        with mock.patch.object(E.time, "sleep"), \
+                mock.patch.object(E.urllib.request, "urlopen") as send:
+            send.side_effect = [offline, offline, offline, reply]
+            self.assertEqual(E.synth("k", "v", "네", True), b"mp3")
+            send.reset_mock()
+            send.side_effect = [TimeoutError("timed out")] * 3
+            with self.assertRaises(SystemExit):
+                E.synth("k", "v", "네", True)
+            self.assertEqual(send.call_count, 2)
+
     def test_upload_skips_flagged_and_finished_clips(self):
         pairs = [("female", "가방"), ("male", "나무"), ("female", "이상"), ("maya", "네")]
         for pair in pairs:

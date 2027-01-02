@@ -1933,7 +1933,7 @@ class AccountStartupJournalResolver {
         return const AccountStartupRestoration.feedbackActivationPending();
       }
       if (deletion != null) {
-        return _restoreDeletion(deletion, normalizedUid, deletionReceipt);
+        return await _restoreDeletion(deletion, normalizedUid, deletionReceipt);
       }
       if (cloudBackupDeletion != null) {
         return _restoreCloudBackupDeletion(cloudBackupDeletion, normalizedUid);
@@ -2991,7 +2991,7 @@ class AuthService {
   resumePendingSwitchResolution() async {
     try {
       final composition = await _loadSwitchResolutionComposition();
-      return runDurableAccountAdmission<AccountSwitchResolutionOutcome>(
+      return await runDurableAccountAdmission<AccountSwitchResolutionOutcome>(
         allowAccountSwitchJournal: true,
         onBlocked: () async => AccountSwitchResolutionOutcome.blocked,
         onAdmitted: () async {

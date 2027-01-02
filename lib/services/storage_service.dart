@@ -1453,7 +1453,7 @@ class Storage {
         return false;
       }
       if (_srsNormalization != null) {
-        return _recoverSrsNormalization(generation, deckStore);
+        return await _recoverSrsNormalization(generation, deckStore);
       }
       final raw = prefs.get(SrsCommitJournal.key);
       if (raw == null) {
@@ -4822,7 +4822,14 @@ class Storage {
                   DateTime.utc(lastDate.year, lastDate.month, lastDate.day),
                 )
                 .inDays;
-        if (diff == 1) {
+        if (diff == -1) {
+          // Flying west (or a clock correction) moves the local day back once.
+          // Today already counted; wait for the calendar to catch up.
+          return;
+        } else if (diff < 0) {
+          // The device clock had been far ahead. Keep the earned streak.
+          newStreak = streakDays > 0 ? streakDays : 1;
+        } else if (diff == 1) {
           newStreak = streakDays + 1;
         } else if (diff == 2 && freezes > 0) {
           // Genau ein verpasster Tag → Freeze einsetzen.
@@ -5801,6 +5808,16 @@ class Storage {
   static Future<void> setSrsRawJsonStrict(
     String json, {
     PreferenceStringStore? preferences,
+  }) => _replaceSrsRawJson((_) => json, preferences: preferences);
+
+  /// Applies [merge] to the deck as it is when the write runs, so a review
+  /// that was queued before it is kept.
+  static Future<void> mergeSrsRawJson(String Function(String current) merge) =>
+      _replaceSrsRawJson(merge);
+
+  static Future<void> _replaceSrsRawJson(
+    String Function(String current) next, {
+    PreferenceStringStore? preferences,
   }) async {
     _invalidateSrsAttempts();
     final saved = await _enqueueSrsReviewMutation((generation) async {
@@ -5812,6 +5829,7 @@ class Storage {
       _invalidateSrsCache();
       final store = _stringStore(preferences);
       final before = await _prepareStringMutation(store, 'kl_srs_v1');
+      final json = next(before.value ?? '');
       try {
         await _ssStrict(
           'kl_srs_v1',
@@ -8362,6 +8380,29 @@ class Storage {
   // ────────────────────────────────────────────────────────────────────
 
   static String get customPacksRawJson => _s('kl_custom_packs_v1');
+
+  /// Pack and word identities this device has already had. It tells a word the
+  /// learner deleted here apart from one that another device added.
+  static Map<String, Set<String>> get customPacksSeen {
+    try {
+      final decoded = jsonDecode(_s('kl_custom_packs_seen_v1'));
+      return {
+        for (final entry in (decoded as Map<String, dynamic>).entries)
+          entry.key: (entry.value as List).cast<String>().toSet(),
+      };
+    } on Object {
+      return const {};
+    }
+  }
+
+  static Future<void> addCustomPacksSeen(Map<String, Set<String>> ids) async {
+    final seen = customPacksSeen;
+    final merged = {
+      for (final id in {...seen.keys, ...ids.keys})
+        id: [...{...?seen[id], ...?ids[id]}],
+    };
+    await _ss('kl_custom_packs_seen_v1', jsonEncode(merged));
+  }
   static Future<void> setCustomPacksRawJson(String json) =>
       _ss('kl_custom_packs_v1', json);
   static Future<void> setCustomPacksRawJsonStrict(

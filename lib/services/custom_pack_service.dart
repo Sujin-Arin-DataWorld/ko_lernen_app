@@ -8,6 +8,7 @@ import 'package:flutter/foundation.dart';
 import '../data/vocab_headword_aliases.dart';
 import '../models/book_page.dart';
 import '../models/custom_pack.dart';
+import 'account/cloud_backup_merge.dart';
 import 'account/cloud_read_result.dart';
 import 'account/cloud_write_session.dart';
 import 'account/media_cleanup_gate.dart';
@@ -219,6 +220,27 @@ class CustomPackService {
       await (writer ?? _writeRawStrict)(output);
     });
   }
+
+  /// Adds packs and words another device put into the cloud copy.
+  static Future<void> mergeFromCloud(
+    String remoteJson, {
+    void Function()? beforeWrite,
+  }) => MediaMutationLock.run(() async {
+    beforeWrite?.call();
+    final local = Storage.customPacksRawJson;
+    final merged = CloudBackupMerge.customPacks(
+      local,
+      remoteJson,
+      // A missing collection is a fresh install, not a deletion.
+      seen: local.isEmpty ? const {} : Storage.customPacksSeen,
+    );
+    if (merged != local) {
+      await Storage.setCustomPacksRawJsonStrict(merged);
+      revision.value++;
+    }
+    beforeWrite?.call();
+    await Storage.addCustomPacksSeen(CloudBackupMerge.packIdentities(merged));
+  });
 
   static CustomPack? getById(String id) {
     final raw = _readRawTolerant();
