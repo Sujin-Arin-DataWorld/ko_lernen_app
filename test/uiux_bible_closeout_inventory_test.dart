@@ -111,8 +111,8 @@ void main() {
       }
     }
 
-    expect(seen, hasLength(140));
-    expect(documented, hasLength(140));
+    expect(seen, hasLength(139));
+    expect(documented, hasLength(139));
     expect(seen.difference(documented), isEmpty);
     expect(documented.difference(seen), isEmpty);
   });
@@ -164,9 +164,10 @@ void main() {
     // +7: approved game materials, measured art metrics and presentation views.
     // +2: culture-stories entry card and scenario culture card (#449).
     // Level-up seal artwork and its accessible celebration route.
-    expect(actual, hasLength(205));
+    // 2027-01-02: -1 — the retired flat gate drawing (hanok/gate_art) is gone.
+    expect(actual, hasLength(204));
     expect(actual.toSet(), hasLength(actual.length));
-    expect(listed, hasLength(205));
+    expect(listed, hasLength(204));
     expect(listed.toSet(), hasLength(listed.length));
 
     actual.sort();
