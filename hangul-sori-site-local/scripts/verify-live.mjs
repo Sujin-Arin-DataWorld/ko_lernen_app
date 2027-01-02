@@ -19,10 +19,10 @@ const DEFAULT_ORIGINS = [
 const GIT_SHA_PATTERN = /^[0-9a-f]{40}$/;
 
 const routeMarkers = new Map([
-  ["/", "Learn Korean and build your own hanok"],
-  ["/de", "Lerne Koreanisch und baue deinen eigenen Hanok"],
-  ["/en", "Learn Korean and build your own hanok"],
-  ["/ko", "한국어를 배우며 나만의 한옥을 지어요"],
+  ["/", "Learn Korean and rebuild a forgotten house"],
+  ["/de", "Lerne Koreanisch und bau ein vergessenes Haus wieder auf"],
+  ["/en", "Learn Korean and rebuild a forgotten house"],
+  ["/ko", "당신이 배우면, 집이 다시 섭니다"],
   ["/features", "Alle Funktionen"],
   ["/support", "Direkter Kontakt"],
   ["/privacy", "Einwilligungsverwaltung mit Cookiebot"],
