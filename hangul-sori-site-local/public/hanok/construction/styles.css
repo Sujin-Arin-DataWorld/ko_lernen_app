@@ -46,7 +46,7 @@ h2{font:27px/1.3 MaruB,serif;color:var(--green);margin-top:4px}
 #sentence-translation{margin-top:2px}
 .structure-note{margin:18px 0 8px;padding-top:14px;border-top:1px solid #b98d5488}
 .structure-note strong{color:var(--green)}
-.primary{width:100%;min-height:62px;margin-top:auto;padding:8px 24px 12px 44px;border:0 solid transparent;border-image:url(/journey/a/pl-gold.webp) 0 90 0 212 fill/0 27px 0 62px stretch;font:21px/1.1 Lektion,MaruB,serif;filter:drop-shadow(0 4px 4px #0004);transition:transform .15s,filter .15s}
+.primary{width:100%;word-spacing:.14em;min-height:62px;margin-top:auto;padding:8px 24px 12px 44px;border:0 solid transparent;border-image:url(/journey/a/pl-gold.webp) 0 90 0 212 fill/0 27px 0 62px stretch;font:21px/1.1 Lektion,MaruB,serif;filter:drop-shadow(0 4px 4px #0004);transition:transform .15s,filter .15s}
 .primary:hover:not(:disabled){transform:translateY(-2px);filter:drop-shadow(0 7px 6px #0004) brightness(1.06)}
 .timeline-section{margin-top:28px;color:var(--cream)}
 .timeline-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 20px}
@@ -59,7 +59,7 @@ h2{font:27px/1.3 MaruB,serif;color:var(--green);margin-top:4px}
 footer{background:#04231e;color:#ffe6b0;padding:20px 0 26px}
 footer a{display:inline-block;padding:10px 18px 10px 0}
 #ending{display:flex;align-items:flex-end;justify-content:center;gap:10px 26px;margin-top:30px;outline:0}
-#ending>img{height:270px;width:auto;filter:drop-shadow(0 8px 7px #0007)}
+#ending>img{position:relative;z-index:1;height:270px;width:auto;filter:drop-shadow(0 8px 7px #0007)}
 #ending>div{width:min(660px,100%);padding:34px 52px 42px 42px;border:0 solid transparent;border-image:url(/journey/a/hanji.webp) 84 130 104 90 fill/42px 65px 52px 45px stretch;filter:drop-shadow(0 10px 10px #0006)}
 #ending h2{font-family:Inhalt,MaruB,serif;font-size:31px;margin:0 0 8px}
 #ending p{font-size:18px}
