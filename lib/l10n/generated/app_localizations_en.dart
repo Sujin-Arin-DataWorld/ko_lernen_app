@@ -15853,7 +15853,7 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get hanokStoreKnotBody =>
-      'Joy has found the trace of a seed pouch. It was tied just like the empty pouch.';
+      'Joy has found traces of a seed pouch. It was tied just like the empty one from the first storehouse.';
 
   @override
   String get hanokStoreKnotButton => 'Say what you don’t know';
@@ -15994,14 +15994,14 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get hanokStoreMaterial8Body =>
-      'Spread it in thin layers and pack it down.';
+      'Mix it with lime and sand, then pack it down layer by layer.';
 
   @override
   String get hanokStoreResult8Title => 'Packed down hard';
 
   @override
   String get hanokStoreResult8Body =>
-      'There’s no heated floor here and no boards, just packed earth.';
+      'There’s no heated floor here and no boards. Lime makes the earth pale and hard.';
 
   @override
   String get hanokStoreResult8Gloss => 'earth floor';
@@ -16082,7 +16082,7 @@ class AppL10nEn extends AppL10n {
 
   @override
   String get hanokStoreWonderBody =>
-      'He ran out and called to them. But people could neither see nor hear him.';
+      'Dokkaebi ran out and called, “Who’s there?” But no one could see or hear him.';
 
   @override
   String get hanokStoreNextTitle => 'A storehouse waiting for spring';

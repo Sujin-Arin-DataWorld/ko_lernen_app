@@ -915,13 +915,13 @@
     },
     {
       "asset": "assets/illustrations/hanok_ruin/store_c08.webp",
-      "sha256": "15a7e51c862e50cb04517572ea8cdd9676163cc4aff7532dc413dbe020b4b6b4",
-      "bytes": 187614
+      "sha256": "067c148c0056a4c93aa0f491225b118ad23c31ec1004526018b6486f3553f827",
+      "bytes": 283476
     },
     {
       "asset": "assets/illustrations/hanok_ruin/store_c09.webp",
-      "sha256": "a3caa665852945c14cab374f1b2e7c401cfd5c5eee15262c8c1fa2fe7e23eb79",
-      "bytes": 182392
+      "sha256": "77e7b5ca2cb464a5993b855671b8ad6385c21a13cdda65dae886f454a10c3bfc",
+      "bytes": 181986
     },
     {
       "asset": "assets/illustrations/hanok_ruin/store_c10.webp",
@@ -930,8 +930,8 @@
     },
     {
       "asset": "assets/illustrations/hanok_ruin/store_c11.webp",
-      "sha256": "83f256c87fa0e4ac5dd8f1b51b94db30a0a9ff3318431508ab52a3387e332e8c",
-      "bytes": 188908
+      "sha256": "33d6412216041b36cba1c51525bd1136b40f70172406adf4256f216d00f2844a",
+      "bytes": 186444
     },
     {
       "asset": "assets/illustrations/hanok_ruin/store_k01.webp",
@@ -970,18 +970,18 @@
     },
     {
       "asset": "assets/illustrations/hanok_ruin/store_k08.webp",
-      "sha256": "77f409799af6c0413c07642690c2c8cd7b240a9feddaef5ff7113fa1b882ec7b",
-      "bytes": 183260
+      "sha256": "b64926592325893d8611c99612c3b96d310e1c10e05197346d58517ce658c1e9",
+      "bytes": 183482
     },
     {
       "asset": "assets/illustrations/hanok_ruin/store_k09.webp",
-      "sha256": "e2853e1922fad3003d06ab63f2782cbed44e705256fc2955e924fc80239583fa",
-      "bytes": 193570
+      "sha256": "ea92d3b5fa7cfa43efef5a89da59164f53b78be0b68d3496eccd39a8d06a05d6",
+      "bytes": 195982
     },
     {
       "asset": "assets/illustrations/hanok_ruin/store_k10.webp",
-      "sha256": "c5877090a90f5ba84e875f536d954b107f2228556a5af1bb035298ebc558cc55",
-      "bytes": 185078
+      "sha256": "c0c3f7fcf0c5713c08c0595ea0e336ceceecb2945935b2af4ecd761cd48f5fa6",
+      "bytes": 185562
     },
     {
       "asset": "assets/illustrations/hanok_ruin/store_k11.webp",

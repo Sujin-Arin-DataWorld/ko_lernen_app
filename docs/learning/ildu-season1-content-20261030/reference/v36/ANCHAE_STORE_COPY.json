@@ -149,8 +149,8 @@
       },
       "body": {
         "ko": "조이가 씨앗 주머니의 흔적을 찾았어요. 창고의 빈 주머니와 똑같이 묶여 있어요.",
-        "de": "Joy hat die Spur eines Samenbeutels gefunden. Er war genauso zugebunden wie der leere Beutel.",
-        "en": "Joy has found the trace of a seed pouch. It was tied just like the empty pouch."
+        "de": "Joy hat die Spur eines Samenbeutels gefunden. Er war genauso verknotet wie der leere Beutel aus dem ersten Speicher.",
+        "en": "Joy has found traces of a seed pouch. It was tied just like the empty one from the first storehouse."
       },
       "button": {
         "ko": "누가 보냈는지 말하기",
@@ -190,7 +190,7 @@
       "term": "누가 보냈는지는 몰라요.",
       "gloss": {
         "ko": "누가 보냈는지는 몰라요.",
-        "de": "Wer ihn geschickt hat, weiß ich nicht.",
+        "de": "Wer das geschickt hat, weiß ich nicht.",
         "en": "I don’t know who sent it."
       },
       "paid": false,
@@ -604,9 +604,9 @@
         "en": "Earth for the floor"
       },
       "body": {
-        "ko": "조금씩 펴고 단단하게 다져요.",
-        "de": "Verteil sie in dünnen Schichten und stampf sie fest.",
-        "en": "Spread it in thin layers and pack it down."
+        "ko": "흙에 회와 모래를 섞고, 조금씩 펴서 단단하게 다져요.",
+        "de": "Misch sie mit Kalk und Sand und stampf alles Schicht für Schicht fest.",
+        "en": "Mix it with lime and sand, then pack it down layer by layer."
       },
       "button": {
         "ko": "엽전 {cost}개로 가져오기",
@@ -630,9 +630,9 @@
         "en": "Packed down hard"
       },
       "body": {
-        "ko": "여기에는 온돌도 마루도 없습니다. 다진 흙이 그대로 바닥입니다.",
-        "de": "Hier gibt es weder beheizten Boden noch Dielen, nur gestampfte Erde.",
-        "en": "There’s no heated floor here and no boards, just packed earth."
+        "ko": "여기에는 온돌도 마루도 없습니다. 회를 섞어 다진 흙이라 밝고 단단합니다.",
+        "de": "Hier gibt es weder Bodenheizung noch Dielen. Der Kalk macht die Erde hell und fest.",
+        "en": "There’s no heated floor here and no boards. Lime makes the earth pale and hard."
       },
       "button": {
         "ko": "이어서 배우기",
@@ -768,7 +768,7 @@
       "id": "store_11_material",
       "title": {
         "ko": "가마니와 항아리",
-        "de": "Strohsäcke und ein Krug",
+        "de": "Säcke aus Stroh und ein Tontopf",
         "en": "Straw sacks and a jar"
       },
       "body": {
@@ -799,7 +799,7 @@
       },
       "body": {
         "ko": "문 한 쌍을 열어 두었습니다. 안에 가마니가 보입니다.",
-        "de": "Eine Tür steht offen. Drinnen siehst du die Strohsäcke.",
+        "de": "Eine Tür steht offen. Drinnen siehst du die Säcke aus Stroh.",
         "en": "One pair of doors stands open. You can see the straw sacks inside."
       },
       "button": {
@@ -829,7 +829,7 @@
       },
       "body": {
         "ko": "약해진 도깨비가 무너진 마당에 꽃씨를 심고 있어요. 본 순서대로 말해요.",
-        "de": "Dokkaebi ist schwach geworden und pflanzt Samen im verfallenen Hof. Erzähl der Reihe nach.",
+        "de": "Dokkaebi ist schwach geworden und sät Blumen im verfallenen Hof. Erzähl der Reihe nach.",
         "en": "Dokkaebi has grown weak. He’s planting seeds in the ruined yard. Say what happens in order."
       },
       "button": {
@@ -840,7 +840,7 @@
       "term": "씨앗을 심고 나서 물을 줬어요.",
       "gloss": {
         "ko": "씨앗을 심고 나서 물을 줬어요.",
-        "de": "Erst hat er die Samen gepflanzt, dann gegossen.",
+        "de": "Erst hat er die Samen gesät, dann hat er sie gegossen.",
         "en": "He planted the seeds, then watered them."
       },
       "paid": false,
@@ -889,8 +889,8 @@
       },
       "body": {
         "ko": "도깨비는 달려 나가 누구냐고 외쳤어요. 하지만 사람들은 도깨비를 보지도 듣지도 못했어요.",
-        "de": "Er lief hinaus und rief, wer da sei. Aber niemand konnte ihn sehen oder hören.",
-        "en": "He ran out and called to them. But people could neither see nor hear him."
+        "de": "Dokkaebi lief hinaus und rief: „Wer ist da?“ Aber niemand konnte ihn sehen oder hören.",
+        "en": "Dokkaebi ran out and called, “Who’s there?” But no one could see or hear him."
       },
       "button": {
         "ko": "계속",

@@ -15930,7 +15930,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hanokStoreKnotBody =>
-      'Joy hat die Spur eines Samenbeutels gefunden. Er war genauso zugebunden wie der leere Beutel.';
+      'Joy hat die Spur eines Samenbeutels gefunden. Er war genauso verknotet wie der leere Beutel aus dem ersten Speicher.';
 
   @override
   String get hanokStoreKnotButton => 'Sagen, was du nicht weißt';
@@ -15943,7 +15943,7 @@ class AppL10nDe extends AppL10n {
       'Der gleiche Knoten heißt noch nicht, dass es dieselbe Person war.';
 
   @override
-  String get hanokStoreSenderGloss => 'Wer ihn geschickt hat, weiß ich nicht.';
+  String get hanokStoreSenderGloss => 'Wer das geschickt hat, weiß ich nicht.';
 
   @override
   String get hanokStoreMaterial2Title => 'Feldsteine in allen Größen';
@@ -16071,14 +16071,14 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hanokStoreMaterial8Body =>
-      'Verteil sie in dünnen Schichten und stampf sie fest.';
+      'Misch sie mit Kalk und Sand und stampf alles Schicht für Schicht fest.';
 
   @override
   String get hanokStoreResult8Title => 'Fest gestampft';
 
   @override
   String get hanokStoreResult8Body =>
-      'Hier gibt es weder beheizten Boden noch Dielen, nur gestampfte Erde.';
+      'Hier gibt es weder Bodenheizung noch Dielen. Der Kalk macht die Erde hell und fest.';
 
   @override
   String get hanokStoreResult8Gloss => 'Boden aus Erde';
@@ -16117,7 +16117,7 @@ class AppL10nDe extends AppL10n {
   String get hanokStoreResult10Gloss => 'Brettertür';
 
   @override
-  String get hanokStoreMaterial11Title => 'Strohsäcke und ein Krug';
+  String get hanokStoreMaterial11Title => 'Säcke aus Stroh und ein Tontopf';
 
   @override
   String get hanokStoreMaterial11Body =>
@@ -16128,7 +16128,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hanokStoreResult11Body =>
-      'Eine Tür steht offen. Drinnen siehst du die Strohsäcke.';
+      'Eine Tür steht offen. Drinnen siehst du die Säcke aus Stroh.';
 
   @override
   String get hanokStoreResult11Gloss => 'Speicher des Haupthauses';
@@ -16138,14 +16138,14 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hanokStoreBloomBody =>
-      'Dokkaebi ist schwach geworden und pflanzt Samen im verfallenen Hof. Erzähl der Reihe nach.';
+      'Dokkaebi ist schwach geworden und sät Blumen im verfallenen Hof. Erzähl der Reihe nach.';
 
   @override
   String get hanokStoreBloomButton => 'Weitererzählen';
 
   @override
   String get hanokStoreBloomGloss =>
-      'Erst hat er die Samen gepflanzt, dann gegossen.';
+      'Erst hat er die Samen gesät, dann hat er sie gegossen.';
 
   @override
   String get hanokStoreFlowerBody =>
@@ -16160,7 +16160,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hanokStoreWonderBody =>
-      'Er lief hinaus und rief, wer da sei. Aber niemand konnte ihn sehen oder hören.';
+      'Dokkaebi lief hinaus und rief: „Wer ist da?“ Aber niemand konnte ihn sehen oder hören.';
 
   @override
   String get hanokStoreNextTitle => 'Ein Speicher, der auf den Frühling wartet';

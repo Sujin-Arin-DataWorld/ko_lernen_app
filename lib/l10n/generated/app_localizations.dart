@@ -27141,7 +27141,7 @@ abstract class AppL10n {
   /// No description provided for @hanokStoreKnotBody.
   ///
   /// In de, this message translates to:
-  /// **'Joy hat die Spur eines Samenbeutels gefunden. Er war genauso zugebunden wie der leere Beutel.'**
+  /// **'Joy hat die Spur eines Samenbeutels gefunden. Er war genauso verknotet wie der leere Beutel aus dem ersten Speicher.'**
   String get hanokStoreKnotBody;
 
   /// No description provided for @hanokStoreKnotButton.
@@ -27165,7 +27165,7 @@ abstract class AppL10n {
   /// No description provided for @hanokStoreSenderGloss.
   ///
   /// In de, this message translates to:
-  /// **'Wer ihn geschickt hat, weiß ich nicht.'**
+  /// **'Wer das geschickt hat, weiß ich nicht.'**
   String get hanokStoreSenderGloss;
 
   /// No description provided for @hanokStoreMaterial2Title.
@@ -27393,7 +27393,7 @@ abstract class AppL10n {
   /// No description provided for @hanokStoreMaterial8Body.
   ///
   /// In de, this message translates to:
-  /// **'Verteil sie in dünnen Schichten und stampf sie fest.'**
+  /// **'Misch sie mit Kalk und Sand und stampf alles Schicht für Schicht fest.'**
   String get hanokStoreMaterial8Body;
 
   /// No description provided for @hanokStoreResult8Title.
@@ -27405,7 +27405,7 @@ abstract class AppL10n {
   /// No description provided for @hanokStoreResult8Body.
   ///
   /// In de, this message translates to:
-  /// **'Hier gibt es weder beheizten Boden noch Dielen, nur gestampfte Erde.'**
+  /// **'Hier gibt es weder Bodenheizung noch Dielen. Der Kalk macht die Erde hell und fest.'**
   String get hanokStoreResult8Body;
 
   /// No description provided for @hanokStoreResult8Gloss.
@@ -27477,7 +27477,7 @@ abstract class AppL10n {
   /// No description provided for @hanokStoreMaterial11Title.
   ///
   /// In de, this message translates to:
-  /// **'Strohsäcke und ein Krug'**
+  /// **'Säcke aus Stroh und ein Tontopf'**
   String get hanokStoreMaterial11Title;
 
   /// No description provided for @hanokStoreMaterial11Body.
@@ -27495,7 +27495,7 @@ abstract class AppL10n {
   /// No description provided for @hanokStoreResult11Body.
   ///
   /// In de, this message translates to:
-  /// **'Eine Tür steht offen. Drinnen siehst du die Strohsäcke.'**
+  /// **'Eine Tür steht offen. Drinnen siehst du die Säcke aus Stroh.'**
   String get hanokStoreResult11Body;
 
   /// No description provided for @hanokStoreResult11Gloss.
@@ -27513,7 +27513,7 @@ abstract class AppL10n {
   /// No description provided for @hanokStoreBloomBody.
   ///
   /// In de, this message translates to:
-  /// **'Dokkaebi ist schwach geworden und pflanzt Samen im verfallenen Hof. Erzähl der Reihe nach.'**
+  /// **'Dokkaebi ist schwach geworden und sät Blumen im verfallenen Hof. Erzähl der Reihe nach.'**
   String get hanokStoreBloomBody;
 
   /// No description provided for @hanokStoreBloomButton.
@@ -27525,7 +27525,7 @@ abstract class AppL10n {
   /// No description provided for @hanokStoreBloomGloss.
   ///
   /// In de, this message translates to:
-  /// **'Erst hat er die Samen gepflanzt, dann gegossen.'**
+  /// **'Erst hat er die Samen gesät, dann hat er sie gegossen.'**
   String get hanokStoreBloomGloss;
 
   /// No description provided for @hanokStoreFlowerBody.
@@ -27549,7 +27549,7 @@ abstract class AppL10n {
   /// No description provided for @hanokStoreWonderBody.
   ///
   /// In de, this message translates to:
-  /// **'Er lief hinaus und rief, wer da sei. Aber niemand konnte ihn sehen oder hören.'**
+  /// **'Dokkaebi lief hinaus und rief: „Wer ist da?“ Aber niemand konnte ihn sehen oder hören.'**
   String get hanokStoreWonderBody;
 
   /// No description provided for @hanokStoreNextTitle.
