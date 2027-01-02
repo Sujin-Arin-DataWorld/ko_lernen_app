@@ -192,7 +192,7 @@ export function TesterAccessForm({ locale }: { locale: Locale }) {
     <div className="tester-dialog" id={IOS_TEST_ACCESS_ID} role="dialog" aria-modal="true" aria-labelledby="tester-title" tabIndex={-1}>
       <a className="tester-backdrop" href="#tester-access-closed" aria-label={t.close} />
       <div className="tester-card">
-        <img className="tester-art" src="/journey/a/j-fly.webp" alt=""/>
+        <img className="tester-art" loading="lazy" src="/journey/a/j-fly.webp" alt=""/>
         <a className="tester-close" href="#tester-access-closed" aria-label={t.close}>×</a>
         {state === "success" ? (
           <div className="tester-success" role="status">

@@ -13,6 +13,7 @@ const content = {
   en: {
     nav: ["How it works", "Features"],
     proof: ["Made for English speakers", "Natural Korean audio", "Lessons take 5 to 10 minutes"],
+    opening: "One moment, the house is waking up.",
     voice: "The Korean voices were generated with AI (ElevenLabs).",
     memory: "This estate is a memory. The real Ildu Gotaek still stands in Hamyang, South Korea.",
     construction: "How a hanok is built",
@@ -22,6 +23,7 @@ const content = {
   de: {
     nav: ["So funktioniert’s", "Funktionen"],
     proof: ["Für Deutschsprachige", "Natürliches Koreanisch", "Lektionen dauern 5 bis 10 Minuten"],
+    opening: "Einen Moment, das Haus wacht auf.",
     voice: "Die koreanischen Stimmen wurden mit KI erzeugt (ElevenLabs).",
     memory: "Dieses Gehöft ist eine Erinnerung. Das echte Ildu Gotaek steht bis heute in Hamyang.",
     construction: "So entsteht ein Hanok",
@@ -31,6 +33,7 @@ const content = {
   ko: {
     nav: ["학습 방식", "주요 기능"],
     proof: ["독일어와 영어 설명", "자연스러운 한국어 음성", "5분에서 10분 학습"],
+    opening: "잠깐만요, 집이 깨어나고 있어요.",
     voice: "한국어 음성은 AI(ElevenLabs)로 만들었어요.",
     memory: "이곳은 기억 속의 집이에요. 함양의 일두고택은 지금도 서 있어요.",
     construction: "한옥 짓기",
@@ -113,8 +116,29 @@ export function Footer({ locale, home = false }: { locale: Locale; home?: boolea
   </div></footer>;
 }
 
+/** "아" writes itself while the first screen loads; opening.ts moves --p from 0 to 1. */
+function Opening({ locale }: { locale: Locale }) {
+  return <div id="opening" role="status">
+    <svg viewBox="0 0 400 320" aria-hidden="true">
+      <g className="trace"><path d="M130 70a75 75 0 1 0 .01 0"/><path d="M285 25V295"/><path d="M285 140H365"/></g>
+      <g className="ink"><path pathLength="1" d="M130 70a75 75 0 1 0 .01 0"/><path pathLength="1" d="M285 25V295"/><path pathLength="1" d="M285 140H365"/></g>
+    </svg>
+    <p>{content[locale].opening}</p>
+  </div>;
+}
+
+function FirstScreenFiles() {
+  return <>
+    {["Source", "LernenInhalt", "HeuteLektion", "Lernpfad", "Maru-Bold"].map(name => <link key={name} rel="preload" as="font" type="font/woff2" crossOrigin="anonymous" fetchPriority="low" href={`/journey/f/${name}.woff2`}/>)}
+    {["gate", "hanji", "pl-gold", "fog", "cloth", "dk1"].map(name => <link key={name} rel="preload" as="image" fetchPriority="low" href={`/journey/a/${name}.webp`}/>)}
+  </>;
+}
+
 export function Landing({ locale }: { locale: Locale }) {
   return <main>
+    <FirstScreenFiles/>
+    <Opening locale={locale}/>
+    <div className="petals" aria-hidden="true">{Array.from({ length: 7 }, (_, index) => <i key={index}/>)}</div>
     <CulturalLocaleSync locale={locale}/>
     <div className="hsj" lang={locale}>
       <Journey html={renderJourney(locale)} locale={locale}/>

@@ -166,7 +166,7 @@ export function startJourney(root, lang) {
   };
   // Korean voice: only the app's own ElevenLabs recordings, never the voice of the device.
   const vo = new Audio(),
-    vu = (t) => "/api/voice?t=" + encodeURIComponent(t),
+    vu = (t) => "/api/voice?v=2&t=" + encodeURIComponent(t),
     known = new Map();
   // phones only play sound later if the player was started once by a tap
   root.addEventListener(
@@ -553,6 +553,7 @@ export function startJourney(root, lang) {
     nm();
   });
   // gate
+  const stops = [];
   const vid = $("vid");
   let opened = false;
   const enter = () => {
@@ -563,6 +564,28 @@ export function startJourney(root, lang) {
     $("openB").textContent = L(["Hineingehen", "안으로 들어가기"]);
     stamp("tor");
   };
+  // Nobody comes in? Dokkaebi pretends not to mind.
+  {
+    const ko = document.querySelector("#gateBub .ko"),
+      tr = ko.nextElementSibling,
+      lines = [
+        ["…안 들어오고 뭐 해?", "…Kommst du nicht rein?"],
+        ["기, 기다린 거 아니다!", "I-ich hab nicht gewartet!"],
+        [ko.textContent.slice(1, -1), "Mach, was du willst. Das Tor ist ja offen."],
+      ];
+    let n = 0;
+    const calls = setInterval(() => {
+      if (document.hidden || opened || !$("opening").classList.contains("open")) return;
+      if (scrollY > innerHeight * 0.6) return;
+      const [k, d] = lines[n++ % lines.length];
+      ko.textContent = `“${k}”`;
+      if (S.lang !== "ko") tr.textContent = S.lang === "en" ? `“${E(d)}”` : `„${d}“`;
+      $("gateBub").classList.remove("calls");
+      void $("gateBub").offsetWidth;
+      $("gateBub").classList.add("calls");
+    }, 9000);
+    stops.push(() => clearInterval(calls));
+  }
   const openGate = () => {
     if (opened) {
       $("figur").scrollIntoView();
@@ -2406,20 +2429,27 @@ export function startJourney(root, lang) {
   };
   who(S.who);
   show();
-  Promise.all(
-    [
-      ["Courgette", "Le"],
-      ["CourgetteX", "ł"],
-      ["YeonSung", "레"],
-    ].map((f) => document.fonts.load("200px " + f[0], f[1])),
-  )
-    .then(() => {
-      pn0 = S.name.trim();
-      nm();
-    })
-    .catch(() => {});
+  // The lettering fonts for names are heavy, so they wait until the first screen stands.
+  root.addEventListener(
+    "journey-open",
+    () =>
+      Promise.all(
+        [
+          ["Courgette", "Le"],
+          ["CourgetteX", "ł"],
+          ["YeonSung", "레"],
+        ].map((f) => document.fonts.load("200px " + f[0], f[1])),
+      )
+        .then(() => {
+          pn0 = S.name.trim();
+          nm();
+        })
+        .catch(() => {}),
+    { once: true },
+  );
 
   return () => {
+    stops.forEach((f) => f());
     all("video").forEach((v) => v.pause());
     hush();
   };

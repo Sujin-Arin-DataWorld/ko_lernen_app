@@ -1,4 +1,5 @@
 import voices from "../app/journey/voices.json";
+import own from "../app/journey/own-voices.json";
 
 /**
  * Korean voices for the homepage. They are the ElevenLabs recordings of the app and stay in its
@@ -7,6 +8,8 @@ import voices from "../app/journey/voices.json";
  */
 const STORAGE = "https://firebasestorage.googleapis.com/v0/b/ko-lernen-app.firebasestorage.app/o/";
 const ELEVENLABS_SINCE = Date.parse("2026-12-27T00:00:00Z");
+// Single syllables recorded again for the site, because the first takes sounded like a sigh.
+const siteFiles: Record<string, string> = own;
 const texts: Record<string, string[]> = voices;
 const folder = (voice: string) => (voice === "male" ? "male" : "female");
 
@@ -42,12 +45,16 @@ function answer(body: ArrayBuffer | null, request: Request) {
   return new Response(body.slice(start, end + 1), { status: 206, headers });
 }
 
-export async function handleVoice(request: Request, ctx: { waitUntil(promise: Promise<unknown>): void }) {
+export async function handleVoice(request: Request, assets: { fetch(request: Request): Promise<Response> }, ctx: { waitUntil(promise: Promise<unknown>): void }) {
   const url = new URL(request.url);
   if (url.pathname !== "/api/voice") return null;
   if (request.method !== "GET") return new Response("Method not allowed", { status: 405, headers: { allow: "GET" } });
   const text = url.searchParams.get("t") ?? "";
   if (!Object.hasOwn(texts, text)) return answer(null, request);
+  if (Object.hasOwn(siteFiles, text)) {
+    const file = await assets.fetch(new Request(`${url.origin}/journey/v/${siteFiles[text]}.mp3`));
+    return answer(file.ok ? await file.arrayBuffer() : null, request);
+  }
   const store = (globalThis as { caches?: { default?: Cache } }).caches?.default;
   const key = new Request(`${url.origin}/api/voice?t=${encodeURIComponent(text)}`);
   const kept = await store?.match(key);

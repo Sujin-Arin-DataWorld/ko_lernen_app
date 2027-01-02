@@ -113,7 +113,7 @@ const worker = {
     const dancheongResponse=await handleDancheongProxy(request);
     if(dancheongResponse){return withSecurityHeaders(dancheongResponse,url);}
 
-    const voiceResponse = await handleVoice(request, ctx);
+    const voiceResponse = await handleVoice(request, env.ASSETS, ctx);
     if (voiceResponse) return withSecurityHeaders(voiceResponse, url);
 
     if (url.pathname === "/api/tester-application") {
