@@ -72,16 +72,16 @@ export function Header({ locale, langBase }: { locale: Locale; langBase?: string
 
 const culturalHeroCopy = {
   en: {
-    headlineBefore: "Learn Korean and build your own ", hanok: "hanok", headlineAfter: ".",
-    introBefore: "Tiger and Magpie guide you through Hangul, pronunciation, everyday Korean and games. Each completed lesson adds to your hanok. In ", gye: "Gye", introAfter: ", learners can share progress and encourage each other.",
+    headlineBefore: "Learn Korean now. Your ", hanok: "hanok", headlineAfter: " opens later.",
+    introBefore: "Tiger and Magpie guide you through Hangul, pronunciation, everyday Korean and games. We are still building the houses in the app, so you can start with the language today. In ", gye: "Gye", introAfter: ", learners can share progress and encourage each other.",
   },
   de: {
-    headlineBefore: "Lerne Koreanisch und baue deinen eigenen ", hanok: "Hanok", headlineAfter: ".",
-    introBefore: "Tiger und Elster begleiten dich durch Hangul, Aussprache, Alltagssprache und Spiele. Jede abgeschlossene Lektion erweitert deinen Hanok. In ", gye: "Gye", introAfter: " können Lernende Fortschritte teilen und sich gegenseitig ermutigen.",
+    headlineBefore: "Koreanisch lernst du schon jetzt. Dein ", hanok: "Hanok", headlineAfter: " öffnet später.",
+    introBefore: "Tiger und Elster begleiten dich durch Hangul, Aussprache, Alltagssprache und Spiele. An den Häusern in der App bauen wir noch, mit der Sprache kannst du heute anfangen. In ", gye: "Gye", introAfter: " können Lernende Fortschritte teilen und sich gegenseitig ermutigen.",
   },
   ko: {
-    headlineBefore: "한국어를 배우며 나만의 ", hanok: "한옥", headlineAfter: "을 지어요.",
-    introBefore: "호랑이와 까치가 한글, 발음, 생활 한국어, 게임 학습을 안내합니다. 수업을 마칠 때마다 한옥에 새로운 부분이 생깁니다. ", gye: "계", introAfter: "에서는 학습자들이 진도를 나누고 서로 응원할 수 있습니다.",
+    headlineBefore: "한국어는 지금 시작하고, ", hanok: "한옥", headlineAfter: "은 나중에 만나요.",
+    introBefore: "호랑이와 까치가 한글, 발음, 생활 한국어, 게임 학습을 안내해요. 앱 속의 집은 아직 짓고 있지만, 한국어는 오늘부터 배울 수 있어요. ", gye: "계", introAfter: "에서는 학습자들이 진도를 나누고 서로 응원할 수 있어요.",
   },
 } as const;
 
@@ -108,7 +108,7 @@ export function Footer({ locale, home = false }: { locale: Locale; home?: boolea
   const query = locale === "de" ? "" : `?lang=${locale}`;
   return <footer className={home ? undefined : "short"}><div className="in">
     {home && <p>{c.memory}</p>}
-    <a href="/impressum">Impressum</a><a href={`/privacy${query}`}>{c.privacy}</a><a href="/features">{c.nav[1]}</a><a href={`/hanok/construction/?lang=${locale === "de" ? "de" : "en"}`}>{c.construction}</a><a href="/support">{c.help}</a><a href="https://www.instagram.com/hangulsori_learnkorean/" target="_blank" rel="noreferrer">Instagram</a><CookieSettingsButton locale={locale}/>
+    <a href={`/impressum${query}`}>Impressum</a><a href={`/privacy${query}`}>{c.privacy}</a><a href={`/features${query}`}>{c.nav[1]}</a><a href={`/hanok/construction/?lang=${locale === "de" ? "de" : "en"}`}>{c.construction}</a><a href={`/support${query}`}>{c.help}</a><a href="https://www.instagram.com/hangulsori_learnkorean/" target="_blank" rel="noreferrer">Instagram</a><CookieSettingsButton locale={locale}/>
     {home && <p>{c.voice}</p>}
   </div></footer>;
 }

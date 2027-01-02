@@ -303,51 +303,7 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
 .cultural-dialog-languages a { min-width: 48px; min-height: 44px; display: grid; place-items: center; border: 1px solid var(--border); border-radius: 999px; color: var(--muted); font-size: 12px; font-weight: 750; }
 .cultural-dialog-languages a[aria-current="page"] { border-color: var(--primary); color: white; background: var(--primary); }
 
-.tester-dialog { display: none; position: fixed; inset: 0; z-index: 1100; align-items: center; justify-content: center; padding: 24px; }
-.tester-dialog:target { display: flex; }
-.tester-backdrop { position: absolute; inset: 0; background: rgba(7,19,16,.68); backdrop-filter: blur(5px); }
-.tester-card { position: relative; z-index: 1; width: min(760px, 100%); max-height: calc(100vh - 48px); overflow: auto; padding: 40px; border: 1px solid var(--border); border-radius: 26px; background: var(--paper); box-shadow: 0 30px 80px rgba(0,0,0,.32); }
-.tester-card h2 { max-width: 650px; margin: 0; padding-right: 30px; font-size: 32px; font-weight: 700; line-height: 1.2; letter-spacing: -.035em; }
-.tester-intro, .tester-success > p:not(.eyebrow) { max-width: 650px; margin: 12px 0 0; color: var(--muted); line-height: 1.65; }
-.tester-intro a { color: var(--primary-dark); font-weight: 600; text-decoration: underline; }
-.tester-close { position: absolute; right: 14px; top: 14px; width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; color: var(--muted); font-size: 25px; }
-.tester-close:hover { background: var(--paper-deep); }
-.tester-form { display: grid; gap: 22px; margin-top: 28px; }
-.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-.form-field { min-width: 0; display: grid; align-content: start; gap: 8px; color: #2e3934; font-size: 13px; font-weight: 600; }
-.form-field > span, .form-fieldset legend { line-height: 1.4; }
-.form-field i, .form-fieldset i { color: var(--accent); font-style: normal; }
-.form-field input, .form-field select, .form-field textarea { width: 100%; border: 1px solid var(--border); border-radius: 13px; color: var(--ink); background: white; font-size: 15px; font-weight: 400; }
-.form-field input, .form-field select { min-height: 49px; padding: 0 14px; }
-.form-field textarea { min-height: 96px; padding: 13px 14px; line-height: 1.55; resize: vertical; }
-.form-field input::placeholder, .form-field textarea::placeholder { color: #89918d; }
-.form-field input:hover, .form-field select:hover, .form-field textarea:hover { border-color: var(--border-strong); }
-.form-field small { color: var(--muted); font-size: 11px; font-weight: 400; line-height: 1.5; }
-.form-field-wide { grid-column: 1 / -1; }
-.form-fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
-.form-fieldset legend { margin-bottom: 10px; color: #2e3934; font-size: 13px; font-weight: 600; }
-.focus-options { display: flex; flex-wrap: wrap; gap: 9px; }
-.focus-options label { position: relative; cursor: pointer; }
-.focus-options input { position: absolute; opacity: 0; pointer-events: none; }
-.focus-options span { min-height: 40px; display: inline-flex; align-items: center; padding: 8px 13px; border: 1px solid var(--border); border-radius: 999px; color: #39443f; background: white; font-size: 12px; font-weight: 600; }
-.focus-options input:checked + span { border-color: var(--primary); color: var(--primary-dark); background: var(--primary-soft); box-shadow: inset 0 0 0 1px var(--primary); }
-.focus-options input:focus-visible + span { outline: 3px solid var(--gold); outline-offset: 3px; }
-.consent-list { display: grid; gap: 11px; padding: 16px; border-radius: 15px; background: color-mix(in srgb, var(--primary-soft) 56%, white); }
-.consent-list label { display: grid; grid-template-columns: 19px 1fr; align-items: start; gap: 10px; color: #39443f; cursor: pointer; font-size: 12px; line-height: 1.55; }
-.consent-list input { width: 17px; height: 17px; margin: 1px 0 0; accent-color: var(--primary); }
-.consent-list a { color: var(--primary-dark); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
-.form-message { min-height: 0; color: var(--muted); font-size: 13px; }
-.form-message-error { min-height: 42px; padding: 11px 13px; border-radius: 12px; color: #7f2e29; background: var(--accent-soft); }
-.tester-submit { width: 100%; }
-.tester-submit .spin { animation: tester-spin .8s linear infinite; }
-.required-note { display: block; margin-top: -12px; color: var(--muted); text-align: center; font-size: 11px; }
 .form-trap { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
-.tester-success { min-height: 390px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
-.tester-success-icon { width: 62px; height: 62px; display: grid; place-items: center; margin-bottom: 24px; border-radius: 20px; color: var(--primary-dark); background: var(--primary-soft); }
-.tester-success .button { width: min(360px, 100%); margin-top: 28px; }
-.tester-install { width: min(420px, 100%); margin-top: 26px; padding: 20px; border: 1px solid var(--border); border-radius: 18px; background: var(--primary-soft); }
-.tester-install-lead { margin: 0; font-size: 14px; font-weight: 700; letter-spacing: -.01em; color: var(--primary-dark); }
-.tester-install-note { display: block; margin-top: 12px; font-size: 13px; line-height: 1.55; color: var(--muted); }
 @keyframes tester-spin { to { transform: rotate(360deg); } }
 
 .notice { padding: 18px 20px; border-left: 4px solid var(--accent); border-radius: 0 14px 14px 0; background: var(--accent-soft); }
@@ -436,16 +392,6 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
   .social-grid { grid-template-columns: 1fr; }
   .social-card, .social-card:last-child { grid-column: auto; width: 100%; }
   .social-heading .button { width: 100%; }
-  .tester-dialog { padding: 14px; }
-  .tester-card { max-height: calc(100dvh - 28px); padding: 30px 20px 24px; border-radius: 22px; }
-  .tester-card h2 { font-size: 25px; }
-  .tester-intro { font-size: 14px; }
-  .tester-form { gap: 19px; margin-top: 24px; }
-  .form-grid { grid-template-columns: 1fr; }
-  .form-field input, .form-field select { min-height: 52px; font-size: 16px; }
-  .focus-options span { min-height: 43px; }
-  .consent-list { padding: 14px; }
-  .tester-success { min-height: 480px; }
   .cultural-dialog { inset: auto 0 0; width: 100%; max-height: 88dvh; margin: 0; }
   .cultural-dialog-card { max-height: 88dvh; padding: 28px 20px calc(24px + env(safe-area-inset-bottom)); border-radius: 24px 24px 0 0; }
   .cultural-dialog-card h2 { font-size: 36px; }

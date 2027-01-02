@@ -168,8 +168,9 @@ test("owns every runtime layer without a Sites checkout", async () => {
     ".node-version",
     "wrangler.jsonc",
     "public/hangul-sori-logo.png",
-    "public/app-assets/taego-joy-duo.png",
-    "public/app-assets/hanok-construction.mp4",
+    "public/share/cover-de.jpg",
+    "public/share/cover-en.jpg",
+    "public/share/cover-ko.jpg",
     "public/social/sori-check-01-reel.mp4",
   ];
   for (const path of required) {

@@ -28,7 +28,7 @@ const copy = {
     levelPlaceholder: "Choose your current level",
     levels: ["Complete beginner", "Learning Hangul", "I can read Hangul", "Basic conversation", "Intermediate or above"],
     focus: "What would you like to test?",
-    focuses: ["Hangul & reading", "Pronunciation & listening", "Everyday Korean", "Vocabulary & SRS", "Mini games & hanok progress"],
+    focuses: ["Hangul & reading", "Pronunciation & listening", "Everyday Korean", "Vocabulary & SRS", "Mini games & progress"],
     notes: "Anything else we should know?",
     notesPlaceholder: "Optional: what you hope to practice or notice during the test",
     age: "I confirm that I am at least 16 years old.",
@@ -69,7 +69,7 @@ const copy = {
     levelPlaceholder: "Aktuellen Stand auswählen",
     levels: ["Noch keine Vorkenntnisse", "Ich lerne Hangul", "Ich kann Hangul lesen", "Einfache Gespräche", "Mittelstufe oder höher"],
     focus: "Was möchtest du testen?",
-    focuses: ["Hangul & Lesen", "Aussprache & Hören", "Koreanisch im Alltag", "Vokabeln & SRS", "Minispiele & Hanok-Fortschritt"],
+    focuses: ["Hangul & Lesen", "Aussprache & Hören", "Koreanisch im Alltag", "Vokabeln & SRS", "Minispiele & Fortschritt"],
     notes: "Gibt es noch etwas Wichtiges?",
     notesPlaceholder: "Optional: was du üben oder beim Test besonders beachten möchtest",
     age: "Ich bestätige, dass ich mindestens 16 Jahre alt bin.",
@@ -110,7 +110,7 @@ const copy = {
     levelPlaceholder: "현재 수준 선택",
     levels: ["완전 초보", "한글을 배우는 중", "한글을 읽을 수 있음", "간단한 대화 가능", "중급 이상"],
     focus: "어떤 부분을 테스트하고 싶나요?",
-    focuses: ["한글과 읽기", "발음과 듣기", "생활 한국어", "어휘와 SRS", "미니게임과 한옥 성장"],
+    focuses: ["한글과 읽기", "발음과 듣기", "생활 한국어", "어휘와 SRS", "미니게임과 진도"],
     notes: "추가로 알려줄 내용이 있나요?",
     notesPlaceholder: "선택 사항: 연습하고 싶은 내용이나 테스트에서 살펴보고 싶은 점",
     age: "만 16세 이상임을 확인합니다.",
@@ -192,6 +192,7 @@ export function TesterAccessForm({ locale }: { locale: Locale }) {
     <div className="tester-dialog" id={IOS_TEST_ACCESS_ID} role="dialog" aria-modal="true" aria-labelledby="tester-title" tabIndex={-1}>
       <a className="tester-backdrop" href="#tester-access-closed" aria-label={t.close} />
       <div className="tester-card">
+        <img className="tester-art" src="/journey/a/j-fly.webp" alt=""/>
         <a className="tester-close" href="#tester-access-closed" aria-label={t.close}>×</a>
         {state === "success" ? (
           <div className="tester-success" role="status">
@@ -203,7 +204,7 @@ export function TesterAccessForm({ locale }: { locale: Locale }) {
               <p className="tester-install-lead">{t.installIosLead}</p>
               <small className="tester-install-note">{t.installIosNote}</small>
             </div>
-            <a className="button button-ghost" href="#tester-access-closed">{t.successClose}<ArrowRight aria-hidden="true" size={18} /></a>
+            <a className="tester-plank" href="#tester-access-closed">{t.successClose}<ArrowRight aria-hidden="true" size={18} /></a>
           </div>
         ) : (
           <>
@@ -276,7 +277,7 @@ export function TesterAccessForm({ locale }: { locale: Locale }) {
               <div className={`form-message${state === "error" ? " form-message-error" : ""}`} role="alert" aria-live="polite">
                 {message}
               </div>
-              <button className="button button-primary tester-submit" type="submit" disabled={state === "sending"}>
+              <button className="tester-plank tester-submit" type="submit" disabled={state === "sending"}>
                 {state === "sending" ? <><LoaderCircle className="spin" aria-hidden="true" size={18} />{t.sending}</> : <>{t.submit}<ArrowRight aria-hidden="true" size={18} /></>}
               </button>
               <small className="required-note">* {t.required}</small>

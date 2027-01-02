@@ -1378,7 +1378,7 @@ export function startJourney(root, lang) {
       i: "joy",
       p: ["joy", "j-wink", "j-sing", "j-bow", "j-fly", "j-flip"],
       g: "joy-god",
-      s: "greet_magpie",
+      chime: 1,
       n: ["Joy, die Elster", "까치 조이"],
       d: [
         "Fliegt voraus, findet alles und sagt es sofort weiter.",
@@ -1460,6 +1460,14 @@ export function startJourney(root, lang) {
       if (met.size >= 3) stamp("freunde");
     }
   };
+  // Joy gets two quiet notes: the recorded magpie call was too shrill.
+  const greet = () => {
+    if (C[c].s) fx(C[c].s);
+    if (C[c].chime) {
+      bell(784, 0.7, 0.045);
+      bell(1047, 0.9, 0.035, 0.13);
+    }
+  };
   $("cast").onclick = (e) => {
     const b = e.target.closest("button");
     if (!b) return;
@@ -1467,7 +1475,7 @@ export function startJourney(root, lang) {
     q = gd = ps = 0;
     cast(1);
     $("cast").children[c].focus({ preventScroll: true });
-    if (C[c].s) fx(C[c].s);
+    greet();
   };
   const nx = () => {
       q = 1 - q;
@@ -1481,7 +1489,7 @@ export function startJourney(root, lang) {
     gg = () => {
       gd = 1 - gd;
       cast(1);
-      if (gd && C[c].s) fx(C[c].s);
+      if (gd) greet();
       const v = $("dv");
       v.pause();
       if (gd && C[c].i === "dokkaebi") {

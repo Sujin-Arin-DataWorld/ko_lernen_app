@@ -41,13 +41,13 @@ test("renders finished site metadata", async () => {
   assert.equal(response.headers.get("x-hangul-sori-release"), releaseManifest.releaseId);
   const html = await response.text();
   const visibleText = html.replace(/<[^>]+>/g, "").replace(/\s+/g, " ");
-  assert.match(visibleText, /Learn Korean and build your own hanok\./i);
+  assert.match(visibleText, /Learn Korean now\. Your hanok\?? ?opens later\./i);
   assert.match(visibleText, /Learn Korean and rebuild a forgotten house/);
   assert.match(visibleText, /Who do you want to be\?/);
   assert.doesNotMatch(html, /data-ko=/);
   assert.match(html, /name=["']theme-color["'][^>]*content=["']#1f7a6b["']/i);
   assert.doesNotMatch(html, /codex-preview/i);
-  assert.match(html, /app-assets\/taego-joy-duo\.png/i);
+  assert.match(html, /share\/cover-en\.jpg/i);
   assert.match(html, /hangul-sori-logo\.png/i);
   assert.match(html, /\/journey\/a\/gate\.webp/);
   assert.match(html, /icon-192\.png/i);
@@ -366,11 +366,17 @@ test("renders every public route with the expected launch content", async () => 
     ["/en", "Learn Korean and rebuild a forgotten house"],
     ["/ko", "당신이 배우면, 집이 다시 섭니다"],
     ["/features", "Alle Funktionen"],
+    ["/features?lang=en", "Everything in Hangul Sori"],
+    ["/features?lang=ko", "한글소리의 모든 기능"],
     ["/support", "Direkter Kontakt"],
+    ["/support?lang=en", "Contact us directly"],
+    ["/support?lang=ko", "직접 문의하기"],
     ["/privacy", "Einwilligungsverwaltung mit Cookiebot"],
     ["/terms", "Kostenloser Start"],
     ["/account-deletion", "Dauerhafte Kontolöschung per E-Mail anfragen"],
     ["/impressum", "Anbieterkennzeichnung"],
+    ["/impressum?lang=en", "Legal notice"],
+    ["/impressum?lang=ko", "사업자 정보"],
     ["/press", "Hangul Sori in Kürze"],
   ]);
 
@@ -391,7 +397,7 @@ test("renders every public route with the expected launch content", async () => 
       assertDeletionPageContract(html, { expectedLanguage: "de" });
     }
     assert.match(visibleText, new RegExp(expected, "i"), `${path} should contain its primary content`);
-    if (path === "/impressum") {
+    if (path.startsWith("/impressum")) {
       assert.match(html, /Kurfürstenstraße 14/i);
       assert.match(html, /60486 Frankfurt am Main/i);
       assert.doesNotMatch(html, /Launch-Blocker|Platzhalter/i);
