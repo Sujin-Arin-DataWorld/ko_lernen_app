@@ -1,11 +1,7 @@
 import type { Metadata } from "next";
 import { LegalShell } from "../legal";
+import { localeFrom, sharedPage } from "../share";
 
-export const metadata: Metadata = {
-  title: "Datenschutz",
-  description: "Datenschutzhinweise für die Hangul Sori Website, Testbewerbungen und App.",
-  alternates: { canonical: "/privacy" },
-};
 
 type Locale = "de" | "en" | "ko";
 
@@ -241,6 +237,17 @@ const heading = {
   en: { eyebrow: "Updated 1 January 2027", title: "Privacy", intro: "This notice explains what the website, tester form, and Hangul Sori app process, why we do so, and the rights available to you." },
   ko: { eyebrow: "2027년 1월 1일 기준", title: "개인정보처리방침", intro: "웹사이트, 테스터 신청 폼과 Hangul Sori 앱에서 어떤 데이터를 왜 처리하는지, 사용자가 어떤 권리를 갖는지 설명합니다." },
 } as const;
+
+const description = {
+  de: "Datenschutzhinweise für die Hangul Sori Website, Testbewerbungen und App.",
+  en: "Privacy information for the Hangul Sori website, test applications and app.",
+  ko: "Hangul Sori 웹사이트, 테스터 신청과 앱의 개인정보 안내입니다.",
+} as const;
+
+export async function generateMetadata({ searchParams }: { searchParams: Promise<{ lang?: string }> }): Promise<Metadata> {
+  const locale = localeFrom((await searchParams).lang);
+  return { ...sharedPage(locale, heading[locale].title, description[locale]), alternates: { canonical: "/privacy" } };
+}
 
 export default async function Privacy({ searchParams }: { searchParams: Promise<{ lang?: string }> }) {
   const { lang } = await searchParams;

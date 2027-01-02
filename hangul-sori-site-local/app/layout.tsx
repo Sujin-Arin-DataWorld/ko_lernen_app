@@ -11,19 +11,19 @@ import { AnalyticsPageViews } from "./analytics-page-views";
 
 export const metadata: Metadata = {
   title: {
-    default: "Hangul Sori | Learn Korean and build your own hanok.",
+    default: "Hangul Sori | Learn Korean with a tiger and a magpie",
     template: "%s | Hangul Sori",
   },
-  description: "Learn Hangul, pronunciation and everyday Korean with Tiger and Magpie. Each completed lesson adds to your hanok.",
+  description: "Learn Hangul, pronunciation and everyday Korean with a tiger and a magpie.",
   metadataBase: new URL("https://www.hangul-sori.com"),
   openGraph: {
     title: "Hangul Sori",
-    description: "Learn Korean and build your own hanok with Tiger and Magpie.",
+    description: "Learn Hangul, pronunciation and everyday Korean with a tiger and a magpie.",
     type: "website",
     siteName: "Hangul Sori",
-    images: [{ url: "/app-assets/taego-joy-duo.png", width: 1280, height: 720, alt: "Hangul Sori tiger and magpie" }],
+    images: [{ url: "/share/cover-en.jpg", width: 1200, height: 630, alt: "Taego the white tiger and Joy the magpie at the gate of a Korean house" }],
   },
-  twitter: { card: "summary_large_image", images: ["/app-assets/taego-joy-duo.png"] },
+  twitter: { card: "summary_large_image", images: ["/share/cover-en.jpg"] },
   other: {
     "theme-color": "#1f7a6b",
   },
@@ -38,7 +38,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     operatingSystem: "Android, iOS",
     applicationCategory: "EducationalApplication",
     url: "https://www.hangul-sori.com/de",
-    description: "Korean learning with Hangul, natural pronunciation, real-life dialogue, games, Gye learning circles and a growing hanok world.",
+    description: "Korean learning with Hangul, natural pronunciation, real-life dialogue, games and Gye learning circles.",
     offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
   };
   return <html lang="de"><head>
