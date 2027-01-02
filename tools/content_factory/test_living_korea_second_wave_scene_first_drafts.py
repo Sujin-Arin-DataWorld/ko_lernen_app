@@ -167,6 +167,7 @@ class LivingKoreaSecondWaveSceneFirstDraftTest(unittest.TestCase):
         )
         for literal in (
             "10,320",
+            "10,700",
             "41.4",
             "293개",
             "1,000만",

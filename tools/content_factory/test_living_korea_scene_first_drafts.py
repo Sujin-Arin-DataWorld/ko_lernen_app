@@ -123,6 +123,7 @@ class LivingKoreaSceneFirstDraftTest(unittest.TestCase):
     def test_dialogue_keeps_volatile_numbers_out(self) -> None:
         volatile_literals = (
             "10,320",
+            "10,700",
             "41.4",
             "293개",
             "1,000만",
