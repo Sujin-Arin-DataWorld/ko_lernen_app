@@ -40,6 +40,7 @@ import math
 import os
 import re
 import shutil
+import socket
 import subprocess
 import sys
 import tempfile
@@ -286,8 +287,10 @@ def synth(key, vid, text, stable):
             if error.code not in (429, 500, 502, 503, 504) or "quota" in detail:
                 raise SystemExit(f"ElevenLabs {error.code}: {detail}")
         except (urllib.error.URLError, TimeoutError) as error:
-            # 응답을 못 받은 요청은 과금됐을 수 있어 한 번만 다시 보낸다.
-            if attempt:
+            # 주소를 못 찾은 요청은 서버에 닿지 않아 과금되지 않는다. 계속 기다려 본다.
+            # 그 밖에 응답을 못 받은 요청은 과금됐을 수 있어 한 번만 다시 보낸다.
+            offline = isinstance(getattr(error, "reason", None), socket.gaierror)
+            if attempt and not offline:
                 raise SystemExit(f"연결 실패: {error}")
         time.sleep(min(60, 3 * 2 ** attempt))
     raise SystemExit("요청 제한이 계속됩니다. 잠시 뒤 같은 명령으로 이어서 하세요.")
