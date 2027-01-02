@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "@fontsource/gowun-dodum/400.css";
 import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 import "./globals.css";
+import "./journey/fonts.css";
+import "./pages.css";
 import { CookiebotConsentScripts } from "./cookiebot";
 import { PrivacyConsentPanel } from "./privacy-consent-panel";
 import { CulturalGlossaryProvider } from "./cultural-glossary";

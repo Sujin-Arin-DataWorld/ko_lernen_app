@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 };
 
 export default function Impressum() {
-  return <LegalShell
+  return <LegalShell art="b-sujin"
     eyebrow="Anbieterkennzeichnung"
     title="Impressum"
     intro="Angaben gemäß § 5 DDG für die Website und die App Hangul Sori."

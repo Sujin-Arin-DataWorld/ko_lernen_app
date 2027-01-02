@@ -1,15 +1,13 @@
-import Link from "next/link";
 import { Footer, Header } from "./site";
 
 type Locale = "de" | "en" | "ko";
-
-const LANG_LABEL: Record<Locale, string> = { de: "DE", en: "EN", ko: "한국어" };
 
 export function LegalShell({
   children,
   eyebrow,
   title,
   intro,
+  art,
   locale = "de",
   langBase,
 }: {
@@ -17,33 +15,29 @@ export function LegalShell({
   eyebrow: string;
   title: string;
   intro: string;
+  /** Picture from /journey/a that stands on the first sheet of the page. */
+  art: string;
   locale?: Locale;
   langBase?: string;
 }) {
   return (
     <main className="legal-page" lang={locale}>
-      <Header locale={locale} />
-      <div className="legal-wrap">
-        {langBase && (
-          <div className="legal-lang" aria-label="Language">
-            {(["de", "en", "ko"] as Locale[]).map((l) => (
-              <Link
-                key={l}
-                href={l === "de" ? langBase : `${langBase}?lang=${l}`}
-                className={l === locale ? "active" : ""}
-                aria-current={l === locale ? "page" : undefined}
-              >
-                {LANG_LABEL[l]}
-              </Link>
-            ))}
+      <div className="hsj">
+        <div id="bg" />
+        <Header locale={locale} langBase={langBase} />
+        <div className="legal-wrap in">
+          <div className="legal-head">
+            <div>
+              <p className="eyebrow">{eyebrow}</p>
+              <h1>{title}</h1>
+              <p className="intro">{intro}</p>
+            </div>
+            <img className={art.startsWith("b-") ? "bust" : undefined} src={`/journey/a/${art}.webp`} alt="" />
           </div>
-        )}
-        <p className="eyebrow">{eyebrow}</p>
-        <h1>{title}</h1>
-        <p className="intro">{intro}</p>
-        {children}
+          {children}
+        </div>
+        <Footer locale={locale} />
       </div>
-      <Footer locale={locale} />
     </main>
   );
 }

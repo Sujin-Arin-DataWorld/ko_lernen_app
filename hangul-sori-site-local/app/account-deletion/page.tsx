@@ -120,7 +120,7 @@ export default async function AccountDeletion({ searchParams }: PageProps) {
   const c = content[locale];
   const mailto = `mailto:hello@hangul-sori.com?subject=${encodeURIComponent(c.subject)}`;
 
-  return <LegalShell locale={locale} langBase="/account-deletion" eyebrow={c.eyebrow} title={c.title} intro={c.intro}>
+  return <LegalShell art="t-rest" locale={locale} langBase="/account-deletion" eyebrow={c.eyebrow} title={c.title} intro={c.intro}>
     <div className="legal-card">
       <h2>{c.requestTitle}</h2>
       <p>{c.requestIntro}</p>
@@ -136,9 +136,9 @@ export default async function AccountDeletion({ searchParams }: PageProps) {
     </div>
     <div className="legal-card">
       <h2>{c.scopeTitle}</h2>
-      <table>
+      <table className="stack">
         <thead><tr>{c.headings.map((heading) => <th key={heading}>{heading}</th>)}</tr></thead>
-        <tbody>{c.rows.map((row) => <tr key={row[0]}>{row.map((cell) => <td key={cell}>{cell}</td>)}</tr>)}</tbody>
+        <tbody>{c.rows.map((row) => <tr key={row[0]}>{row.map((cell, index) => <td key={cell} data-label={index ? c.headings[index] : undefined}>{cell}</td>)}</tr>)}</tbody>
       </table>
     </div>
   </LegalShell>;

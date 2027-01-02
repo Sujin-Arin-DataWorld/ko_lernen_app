@@ -246,7 +246,7 @@ export default async function Privacy({ searchParams }: { searchParams: Promise<
   const { lang } = await searchParams;
   const locale: Locale = lang === "en" ? "en" : lang === "ko" ? "ko" : "de";
   const c = heading[locale];
-  return <LegalShell locale={locale} langBase="/privacy" eyebrow={c.eyebrow} title={c.title} intro={c.intro}>
+  return <LegalShell art="t-proud" locale={locale} langBase="/privacy" eyebrow={c.eyebrow} title={c.title} intro={c.intro}>
     {locale === "en" ? <EnglishPrivacy /> : locale === "ko" ? <KoreanPrivacy /> : <GermanPrivacy />}
   </LegalShell>;
 }

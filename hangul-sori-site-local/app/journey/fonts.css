@@ -1,0 +1,52 @@
+@font-face {
+  font-family: Lektion;
+  src: url(/journey/f/HeuteLektion.woff2);
+  font-display: swap;
+}
+@font-face {
+  font-family: Pfad;
+  src: url(/journey/f/Lernpfad.woff2);
+  font-display: swap;
+}
+@font-face {
+  font-family: Inhalt;
+  src: url(/journey/f/LernenInhalt.woff2);
+  font-display: swap;
+}
+@font-face {
+  font-family: MaruB;
+  src: url(/journey/f/Maru-Bold.woff2);
+  font-display: swap;
+}
+@font-face {
+  font-family: Maru;
+  src: url(/journey/f/Maru-Regular.woff2);
+  font-display: swap;
+}
+@font-face {
+  font-family: Maru;
+  font-weight: 700;
+  src: url(/journey/f/Maru-Bold.woff2);
+  font-display: swap;
+}
+@font-face {
+  font-family: Source;
+  font-weight: 200 900;
+  src: url(/journey/f/Source.woff2);
+  font-display: swap;
+}
+@font-face {
+  font-family: Courgette;
+  src: url(/journey/f/Courgette.woff2);
+  font-display: swap;
+}
+@font-face {
+  font-family: CourgetteX;
+  src: url(/journey/f/Courgette-ext.woff2);
+  font-display: swap;
+}
+@font-face {
+  font-family: YeonSung;
+  src: url(/journey/f/YeonSung.woff2);
+  font-display: swap;
+}
