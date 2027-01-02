@@ -16,7 +16,7 @@
     "assets/data/scenarios_c2.json": "3eea9290f9d06fb40cbaa638a341d53a4d918af4b80ca01396db782a393e42e0"
   },
   "scenarioCount": 219,
-  "bundledCount": 215,
+  "bundledCount": 219,
   "items": [
     {
       "scenarioId": "a1_message_contact_after_class_2026",
@@ -798,9 +798,9 @@
       "normalizedText": "아 맞다, 나 케이블 안 가져왔어. 큰일 났다.",
       "cacheHashSha1": "2498b0dea357d9c66c4248eb3860f01e151e71bd",
       "storagePath": "tts/v3/male/2498b0dea357d9c66c4248eb3860f01e151e71bd.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/2498b0dea357d9c66c4248eb3860f01e151e71bd.mp3",
+      "bundled": true,
+      "bundledSha256": "959743b125d9ede33f8dd8f78c804d4fe91f228d91c2494d1014eb8ddedd34a4"
     },
     {
       "scenarioId": "friend_cancelled_plan",
@@ -2254,9 +2254,9 @@
       "normalizedText": "자동 자막이 짧아지고 읽기도 쉬워졌는데, 뭐가 문제예요?",
       "cacheHashSha1": "4105bec8def7698aa18f6ad9e7a778a25690f071",
       "storagePath": "tts/v3/male/4105bec8def7698aa18f6ad9e7a778a25690f071.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/4105bec8def7698aa18f6ad9e7a778a25690f071.mp3",
+      "bundled": true,
+      "bundledSha256": "7ae7711722f3c1e4a1fb9b00984d752ae4419a5d6c5e0f9a1145cda04de585a0"
     },
     {
       "scenarioId": "anonymous_survey_trust",
@@ -2926,9 +2926,9 @@
       "normalizedText": "숫자 하나가 틀렸으니, 전체 주장에 ‘거짓’ 라벨을 붙이는 게 가장 명확합니다.",
       "cacheHashSha1": "977844920625793c4194780ebc5179779c360ef0",
       "storagePath": "tts/v3/male/977844920625793c4194780ebc5179779c360ef0.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/977844920625793c4194780ebc5179779c360ef0.mp3",
+      "bundled": true,
+      "bundledSha256": "7b46e7cc4eb0643aba39c57c923f5dd8c9bbd4f1cac56fc7d9233de38b1a1111"
     },
     {
       "scenarioId": "family_memory_conflict",
@@ -3066,9 +3066,9 @@
       "normalizedText": "영어 자막에서는 ‘우리’를 전부 ‘we residents’로 통일했어. 그게 더 자연스럽지 않아?",
       "cacheHashSha1": "c99ed7935efa6f911c0d27903fbb60caa6077c26",
       "storagePath": "tts/v3/male/c99ed7935efa6f911c0d27903fbb60caa6077c26.mp3",
-      "bundledAssetPath": null,
-      "bundled": false,
-      "bundledSha256": null
+      "bundledAssetPath": "assets/tts/v3/male/c99ed7935efa6f911c0d27903fbb60caa6077c26.mp3",
+      "bundled": true,
+      "bundledSha256": "8896e1d57ce26fd828fc5f383f022d785e4d2bcc37dfc65b82dbfb55efa8d524"
     },
     {
       "scenarioId": "welfare_fraud_presumption",
