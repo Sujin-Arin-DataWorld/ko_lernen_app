@@ -719,13 +719,16 @@ jobs:
       # workstation. Override the repository's local 8G/4G Gradle profile only
       # inside this disposable runner so Flutter, Gradle, Kotlin and native
       # compilation cannot overcommit RAM and be terminated with exit 143.
+      # 2027-01-02 (run 53300367496): signReleaseBundle failed and left 1.5 GB of
+      # diagnostics, so a 4G heap is most likely too small for the grown assets.
+      # The runner has 15 GiB, so the heap is 8G.
       - name: Fit Gradle to GitHub runner memory
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p "$HOME/.gradle"
           {
-            printf '%s\n' 'org.gradle.jvmargs=-Xmx4G -XX:MaxMetaspaceSize=1G -XX:ReservedCodeCacheSize=256m -XX:+HeapDumpOnOutOfMemoryError -Dfile.encoding=UTF-8'
+            printf '%s\n' 'org.gradle.jvmargs=-Xmx8G -XX:MaxMetaspaceSize=1G -XX:ReservedCodeCacheSize=256m -XX:+HeapDumpOnOutOfMemoryError -Dfile.encoding=UTF-8'
             printf '%s\n' 'org.gradle.workers.max=2'
             printf '%s\n' 'org.gradle.parallel=false'
             printf '%s\n' 'org.gradle.daemon=false'
