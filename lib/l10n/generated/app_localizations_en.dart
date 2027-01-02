@@ -15536,7 +15536,7 @@ class AppL10nEn extends AppL10n {
       'There are no round posts here. They’re all square.';
 
   @override
-  String get hanokAnchaeMaterial4Title => 'Thick beams and round purlins';
+  String get hanokAnchaeMaterial4Title => 'Thick beams and long purlins';
 
   @override
   String get hanokAnchaeMaterial4Body =>

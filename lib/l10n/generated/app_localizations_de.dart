@@ -15612,7 +15612,7 @@ class AppL10nDe extends AppL10n {
       'Runde Stützen gibt es hier nicht. Alle sind viereckig.';
 
   @override
-  String get hanokAnchaeMaterial4Title => 'Dicke Balken und runde Pfetten';
+  String get hanokAnchaeMaterial4Title => 'Dicke Balken und lange Pfetten';
 
   @override
   String get hanokAnchaeMaterial4Body =>

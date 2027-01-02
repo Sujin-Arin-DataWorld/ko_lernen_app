@@ -345,9 +345,9 @@
     {
       "id": "anchae_4_material",
       "title": {
-        "ko": "굵은 보와 둥근 도리",
-        "de": "Dicke Balken und runde Pfetten",
-        "en": "Thick beams and round purlins"
+        "ko": "굵은 보와 긴 도리",
+        "de": "Dicke Balken und lange Pfetten",
+        "en": "Thick beams and long purlins"
       },
       "body": {
         "ko": "보는 앞뒤로, 도리는 옆으로 길게 놓아요.",

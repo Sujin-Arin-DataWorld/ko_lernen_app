@@ -26595,7 +26595,7 @@ abstract class AppL10n {
   /// No description provided for @hanokAnchaeMaterial4Title.
   ///
   /// In de, this message translates to:
-  /// **'Dicke Balken und runde Pfetten'**
+  /// **'Dicke Balken und lange Pfetten'**
   String get hanokAnchaeMaterial4Title;
 
   /// No description provided for @hanokAnchaeMaterial4Body.
