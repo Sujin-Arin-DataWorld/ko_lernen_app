@@ -738,6 +738,16 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           action: t.hanokRuinStudy,
           onAction: widget.onStudy,
         ),
+      HanokRuinPhase.firstLesson when journey.site == HanokRuinSite.anchae =>
+        _RuinView(
+          title: t.hanokAnchaeReadyTitle,
+          term: '집터',
+          gloss: t.hanokAnchaeReadyGloss,
+          body: t.hanokAnchaeReadyBody,
+          note: t.hanokRuinStudyHint,
+          action: t.hanokRuinStudy,
+          onAction: widget.onStudy,
+        ),
       HanokRuinPhase.firstLesson => _RuinView(
         title: t.hanokRuinCleanTitle,
         term: '마당',
@@ -756,11 +766,13 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         title: switch (journey.site) {
           HanokRuinSite.araechae => t.hanokAraeNextTitle,
           HanokRuinSite.southPrivy => t.hanokPrivyNextTitle,
+          HanokRuinSite.anchae => t.hanokAnchaeNextTitle,
           _ => t.hanokJungmunNextTitle,
         },
         body: switch (journey.site) {
           HanokRuinSite.araechae => t.hanokAraeNextBody,
           HanokRuinSite.southPrivy => t.hanokPrivyNextBody,
+          HanokRuinSite.anchae => t.hanokAnchaeNextBody,
           _ => t.hanokJungmunNextBody,
         },
         action: journey.hasNextSite
@@ -842,6 +854,23 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         gloss: t.hanokPrivyGrassGloss,
         body: t.hanokPrivyGrassBody,
         action: t.hanokPrivyGrassButton,
+        onAction: work,
+      ),
+      HanokRuinStep.anchaeHello => _RuinView(
+        title: t.hanokAnchaeHelloTitle,
+        term: '계세요?',
+        gloss: t.hanokAnchaeHelloGloss,
+        speak: '계세요?',
+        body: t.hanokAnchaeHelloBody,
+        action: t.hanokAnchaeHelloButton,
+        onAction: work,
+      ),
+      HanokRuinStep.anchaeGrass => _RuinView(
+        title: t.hanokAnchaeGrassTitle,
+        term: '안마당',
+        gloss: t.hanokAnchaeGrassGloss,
+        body: t.hanokAnchaeGrassBody,
+        action: t.hanokAnchaeGrassButton,
         onAction: work,
       ),
       _ => _RuinView(
@@ -940,6 +969,24 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           finish();
         },
       ),
+      HanokRuinStep.anchaeLaugh => _laughView(t, finish),
+      HanokRuinStep.anchaeSun => _RuinView(
+        title: t.hanokAnchaeSunTitle,
+        body: t.hanokAnchaeSunBody,
+        action: t.hanokAnchaeSunButton,
+        onAction: finish,
+      ),
+      HanokRuinStep.anchaeAsk => _heardView(t, finish),
+      HanokRuinStep.anchaeFamily => _familyView(t, finish),
+      HanokRuinStep.anchaeName => _RuinView(
+        title: t.hanokAnchaeNameTitle,
+        body: t.hanokAnchaeNameBody,
+        action: t.hanokRuinSyllableAction,
+        onAction: () {
+          _showResult = true;
+          finish();
+        },
+      ),
       _ => _signsView(t),
     };
   }
@@ -1018,6 +1065,66 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
         '사람 있어요!',
         t.hanokPrivyBusyGloss,
         t.hanokPrivyBusyBody,
+        t.hanokRuinSyllableAction,
+      ),
+    ],
+    finish: finish,
+  );
+
+  /// What was heard, and what nobody knows yet.
+  _RuinView _laughView(AppL10n t, VoidCallback finish) => _talkView(
+    title: t.hanokAnchaeLaughTitle,
+    lines: [
+      (
+        '웃음소리가 들려요.',
+        t.hanokAnchaeLaughGloss,
+        t.hanokAnchaeLaughBody,
+        t.hanokAnchaeLaughButton,
+      ),
+      (
+        '누군지 몰라요.',
+        t.hanokAnchaeSlowGloss,
+        t.hanokAnchaeSlowBody,
+        t.hanokRuinSyllableAction,
+      ),
+    ],
+    finish: finish,
+  );
+
+  /// A question about the past, and a mistake put right.
+  _RuinView _heardView(AppL10n t, VoidCallback finish) => _talkView(
+    title: t.hanokAnchaeAskTitle,
+    lines: [
+      (
+        '들은 적이 있어요?',
+        t.hanokAnchaeAskGloss,
+        t.hanokAnchaeAskBody,
+        t.hanokAnchaeAskButton,
+      ),
+      (
+        '제가 잘못 말했어요.',
+        t.hanokAnchaeSorryGloss,
+        t.hanokAnchaeSorryBody,
+        t.hanokAnchaeSorryButton,
+      ),
+    ],
+    finish: finish,
+  );
+
+  /// The child asks, and answers her own question.
+  _RuinView _familyView(AppL10n t, VoidCallback finish) => _talkView(
+    title: t.hanokAnchaeFamilyTitle,
+    lines: [
+      (
+        '너는 가족이 있어?',
+        t.hanokAnchaeFamilyGloss,
+        t.hanokAnchaeFamilyBody,
+        t.hanokAnchaeFamilyButton,
+      ),
+      (
+        '그럼 내가 네 가족 하면 되겠다.',
+        t.hanokAnchaePromiseGloss,
+        t.hanokAnchaePromiseBody,
         t.hanokRuinSyllableAction,
       ),
     ],
@@ -1150,6 +1257,10 @@ class _HanokRuinHomeState extends State<HanokRuinHome>
           HanokRuinStep.privyBoast => t.hanokPrivyBoastGo,
           HanokRuinStep.privyAdvice => t.hanokPrivyAdviceGo,
           HanokRuinStep.privyKnock => t.hanokPrivyKnockGo,
+          HanokRuinStep.anchaeLaugh => t.hanokAnchaeLaughGo,
+          HanokRuinStep.anchaeSun => t.hanokAnchaeSunGo,
+          HanokRuinStep.anchaeAsk => t.hanokAnchaeAskGo,
+          HanokRuinStep.anchaeFamily => t.hanokAnchaeFamilyGo,
           _ => t.hanokRuinSyllableAction,
         },
         _goOn,

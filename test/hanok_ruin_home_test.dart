@@ -636,10 +636,78 @@ void main() {
     expect(title(tester), '„Dein Rat war ganz brauchbar.“');
     await primary(tester);
     expect(find.textContaining('안채'), findsOneWidget);
+    await primary(tester);
+    expect(picture(tester), 'anchae_n0');
+    expect(harness.study, 0);
+    expect(harness.purchases, 9);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('the main house: a laugh, a mistake put right and a name', (
+    tester,
+  ) async {
+    stubSoriSpeech();
+    await Storage.addHanokRuinSteps(['privy_knock', 'privy_rest']);
+    final harness = _Harness(ruinWallet(owned: 57, eligible: 71));
+    await show(tester, harness);
+    void noName() {
+      expect(find.textContaining('Yeoni'), findsNothing);
+      expect(find.textContaining('연이'), findsNothing);
+    }
+
+    expect(title(tester), 'Keine Antwort');
+    expect(find.textContaining('계세요?'), findsOneWidget);
+    await primary(tester);
+    expect(picture(tester), 'anchae_n0');
+    expect(find.textContaining('안마당'), findsOneWidget);
+    await primary(tester);
+
+    for (var stage = 1; stage <= 14; stage++) {
+      final number = '$stage'.padLeft(2, '0');
+      expect(picture(tester), 'anchae_k$number');
+      noName();
+      await primary(tester);
+      await tap(tester, 'hanok-voice-listened');
+      harness.ledger.value = YeopjeonWalletReadState(
+        wallet: _afterPurchase(harness.ledger.value.wallet!),
+      );
+      await tester.pump();
+      expect(harness.purchases, stage);
+      expect(picture(tester), 'anchae_c$number');
+      noName();
+      await primary(tester);
+      if (stage == 1) {
+        expect(find.textContaining('웃음소리가 들려요.'), findsOneWidget);
+        await primary(tester);
+        expect(find.textContaining('누군지 몰라요.'), findsOneWidget);
+        expect(Storage.hanokRuinSteps, isNot(contains('anchae_laugh')));
+        await primary(tester);
+        expect(Storage.hanokRuinSteps, contains('anchae_laugh'));
+      }
+      if (stage == 7) {
+        expect(picture(tester), 'anchae_g1');
+        noName();
+        await primary(tester);
+        expect(find.textContaining('들은 적이 있어요?'), findsOneWidget);
+        await primary(tester);
+        expect(find.textContaining('제가 잘못 말했어요.'), findsOneWidget);
+        noName();
+        await primary(tester);
+      }
+    }
+    expect(picture(tester), 'anchae_g1');
+    expect(find.textContaining('너는 가족이 있어?'), findsOneWidget);
+    await primary(tester);
+    expect(find.textContaining('그럼 내가 네 가족 하면 되겠다.'), findsOneWidget);
+    noName();
+    await primary(tester);
+    expect(title(tester), '„Yeoni. So hieß sie.“');
+    await primary(tester);
+    expect(find.textContaining('안채곳간채'), findsOneWidget);
     expect(harness.study, 0);
     await primary(tester);
     expect(harness.study, 1);
-    expect(harness.purchases, 9);
+    expect(harness.purchases, 14);
     expect(tester.takeException(), isNull);
   });
 
@@ -798,6 +866,15 @@ void main() {
           (ruinWallet(owned: 57), ['privy_advice']),
           (ruinWallet(owned: 57), ['privy_knock']),
           (ruinWallet(owned: 57), ['privy_rest']),
+          (ruinWallet(owned: 57), ['anchae_hello']),
+          (ruinWallet(owned: 57), ['anchae_grass']),
+          (ruinWallet(owned: 58), <String>[]),
+          (ruinWallet(owned: 66, eligible: 67), ['anchae_laugh']),
+          (ruinWallet(owned: 64), ['anchae_laugh']),
+          (ruinWallet(owned: 64), ['anchae_sun']),
+          (ruinWallet(owned: 71), ['anchae_ask']),
+          (ruinWallet(owned: 71), ['anchae_family']),
+          (ruinWallet(owned: 71), ['anchae_name']),
         ]) {
           await Storage.addHanokRuinSteps(steps);
           await tester.pumpWidget(const SizedBox.shrink());
@@ -815,7 +892,7 @@ void main() {
             greaterThanOrEqualTo(48),
           );
           expect(tester.takeException(), isNull);
-          if (wallet.seasonOwnedStage case 6 || 22 || 31 || 43 || 54) {
+          if (wallet.seasonOwnedStage case 6 || 22 || 31 || 43 || 54 || 66) {
             await primary(tester);
             final listen = key('hanok-voice-listened');
             await tester.ensureVisible(listen);

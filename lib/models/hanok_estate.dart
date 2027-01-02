@@ -24,7 +24,7 @@ enum HanokEstateBuilding {
   }),
   araechae(12, {'arae_well', 'arae_grass'}),
   southPrivy(9, {'privy_hurry', 'privy_grass'}),
-  anchae(14),
+  anchae(14, {'anchae_hello', 'anchae_grass'}),
   anchaeStore(11),
   northPrivy(9),
   gotganchae(11),
@@ -64,7 +64,7 @@ abstract final class HanokEstate {
 
   /// Last building whose pictures and texts are delivered. Learning credits
   /// stop here.
-  static const readyBuilding = HanokEstateBuilding.southPrivy;
+  static const readyBuilding = HanokEstateBuilding.anchae;
 
   static final int readySeasonStage =
       readyBuilding.offset + readyBuilding.stageCount;

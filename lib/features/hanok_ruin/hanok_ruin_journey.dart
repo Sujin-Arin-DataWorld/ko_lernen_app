@@ -41,7 +41,14 @@ enum HanokRuinStep {
   privyBoast('privy_boast'),
   privyAdvice('privy_advice'),
   privyKnock('privy_knock'),
-  privyRest('privy_rest');
+  privyRest('privy_rest'),
+  anchaeHello('anchae_hello'),
+  anchaeGrass('anchae_grass'),
+  anchaeLaugh('anchae_laugh'),
+  anchaeSun('anchae_sun'),
+  anchaeAsk('anchae_ask'),
+  anchaeFamily('anchae_family'),
+  anchaeName('anchae_name');
 
   const HanokRuinStep(this.id);
   final String id;
@@ -132,6 +139,23 @@ enum HanokRuinSite {
       1: [HanokRuinStep.privyBoast],
       5: [HanokRuinStep.privyAdvice],
       9: [HanokRuinStep.privyKnock, HanokRuinStep.privyRest],
+    },
+  ),
+  anchae(
+    HanokEstateBuilding.anchae,
+    clearing: [
+      (HanokRuinStep.anchaeHello, 'anchae_n0'),
+      (HanokRuinStep.anchaeGrass, 'anchae_n0'),
+    ],
+    cleared: 'anchae_n3',
+    after: {
+      1: [HanokRuinStep.anchaeLaugh],
+      7: [HanokRuinStep.anchaeSun, HanokRuinStep.anchaeAsk],
+      14: [HanokRuinStep.anchaeFamily, HanokRuinStep.anchaeName],
+    },
+    momentPictures: {
+      HanokRuinStep.anchaeSun: 'anchae_g1',
+      HanokRuinStep.anchaeFamily: 'anchae_g1',
     },
   );
 
@@ -441,7 +465,9 @@ abstract final class HanokRuinArt {
         site.clearing.first.$2: _lastResult(
           HanokRuinSite.values[site.index - 1],
         ),
-      for (final MapEntry(key: stage, value: steps) in site.after.entries)
+      // Last stage first: a close-up used twice falls back to the earlier one.
+      for (final MapEntry(key: stage, value: steps)
+          in site.after.entries.toList().reversed)
         for (final step in steps)
           if (site.momentPictures[step] case final closeUp?)
             closeUp: result(site.building.offset + stage),
