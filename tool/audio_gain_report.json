@@ -559,7 +559,7 @@
     {
       "path": "assets/video/hanok/gate_open.mp4",
       "channel": "cinematic",
-      "sourceSha256": "29d4ec58506d274e9d45bde3529c020481efa3a35f1de35149aff87474762fc7",
+      "sourceSha256": "9a9547392cb62f0dde1dde0d1968c66ac2719c4c8c7b4c2ef85330c1c8a842d3",
       "hasAudio": true,
       "codec": "aac",
       "channels": 2,
