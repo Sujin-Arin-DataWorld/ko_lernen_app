@@ -15486,7 +15486,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hanokAnchaeReadyBody =>
-      'Vom Brunnen bis ans Ende des Hofs ist jetzt alles frei. Hier kommt das Haupthaus hin.';
+      'Bis ans Ende des Hofs ist jetzt alles frei. Hier kommt das Haupthaus hin.';
 
   @override
   String get hanokAnchaeReadyGloss => 'Bauplatz';
@@ -15602,7 +15602,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hanokAnchaeMaterial2Body =>
-      'Zwei flache Reihen genügen. Das Haupthaus steht dicht am Boden.';
+      'Eine flache Reihe genügt. Das Haupthaus steht dicht am Boden.';
 
   @override
   String get hanokAnchaeMaterial3Title => 'Kantige Hölzer für die Stützen';
@@ -15619,7 +15619,7 @@ class AppL10nDe extends AppL10n {
       'Die Balken liegen quer zum Haus, die Pfetten längs.';
 
   @override
-  String get hanokAnchaeMaterial5Title => 'Vier gebogene Hölzer';
+  String get hanokAnchaeMaterial5Title => 'Kräftige, gebogene Hölzer';
 
   @override
   String get hanokAnchaeMaterial5Body =>
@@ -15654,18 +15654,18 @@ class AppL10nDe extends AppL10n {
       'Auch zwischen den Zimmern und der Küche kommt eine Wand hin. Die Türen lässt du frei.';
 
   @override
-  String get hanokAnchaeMaterial10Title => 'Kessel, Steine und Bretter';
+  String get hanokAnchaeMaterial10Title => 'Ein Stapel kräftiger Bretter';
 
   @override
   String get hanokAnchaeMaterial10Body =>
-      'Aus den Steinen wird die Feuerstelle, aus den Brettern die Dachkammer.';
+      'Sie kommen über die Küche. So wird aus dem Platz unter dem Dach eine Kammer.';
 
   @override
-  String get hanokAnchaeMaterial11Title => 'Steinplatten und Bodenpapier';
+  String get hanokAnchaeMaterial11Title => 'Flache Steinplatten';
 
   @override
   String get hanokAnchaeMaterial11Body =>
-      'Das Feuer aus der Küche zieht später unter diesen Steinen durch.';
+      'Unter diesen Steinen zieht später die Wärme der Feuerstelle durch.';
 
   @override
   String get hanokAnchaeMaterial12Title => 'Breite Dielen';
@@ -15682,11 +15682,12 @@ class AppL10nDe extends AppL10n {
       'Die Zimmer bekommen Papiertüren, die Halle hinten Brettertüren.';
 
   @override
-  String get hanokAnchaeMaterial14Title => 'Zwei lange Stangen und ein Besen';
+  String get hanokAnchaeMaterial14Title =>
+      'Ein Besen und ein paar übrige Ziegel';
 
   @override
   String get hanokAnchaeMaterial14Body =>
-      'Daraus wird ein Bord unter der Traufe. Dort stehen später die kleinen Tische.';
+      'Erst wird der Hof gefegt. Dann kommt unter die Traufe ein Bord für die kleinen Tische.';
 
   @override
   String get hanokAnchaeResult1Gloss => 'acht Felder';
@@ -15726,7 +15727,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hanokAnchaeResult4Body =>
-      'Der Hauptbalken über der Halle ist leicht gebogen.';
+      'Der Hauptbalken über der Halle ist der stärkste im ganzen Haus.';
 
   @override
   String get hanokAnchaeResult5Gloss => 'Ecke';
@@ -15786,7 +15787,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hanokAnchaeResult10Body =>
-      'Durch das niedrige Gitterfenster zieht der Rauch ab. Drinnen ist Platz für Vorräte.';
+      'Die Decke der Küche ist zugleich der Boden der Kammer. Jetzt ist Platz für Vorräte.';
 
   @override
   String get hanokAnchaeResult11Gloss => 'der wärmste Platz am Boden';
@@ -15796,7 +15797,7 @@ class AppL10nDe extends AppL10n {
 
   @override
   String get hanokAnchaeResult11Body =>
-      'Nah an der Küche wird der Boden zuerst warm. Diese Stelle heißt 아랫목.';
+      'Nah an der Feuerstelle wird der Boden zuerst warm. Diese Stelle heißt 아랫목.';
 
   @override
   String get hanokAnchaeResult12Gloss => 'offene Holzhalle';
