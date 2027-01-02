@@ -5,6 +5,7 @@ import { resolve } from "node:path";
 import { promisify } from "node:util";
 import { assertDeletionPageContract } from "./deletion-page-contract.mjs";
 import { assertPublicAssetBody, requestPublicAsset } from "./public-asset-response.mjs";
+import { requestCurrentRelease, waitForSettledRelease } from "./release-propagation.mjs";
 import { assertStoreAccessCtas } from "./store-cta-contract.mjs";
 
 const execFileAsync = promisify(execFile);
@@ -137,7 +138,10 @@ async function readExpectedPublicAsset(relativePath) {
   return stdout;
 }
 
-async function request(url, options = {}) {
+// Stragglers may still answer with the previous release shortly after a deploy.
+const propagationDeadline = Date.now() + 240_000;
+
+async function send(url, options = {}) {
   const { headers = {}, ...requestOptions } = options;
   return fetch(url, {
     redirect: "manual",
@@ -149,6 +153,14 @@ async function request(url, options = {}) {
       ...headers,
     },
     ...requestOptions,
+  });
+}
+
+async function request(url, options = {}) {
+  return requestCurrentRelease({
+    expected: expectedRelease,
+    deadline: propagationDeadline,
+    send: () => send(url, options),
   });
 }
 
@@ -171,22 +183,16 @@ function assertReleaseHeader(response, label) {
 
 async function waitForExpectedRelease() {
   if (!expectedRelease) return;
-  const deadline = Date.now() + 60_000;
-  let lastSeen = null;
-  while (Date.now() < deadline) {
-    const probeUrl = `${origins[0]}/?__hangul_sori_release_probe=${Date.now()}`;
-    try {
-      const response = await request(probeUrl);
-      lastSeen = response.headers.get("x-hangul-sori-release")?.trim().toLowerCase() ?? null;
-      if (response.status === 200 && lastSeen === expectedRelease) return;
-    } catch {
-      // A new global deployment can take a few seconds to reach every edge.
-    }
-    await new Promise((resolveWait) => setTimeout(resolveWait, 2_000));
-  }
-  throw new Error(
-    `Timed out waiting for release ${expectedRelease}; last observed ${lastSeen ?? "no release header"}.`,
-  );
+  await waitForSettledRelease({
+    expected: expectedRelease,
+    origins,
+    readRelease: async (origin) => {
+      const response = await send(`${origin}/?__hangul_sori_release_probe=${Date.now()}-${Math.random()}`);
+      await response.body?.cancel();
+      if (response.status !== 200) return null;
+      return response.headers.get("x-hangul-sori-release")?.trim().toLowerCase() ?? null;
+    },
+  });
 }
 
 function assertSecurityHeaders(response, label) {
